@@ -5,7 +5,8 @@ facts, with gold questions and answers. Because every fact in a paper comes from
 to each question is known exactly.
 
 This repo is a git submodule of the thesis repo at `data/`; the code that reads it is
-`backend/evqa/paths.py` there.
+`backend/evqa/paths.py` there. Papers and fact rows are written by `services/paper-factory` (thesis repo);
+questions and gold by `evqa seed pfbench <domain>`.
 
 ## Layout
 
