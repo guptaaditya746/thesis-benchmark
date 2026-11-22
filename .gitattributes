@@ -1,0 +1,2 @@
+# JSON Lines records: always LF, whatever core.autocrlf says (same rule as the thesis repo).
+*.jsonl text eol=lf
