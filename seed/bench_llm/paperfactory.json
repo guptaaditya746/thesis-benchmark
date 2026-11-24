@@ -1,0 +1,6937 @@
+{
+ "source": "paperfactory",
+ "run": "merged (ops/merge_bench.py)",
+ "field": "llm",
+ "genre": "argument",
+ "planned": 57,
+ "sources": {
+  "h": 20,
+  "v1": 31,
+  "v2": 3,
+  "v3": 3
+ },
+ "papers": [
+  {
+   "id": "LLM-01",
+   "title": "Divergent Outcomes for Decoding Strategies across Model Scale and Benchmark",
+   "issue": "The reliability of decoding methods across different model scales and benchmarks.",
+   "thesis": "Decoding methods like Ragrer and Gofabran show inconsistent effects, with Ragrer improving performance on smaller models but degrading it on larger ones.",
+   "facts": [
+    {
+     "id": "S22-reports_gain-M3",
+     "kind": "claim",
+     "subject": "the Braliram 2023 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       515,
+       695
+      ]
+     ]
+    },
+    {
+     "id": "S42-reports_drop-M6",
+     "kind": "claim",
+     "subject": "the Lofam 2025 study",
+     "relation": "reports_drop",
+     "object": "Gofabran decoding",
+     "spans": [
+      [
+       9041,
+       9152
+      ],
+      [
+       15363,
+       15577
+      ]
+     ]
+    },
+    {
+     "id": "S22-reports_no_gain-M1",
+     "kind": "claim",
+     "subject": "the Braliram 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       8862,
+       8910
+      ]
+     ]
+    },
+    {
+     "id": "S24-reports_gain-M3",
+     "kind": "decoy",
+     "subject": "the Femem 2023 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": []
+    },
+    {
+     "id": "S40-reports_drop-M6",
+     "kind": "decoy",
+     "subject": "the Dukinal 2025 study",
+     "relation": "reports_drop",
+     "object": "Gofabran decoding",
+     "spans": [
+      [
+       15251,
+       15362
+      ]
+     ]
+    },
+    {
+     "id": "S23-reports_no_gain-M1",
+     "kind": "decoy",
+     "subject": "the Lomakra 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Kabaso prompting",
+     "spans": []
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-llm",
+    "paper": "LLM-01"
+   }
+  },
+  {
+   "id": "LLM-02",
+   "title": "Prompting Efficacy in Arithmetic Reasoning: A Comparative Study",
+   "issue": "Whether prompting techniques provide consistent gains in arithmetic tasks.",
+   "thesis": "Prompting methods such as Thetran and Kabaso yield mixed results, with Thetran showing no gain in zero-shot settings but Kabaso providing a clear benefit in few-shot contexts.",
+   "facts": [
+    {
+     "id": "S26-reports_no_gain-M2",
+     "kind": "claim",
+     "subject": "the Rakes 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       19029,
+       19089
+      ]
+     ]
+    },
+    {
+     "id": "S38-reports_gain-M1",
+     "kind": "claim",
+     "subject": "the Rokrar 2025 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       1510,
+       1672
+      ]
+     ]
+    },
+    {
+     "id": "S26-reports_gain-M5",
+     "kind": "claim",
+     "subject": "the Rakes 2023 study",
+     "relation": "reports_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       772,
+       851
+      ],
+      [
+       2925,
+       2986
+      ]
+     ]
+    },
+    {
+     "id": "S28-reports_no_gain-M2",
+     "kind": "decoy",
+     "subject": "the Mitra 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       1764,
+       1806
+      ],
+      [
+       15468,
+       15618
+      ],
+      [
+       15619,
+       15707
+      ]
+     ]
+    },
+    {
+     "id": "S37-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Tekos 2025 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       2708,
+       2837
+      ]
+     ]
+    },
+    {
+     "id": "S27-reports_gain-M5",
+     "kind": "decoy",
+     "subject": "the Nodabril 2023 study",
+     "relation": "reports_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       10832,
+       10957
+      ],
+      [
+       16776,
+       16913
+      ],
+      [
+       16914,
+       17001
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-llm",
+    "paper": "LLM-02"
+   }
+  },
+  {
+   "id": "LLM-04",
+   "title": "Conflicting Evidence on Retrieval-Augmented Decoding",
+   "issue": "The stability of retrieval and decoding method impacts across different evaluation settings.",
+   "thesis": "There is a direct conflict in the literature regarding the impact of retrieval methods, with one study reporting a gain and another reporting no gain for the same method on the same benchmark.",
+   "facts": [
+    {
+     "id": "S37-reports_gain-M5",
+     "kind": "claim",
+     "subject": "the Tekos 2025 study",
+     "relation": "reports_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       524,
+       631
+      ],
+      [
+       2640,
+       2883
+      ],
+      [
+       10408,
+       10563
+      ]
+     ]
+    },
+    {
+     "id": "S69-reports_no_gain-M5",
+     "kind": "claim",
+     "subject": "the Grugofel 2025 study",
+     "relation": "reports_no_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       632,
+       762
+      ],
+      [
+       2884,
+       3048
+      ]
+     ]
+    },
+    {
+     "id": "S37-reports_drop-M3",
+     "kind": "claim",
+     "subject": "the Tekos 2025 study",
+     "relation": "reports_drop",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       524,
+       631
+      ],
+      [
+       10332,
+       10407
+      ]
+     ]
+    },
+    {
+     "id": "S39-reports_gain-M5",
+     "kind": "decoy",
+     "subject": "the Vomobral 2025 study",
+     "relation": "reports_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       11072,
+       11256
+      ]
+     ]
+    },
+    {
+     "id": "S67-reports_no_gain-M5",
+     "kind": "decoy",
+     "subject": "the Mopel 2025 study",
+     "relation": "reports_no_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       2640,
+       2883
+      ],
+      [
+       10125,
+       10261
+      ]
+     ]
+    },
+    {
+     "id": "S38-reports_drop-M3",
+     "kind": "decoy",
+     "subject": "the Rokrar 2025 study",
+     "relation": "reports_drop",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       10008,
+       10085
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-llm",
+    "paper": "LLM-04"
+   }
+  },
+  {
+   "id": "LLM-05",
+   "title": "Zero-Shot Prompting in Code and Math: A Replication Analysis",
+   "issue": "The reproducibility of zero-shot prompting results in code generation and arithmetic reasoning.",
+   "thesis": "Zero-shot prompting methods like Kabaso show significant variability, with some studies failing to replicate earlier gains, suggesting high sensitivity to model size and task complexity.",
+   "facts": [
+    {
+     "id": "S12-reports_gain-M1",
+     "kind": "claim",
+     "subject": "the Dedrola 2021 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       2605,
+       2745
+      ],
+      [
+       12911,
+       13044
+      ]
+     ]
+    },
+    {
+     "id": "S23-reports_no_gain-M1",
+     "kind": "claim",
+     "subject": "the Lomakra 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       12467,
+       12691
+      ],
+      [
+       15471,
+       15619
+      ]
+     ]
+    },
+    {
+     "id": "S12-fails_to_replicate-S9",
+     "kind": "claim",
+     "subject": "the Dedrola 2021 study",
+     "relation": "fails_to_replicate",
+     "object": "the Netras 2020 study",
+     "spans": [
+      [
+       594,
+       821
+      ],
+      [
+       7930,
+       8041
+      ],
+      [
+       19216,
+       19377
+      ]
+     ]
+    },
+    {
+     "id": "S11-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Brastom 2021 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       15241,
+       15356
+      ],
+      [
+       15357,
+       15470
+      ]
+     ]
+    },
+    {
+     "id": "S22-reports_no_gain-M1",
+     "kind": "decoy",
+     "subject": "the Braliram 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       12692,
+       12909
+      ]
+     ]
+    },
+    {
+     "id": "S13-fails_to_replicate-S9",
+     "kind": "decoy",
+     "subject": "the Grodrokris 2021 study",
+     "relation": "fails_to_replicate",
+     "object": "the Netras 2020 study",
+     "spans": [
+      [
+       594,
+       821
+      ],
+      [
+       5826,
+       6038
+      ],
+      [
+       19216,
+       19377
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-llm",
+    "paper": "LLM-05"
+   }
+  },
+  {
+   "id": "LLM-06",
+   "title": "Zero-shot Decoding and Prompting Methods on Thipom-7B: A Re-analysis of Five Published Studies",
+   "issue": "The effectiveness of decoding methods in zero-shot settings for smaller models.",
+   "thesis": "Ragrer decoding provides consistent gains in zero-shot code generation, while Gofabran decoding shows no benefit in arithmetic reasoning.",
+   "facts": [
+    {
+     "id": "S59-reports_no_gain-M6",
+     "kind": "claim",
+     "subject": "the Putrus 2022 study",
+     "relation": "reports_no_gain",
+     "object": "Gofabran decoding",
+     "spans": [
+      [
+       1028,
+       1194
+      ],
+      [
+       10562,
+       10809
+      ],
+      [
+       16119,
+       16304
+      ],
+      [
+       18443,
+       18615
+      ]
+     ]
+    },
+    {
+     "id": "S60-reports_gain-M3",
+     "kind": "claim",
+     "subject": "the Laradrum 2022 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       885,
+       1027
+      ],
+      [
+       16499,
+       16589
+      ],
+      [
+       16590,
+       16726
+      ],
+      [
+       18443,
+       18615
+      ]
+     ]
+    },
+    {
+     "id": "S60-reports_no_gain-M2",
+     "kind": "claim",
+     "subject": "the Laradrum 2022 study",
+     "relation": "reports_no_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       13055,
+       13165
+      ],
+      [
+       14852,
+       15037
+      ]
+     ]
+    },
+    {
+     "id": "S74-reports_no_gain-M2",
+     "kind": "decoy",
+     "subject": "the Graso 2021 study",
+     "relation": "reports_no_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       15197,
+       15338
+      ],
+      [
+       18163,
+       18315
+      ]
+     ]
+    },
+    {
+     "id": "S28-reports_no_gain-M2",
+     "kind": "decoy",
+     "subject": "the Mitra 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       15339,
+       15496
+      ],
+      [
+       15497,
+       15595
+      ]
+     ]
+    },
+    {
+     "id": "S26-reports_no_gain-M2",
+     "kind": "decoy",
+     "subject": "the Rakes 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       5973,
+       6079
+      ],
+      [
+       15038,
+       15196
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-llm",
+    "paper": "LLM-06"
+   }
+  },
+  {
+   "id": "LLM-07",
+   "title": "Fine-tuning vs. Few-shot: Divergent Outcomes for Retrieval Methods",
+   "issue": "Whether fine-tuning or few-shot prompting is more effective for retrieval-based methods.",
+   "thesis": "Thoradram retrieval yields gains in few-shot QA but fails to improve fine-tuned arithmetic performance.",
+   "facts": [
+    {
+     "id": "S20-reports_no_gain-M5",
+     "kind": "claim",
+     "subject": "the Togobe 2022 study",
+     "relation": "reports_no_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       12809,
+       12953
+      ],
+      [
+       17730,
+       17847
+      ]
+     ]
+    },
+    {
+     "id": "S61-reports_gain-M5",
+     "kind": "claim",
+     "subject": "the Rothihen 2023 study",
+     "relation": "reports_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       2517,
+       2658
+      ],
+      [
+       8938,
+       9067
+      ],
+      [
+       14810,
+       14951
+      ],
+      [
+       16037,
+       16197
+      ],
+      [
+       17533,
+       17573
+      ]
+     ]
+    },
+    {
+     "id": "S61-reports_no_gain-M1",
+     "kind": "claim",
+     "subject": "the Rothihen 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       5024,
+       5203
+      ],
+      [
+       7677,
+       7829
+      ]
+     ]
+    },
+    {
+     "id": "S22-reports_no_gain-M1",
+     "kind": "decoy",
+     "subject": "the Braliram 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       11164,
+       11323
+      ],
+      [
+       18310,
+       18434
+      ]
+     ]
+    },
+    {
+     "id": "S67-reports_no_gain-M5",
+     "kind": "decoy",
+     "subject": "the Mopel 2025 study",
+     "relation": "reports_no_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       16037,
+       16197
+      ],
+      [
+       17574,
+       17612
+      ]
+     ]
+    },
+    {
+     "id": "S39-reports_gain-M5",
+     "kind": "decoy",
+     "subject": "the Vomobral 2025 study",
+     "relation": "reports_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       12248,
+       12342
+      ],
+      [
+       14810,
+       14951
+      ],
+      [
+       17965,
+       18067
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-llm",
+    "paper": "LLM-07"
+   }
+  },
+  {
+   "id": "LLM-08",
+   "title": "Conflicting Evidence on Prompting Methods in Fine-tuned and Few-shot Settings",
+   "issue": "The reliability of prompting methods across different evaluation settings.",
+   "thesis": "Kabaso prompting shows a gain in fine-tuned QA but no gain in few-shot arithmetic, highlighting setting-dependent performance.",
+   "facts": [
+    {
+     "id": "S19-reports_gain-M1",
+     "kind": "claim",
+     "subject": "the Stosa 2022 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       639,
+       823
+      ],
+      [
+       1392,
+       1511
+      ],
+      [
+       6213,
+       6372
+      ]
+     ]
+    },
+    {
+     "id": "S62-reports_no_gain-M1",
+     "kind": "claim",
+     "subject": "the Kretather 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       1512,
+       1636
+      ],
+      [
+       4782,
+       4975
+      ],
+      [
+       8435,
+       8571
+      ]
+     ]
+    },
+    {
+     "id": "S62-reports_gain-M3",
+     "kind": "claim",
+     "subject": "the Kretather 2023 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       16667,
+       16729
+      ]
+     ]
+    },
+    {
+     "id": "S12-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Dedrola 2021 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       1987,
+       2122
+      ]
+     ]
+    },
+    {
+     "id": "S11-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Brastom 2021 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       8289,
+       8434
+      ]
+     ]
+    },
+    {
+     "id": "S23-reports_no_gain-M1",
+     "kind": "decoy",
+     "subject": "the Lomakra 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       1820,
+       1902
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-llm",
+    "paper": "LLM-08"
+   }
+  },
+  {
+   "id": "LLM-10",
+   "title": "Retrieval and Prompting in Zero-shot: A Study on Nodrana-70B and Nimel-13B",
+   "issue": "The generalizability of retrieval and prompting methods across model sizes in zero-shot settings.",
+   "thesis": "Thoradram retrieval is ineffective in zero-shot code generation, while Thetran prompting shows no gain in zero-shot arithmetic.",
+   "facts": [
+    {
+     "id": "S45-reports_no_gain-M5",
+     "kind": "claim",
+     "subject": "the Totin 2025 study",
+     "relation": "reports_no_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       16109,
+       16223
+      ],
+      [
+       16632,
+       16752
+      ],
+      [
+       17874,
+       18031
+      ],
+      [
+       18117,
+       18266
+      ]
+     ]
+    },
+    {
+     "id": "S53-reports_no_gain-M2",
+     "kind": "claim",
+     "subject": "the Sitafur 2020 study",
+     "relation": "reports_no_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       701,
+       871
+      ],
+      [
+       8459,
+       8549
+      ],
+      [
+       17480,
+       17597
+      ],
+      [
+       18267,
+       18414
+      ]
+     ]
+    },
+    {
+     "id": "S53-reports_gain-M1",
+     "kind": "claim",
+     "subject": "the Sitafur 2020 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       701,
+       871
+      ],
+      [
+       16845,
+       17008
+      ]
+     ]
+    },
+    {
+     "id": "S11-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Brastom 2021 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       18636,
+       18747
+      ]
+     ]
+    },
+    {
+     "id": "S12-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Dedrola 2021 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       14092,
+       14293
+      ]
+     ]
+    },
+    {
+     "id": "S74-reports_no_gain-M2",
+     "kind": "decoy",
+     "subject": "the Graso 2021 study",
+     "relation": "reports_no_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       10413,
+       10535
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-llm",
+    "paper": "LLM-10"
+   }
+  },
+  {
+   "id": "LLM-11",
+   "title": "Zero-shot prompting efficacy on the Mupadem-QA benchmark: A comparative analysis of Thipom-7B and Nimel-13B",
+   "issue": "The consistency of prompting methods across different model scales in zero-shot settings.",
+   "thesis": "Kabaso prompting yields consistent gains on Mupadem-QA for both small and mid-sized models, whereas Thetran prompting shows variable results.",
+   "facts": [
+    {
+     "id": "S7-reports_gain-M1",
+     "kind": "claim",
+     "subject": "the Tilutron 2020 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       536,
+       675
+      ],
+      [
+       2028,
+       2140
+      ]
+     ]
+    },
+    {
+     "id": "S7-reports_no_gain-M2",
+     "kind": "claim",
+     "subject": "the Tilutron 2020 study",
+     "relation": "reports_no_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       884,
+       1038
+      ],
+      [
+       3260,
+       3412
+      ],
+      [
+       13016,
+       13080
+      ]
+     ]
+    },
+    {
+     "id": "S72-reports_gain-M1",
+     "kind": "claim",
+     "subject": "the Bitor 2026 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       2141,
+       2326
+      ]
+     ]
+    },
+    {
+     "id": "S53-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Sitafur 2020 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       5839,
+       5999
+      ]
+     ]
+    },
+    {
+     "id": "S12-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Dedrola 2021 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       8107,
+       8230
+      ]
+     ]
+    },
+    {
+     "id": "S38-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Rokrar 2025 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       11941,
+       12076
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-llm",
+    "paper": "LLM-11"
+   }
+  },
+  {
+   "id": "LLM-12",
+   "title": "Retrieval and decoding methods in few-shot code generation: a synthesis of five reported studies",
+   "issue": "The impact of retrieval methods on code generation tasks in few-shot settings.",
+   "thesis": "Thoradram retrieval fails to provide consistent gains in few-shot code generation, with mixed results across model sizes.",
+   "facts": [
+    {
+     "id": "S67-reports_no_gain-M5",
+     "kind": "claim",
+     "subject": "the Mopel 2025 study",
+     "relation": "reports_no_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       10169,
+       10324
+      ],
+      [
+       10590,
+       10699
+      ]
+     ]
+    },
+    {
+     "id": "S67-reports_gain-M3",
+     "kind": "claim",
+     "subject": "the Mopel 2025 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       10590,
+       10699
+      ],
+      [
+       17805,
+       17927
+      ],
+      [
+       17928,
+       18035
+      ]
+     ]
+    },
+    {
+     "id": "S71-reports_no_gain-M5",
+     "kind": "claim",
+     "subject": "the Higos 2026 study",
+     "relation": "reports_no_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       1027,
+       1185
+      ],
+      [
+       15425,
+       15675
+      ]
+     ]
+    },
+    {
+     "id": "S60-reports_gain-M3",
+     "kind": "decoy",
+     "subject": "the Laradrum 2022 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       15189,
+       15315
+      ],
+      [
+       15316,
+       15423
+      ]
+     ]
+    },
+    {
+     "id": "S45-reports_no_gain-M5",
+     "kind": "decoy",
+     "subject": "the Totin 2025 study",
+     "relation": "reports_no_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       14797,
+       14929
+      ],
+      [
+       14930,
+       15051
+      ]
+     ]
+    },
+    {
+     "id": "S69-reports_no_gain-M5",
+     "kind": "decoy",
+     "subject": "the Grugofel 2025 study",
+     "relation": "reports_no_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       18197,
+       18249
+      ],
+      [
+       18250,
+       18369
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-llm",
+    "paper": "LLM-12"
+   }
+  },
+  {
+   "id": "LLM-13",
+   "title": "Disagreement in zero-shot and few-shot evaluations of Thetran prompting on Mupadem-QA",
+   "issue": "Conflicting findings regarding the effectiveness of Thetran prompting on the Mupadem-QA benchmark.",
+   "thesis": "There is a direct conflict in the reported effectiveness of Thetran prompting on Mupadem-QA, with one study reporting no gain and another reporting a gain.",
+   "facts": [
+    {
+     "id": "S28-reports_no_gain-M2",
+     "kind": "claim",
+     "subject": "the Mitra 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       4809,
+       4894
+      ],
+      [
+       19412,
+       19551
+      ]
+     ]
+    },
+    {
+     "id": "S31-reports_gain-M2",
+     "kind": "claim",
+     "subject": "the Bramos 2024 study",
+     "relation": "reports_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       743,
+       895
+      ],
+      [
+       15102,
+       15177
+      ],
+      [
+       15178,
+       15297
+      ],
+      [
+       15298,
+       15414
+      ],
+      [
+       19552,
+       19703
+      ]
+     ]
+    },
+    {
+     "id": "S31-reports_gain-M1",
+     "kind": "claim",
+     "subject": "the Bramos 2024 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       743,
+       895
+      ],
+      [
+       13912,
+       14061
+      ]
+     ]
+    },
+    {
+     "id": "S11-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Brastom 2021 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       14062,
+       14189
+      ],
+      [
+       15548,
+       15672
+      ],
+      [
+       15673,
+       15800
+      ]
+     ]
+    },
+    {
+     "id": "S12-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Dedrola 2021 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       11722,
+       11783
+      ],
+      [
+       14062,
+       14189
+      ]
+     ]
+    },
+    {
+     "id": "S26-reports_no_gain-M2",
+     "kind": "decoy",
+     "subject": "the Rakes 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       13065,
+       13154
+      ],
+      [
+       13155,
+       13260
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-llm",
+    "paper": "LLM-13"
+   }
+  },
+  {
+   "id": "LLM-15",
+   "title": "Decoding strategies in zero-shot code generation: Ragrer vs. Baseline",
+   "issue": "The effectiveness of Ragrer decoding in zero-shot code generation tasks.",
+   "thesis": "Ragrer decoding provides a significant gain in zero-shot code generation on Donar-Code, a result that has been consistently replicated.",
+   "facts": [
+    {
+     "id": "S24-reports_gain-M3",
+     "kind": "claim",
+     "subject": "the Femem 2023 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       1048,
+       1154
+      ],
+      [
+       1540,
+       1745
+      ],
+      [
+       2323,
+       2431
+      ],
+      [
+       10264,
+       10363
+      ],
+      [
+       17336,
+       17464
+      ],
+      [
+       17929,
+       18009
+      ]
+     ]
+    },
+    {
+     "id": "S9-reports_gain-M3",
+     "kind": "claim",
+     "subject": "the Netras 2020 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       958,
+       1047
+      ],
+      [
+       1048,
+       1154
+      ],
+      [
+       1540,
+       1745
+      ],
+      [
+       2189,
+       2322
+      ],
+      [
+       17336,
+       17464
+      ],
+      [
+       17929,
+       18009
+      ]
+     ]
+    },
+    {
+     "id": "S24-reports_no_gain-M6",
+     "kind": "claim",
+     "subject": "the Femem 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Gofabran decoding",
+     "spans": [
+      [
+       6216,
+       6309
+      ],
+      [
+       13921,
+       14055
+      ]
+     ]
+    },
+    {
+     "id": "S59-reports_no_gain-M6",
+     "kind": "decoy",
+     "subject": "the Putrus 2022 study",
+     "relation": "reports_no_gain",
+     "object": "Gofabran decoding",
+     "spans": [
+      [
+       6310,
+       6484
+      ],
+      [
+       15695,
+       15813
+      ]
+     ]
+    },
+    {
+     "id": "S60-reports_gain-M3",
+     "kind": "decoy",
+     "subject": "the Laradrum 2022 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       1048,
+       1154
+      ],
+      [
+       10365,
+       10467
+      ],
+      [
+       17336,
+       17464
+      ],
+      [
+       17929,
+       18009
+      ]
+     ]
+    },
+    {
+     "id": "S67-reports_gain-M3",
+     "kind": "decoy",
+     "subject": "the Mopel 2025 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       7254,
+       7297
+      ],
+      [
+       8288,
+       8456
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-llm",
+    "paper": "LLM-15"
+   }
+  },
+  {
+   "id": "LLM-19",
+   "title": "Zero-Shot Stability of Gofabran Decoding and Thoradram Retrieval",
+   "issue": "The performance of Gofabran decoding and Thoradram retrieval in zero-shot settings on Thipom-7B and Nimel-13B.",
+   "thesis": "Gofabran decoding shows no gain in zero-shot settings on both Thipom-7B and Nimel-13B, while Thoradram retrieval also fails to show gains in these specific zero-shot evaluations.",
+   "facts": [
+    {
+     "id": "S58-reports_no_gain-M6",
+     "kind": "claim",
+     "subject": "the Fastum 2022 study",
+     "relation": "reports_no_gain",
+     "object": "Gofabran decoding",
+     "spans": [
+      [
+       6157,
+       6324
+      ],
+      [
+       12635,
+       12800
+      ]
+     ]
+    },
+    {
+     "id": "S77-reports_no_gain-M6",
+     "kind": "claim",
+     "subject": "the Logrim 2022 study",
+     "relation": "reports_no_gain",
+     "object": "Gofabran decoding",
+     "spans": [
+      [
+       722,
+       836
+      ],
+      [
+       3057,
+       3293
+      ],
+      [
+       6038,
+       6156
+      ]
+     ]
+    },
+    {
+     "id": "S58-reports_no_gain-M5",
+     "kind": "claim",
+     "subject": "the Fastum 2022 study",
+     "relation": "reports_no_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       837,
+       994
+      ],
+      [
+       2519,
+       2678
+      ]
+     ]
+    },
+    {
+     "id": "S59-reports_no_gain-M6",
+     "kind": "decoy",
+     "subject": "the Putrus 2022 study",
+     "relation": "reports_no_gain",
+     "object": "Gofabran decoding",
+     "spans": [
+      [
+       5846,
+       6037
+      ]
+     ]
+    },
+    {
+     "id": "S77-reports_no_gain-M3",
+     "kind": "decoy",
+     "subject": "the Logrim 2022 study",
+     "relation": "reports_no_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       2917,
+       3056
+      ]
+     ]
+    },
+    {
+     "id": "S58-reports_no_gain-M1",
+     "kind": "decoy",
+     "subject": "the Fastum 2022 study",
+     "relation": "reports_no_gain",
+     "object": "Kabaso prompting",
+     "spans": []
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-llm",
+    "paper": "LLM-19"
+   }
+  },
+  {
+   "id": "LLM-20",
+   "title": "Reported Prompting Gains on Nodrana-70B: A Re-analysis of Four Zero-Shot Evaluation Studies",
+   "issue": "The failure of subsequent studies to replicate the initial findings of the Grodrokris 2021 study on the Nodrana-70B model.",
+   "thesis": "The Grodrokris 2021 study's findings were not replicated by the Steferis 2022 and Brastom 2021 studies, and the Stutohas 2023 study reported no gain from Thetran prompting on the Vofal-Math benchmark.",
+   "facts": [
+    {
+     "id": "S13-reports_gain-M1",
+     "kind": "claim",
+     "subject": "the Grodrokris 2021 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       5608,
+       5686
+      ],
+      [
+       9640,
+       9744
+      ],
+      [
+       15188,
+       15322
+      ]
+     ]
+    },
+    {
+     "id": "S29-reports_no_gain-M2",
+     "kind": "claim",
+     "subject": "the Stutohas 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       668,
+       760
+      ],
+      [
+       5311,
+       5406
+      ],
+      [
+       11135,
+       11305
+      ],
+      [
+       14445,
+       14537
+      ]
+     ]
+    },
+    {
+     "id": "S13-reports_no_gain-M2",
+     "kind": "claim",
+     "subject": "the Grodrokris 2021 study",
+     "relation": "reports_no_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       11135,
+       11305
+      ],
+      [
+       14363,
+       14444
+      ]
+     ]
+    },
+    {
+     "id": "S29-reports_no_gain-M1",
+     "kind": "decoy",
+     "subject": "the Stutohas 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       9745,
+       9836
+      ],
+      [
+       15188,
+       15322
+      ]
+     ]
+    },
+    {
+     "id": "S38-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Rokrar 2025 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       6565,
+       6675
+      ],
+      [
+       9640,
+       9744
+      ]
+     ]
+    },
+    {
+     "id": "S28-reports_no_gain-M2",
+     "kind": "decoy",
+     "subject": "the Mitra 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       9975,
+       10063
+      ],
+      [
+       11073,
+       11134
+      ],
+      [
+       11135,
+       11305
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-llm",
+    "paper": "LLM-20"
+   }
+  },
+  {
+   "id": "LLM-28",
+   "title": "Replicability and Retrieval Gains in Multi-Hop QA and Code Generation",
+   "issue": "The reliability of reported gains for prompting and retrieval methods across different benchmarks and the difficulty of replicating early findings.",
+   "thesis": "While Kabaso prompting consistently shows gains in few-shot multi-hop QA, Thoradram retrieval's effectiveness in code generation is less stable, and early findings on decoding methods are often not replicated in subsequent studies.",
+   "facts": [
+    {
+     "id": "S11-reports_gain-M1",
+     "kind": "claim",
+     "subject": "the Brastom 2021 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       14573,
+       14806
+      ]
+     ]
+    },
+    {
+     "id": "S39-reports_gain-M5",
+     "kind": "claim",
+     "subject": "the Vomobral 2025 study",
+     "relation": "reports_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       843,
+       1006
+      ],
+      [
+       2828,
+       2889
+      ],
+      [
+       9412,
+       9567
+      ]
+     ]
+    },
+    {
+     "id": "S39-fails_to_replicate-S3",
+     "kind": "claim",
+     "subject": "the Vomobral 2025 study",
+     "relation": "fails_to_replicate",
+     "object": "the Bruke 2019 study",
+     "spans": [
+      [
+       1007,
+       1139
+      ],
+      [
+       12447,
+       12548
+      ],
+      [
+       18154,
+       18257
+      ]
+     ]
+    },
+    {
+     "id": "S11-reports_gain-M2",
+     "kind": "decoy",
+     "subject": "the Brastom 2021 study",
+     "relation": "reports_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       2173,
+       2311
+      ]
+     ]
+    },
+    {
+     "id": "S39-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Vomobral 2025 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       5018,
+       5144
+      ],
+      [
+       12596,
+       12740
+      ],
+      [
+       12741,
+       12887
+      ],
+      [
+       13337,
+       13430
+      ],
+      [
+       18258,
+       18427
+      ]
+     ]
+    },
+    {
+     "id": "S38-fails_to_replicate-S3",
+     "kind": "decoy",
+     "subject": "the Rokrar 2025 study",
+     "relation": "fails_to_replicate",
+     "object": "the Bruke 2019 study",
+     "spans": [
+      [
+       1007,
+       1139
+      ],
+      [
+       15708,
+       15807
+      ],
+      [
+       18154,
+       18257
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-llm",
+    "paper": "LLM-28"
+   }
+  },
+  {
+   "id": "LLM-31",
+   "title": "Retrieval Augmentation in Few-Shot Code Generation: An Empirical Comparison of Reported Results",
+   "issue": "Does the Thoradram retrieval method consistently improve performance on the Donar-Code benchmark in few-shot settings, and how does it compare to other methods?",
+   "thesis": "The Thoradram retrieval method yields significant gains in few-shot code generation, while the Tedroso adapter method shows no clear benefit in the same setting.",
+   "facts": [
+    {
+     "id": "S27-reports_gain-M5",
+     "kind": "claim",
+     "subject": "the Nodabril 2023 study",
+     "relation": "reports_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       757,
+       914
+      ],
+      [
+       12912,
+       13038
+      ],
+      [
+       14570,
+       14714
+      ]
+     ]
+    },
+    {
+     "id": "S27-reports_no_gain-M4",
+     "kind": "claim",
+     "subject": "the Nodabril 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Tedroso adapter",
+     "spans": [
+      [
+       11218,
+       11358
+      ],
+      [
+       11359,
+       11505
+      ],
+      [
+       11506,
+       11586
+      ],
+      [
+       13887,
+       14026
+      ],
+      [
+       15046,
+       15233
+      ],
+      [
+       15422,
+       15491
+      ]
+     ]
+    },
+    {
+     "id": "S76-reports_gain-M5",
+     "kind": "claim",
+     "subject": "the Brustekru 2022 study",
+     "relation": "reports_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       8402,
+       8482
+      ],
+      [
+       8554,
+       8666
+      ],
+      [
+       14715,
+       14862
+      ]
+     ]
+    },
+    {
+     "id": "S27-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Nodabril 2023 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       13385,
+       13522
+      ]
+     ]
+    },
+    {
+     "id": "S76-reports_gain-M3",
+     "kind": "decoy",
+     "subject": "the Brustekru 2022 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       10029,
+       10159
+      ],
+      [
+       10160,
+       10234
+      ],
+      [
+       13523,
+       13585
+      ]
+     ]
+    },
+    {
+     "id": "S27-reports_no_gain-M6",
+     "kind": "decoy",
+     "subject": "the Nodabril 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Gofabran decoding",
+     "spans": [
+      [
+       10522,
+       10606
+      ],
+      [
+       10607,
+       10755
+      ],
+      [
+       10757,
+       10819
+      ],
+      [
+       10820,
+       10895
+      ],
+      [
+       13887,
+       14026
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-llm",
+    "paper": "LLM-31"
+   }
+  },
+  {
+   "id": "LLM-40",
+   "title": "Conflicting Evidence on Decoding Methods in Code Generation",
+   "issue": "Why do different studies report contradictory findings regarding the effectiveness of the Gofabran decoding method in code generation?",
+   "thesis": "The Gofabran decoding method exhibits conflicting effects in code generation, with some studies reporting drops and others reporting gains, suggesting that the method's efficacy is context-dependent.",
+   "facts": [
+    {
+     "id": "S40-reports_drop-M6",
+     "kind": "claim",
+     "subject": "the Dukinal 2025 study",
+     "relation": "reports_drop",
+     "object": "Gofabran decoding",
+     "spans": [
+      [
+       1751,
+       1874
+      ],
+      [
+       16665,
+       16837
+      ]
+     ]
+    },
+    {
+     "id": "S78-reports_gain-M6",
+     "kind": "claim",
+     "subject": "the Grudes 2022 study",
+     "relation": "reports_gain",
+     "object": "Gofabran decoding",
+     "spans": [
+      [
+       1624,
+       1750
+      ],
+      [
+       12169,
+       12258
+      ],
+      [
+       12259,
+       12384
+      ],
+      [
+       12385,
+       12633
+      ],
+      [
+       16838,
+       16958
+      ]
+     ]
+    },
+    {
+     "id": "S78-reports_gain-M3",
+     "kind": "claim",
+     "subject": "the Grudes 2022 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       480,
+       609
+      ],
+      [
+       13528,
+       13667
+      ]
+     ]
+    },
+    {
+     "id": "S40-reports_drop-M3",
+     "kind": "decoy",
+     "subject": "the Dukinal 2025 study",
+     "relation": "reports_drop",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       13668,
+       13761
+      ],
+      [
+       15105,
+       15270
+      ],
+      [
+       18061,
+       18155
+      ]
+     ]
+    },
+    {
+     "id": "S78-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Grudes 2022 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       17876,
+       17970
+      ]
+     ]
+    },
+    {
+     "id": "S78-reports_gain-M5",
+     "kind": "decoy",
+     "subject": "the Grudes 2022 study",
+     "relation": "reports_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       13185,
+       13329
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-llm",
+    "paper": "LLM-40"
+   }
+  },
+  {
+   "id": "LLM-41",
+   "title": "Divergent Outcomes in Morphological Tagging and Translation Replication",
+   "issue": "The reliability of part-of-speech prompting in low-resource translation and the consistency of zero-shot tagging performance across different model architectures.",
+   "thesis": "While the Bresa 2024 study demonstrates that the Drinol-13B model achieves a gain in part-of-speech tagging accuracy using the Krekrilo prompting method, the Sogor 2025 study fails to replicate the earlier positive findings of the Brilem 2022 study regarding the same method's impact on translation quality.",
+   "facts": [
+    {
+     "id": "AS4-reports_gain-AM1",
+     "kind": "claim",
+     "subject": "the Bresa 2024 study",
+     "relation": "reports_gain",
+     "object": "Krekrilo prompting",
+     "spans": [
+      [
+       965,
+       1076
+      ],
+      [
+       3107,
+       3242
+      ],
+      [
+       4465,
+       4638
+      ],
+      [
+       9669,
+       9774
+      ],
+      [
+       13357,
+       13476
+      ],
+      [
+       16446,
+       16555
+      ]
+     ]
+    },
+    {
+     "id": "AS5-fails_to_replicate-AS2",
+     "kind": "claim",
+     "subject": "the Sogor 2025 study",
+     "relation": "fails_to_replicate",
+     "object": "the Brilem 2022 study",
+     "spans": [
+      [
+       817,
+       964
+      ],
+      [
+       2760,
+       2934
+      ],
+      [
+       10348,
+       10424
+      ],
+      [
+       16556,
+       16707
+      ]
+     ]
+    },
+    {
+     "id": "AS5-reports_no_gain-AM1",
+     "kind": "claim",
+     "subject": "the Sogor 2025 study",
+     "relation": "reports_no_gain",
+     "object": "Krekrilo prompting",
+     "spans": [
+      [
+       817,
+       964
+      ],
+      [
+       2760,
+       2934
+      ],
+      [
+       9775,
+       9887
+      ]
+     ]
+    },
+    {
+     "id": "AS4-reports_gain-AM2",
+     "kind": "decoy",
+     "subject": "the Bresa 2024 study",
+     "relation": "reports_gain",
+     "object": "Mugres decoding",
+     "spans": [
+      [
+       2346,
+       2552
+      ],
+      [
+       6387,
+       6509
+      ],
+      [
+       16083,
+       16227
+      ]
+     ]
+    },
+    {
+     "id": "AS5-fails_to_replicate-AS1",
+     "kind": "decoy",
+     "subject": "the Sogor 2025 study",
+     "relation": "fails_to_replicate",
+     "object": "the Kopoge 2021 study",
+     "spans": []
+    },
+    {
+     "id": "AS5-reports_no_gain-AM3",
+     "kind": "decoy",
+     "subject": "the Sogor 2025 study",
+     "relation": "reports_no_gain",
+     "object": "Peruhi adapter",
+     "spans": [
+      [
+       2346,
+       2552
+      ],
+      [
+       5840,
+       6031
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-llm",
+    "paper": "LLM-41"
+   }
+  },
+  {
+   "id": "LLM-42",
+   "title": "Revisiting Theme Probability Scoring: A Replication Study on Topic Classification",
+   "issue": "Does the Rothetro prompting method consistently improve topic classification performance, or are earlier gains artifacts of small sample sizes?",
+   "thesis": "The initial reported gain from Rothetro prompting in the Grokre 2021 study is not robust; a full-scale re-evaluation in the Fatha 2023 study shows no significant improvement, suggesting the method's effectiveness is context-dependent or negligible.",
+   "facts": [
+    {
+     "id": "BS1-reports_gain-BM1",
+     "kind": "claim",
+     "subject": "the Grokre 2021 study",
+     "relation": "reports_gain",
+     "object": "Rothetro prompting",
+     "spans": [
+      [
+       2182,
+       2409
+      ],
+      [
+       12494,
+       12620
+      ],
+      [
+       13737,
+       13871
+      ],
+      [
+       17718,
+       17849
+      ]
+     ]
+    },
+    {
+     "id": "BS3-reports_no_gain-BM1",
+     "kind": "claim",
+     "subject": "the Fatha 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Rothetro prompting",
+     "spans": [
+      [
+       619,
+       801
+      ],
+      [
+       2683,
+       2840
+      ],
+      [
+       13737,
+       13871
+      ],
+      [
+       13872,
+       14076
+      ]
+     ]
+    },
+    {
+     "id": "BS3-fails_to_replicate-BS1",
+     "kind": "claim",
+     "subject": "the Fatha 2023 study",
+     "relation": "fails_to_replicate",
+     "object": "the Grokre 2021 study",
+     "spans": [
+      [
+       2581,
+       2682
+      ],
+      [
+       11480,
+       11543
+      ],
+      [
+       11544,
+       11626
+      ]
+     ]
+    },
+    {
+     "id": "BS1-reports_gain-BM2",
+     "kind": "decoy",
+     "subject": "the Grokre 2021 study",
+     "relation": "reports_gain",
+     "object": "Thohethi retrieval",
+     "spans": [
+      [
+       11627,
+       11793
+      ],
+      [
+       11794,
+       11854
+      ],
+      [
+       17308,
+       17410
+      ]
+     ]
+    },
+    {
+     "id": "BS3-reports_no_gain-BM3",
+     "kind": "decoy",
+     "subject": "the Fatha 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Thezestel decoding",
+     "spans": [
+      [
+       17411,
+       17514
+      ]
+     ]
+    },
+    {
+     "id": "BS6-reports_no_gain-BM1",
+     "kind": "decoy",
+     "subject": "the Fohor 2026 study",
+     "relation": "reports_no_gain",
+     "object": "Rothetro prompting",
+     "spans": [
+      [
+       802,
+       910
+      ],
+      [
+       2841,
+       3034
+      ],
+      [
+       13177,
+       13362
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-llm",
+    "paper": "LLM-42"
+   }
+  },
+  {
+   "id": "LLM-43",
+   "title": "Reproducibility and Variability in Neural Keyword Extraction: A Comparative Study",
+   "issue": "Inconsistencies in the reported effectiveness of neural keyword extraction methods across different models and evaluation settings.",
+   "thesis": "The performance of neural keyword extraction methods is unstable, with recent studies failing to replicate earlier gains and reporting no significant improvement over baselines.",
+   "facts": [
+    {
+     "id": "CS4-reports_no_gain-CM2",
+     "kind": "claim",
+     "subject": "the Thubran 2024 study",
+     "relation": "reports_no_gain",
+     "object": "Trikrirol extraction",
+     "spans": [
+      [
+       6649,
+       6731
+      ],
+      [
+       11715,
+       11874
+      ],
+      [
+       11989,
+       12138
+      ],
+      [
+       13608,
+       13777
+      ],
+      [
+       14823,
+       14914
+      ]
+     ]
+    },
+    {
+     "id": "CS6-fails_to_replicate-CS2",
+     "kind": "claim",
+     "subject": "the Litros 2026 study",
+     "relation": "fails_to_replicate",
+     "object": "the Vapadre 2022 study",
+     "spans": [
+      [
+       13073,
+       13203
+      ],
+      [
+       15809,
+       15904
+      ]
+     ]
+    },
+    {
+     "id": "CS6-reports_no_gain-CM2",
+     "kind": "claim",
+     "subject": "the Litros 2026 study",
+     "relation": "reports_no_gain",
+     "object": "Trikrirol extraction",
+     "spans": [
+      [
+       1049,
+       1150
+      ],
+      [
+       11989,
+       12138
+      ],
+      [
+       13608,
+       13777
+      ],
+      [
+       14534,
+       14665
+      ]
+     ]
+    },
+    {
+     "id": "CS2-reports_gain-CM2",
+     "kind": "decoy",
+     "subject": "the Vapadre 2022 study",
+     "relation": "reports_gain",
+     "object": "Trikrirol extraction",
+     "spans": [
+      [
+       10309,
+       10430
+      ],
+      [
+       11715,
+       11874
+      ],
+      [
+       13395,
+       13566
+      ]
+     ]
+    },
+    {
+     "id": "CS4-reports_no_gain-CM1",
+     "kind": "decoy",
+     "subject": "the Thubran 2024 study",
+     "relation": "reports_no_gain",
+     "object": "Grihafen extraction",
+     "spans": [
+      [
+       13608,
+       13777
+      ],
+      [
+       14915,
+       15065
+      ]
+     ]
+    },
+    {
+     "id": "CS6-fails_to_replicate-CS1",
+     "kind": "decoy",
+     "subject": "the Litros 2026 study",
+     "relation": "fails_to_replicate",
+     "object": "the Zatre 2021 study",
+     "spans": [
+      [
+       2022,
+       2224
+      ],
+      [
+       15809,
+       15904
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-llm",
+    "paper": "LLM-43"
+   }
+  },
+  {
+   "id": "v1-LLM-01",
+   "title": "Divergent Outcomes for Decoding Strategies in Code Generation",
+   "issue": "The reliability of decoding methods across different model scales and benchmarks.",
+   "thesis": "Decoding methods like Ragrer and Gofabran show inconsistent effects, with Ragrer improving performance on smaller models but degrading it on larger ones.",
+   "facts": [
+    {
+     "id": "S22-reports_gain-M3",
+     "kind": "claim",
+     "subject": "the Braliram 2023 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       5827,
+       6055
+      ],
+      [
+       7862,
+       8026
+      ],
+      [
+       12169,
+       12322
+      ]
+     ]
+    },
+    {
+     "id": "S42-reports_drop-M6",
+     "kind": "claim",
+     "subject": "the Lofam 2025 study",
+     "relation": "reports_drop",
+     "object": "Gofabran decoding",
+     "spans": [
+      [
+       6750,
+       6965
+      ],
+      [
+       10363,
+       10507
+      ],
+      [
+       12323,
+       12487
+      ]
+     ]
+    },
+    {
+     "id": "S22-reports_no_gain-M1",
+     "kind": "claim",
+     "subject": "the Braliram 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       9213,
+       9338
+      ]
+     ]
+    },
+    {
+     "id": "S24-reports_gain-M3",
+     "kind": "decoy",
+     "subject": "the Femem 2023 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       5827,
+       6055
+      ],
+      [
+       8343,
+       8522
+      ],
+      [
+       12169,
+       12322
+      ]
+     ]
+    },
+    {
+     "id": "S40-reports_drop-M6",
+     "kind": "decoy",
+     "subject": "the Dukinal 2025 study",
+     "relation": "reports_drop",
+     "object": "Gofabran decoding",
+     "spans": [
+      [
+       6750,
+       6965
+      ],
+      [
+       9826,
+       9988
+      ],
+      [
+       12323,
+       12487
+      ]
+     ]
+    },
+    {
+     "id": "S23-reports_no_gain-M1",
+     "kind": "decoy",
+     "subject": "the Lomakra 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       9115,
+       9212
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-01"
+   }
+  },
+  {
+   "id": "v1-LLM-03",
+   "title": "Adapter Fine-Tuning vs. Prompting in Multi-Hop QA",
+   "issue": "The comparative effectiveness of fine-tuning adapters versus prompting in complex question answering.",
+   "thesis": "Adapter-based fine-tuning (Tedroso) offers superior performance gains in multi-hop QA compared to prompting methods, which often fail to replicate earlier positive results.",
+   "facts": [
+    {
+     "id": "S16-reports_gain-M4",
+     "kind": "claim",
+     "subject": "the Steferis 2022 study",
+     "relation": "reports_gain",
+     "object": "Tedroso adapter",
+     "spans": [
+      [
+       10728,
+       10932
+      ],
+      [
+       11568,
+       11759
+      ],
+      [
+       14536,
+       14656
+      ],
+      [
+       16164,
+       16343
+      ]
+     ]
+    },
+    {
+     "id": "S74-reports_no_gain-M2",
+     "kind": "claim",
+     "subject": "the Graso 2021 study",
+     "relation": "reports_no_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       10038,
+       10221
+      ],
+      [
+       11568,
+       11759
+      ]
+     ]
+    },
+    {
+     "id": "S16-fails_to_replicate-S13",
+     "kind": "claim",
+     "subject": "the Steferis 2022 study",
+     "relation": "fails_to_replicate",
+     "object": "the Grodrokris 2021 study",
+     "spans": [
+      [
+       9487,
+       9642
+      ],
+      [
+       10728,
+       10932
+      ],
+      [
+       13773,
+       13936
+      ]
+     ]
+    },
+    {
+     "id": "S18-reports_gain-M4",
+     "kind": "decoy",
+     "subject": "the Kolal 2022 study",
+     "relation": "reports_gain",
+     "object": "Tedroso adapter",
+     "spans": [
+      [
+       11091,
+       11261
+      ],
+      [
+       11568,
+       11759
+      ],
+      [
+       14536,
+       14656
+      ],
+      [
+       16164,
+       16343
+      ]
+     ]
+    },
+    {
+     "id": "S73-reports_no_gain-M2",
+     "kind": "decoy",
+     "subject": "the Fistem 2021 study",
+     "relation": "reports_no_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       8724,
+       8879
+      ],
+      [
+       11568,
+       11759
+      ]
+     ]
+    },
+    {
+     "id": "S17-fails_to_replicate-S13",
+     "kind": "decoy",
+     "subject": "the Gragol 2022 study",
+     "relation": "fails_to_replicate",
+     "object": "the Grodrokris 2021 study",
+     "spans": [
+      [
+       9777,
+       9861
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-03"
+   }
+  },
+  {
+   "id": "v1-LLM-04",
+   "title": "Conflicting Evidence on Retrieval-Augmented Decoding: A Methodological Analysis",
+   "issue": "The stability of retrieval and decoding method impacts across different evaluation settings.",
+   "thesis": "There is a direct conflict in the literature regarding the impact of retrieval methods, with one study reporting a gain and another reporting no gain for the same method on the same benchmark.",
+   "facts": [
+    {
+     "id": "S37-reports_gain-M5",
+     "kind": "claim",
+     "subject": "the Tekos 2025 study",
+     "relation": "reports_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       483,
+       751
+      ],
+      [
+       7349,
+       7462
+      ],
+      [
+       9064,
+       9236
+      ],
+      [
+       12281,
+       12549
+      ],
+      [
+       12850,
+       13108
+      ],
+      [
+       14992,
+       15245
+      ],
+      [
+       16187,
+       16374
+      ]
+     ]
+    },
+    {
+     "id": "S69-reports_no_gain-M5",
+     "kind": "claim",
+     "subject": "the Grugofel 2025 study",
+     "relation": "reports_no_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       8624,
+       8776
+      ],
+      [
+       14642,
+       14821
+      ]
+     ]
+    },
+    {
+     "id": "S37-reports_drop-M3",
+     "kind": "claim",
+     "subject": "the Tekos 2025 study",
+     "relation": "reports_drop",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       7463,
+       7648
+      ],
+      [
+       11138,
+       11355
+      ]
+     ]
+    },
+    {
+     "id": "S39-reports_gain-M5",
+     "kind": "decoy",
+     "subject": "the Vomobral 2025 study",
+     "relation": "reports_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       8066,
+       8190
+      ],
+      [
+       14992,
+       15245
+      ]
+     ]
+    },
+    {
+     "id": "S67-reports_no_gain-M5",
+     "kind": "decoy",
+     "subject": "the Mopel 2025 study",
+     "relation": "reports_no_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       483,
+       751
+      ],
+      [
+       8371,
+       8523
+      ],
+      [
+       9237,
+       9406
+      ],
+      [
+       12281,
+       12549
+      ],
+      [
+       12850,
+       13108
+      ],
+      [
+       16187,
+       16374
+      ]
+     ]
+    },
+    {
+     "id": "S38-reports_drop-M3",
+     "kind": "decoy",
+     "subject": "the Rokrar 2025 study",
+     "relation": "reports_drop",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       7751,
+       7893
+      ],
+      [
+       11138,
+       11355
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-04"
+   }
+  },
+  {
+   "id": "v1-LLM-05",
+   "title": "Zero-Shot Prompting in Code and Math: A Replication Analysis",
+   "issue": "The reproducibility of zero-shot prompting results in code generation and arithmetic reasoning.",
+   "thesis": "Zero-shot prompting methods like Kabaso show significant variability, with some studies failing to replicate earlier gains, suggesting high sensitivity to model size and task complexity.",
+   "facts": [
+    {
+     "id": "S12-reports_gain-M1",
+     "kind": "claim",
+     "subject": "the Dedrola 2021 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       7801,
+       7954
+      ]
+     ]
+    },
+    {
+     "id": "S23-reports_no_gain-M1",
+     "kind": "claim",
+     "subject": "the Lomakra 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       9361,
+       9494
+      ]
+     ]
+    },
+    {
+     "id": "S12-fails_to_replicate-S9",
+     "kind": "claim",
+     "subject": "the Dedrola 2021 study",
+     "relation": "fails_to_replicate",
+     "object": "the Netras 2020 study",
+     "spans": [
+      [
+       1054,
+       1202
+      ],
+      [
+       7955,
+       8121
+      ],
+      [
+       11729,
+       11942
+      ]
+     ]
+    },
+    {
+     "id": "S11-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Brastom 2021 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       7528,
+       7703
+      ]
+     ]
+    },
+    {
+     "id": "S22-reports_no_gain-M1",
+     "kind": "decoy",
+     "subject": "the Braliram 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       9083,
+       9219
+      ]
+     ]
+    },
+    {
+     "id": "S13-fails_to_replicate-S9",
+     "kind": "decoy",
+     "subject": "the Grodrokris 2021 study",
+     "relation": "fails_to_replicate",
+     "object": "the Netras 2020 study",
+     "spans": [
+      [
+       1054,
+       1202
+      ],
+      [
+       8490,
+       8733
+      ],
+      [
+       11729,
+       11942
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-05"
+   }
+  },
+  {
+   "id": "v1-LLM-06",
+   "title": "Zero-shot Decoding Strategies on Thipom-7B: A Comparative Analysis",
+   "issue": "The effectiveness of decoding methods in zero-shot settings for smaller models.",
+   "thesis": "Ragrer decoding provides consistent gains in zero-shot code generation, while Gofabran decoding shows no benefit in arithmetic reasoning.",
+   "facts": [
+    {
+     "id": "S59-reports_no_gain-M6",
+     "kind": "claim",
+     "subject": "the Putrus 2022 study",
+     "relation": "reports_no_gain",
+     "object": "Gofabran decoding",
+     "spans": [
+      [
+       11660,
+       11808
+      ],
+      [
+       13630,
+       13748
+      ]
+     ]
+    },
+    {
+     "id": "S60-reports_gain-M3",
+     "kind": "claim",
+     "subject": "the Laradrum 2022 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       13449,
+       13629
+      ]
+     ]
+    },
+    {
+     "id": "S60-reports_no_gain-M2",
+     "kind": "claim",
+     "subject": "the Laradrum 2022 study",
+     "relation": "reports_no_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       9107,
+       9266
+      ],
+      [
+       12745,
+       12883
+      ],
+      [
+       13749,
+       13990
+      ]
+     ]
+    },
+    {
+     "id": "S74-reports_no_gain-M2",
+     "kind": "decoy",
+     "subject": "the Graso 2021 study",
+     "relation": "reports_no_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       12745,
+       12883
+      ],
+      [
+       13749,
+       13990
+      ]
+     ]
+    },
+    {
+     "id": "S28-reports_no_gain-M2",
+     "kind": "decoy",
+     "subject": "the Mitra 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       9955,
+       10152
+      ],
+      [
+       12745,
+       12883
+      ],
+      [
+       13749,
+       13990
+      ]
+     ]
+    },
+    {
+     "id": "S26-reports_no_gain-M2",
+     "kind": "decoy",
+     "subject": "the Rakes 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       10378,
+       10457
+      ],
+      [
+       12745,
+       12883
+      ],
+      [
+       13749,
+       13990
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-06"
+   }
+  },
+  {
+   "id": "v1-LLM-07",
+   "title": "Fine-tuning vs. Few-shot: Divergent Outcomes for Retrieval Methods",
+   "issue": "Whether fine-tuning or few-shot prompting is more effective for retrieval-based methods.",
+   "thesis": "Thoradram retrieval yields gains in few-shot QA but fails to improve fine-tuned arithmetic performance.",
+   "facts": [
+    {
+     "id": "S20-reports_no_gain-M5",
+     "kind": "claim",
+     "subject": "the Togobe 2022 study",
+     "relation": "reports_no_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       613,
+       868
+      ],
+      [
+       7285,
+       7433
+      ],
+      [
+       9391,
+       9545
+      ],
+      [
+       10933,
+       11189
+      ],
+      [
+       11589,
+       11749
+      ],
+      [
+       12884,
+       13073
+      ]
+     ]
+    },
+    {
+     "id": "S61-reports_gain-M5",
+     "kind": "claim",
+     "subject": "the Rothihen 2023 study",
+     "relation": "reports_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       613,
+       868
+      ],
+      [
+       8058,
+       8184
+      ],
+      [
+       9250,
+       9390
+      ],
+      [
+       10775,
+       10932
+      ],
+      [
+       11750,
+       11945
+      ],
+      [
+       12884,
+       13073
+      ]
+     ]
+    },
+    {
+     "id": "S61-reports_no_gain-M1",
+     "kind": "claim",
+     "subject": "the Rothihen 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       8185,
+       8362
+      ],
+      [
+       9762,
+       9874
+      ]
+     ]
+    },
+    {
+     "id": "S22-reports_no_gain-M1",
+     "kind": "decoy",
+     "subject": "the Braliram 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       7695,
+       7901
+      ],
+      [
+       9762,
+       9874
+      ]
+     ]
+    },
+    {
+     "id": "S67-reports_no_gain-M5",
+     "kind": "decoy",
+     "subject": "the Mopel 2025 study",
+     "relation": "reports_no_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       869,
+       1027
+      ],
+      [
+       8476,
+       8554
+      ],
+      [
+       9391,
+       9545
+      ],
+      [
+       11750,
+       11945
+      ]
+     ]
+    },
+    {
+     "id": "S39-reports_gain-M5",
+     "kind": "decoy",
+     "subject": "the Vomobral 2025 study",
+     "relation": "reports_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       8898,
+       9076
+      ],
+      [
+       9250,
+       9390
+      ],
+      [
+       10775,
+       10932
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-07"
+   }
+  },
+  {
+   "id": "v1-LLM-08",
+   "title": "Conflicting Evidence on Prompting Methods in Fine-tuned and Few-shot Settings",
+   "issue": "The reliability of prompting methods across different evaluation settings.",
+   "thesis": "Kabaso prompting shows a gain in fine-tuned QA but no gain in few-shot arithmetic, highlighting setting-dependent performance.",
+   "facts": [
+    {
+     "id": "S19-reports_gain-M1",
+     "kind": "claim",
+     "subject": "the Stosa 2022 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       379,
+       577
+      ],
+      [
+       8173,
+       8303
+      ]
+     ]
+    },
+    {
+     "id": "S62-reports_no_gain-M1",
+     "kind": "claim",
+     "subject": "the Kretather 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       379,
+       577
+      ]
+     ]
+    },
+    {
+     "id": "S62-reports_gain-M3",
+     "kind": "claim",
+     "subject": "the Kretather 2023 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       9441,
+       9576
+      ]
+     ]
+    },
+    {
+     "id": "S12-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Dedrola 2021 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       7426,
+       7605
+      ]
+     ]
+    },
+    {
+     "id": "S11-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Brastom 2021 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       7083,
+       7299
+      ]
+     ]
+    },
+    {
+     "id": "S23-reports_no_gain-M1",
+     "kind": "decoy",
+     "subject": "the Lomakra 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       8862,
+       9007
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-08"
+   }
+  },
+  {
+   "id": "v1-LLM-09",
+   "title": "Zero-shot Performance of Adapter and Decoding Methods on Nimel-13B",
+   "issue": "The impact of parameter-efficient fine-tuning and decoding strategies in zero-shot scenarios.",
+   "thesis": "Tedroso adapter improves zero-shot code generation, while Ragrer decoding does not affect arithmetic reasoning.",
+   "facts": [
+    {
+     "id": "S54-reports_gain-M4",
+     "kind": "claim",
+     "subject": "the Tigrum 2020 study",
+     "relation": "reports_gain",
+     "object": "Tedroso adapter",
+     "spans": [
+      [
+       5591,
+       5746
+      ],
+      [
+       8492,
+       8650
+      ],
+      [
+       10798,
+       10973
+      ],
+      [
+       13547,
+       13718
+      ]
+     ]
+    },
+    {
+     "id": "S56-reports_no_gain-M3",
+     "kind": "claim",
+     "subject": "the Robidrum 2021 study",
+     "relation": "reports_no_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       824,
+       942
+      ],
+      [
+       6931,
+       7073
+      ],
+      [
+       8894,
+       9059
+      ],
+      [
+       11322,
+       11502
+      ],
+      [
+       12800,
+       12906
+      ],
+      [
+       14998,
+       15178
+      ]
+     ]
+    },
+    {
+     "id": "S56-reports_gain-M5",
+     "kind": "claim",
+     "subject": "the Robidrum 2021 study",
+     "relation": "reports_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       7586,
+       7735
+      ],
+      [
+       9060,
+       9179
+      ],
+      [
+       11954,
+       12168
+      ]
+     ]
+    },
+    {
+     "id": "S16-reports_gain-M4",
+     "kind": "decoy",
+     "subject": "the Steferis 2022 study",
+     "relation": "reports_gain",
+     "object": "Tedroso adapter",
+     "spans": [
+      [
+       6052,
+       6176
+      ],
+      [
+       9457,
+       9591
+      ],
+      [
+       10974,
+       11165
+      ]
+     ]
+    },
+    {
+     "id": "S37-reports_gain-M5",
+     "kind": "decoy",
+     "subject": "the Tekos 2025 study",
+     "relation": "reports_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       7736,
+       7887
+      ],
+      [
+       10307,
+       10472
+      ],
+      [
+       11954,
+       12168
+      ]
+     ]
+    },
+    {
+     "id": "S26-reports_gain-M5",
+     "kind": "decoy",
+     "subject": "the Rakes 2023 study",
+     "relation": "reports_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       7736,
+       7887
+      ],
+      [
+       9894,
+       10012
+      ],
+      [
+       11954,
+       12168
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-09"
+   }
+  },
+  {
+   "id": "v1-LLM-11",
+   "title": "Zero-shot prompting efficacy on the Mupadem-QA benchmark: A comparative analysis of Thipom-7B and Nimel-13B",
+   "issue": "The consistency of prompting methods across different model scales in zero-shot settings.",
+   "thesis": "Kabaso prompting yields consistent gains on Mupadem-QA for both small and mid-sized models, whereas Thetran prompting shows variable results.",
+   "facts": [
+    {
+     "id": "S7-reports_gain-M1",
+     "kind": "claim",
+     "subject": "the Tilutron 2020 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       6581,
+       6767
+      ],
+      [
+       7475,
+       7590
+      ]
+     ]
+    },
+    {
+     "id": "S7-reports_no_gain-M2",
+     "kind": "claim",
+     "subject": "the Tilutron 2020 study",
+     "relation": "reports_no_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       6581,
+       6767
+      ],
+      [
+       7591,
+       7716
+      ],
+      [
+       10362,
+       10525
+      ]
+     ]
+    },
+    {
+     "id": "S72-reports_gain-M1",
+     "kind": "claim",
+     "subject": "the Bitor 2026 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       9624,
+       9696
+      ]
+     ]
+    },
+    {
+     "id": "S53-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Sitafur 2020 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       6768,
+       6895
+      ],
+      [
+       8059,
+       8152
+      ]
+     ]
+    },
+    {
+     "id": "S12-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Dedrola 2021 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       6896,
+       7022
+      ],
+      [
+       8490,
+       8614
+      ]
+     ]
+    },
+    {
+     "id": "S38-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Rokrar 2025 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       5721,
+       5871
+      ],
+      [
+       9121,
+       9197
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-11"
+   }
+  },
+  {
+   "id": "v1-LLM-12",
+   "title": "Retrieval-augmented generation in few-shot code generation: Evidence from Thipom-7B and Nimel-13B",
+   "issue": "The impact of retrieval methods on code generation tasks in few-shot settings.",
+   "thesis": "Thoradram retrieval fails to provide consistent gains in few-shot code generation, with mixed results across model sizes.",
+   "facts": [
+    {
+     "id": "S67-reports_no_gain-M5",
+     "kind": "claim",
+     "subject": "the Mopel 2025 study",
+     "relation": "reports_no_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       7588,
+       7799
+      ]
+     ]
+    },
+    {
+     "id": "S67-reports_gain-M3",
+     "kind": "claim",
+     "subject": "the Mopel 2025 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       7800,
+       8001
+      ]
+     ]
+    },
+    {
+     "id": "S71-reports_no_gain-M5",
+     "kind": "claim",
+     "subject": "the Higos 2026 study",
+     "relation": "reports_no_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       9601,
+       9712
+      ]
+     ]
+    },
+    {
+     "id": "S60-reports_gain-M3",
+     "kind": "decoy",
+     "subject": "the Laradrum 2022 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": []
+    },
+    {
+     "id": "S45-reports_no_gain-M5",
+     "kind": "decoy",
+     "subject": "the Totin 2025 study",
+     "relation": "reports_no_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       9039,
+       9137
+      ],
+      [
+       9138,
+       9311
+      ],
+      [
+       10962,
+       11115
+      ]
+     ]
+    },
+    {
+     "id": "S69-reports_no_gain-M5",
+     "kind": "decoy",
+     "subject": "the Grugofel 2025 study",
+     "relation": "reports_no_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       8127,
+       8229
+      ],
+      [
+       8230,
+       8441
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-12"
+   }
+  },
+  {
+   "id": "v1-LLM-15",
+   "title": "Decoding strategies in zero-shot code generation: Ragrer vs. Baseline",
+   "issue": "The effectiveness of Ragrer decoding in zero-shot code generation tasks.",
+   "thesis": "Ragrer decoding provides a significant gain in zero-shot code generation on Donar-Code, a result that has been consistently replicated.",
+   "facts": [
+    {
+     "id": "S24-reports_gain-M3",
+     "kind": "claim",
+     "subject": "the Femem 2023 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       9017,
+       9120
+      ],
+      [
+       14048,
+       14224
+      ]
+     ]
+    },
+    {
+     "id": "S9-reports_gain-M3",
+     "kind": "claim",
+     "subject": "the Netras 2020 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       7827,
+       8044
+      ],
+      [
+       14048,
+       14224
+      ]
+     ]
+    },
+    {
+     "id": "S24-reports_no_gain-M6",
+     "kind": "claim",
+     "subject": "the Femem 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Gofabran decoding",
+     "spans": [
+      [
+       9121,
+       9292
+      ],
+      [
+       10794,
+       10908
+      ]
+     ]
+    },
+    {
+     "id": "S59-reports_no_gain-M6",
+     "kind": "decoy",
+     "subject": "the Putrus 2022 study",
+     "relation": "reports_no_gain",
+     "object": "Gofabran decoding",
+     "spans": [
+      [
+       10794,
+       10908
+      ]
+     ]
+    },
+    {
+     "id": "S60-reports_gain-M3",
+     "kind": "decoy",
+     "subject": "the Laradrum 2022 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       8571,
+       8670
+      ],
+      [
+       14048,
+       14224
+      ]
+     ]
+    },
+    {
+     "id": "S67-reports_gain-M3",
+     "kind": "decoy",
+     "subject": "the Mopel 2025 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       9440,
+       9488
+      ],
+      [
+       11311,
+       11567
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-15"
+   }
+  },
+  {
+   "id": "v1-LLM-16",
+   "title": "Divergent Outcomes for Retrieval and Prompting in Large-Scale Zero-Shot Evaluation",
+   "issue": "The reliability of Thoradram retrieval and Thetran prompting on the Nodrana-70B model across different benchmarks and settings.",
+   "thesis": "Thoradram retrieval yields inconsistent results on the Vofal-Math benchmark, while Thetran prompting shows no gain on the Mupadem-QA benchmark in zero-shot settings.",
+   "facts": [
+    {
+     "id": "S47-reports_no_gain-M5",
+     "kind": "claim",
+     "subject": "the Bivam 2026 study",
+     "relation": "reports_no_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       7164,
+       7287
+      ],
+      [
+       10111,
+       10247
+      ],
+      [
+       10762,
+       10933
+      ],
+      [
+       14126,
+       14274
+      ]
+     ]
+    },
+    {
+     "id": "S47-reports_gain-M2",
+     "kind": "claim",
+     "subject": "the Bivam 2026 study",
+     "relation": "reports_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       7508,
+       7586
+      ],
+      [
+       7587,
+       7804
+      ],
+      [
+       8751,
+       8899
+      ],
+      [
+       13150,
+       13334
+      ]
+     ]
+    },
+    {
+     "id": "S70-reports_no_gain-M2",
+     "kind": "claim",
+     "subject": "the Thonir 2026 study",
+     "relation": "reports_no_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       8653,
+       8750
+      ],
+      [
+       12508,
+       12739
+      ]
+     ]
+    },
+    {
+     "id": "S46-reports_no_gain-M5",
+     "kind": "decoy",
+     "subject": "the Fodra 2026 study",
+     "relation": "reports_no_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       10012,
+       10110
+      ],
+      [
+       10762,
+       10933
+      ],
+      [
+       14126,
+       14274
+      ]
+     ]
+    },
+    {
+     "id": "S47-reports_no_gain-M1",
+     "kind": "decoy",
+     "subject": "the Bivam 2026 study",
+     "relation": "reports_no_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       7805,
+       7881
+      ]
+     ]
+    },
+    {
+     "id": "S70-reports_no_gain-M1",
+     "kind": "decoy",
+     "subject": "the Thonir 2026 study",
+     "relation": "reports_no_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       9049,
+       9198
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-16"
+   }
+  },
+  {
+   "id": "v1-LLM-17",
+   "title": "Replication Failures and the Limits of Adapter Methods in Few-Shot Code Generation",
+   "issue": "The reproducibility of early few-shot findings on Thipom-7B and the efficacy of Tedroso adapter on Nodrana-70B.",
+   "thesis": "The Fistem 2021 study failed to replicate the Brulum 2020 findings, and the Bredul 2021 study reported a gain from Tedroso adapter on the Donar-Code benchmark.",
+   "facts": [
+    {
+     "id": "S4-reports_gain-M1",
+     "kind": "claim",
+     "subject": "the Brulum 2020 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       7144,
+       7292
+      ]
+     ]
+    },
+    {
+     "id": "S57-reports_gain-M4",
+     "kind": "claim",
+     "subject": "the Bredul 2021 study",
+     "relation": "reports_gain",
+     "object": "Tedroso adapter",
+     "spans": [
+      [
+       594,
+       799
+      ],
+      [
+       4166,
+       4367
+      ],
+      [
+       8059,
+       8185
+      ],
+      [
+       14955,
+       15161
+      ]
+     ]
+    },
+    {
+     "id": "S4-reports_no_gain-M3",
+     "kind": "claim",
+     "subject": "the Brulum 2020 study",
+     "relation": "reports_no_gain",
+     "object": "Ragrer decoding",
+     "spans": []
+    },
+    {
+     "id": "S73-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Fistem 2021 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": []
+    },
+    {
+     "id": "S57-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Bredul 2021 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": []
+    },
+    {
+     "id": "S4-reports_gain-M2",
+     "kind": "decoy",
+     "subject": "the Brulum 2020 study",
+     "relation": "reports_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       7144,
+       7292
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-17"
+   }
+  },
+  {
+   "id": "v1-LLM-18",
+   "title": "Conflicting Evidence for Ragrer Decoding in Fine-Tuned and Few-Shot Settings",
+   "issue": "Disagreement between recent fine-tuned and historical few-shot studies regarding the impact of Ragrer decoding on Thipom-7B.",
+   "thesis": "The Dugrudis 2026 study reported a drop with Ragrer decoding, while the Sakem 2020 study reported a gain from Ragrer decoding, creating a direct conflict in the literature.",
+   "facts": [
+    {
+     "id": "S49-reports_drop-M3",
+     "kind": "claim",
+     "subject": "the Dugrudis 2026 study",
+     "relation": "reports_drop",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       242,
+       388
+      ],
+      [
+       2070,
+       2191
+      ],
+      [
+       10981,
+       11106
+      ],
+      [
+       12154,
+       12304
+      ]
+     ]
+    },
+    {
+     "id": "S6-reports_gain-M3",
+     "kind": "claim",
+     "subject": "the Sakem 2020 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       389,
+       529
+      ],
+      [
+       2192,
+       2315
+      ],
+      [
+       10981,
+       11106
+      ],
+      [
+       12154,
+       12304
+      ]
+     ]
+    },
+    {
+     "id": "S49-reports_gain-M1",
+     "kind": "claim",
+     "subject": "the Dugrudis 2026 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": []
+    },
+    {
+     "id": "S49-reports_drop-M6",
+     "kind": "decoy",
+     "subject": "the Dugrudis 2026 study",
+     "relation": "reports_drop",
+     "object": "Gofabran decoding",
+     "spans": [
+      [
+       8165,
+       8333
+      ],
+      [
+       10981,
+       11106
+      ]
+     ]
+    },
+    {
+     "id": "S6-reports_gain-M6",
+     "kind": "decoy",
+     "subject": "the Sakem 2020 study",
+     "relation": "reports_gain",
+     "object": "Gofabran decoding",
+     "spans": [
+      [
+       10981,
+       11106
+      ]
+     ]
+    },
+    {
+     "id": "S49-reports_gain-M2",
+     "kind": "decoy",
+     "subject": "the Dugrudis 2026 study",
+     "relation": "reports_gain",
+     "object": "Thetran prompting",
+     "spans": []
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-18"
+   }
+  },
+  {
+   "id": "v1-LLM-19",
+   "title": "Zero-Shot Stability of Gofabran Decoding and Thoradram Retrieval",
+   "issue": "The performance of Gofabran decoding and Thoradram retrieval in zero-shot settings on Thipom-7B and Nimel-13B.",
+   "thesis": "Gofabran decoding shows no gain in zero-shot settings on both Thipom-7B and Nimel-13B, while Thoradram retrieval also fails to show gains in these specific zero-shot evaluations.",
+   "facts": [
+    {
+     "id": "S58-reports_no_gain-M6",
+     "kind": "claim",
+     "subject": "the Fastum 2022 study",
+     "relation": "reports_no_gain",
+     "object": "Gofabran decoding",
+     "spans": []
+    },
+    {
+     "id": "S77-reports_no_gain-M6",
+     "kind": "claim",
+     "subject": "the Logrim 2022 study",
+     "relation": "reports_no_gain",
+     "object": "Gofabran decoding",
+     "spans": []
+    },
+    {
+     "id": "S58-reports_no_gain-M5",
+     "kind": "claim",
+     "subject": "the Fastum 2022 study",
+     "relation": "reports_no_gain",
+     "object": "Thoradram retrieval",
+     "spans": []
+    },
+    {
+     "id": "S59-reports_no_gain-M6",
+     "kind": "decoy",
+     "subject": "the Putrus 2022 study",
+     "relation": "reports_no_gain",
+     "object": "Gofabran decoding",
+     "spans": []
+    },
+    {
+     "id": "S77-reports_no_gain-M3",
+     "kind": "decoy",
+     "subject": "the Logrim 2022 study",
+     "relation": "reports_no_gain",
+     "object": "Ragrer decoding",
+     "spans": []
+    },
+    {
+     "id": "S58-reports_no_gain-M1",
+     "kind": "decoy",
+     "subject": "the Fastum 2022 study",
+     "relation": "reports_no_gain",
+     "object": "Kabaso prompting",
+     "spans": []
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-19"
+   }
+  },
+  {
+   "id": "v1-LLM-20",
+   "title": "The Replication Crisis in Large Model Evaluation: A Case Study of Nodrana-70B",
+   "issue": "The failure of subsequent studies to replicate the initial findings of the Grodrokris 2021 study on the Nodrana-70B model.",
+   "thesis": "The Grodrokris 2021 study's findings were not replicated by the Steferis 2022 and Brastom 2021 studies, and the Stutohas 2023 study reported no gain from Thetran prompting on the Vofal-Math benchmark.",
+   "facts": [
+    {
+     "id": "S13-reports_gain-M1",
+     "kind": "claim",
+     "subject": "the Grodrokris 2021 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       465,
+       557
+      ],
+      [
+       2104,
+       2292
+      ]
+     ]
+    },
+    {
+     "id": "S29-reports_no_gain-M2",
+     "kind": "claim",
+     "subject": "the Stutohas 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       558,
+       714
+      ],
+      [
+       2821,
+       2973
+      ],
+      [
+       8669,
+       8864
+      ],
+      [
+       10677,
+       10909
+      ]
+     ]
+    },
+    {
+     "id": "S13-reports_no_gain-M2",
+     "kind": "claim",
+     "subject": "the Grodrokris 2021 study",
+     "relation": "reports_no_gain",
+     "object": "Thetran prompting",
+     "spans": []
+    },
+    {
+     "id": "S29-reports_no_gain-M1",
+     "kind": "decoy",
+     "subject": "the Stutohas 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       7349,
+       7550
+      ]
+     ]
+    },
+    {
+     "id": "S38-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Rokrar 2025 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       8059,
+       8171
+      ],
+      [
+       9372,
+       9552
+      ]
+     ]
+    },
+    {
+     "id": "S28-reports_no_gain-M2",
+     "kind": "decoy",
+     "subject": "the Mitra 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       7645,
+       7757
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-20"
+   }
+  },
+  {
+   "id": "v1-LLM-21",
+   "title": "Divergent Outcomes for Decoding Strategies in Fine-Tuned and Few-Shot Settings",
+   "issue": "The impact of decoding methods on arithmetic reasoning and code generation tasks across different evaluation settings.",
+   "thesis": "Decoding methods like Ragrer and Gofabran show inconsistent performance, with Ragrer failing to improve fine-tuned models on arithmetic but Gofabran showing no gain in few-shot code generation.",
+   "facts": [
+    {
+     "id": "S32-reports_no_gain-M3",
+     "kind": "claim",
+     "subject": "the Lulos 2024 study",
+     "relation": "reports_no_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       4262,
+       4516
+      ],
+      [
+       10133,
+       10243
+      ]
+     ]
+    },
+    {
+     "id": "S35-reports_drop-M6",
+     "kind": "claim",
+     "subject": "the Mener 2024 study",
+     "relation": "reports_drop",
+     "object": "Gofabran decoding",
+     "spans": [
+      [
+       4262,
+       4516
+      ],
+      [
+       10244,
+       10362
+      ]
+     ]
+    },
+    {
+     "id": "S32-reports_gain-M5",
+     "kind": "claim",
+     "subject": "the Lulos 2024 study",
+     "relation": "reports_gain",
+     "object": "Thoradram retrieval",
+     "spans": []
+    },
+    {
+     "id": "S32-reports_no_gain-M6",
+     "kind": "decoy",
+     "subject": "the Lulos 2024 study",
+     "relation": "reports_no_gain",
+     "object": "Gofabran decoding",
+     "spans": [
+      [
+       4262,
+       4516
+      ],
+      [
+       10133,
+       10243
+      ]
+     ]
+    },
+    {
+     "id": "S35-reports_drop-M3",
+     "kind": "decoy",
+     "subject": "the Mener 2024 study",
+     "relation": "reports_drop",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       4262,
+       4516
+      ],
+      [
+       10244,
+       10362
+      ]
+     ]
+    },
+    {
+     "id": "S32-reports_gain-M4",
+     "kind": "decoy",
+     "subject": "the Lulos 2024 study",
+     "relation": "reports_gain",
+     "object": "Tedroso adapter",
+     "spans": []
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-21"
+   }
+  },
+  {
+   "id": "v1-LLM-24",
+   "title": "Prompting Efficacy in Few-Shot vs Zero-Shot Multi-Hop QA",
+   "issue": "How prompting methods perform differently when moving from few-shot to zero-shot settings on multi-hop question answering.",
+   "thesis": "Kabaso prompting shows a gain in few-shot settings but fails to provide a gain in zero-shot settings for the same benchmark, suggesting a dependency on demonstration examples.",
+   "facts": [
+    {
+     "id": "S25-reports_gain-M1",
+     "kind": "claim",
+     "subject": "the Grovim 2023 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       732,
+       863
+      ],
+      [
+       2490,
+       2644
+      ],
+      [
+       8436,
+       8566
+      ],
+      [
+       8876,
+       9064
+      ],
+      [
+       11887,
+       12131
+      ]
+     ]
+    },
+    {
+     "id": "S43-reports_no_gain-M1",
+     "kind": "claim",
+     "subject": "the Hohas 2025 study",
+     "relation": "reports_no_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       864,
+       1000
+      ],
+      [
+       2645,
+       2836
+      ],
+      [
+       8876,
+       9064
+      ],
+      [
+       11887,
+       12131
+      ]
+     ]
+    },
+    {
+     "id": "S25-reports_gain-M2",
+     "kind": "claim",
+     "subject": "the Grovim 2023 study",
+     "relation": "reports_gain",
+     "object": "Thetran prompting",
+     "spans": []
+    },
+    {
+     "id": "S25-reports_gain-M3",
+     "kind": "decoy",
+     "subject": "the Grovim 2023 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": []
+    },
+    {
+     "id": "S43-reports_no_gain-M2",
+     "kind": "decoy",
+     "subject": "the Hohas 2025 study",
+     "relation": "reports_no_gain",
+     "object": "Thetran prompting",
+     "spans": []
+    },
+    {
+     "id": "S25-reports_gain-M4",
+     "kind": "decoy",
+     "subject": "the Grovim 2023 study",
+     "relation": "reports_gain",
+     "object": "Tedroso adapter",
+     "spans": []
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-24"
+   }
+  },
+  {
+   "id": "v1-LLM-25",
+   "title": "Adapter Methods and Replication Challenges in Few-Shot Evaluation",
+   "issue": "The role of adapter methods in few-shot settings and the difficulty in replicating earlier zero-shot findings.",
+   "thesis": "The Tedroso adapter method provides consistent gains in few-shot settings, while the Brulum 2020 study's findings on prompting are not replicated by the Steferis 2022 study.",
+   "facts": [
+    {
+     "id": "S17-fails_to_replicate-S13",
+     "kind": "claim",
+     "subject": "the Gragol 2022 study",
+     "relation": "fails_to_replicate",
+     "object": "the Grodrokris 2021 study",
+     "spans": [
+      [
+       702,
+       904
+      ],
+      [
+       2822,
+       3037
+      ],
+      [
+       5914,
+       6120
+      ],
+      [
+       12637,
+       12859
+      ]
+     ]
+    },
+    {
+     "id": "S48-reports_gain-M4",
+     "kind": "claim",
+     "subject": "the Bririro 2026 study",
+     "relation": "reports_gain",
+     "object": "Tedroso adapter",
+     "spans": [
+      [
+       905,
+       1034
+      ],
+      [
+       6596,
+       6757
+      ],
+      [
+       11404,
+       11545
+      ],
+      [
+       12488,
+       12636
+      ]
+     ]
+    },
+    {
+     "id": "S17-reports_gain-M4",
+     "kind": "claim",
+     "subject": "the Gragol 2022 study",
+     "relation": "reports_gain",
+     "object": "Tedroso adapter",
+     "spans": [
+      [
+       702,
+       904
+      ],
+      [
+       2822,
+       3037
+      ],
+      [
+       6596,
+       6757
+      ],
+      [
+       11404,
+       11545
+      ],
+      [
+       12488,
+       12636
+      ]
+     ]
+    },
+    {
+     "id": "S17-fails_to_replicate-S14",
+     "kind": "decoy",
+     "subject": "the Gragol 2022 study",
+     "relation": "fails_to_replicate",
+     "object": "the Nozur 2021 study",
+     "spans": [
+      [
+       702,
+       904
+      ],
+      [
+       2822,
+       3037
+      ],
+      [
+       5914,
+       6120
+      ],
+      [
+       8644,
+       8829
+      ],
+      [
+       12637,
+       12859
+      ]
+     ]
+    },
+    {
+     "id": "S48-reports_gain-M5",
+     "kind": "decoy",
+     "subject": "the Bririro 2026 study",
+     "relation": "reports_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       905,
+       1034
+      ],
+      [
+       6596,
+       6757
+      ]
+     ]
+    },
+    {
+     "id": "S17-reports_gain-M5",
+     "kind": "decoy",
+     "subject": "the Gragol 2022 study",
+     "relation": "reports_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       702,
+       904
+      ],
+      [
+       6596,
+       6757
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-25"
+   }
+  },
+  {
+   "id": "v1-LLM-26",
+   "title": "Divergent Outcomes for Adapter and Retrieval Methods in Code Generation",
+   "issue": "The inconsistent effectiveness of fine-tuning and retrieval strategies on the Donar-Code benchmark across different model scales and evaluation settings.",
+   "thesis": "While Tedroso adapter shows promise in few-shot settings for mid-sized models, Thoradram retrieval fails to provide consistent gains in fine-tuned settings for smaller models, suggesting a trade-off between parameter efficiency and task-specific adaptation.",
+   "facts": [
+    {
+     "id": "S34-reports_gain-M4",
+     "kind": "claim",
+     "subject": "the Trigras 2024 study",
+     "relation": "reports_gain",
+     "object": "Tedroso adapter",
+     "spans": [
+      [
+       9665,
+       9883
+      ]
+     ]
+    },
+    {
+     "id": "S34-reports_no_gain-M5",
+     "kind": "claim",
+     "subject": "the Trigras 2024 study",
+     "relation": "reports_no_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       9884,
+       10108
+      ],
+      [
+       12994,
+       13190
+      ]
+     ]
+    },
+    {
+     "id": "S63-reports_gain-M5",
+     "kind": "claim",
+     "subject": "the Bifel 2023 study",
+     "relation": "reports_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       9146,
+       9346
+      ],
+      [
+       12994,
+       13190
+      ]
+     ]
+    },
+    {
+     "id": "S36-reports_gain-M4",
+     "kind": "decoy",
+     "subject": "the Vitraran 2024 study",
+     "relation": "reports_gain",
+     "object": "Tedroso adapter",
+     "spans": [
+      [
+       10430,
+       10602
+      ]
+     ]
+    },
+    {
+     "id": "S63-reports_gain-M4",
+     "kind": "decoy",
+     "subject": "the Bifel 2023 study",
+     "relation": "reports_gain",
+     "object": "Tedroso adapter",
+     "spans": [
+      [
+       8976,
+       9145
+      ]
+     ]
+    },
+    {
+     "id": "S47-reports_no_gain-M5",
+     "kind": "decoy",
+     "subject": "the Bivam 2026 study",
+     "relation": "reports_no_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       10947,
+       11148
+      ],
+      [
+       13347,
+       13647
+      ],
+      [
+       13840,
+       14104
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-26"
+   }
+  },
+  {
+   "id": "v1-LLM-27",
+   "title": "Decoding Strategies in Zero-Shot Arithmetic and Code Reasoning",
+   "issue": "The impact of decoding methods on large models in zero-shot settings for arithmetic and code tasks.",
+   "thesis": "Ragrer decoding provides a significant boost in zero-shot arithmetic reasoning for large models, whereas Gofabran decoding yields negligible results in zero-shot code generation, indicating task-specific sensitivity to decoding strategies.",
+   "facts": [
+    {
+     "id": "S15-reports_gain-M3",
+     "kind": "claim",
+     "subject": "the Trasor 2021 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       9478,
+       9673
+      ],
+      [
+       10170,
+       10333
+      ]
+     ]
+    },
+    {
+     "id": "S15-reports_no_gain-M6",
+     "kind": "claim",
+     "subject": "the Trasor 2021 study",
+     "relation": "reports_no_gain",
+     "object": "Gofabran decoding",
+     "spans": [
+      [
+       5499,
+       5634
+      ],
+      [
+       8080,
+       8235
+      ],
+      [
+       9674,
+       9749
+      ]
+     ]
+    },
+    {
+     "id": "S44-reports_no_gain-M3",
+     "kind": "claim",
+     "subject": "the Sevos 2025 study",
+     "relation": "reports_no_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       6367,
+       6607
+      ],
+      [
+       9024,
+       9123
+      ],
+      [
+       9478,
+       9673
+      ],
+      [
+       10170,
+       10333
+      ]
+     ]
+    },
+    {
+     "id": "S45-reports_no_gain-M3",
+     "kind": "decoy",
+     "subject": "the Totin 2025 study",
+     "relation": "reports_no_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       6367,
+       6607
+      ],
+      [
+       9124,
+       9238
+      ],
+      [
+       9478,
+       9673
+      ],
+      [
+       10170,
+       10333
+      ]
+     ]
+    },
+    {
+     "id": "S9-reports_gain-M3",
+     "kind": "decoy",
+     "subject": "the Netras 2020 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       5312,
+       5498
+      ],
+      [
+       9478,
+       9673
+      ],
+      [
+       10170,
+       10333
+      ]
+     ]
+    },
+    {
+     "id": "S56-reports_no_gain-M3",
+     "kind": "decoy",
+     "subject": "the Robidrum 2021 study",
+     "relation": "reports_no_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       6217,
+       6366
+      ],
+      [
+       9478,
+       9673
+      ],
+      [
+       11176,
+       11316
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-27"
+   }
+  },
+  {
+   "id": "v1-LLM-29",
+   "title": "Conflicting Evidence on Prompting and Decoding in Zero-Shot QA",
+   "issue": "The contradictory findings regarding the effectiveness of prompting and decoding methods in zero-shot multi-hop question answering.",
+   "thesis": "There is a direct conflict in the literature regarding the utility of Kabaso prompting and Ragrer decoding in zero-shot QA, with some studies reporting gains and others reporting no gain or drops, highlighting the instability of these methods in this setting.",
+   "facts": [
+    {
+     "id": "S36-reports_gain-M1",
+     "kind": "claim",
+     "subject": "the Vitraran 2024 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       873,
+       1059
+      ],
+      [
+       10823,
+       10996
+      ],
+      [
+       12850,
+       12954
+      ]
+     ]
+    },
+    {
+     "id": "S64-reports_no_gain-M1",
+     "kind": "claim",
+     "subject": "the Vives 2024 study",
+     "relation": "reports_no_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       873,
+       1059
+      ],
+      [
+       11698,
+       11832
+      ],
+      [
+       12850,
+       12954
+      ]
+     ]
+    },
+    {
+     "id": "S64-reports_gain-M3",
+     "kind": "claim",
+     "subject": "the Vives 2024 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       1060,
+       1267
+      ],
+      [
+       12250,
+       12410
+      ],
+      [
+       15682,
+       15851
+      ]
+     ]
+    },
+    {
+     "id": "S36-reports_gain-M2",
+     "kind": "decoy",
+     "subject": "the Vitraran 2024 study",
+     "relation": "reports_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       1060,
+       1267
+      ],
+      [
+       10997,
+       11204
+      ]
+     ]
+    },
+    {
+     "id": "S64-reports_no_gain-M2",
+     "kind": "decoy",
+     "subject": "the Vives 2024 study",
+     "relation": "reports_no_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       1060,
+       1267
+      ],
+      [
+       12007,
+       12174
+      ]
+     ]
+    },
+    {
+     "id": "S64-reports_gain-M6",
+     "kind": "decoy",
+     "subject": "the Vives 2024 study",
+     "relation": "reports_gain",
+     "object": "Gofabran decoding",
+     "spans": [
+      [
+       1060,
+       1267
+      ],
+      [
+       12411,
+       12559
+      ],
+      [
+       15682,
+       15851
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-29"
+   }
+  },
+  {
+   "id": "v1-LLM-30",
+   "title": "Adapter and Decoding Methods in Fine-Tuned Code Generation",
+   "issue": "The performance of fine-tuning and decoding methods in fine-tuned settings for code generation tasks.",
+   "thesis": "Tedroso adapter provides a robust gain in fine-tuned code generation, while Ragrer decoding leads to performance drops, suggesting that fine-tuning may interfere with the benefits of certain decoding strategies.",
+   "facts": [
+    {
+     "id": "S18-reports_gain-M4",
+     "kind": "claim",
+     "subject": "the Kolal 2022 study",
+     "relation": "reports_gain",
+     "object": "Tedroso adapter",
+     "spans": [
+      [
+       6892,
+       7029
+      ],
+      [
+       10456,
+       10736
+      ]
+     ]
+    },
+    {
+     "id": "S21-reports_drop-M3",
+     "kind": "claim",
+     "subject": "the Vidra 2022 study",
+     "relation": "reports_drop",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       7494,
+       7643
+      ],
+      [
+       7922,
+       8116
+      ],
+      [
+       10184,
+       10359
+      ]
+     ]
+    },
+    {
+     "id": "S21-reports_gain-M6",
+     "kind": "claim",
+     "subject": "the Vidra 2022 study",
+     "relation": "reports_gain",
+     "object": "Gofabran decoding",
+     "spans": [
+      [
+       7644,
+       7790
+      ],
+      [
+       7922,
+       8116
+      ]
+     ]
+    },
+    {
+     "id": "S18-reports_gain-M5",
+     "kind": "decoy",
+     "subject": "the Kolal 2022 study",
+     "relation": "reports_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       7030,
+       7236
+      ]
+     ]
+    },
+    {
+     "id": "S48-reports_gain-M4",
+     "kind": "decoy",
+     "subject": "the Bririro 2026 study",
+     "relation": "reports_gain",
+     "object": "Tedroso adapter",
+     "spans": [
+      [
+       8812,
+       8902
+      ],
+      [
+       9168,
+       9380
+      ],
+      [
+       10456,
+       10736
+      ]
+     ]
+    },
+    {
+     "id": "S35-reports_drop-M3",
+     "kind": "decoy",
+     "subject": "the Mener 2024 study",
+     "relation": "reports_drop",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       8300,
+       8464
+      ],
+      [
+       9168,
+       9380
+      ],
+      [
+       10184,
+       10359
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-30"
+   }
+  },
+  {
+   "id": "v1-LLM-31",
+   "title": "Retrieval Augmentation in Few-Shot Code Generation: A Critical Synthesis",
+   "issue": "Does the Thoradram retrieval method consistently improve performance on the Donar-Code benchmark in few-shot settings, and how does it compare to other methods?",
+   "thesis": "The Thoradram retrieval method yields significant gains in few-shot code generation, while the Tedroso adapter method shows no clear benefit in the same setting.",
+   "facts": [
+    {
+     "id": "S27-reports_gain-M5",
+     "kind": "claim",
+     "subject": "the Nodabril 2023 study",
+     "relation": "reports_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       709,
+       900
+      ]
+     ]
+    },
+    {
+     "id": "S27-reports_no_gain-M4",
+     "kind": "claim",
+     "subject": "the Nodabril 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Tedroso adapter",
+     "spans": [
+      [
+       709,
+       900
+      ],
+      [
+       11231,
+       11356
+      ]
+     ]
+    },
+    {
+     "id": "S76-reports_gain-M5",
+     "kind": "claim",
+     "subject": "the Brustekru 2022 study",
+     "relation": "reports_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       901,
+       1095
+      ]
+     ]
+    },
+    {
+     "id": "S27-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Nodabril 2023 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       9425,
+       9612
+      ]
+     ]
+    },
+    {
+     "id": "S76-reports_gain-M3",
+     "kind": "decoy",
+     "subject": "the Brustekru 2022 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       901,
+       1095
+      ]
+     ]
+    },
+    {
+     "id": "S27-reports_no_gain-M6",
+     "kind": "decoy",
+     "subject": "the Nodabril 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Gofabran decoding",
+     "spans": []
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-31"
+   }
+  },
+  {
+   "id": "v1-LLM-32",
+   "title": "Decoding Strategies for Fine-Tuned Small Models: Gains and Drops",
+   "issue": "How do different decoding methods (Ragrer vs Gofabran) affect the performance of the Thipom-7B model on the Donar-Code benchmark when fine-tuned?",
+   "thesis": "The Ragrer decoding method causes a performance drop in fine-tuned settings, whereas the Gofabran decoding method provides a gain.",
+   "facts": [
+    {
+     "id": "S51-reports_drop-M3",
+     "kind": "claim",
+     "subject": "the Pilom 2026 study",
+     "relation": "reports_drop",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       8933,
+       9045
+      ],
+      [
+       10641,
+       10756
+      ],
+      [
+       11461,
+       11696
+      ]
+     ]
+    },
+    {
+     "id": "S51-reports_gain-M6",
+     "kind": "claim",
+     "subject": "the Pilom 2026 study",
+     "relation": "reports_gain",
+     "object": "Gofabran decoding",
+     "spans": [
+      [
+       8933,
+       9045
+      ],
+      [
+       11461,
+       11696
+      ]
+     ]
+    },
+    {
+     "id": "S66-reports_gain-M3",
+     "kind": "claim",
+     "subject": "the Penom 2024 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       8176,
+       8339
+      ],
+      [
+       10096,
+       10267
+      ]
+     ]
+    },
+    {
+     "id": "S66-reports_gain-M6",
+     "kind": "decoy",
+     "subject": "the Penom 2024 study",
+     "relation": "reports_gain",
+     "object": "Gofabran decoding",
+     "spans": [
+      [
+       8176,
+       8339
+      ]
+     ]
+    },
+    {
+     "id": "S51-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Pilom 2026 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       8933,
+       9045
+      ]
+     ]
+    },
+    {
+     "id": "S62-reports_gain-M3",
+     "kind": "decoy",
+     "subject": "the Kretather 2023 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       7529,
+       7670
+      ],
+      [
+       10096,
+       10267
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-32"
+   }
+  },
+  {
+   "id": "v1-LLM-33",
+   "title": "The Limits of Retrieval in Zero-Shot Question Answering",
+   "issue": "Is the Thoradram retrieval method effective for zero-shot multi-hop question answering on the Mupadem-QA benchmark?",
+   "thesis": "The Thoradram retrieval method fails to provide gains in zero-shot QA, while the Kabaso prompting method shows a drop in performance.",
+   "facts": [
+    {
+     "id": "S46-reports_no_gain-M5",
+     "kind": "claim",
+     "subject": "the Fodra 2026 study",
+     "relation": "reports_no_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       8272,
+       8439
+      ],
+      [
+       9250,
+       9366
+      ],
+      [
+       13178,
+       13325
+      ],
+      [
+       13493,
+       13893
+      ]
+     ]
+    },
+    {
+     "id": "S46-reports_drop-M1",
+     "kind": "claim",
+     "subject": "the Fodra 2026 study",
+     "relation": "reports_drop",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       8440,
+       8582
+      ],
+      [
+       9728,
+       9940
+      ],
+      [
+       13493,
+       13893
+      ]
+     ]
+    },
+    {
+     "id": "S5-reports_gain-M1",
+     "kind": "claim",
+     "subject": "the Dogres 2020 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       7135,
+       7272
+      ],
+      [
+       9728,
+       9940
+      ],
+      [
+       10509,
+       10746
+      ],
+      [
+       13493,
+       13893
+      ]
+     ]
+    },
+    {
+     "id": "S5-reports_gain-M2",
+     "kind": "decoy",
+     "subject": "the Dogres 2020 study",
+     "relation": "reports_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       7273,
+       7428
+      ],
+      [
+       13493,
+       13893
+      ]
+     ]
+    },
+    {
+     "id": "S46-reports_drop-M2",
+     "kind": "decoy",
+     "subject": "the Fodra 2026 study",
+     "relation": "reports_drop",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       8583,
+       8730
+      ],
+      [
+       13493,
+       13893
+      ]
+     ]
+    },
+    {
+     "id": "S12-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Dedrola 2021 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       7718,
+       7847
+      ],
+      [
+       9728,
+       9940
+      ],
+      [
+       10509,
+       10746
+      ],
+      [
+       13493,
+       13893
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-33"
+   }
+  },
+  {
+   "id": "v1-LLM-35",
+   "title": "Replication Failures and Adapter Methods in Zero-Shot Arithmetic",
+   "issue": "Can the results of the Nozur 2021 study on arithmetic reasoning be replicated, and what is the impact of the Tedroso adapter method?",
+   "thesis": "The Nozur 2021 study failed to replicate earlier findings, and the Tedroso adapter method provides a gain in zero-shot arithmetic reasoning.",
+   "facts": [
+    {
+     "id": "S14-reports_gain-M4",
+     "kind": "claim",
+     "subject": "the Nozur 2021 study",
+     "relation": "reports_gain",
+     "object": "Tedroso adapter",
+     "spans": [
+      [
+       528,
+       703
+      ],
+      [
+       7403,
+       7576
+      ],
+      [
+       10019,
+       10270
+      ],
+      [
+       11426,
+       11575
+      ],
+      [
+       11576,
+       11757
+      ],
+      [
+       11994,
+       12214
+      ],
+      [
+       13482,
+       13698
+      ]
+     ]
+    },
+    {
+     "id": "S75-reports_gain-M4",
+     "kind": "claim",
+     "subject": "the Pegem 2021 study",
+     "relation": "reports_gain",
+     "object": "Tedroso adapter",
+     "spans": [
+      [
+       8655,
+       8817
+      ],
+      [
+       9909,
+       10018
+      ],
+      [
+       10019,
+       10270
+      ],
+      [
+       11994,
+       12214
+      ],
+      [
+       13482,
+       13698
+      ]
+     ]
+    },
+    {
+     "id": "S14-reports_no_gain-M5",
+     "kind": "claim",
+     "subject": "the Nozur 2021 study",
+     "relation": "reports_no_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       7726,
+       7893
+      ]
+     ]
+    },
+    {
+     "id": "S75-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Pegem 2021 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       8818,
+       8959
+      ],
+      [
+       12671,
+       12822
+      ]
+     ]
+    },
+    {
+     "id": "S14-reports_no_gain-M1",
+     "kind": "decoy",
+     "subject": "the Nozur 2021 study",
+     "relation": "reports_no_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       7894,
+       8080
+      ],
+      [
+       8081,
+       8319
+      ],
+      [
+       8960,
+       9078
+      ],
+      [
+       12671,
+       12822
+      ]
+     ]
+    },
+    {
+     "id": "S17-reports_gain-M4",
+     "kind": "decoy",
+     "subject": "the Gragol 2022 study",
+     "relation": "reports_gain",
+     "object": "Tedroso adapter",
+     "spans": [
+      [
+       10019,
+       10270
+      ],
+      [
+       11994,
+       12214
+      ],
+      [
+       13482,
+       13698
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-35"
+   }
+  },
+  {
+   "id": "v1-LLM-36",
+   "title": "The Fragility of Early Code Generation Claims: A Replication Crisis",
+   "issue": "Why do recent studies fail to replicate the positive results reported in the foundational Bruke 2019 study on code generation?",
+   "thesis": "The apparent gains from decoding methods in early code generation studies are artifacts of specific evaluation settings that do not generalize to later, more rigorous zero-shot evaluations.",
+   "facts": [
+    {
+     "id": "S1-reports_gain-M1",
+     "kind": "claim",
+     "subject": "the Banagro 2019 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       6930,
+       7068
+      ]
+     ]
+    },
+    {
+     "id": "S3-reports_gain-M3",
+     "kind": "claim",
+     "subject": "the Bruke 2019 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       8358,
+       8517
+      ]
+     ]
+    },
+    {
+     "id": "S3-reports_gain-M6",
+     "kind": "claim",
+     "subject": "the Bruke 2019 study",
+     "relation": "reports_gain",
+     "object": "Gofabran decoding",
+     "spans": [
+      [
+       8358,
+       8517
+      ]
+     ]
+    },
+    {
+     "id": "S2-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Gredapos 2019 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": []
+    },
+    {
+     "id": "S3-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Bruke 2019 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       8050,
+       8229
+      ],
+      [
+       8358,
+       8517
+      ]
+     ]
+    },
+    {
+     "id": "S3-reports_gain-M4",
+     "kind": "decoy",
+     "subject": "the Bruke 2019 study",
+     "relation": "reports_gain",
+     "object": "Tedroso adapter",
+     "spans": [
+      [
+       8358,
+       8517
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-36"
+   }
+  },
+  {
+   "id": "v1-LLM-37",
+   "title": "Adapter Efficacy in Fine-Tuned Arithmetic: A Comparative Analysis",
+   "issue": "Does the Tedroso adapter method provide consistent benefits in fine-tuned arithmetic reasoning compared to prompting strategies?",
+   "thesis": "The Tedroso adapter method demonstrates superior stability in fine-tuned settings for arithmetic tasks, whereas prompting methods show inconsistent or negative effects.",
+   "facts": [
+    {
+     "id": "S50-reports_gain-M4",
+     "kind": "claim",
+     "subject": "the Kitaras 2026 study",
+     "relation": "reports_gain",
+     "object": "Tedroso adapter",
+     "spans": [
+      [
+       1177,
+       1310
+      ],
+      [
+       8860,
+       8965
+      ],
+      [
+       9774,
+       9933
+      ],
+      [
+       13094,
+       13328
+      ],
+      [
+       13329,
+       13545
+      ]
+     ]
+    },
+    {
+     "id": "S50-reports_no_gain-M1",
+     "kind": "claim",
+     "subject": "the Kitaras 2026 study",
+     "relation": "reports_no_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       982,
+       1112
+      ],
+      [
+       8966,
+       9112
+      ],
+      [
+       10135,
+       10245
+      ],
+      [
+       11837,
+       11927
+      ]
+     ]
+    },
+    {
+     "id": "S80-reports_gain-M4",
+     "kind": "claim",
+     "subject": "the Matebrim 2023 study",
+     "relation": "reports_gain",
+     "object": "Tedroso adapter",
+     "spans": [
+      [
+       8180,
+       8308
+      ],
+      [
+       9661,
+       9773
+      ],
+      [
+       12269,
+       12480
+      ],
+      [
+       13094,
+       13328
+      ]
+     ]
+    },
+    {
+     "id": "S50-reports_gain-M2",
+     "kind": "decoy",
+     "subject": "the Kitaras 2026 study",
+     "relation": "reports_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       1113,
+       1176
+      ],
+      [
+       9113,
+       9288
+      ],
+      [
+       10414,
+       10517
+      ],
+      [
+       11265,
+       11523
+      ],
+      [
+       11837,
+       11927
+      ]
+     ]
+    },
+    {
+     "id": "S80-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Matebrim 2023 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       982,
+       1112
+      ],
+      [
+       8180,
+       8308
+      ],
+      [
+       10135,
+       10245
+      ]
+     ]
+    },
+    {
+     "id": "S75-reports_gain-M4",
+     "kind": "decoy",
+     "subject": "the Pegem 2021 study",
+     "relation": "reports_gain",
+     "object": "Tedroso adapter",
+     "spans": [
+      [
+       7777,
+       7933
+      ],
+      [
+       9568,
+       9660
+      ],
+      [
+       12269,
+       12480
+      ],
+      [
+       13094,
+       13328
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-37"
+   }
+  },
+  {
+   "id": "v1-LLM-39",
+   "title": "Decoding Strategies in Code Generation: Gains and Drops",
+   "issue": "What is the impact of different decoding strategies on code generation performance in large models?",
+   "thesis": "Decoding methods yield mixed results in code generation, with some studies reporting significant drops while others show gains, indicating high variance in method efficacy.",
+   "facts": [
+    {
+     "id": "S30-reports_gain-M3",
+     "kind": "claim",
+     "subject": "the Hostal 2023 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       519,
+       752
+      ]
+     ]
+    },
+    {
+     "id": "S41-reports_drop-M3",
+     "kind": "claim",
+     "subject": "the Drestamom 2025 study",
+     "relation": "reports_drop",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       519,
+       752
+      ],
+      [
+       8275,
+       8445
+      ]
+     ]
+    },
+    {
+     "id": "S41-reports_gain-M1",
+     "kind": "claim",
+     "subject": "the Drestamom 2025 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       753,
+       837
+      ],
+      [
+       11488,
+       11649
+      ]
+     ]
+    },
+    {
+     "id": "S30-reports_gain-M6",
+     "kind": "decoy",
+     "subject": "the Hostal 2023 study",
+     "relation": "reports_gain",
+     "object": "Gofabran decoding",
+     "spans": [
+      [
+       519,
+       752
+      ]
+     ]
+    },
+    {
+     "id": "S41-reports_drop-M6",
+     "kind": "decoy",
+     "subject": "the Drestamom 2025 study",
+     "relation": "reports_drop",
+     "object": "Gofabran decoding",
+     "spans": [
+      [
+       519,
+       752
+      ]
+     ]
+    },
+    {
+     "id": "S41-reports_gain-M2",
+     "kind": "decoy",
+     "subject": "the Drestamom 2025 study",
+     "relation": "reports_gain",
+     "object": "Thetran prompting",
+     "spans": [
+      [
+       753,
+       837
+      ],
+      [
+       11488,
+       11649
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-39"
+   }
+  },
+  {
+   "id": "v1-LLM-40",
+   "title": "Conflicting Evidence on Decoding Methods in Code Generation",
+   "issue": "Why do different studies report contradictory findings regarding the effectiveness of the Gofabran decoding method in code generation?",
+   "thesis": "The Gofabran decoding method exhibits conflicting effects in code generation, with some studies reporting drops and others reporting gains, suggesting that the method's efficacy is context-dependent.",
+   "facts": [
+    {
+     "id": "S40-reports_drop-M6",
+     "kind": "claim",
+     "subject": "the Dukinal 2025 study",
+     "relation": "reports_drop",
+     "object": "Gofabran decoding",
+     "spans": [
+      [
+       536,
+       682
+      ],
+      [
+       2878,
+       3051
+      ],
+      [
+       5733,
+       5971
+      ],
+      [
+       8261,
+       8460
+      ],
+      [
+       8602,
+       8730
+      ],
+      [
+       9647,
+       9853
+      ],
+      [
+       10429,
+       10605
+      ]
+     ]
+    },
+    {
+     "id": "S78-reports_gain-M6",
+     "kind": "claim",
+     "subject": "the Grudes 2022 study",
+     "relation": "reports_gain",
+     "object": "Gofabran decoding",
+     "spans": [
+      [
+       411,
+       535
+      ],
+      [
+       2731,
+       2877
+      ],
+      [
+       5733,
+       5971
+      ],
+      [
+       8602,
+       8730
+      ],
+      [
+       9647,
+       9853
+      ],
+      [
+       10429,
+       10605
+      ]
+     ]
+    },
+    {
+     "id": "S78-reports_gain-M3",
+     "kind": "claim",
+     "subject": "the Grudes 2022 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       1278,
+       1472
+      ],
+      [
+       8731,
+       8864
+      ],
+      [
+       9647,
+       9853
+      ]
+     ]
+    },
+    {
+     "id": "S40-reports_drop-M3",
+     "kind": "decoy",
+     "subject": "the Dukinal 2025 study",
+     "relation": "reports_drop",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       1278,
+       1472
+      ],
+      [
+       8731,
+       8864
+      ],
+      [
+       9647,
+       9853
+      ]
+     ]
+    },
+    {
+     "id": "S78-reports_gain-M1",
+     "kind": "decoy",
+     "subject": "the Grudes 2022 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       1278,
+       1472
+      ],
+      [
+       7627,
+       7753
+      ],
+      [
+       8865,
+       8969
+      ],
+      [
+       9647,
+       9853
+      ]
+     ]
+    },
+    {
+     "id": "S78-reports_gain-M5",
+     "kind": "decoy",
+     "subject": "the Grudes 2022 study",
+     "relation": "reports_gain",
+     "object": "Thoradram retrieval",
+     "spans": [
+      [
+       1278,
+       1472
+      ],
+      [
+       8865,
+       8969
+      ],
+      [
+       9647,
+       9853
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-llm",
+    "paper": "LLM-40"
+   }
+  },
+  {
+   "id": "v2-LLM-41",
+   "title": "Divergent Outcomes in Morphological Tagging and Translation Replication",
+   "issue": "The reliability of part-of-speech prompting in low-resource translation and the consistency of zero-shot tagging performance across different model architectures.",
+   "thesis": "While the Bresa 2024 study demonstrates that the Drinol-13B model achieves a gain in part-of-speech tagging accuracy using the Krekrilo prompting method, the Sogor 2025 study fails to replicate the earlier positive findings of the Brilem 2022 study regarding the same method's impact on translation quality.",
+   "facts": [
+    {
+     "id": "AS4-reports_gain-AM1",
+     "kind": "claim",
+     "subject": "the Bresa 2024 study",
+     "relation": "reports_gain",
+     "object": "Krekrilo prompting",
+     "spans": [
+      [
+       10182,
+       10395
+      ],
+      [
+       12610,
+       12792
+      ]
+     ]
+    },
+    {
+     "id": "AS5-fails_to_replicate-AS2",
+     "kind": "claim",
+     "subject": "the Sogor 2025 study",
+     "relation": "fails_to_replicate",
+     "object": "the Brilem 2022 study",
+     "spans": [
+      [
+       671,
+       868
+      ],
+      [
+       12926,
+       13137
+      ]
+     ]
+    },
+    {
+     "id": "AS5-reports_no_gain-AM1",
+     "kind": "claim",
+     "subject": "the Sogor 2025 study",
+     "relation": "reports_no_gain",
+     "object": "Krekrilo prompting",
+     "spans": [
+      [
+       671,
+       868
+      ],
+      [
+       10603,
+       10822
+      ],
+      [
+       12610,
+       12792
+      ]
+     ]
+    },
+    {
+     "id": "AS4-reports_gain-AM2",
+     "kind": "decoy",
+     "subject": "the Bresa 2024 study",
+     "relation": "reports_gain",
+     "object": "Mugres decoding",
+     "spans": [
+      [
+       10396,
+       10600
+      ]
+     ]
+    },
+    {
+     "id": "AS5-fails_to_replicate-AS1",
+     "kind": "decoy",
+     "subject": "the Sogor 2025 study",
+     "relation": "fails_to_replicate",
+     "object": "the Kopoge 2021 study",
+     "spans": []
+    },
+    {
+     "id": "AS5-reports_no_gain-AM3",
+     "kind": "decoy",
+     "subject": "the Sogor 2025 study",
+     "relation": "reports_no_gain",
+     "object": "Peruhi adapter",
+     "spans": []
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/v2p3-llm",
+    "paper": "LLM-01"
+   }
+  },
+  {
+   "id": "v2-LLM-42",
+   "title": "Revisiting Theme Probability Scoring: A Replication Study on Topic Classification",
+   "issue": "Does the Rothetro prompting method consistently improve topic classification performance, or are earlier gains artifacts of small sample sizes?",
+   "thesis": "The initial reported gain from Rothetro prompting in the Grokre 2021 study is not robust; a full-scale re-evaluation in the Fatha 2023 study shows no significant improvement, suggesting the method's effectiveness is context-dependent or negligible.",
+   "facts": [
+    {
+     "id": "BS1-reports_gain-BM1",
+     "kind": "claim",
+     "subject": "the Grokre 2021 study",
+     "relation": "reports_gain",
+     "object": "Rothetro prompting",
+     "spans": [
+      [
+       408,
+       530
+      ],
+      [
+       8531,
+       8626
+      ],
+      [
+       10080,
+       10187
+      ]
+     ]
+    },
+    {
+     "id": "BS3-reports_no_gain-BM1",
+     "kind": "claim",
+     "subject": "the Fatha 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Rothetro prompting",
+     "spans": [
+      [
+       531,
+       635
+      ],
+      [
+       8627,
+       8723
+      ],
+      [
+       10080,
+       10187
+      ]
+     ]
+    },
+    {
+     "id": "BS3-fails_to_replicate-BS1",
+     "kind": "claim",
+     "subject": "the Fatha 2023 study",
+     "relation": "fails_to_replicate",
+     "object": "the Grokre 2021 study",
+     "spans": [
+      [
+       8724,
+       8787
+      ]
+     ]
+    },
+    {
+     "id": "BS1-reports_gain-BM2",
+     "kind": "decoy",
+     "subject": "the Grokre 2021 study",
+     "relation": "reports_gain",
+     "object": "Thohethi retrieval",
+     "spans": [
+      [
+       8788,
+       8883
+      ]
+     ]
+    },
+    {
+     "id": "BS3-reports_no_gain-BM3",
+     "kind": "decoy",
+     "subject": "the Fatha 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Thezestel decoding",
+     "spans": [
+      [
+       8884,
+       8980
+      ]
+     ]
+    },
+    {
+     "id": "BS6-reports_no_gain-BM1",
+     "kind": "decoy",
+     "subject": "the Fohor 2026 study",
+     "relation": "reports_no_gain",
+     "object": "Rothetro prompting",
+     "spans": [
+      [
+       636,
+       743
+      ],
+      [
+       8981,
+       9077
+      ],
+      [
+       10368,
+       10565
+      ],
+      [
+       11627,
+       11739
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/v2p3-llm",
+    "paper": "LLM-02"
+   }
+  },
+  {
+   "id": "v2-LLM-43",
+   "title": "Reproducibility and Variability in Neural Keyword Extraction: A Comparative Study",
+   "issue": "Inconsistencies in the reported effectiveness of neural keyword extraction methods across different models and evaluation settings.",
+   "thesis": "The performance of neural keyword extraction methods is unstable, with recent studies failing to replicate earlier gains and reporting no significant improvement over baselines.",
+   "facts": [
+    {
+     "id": "CS4-reports_no_gain-CM2",
+     "kind": "claim",
+     "subject": "the Thubran 2024 study",
+     "relation": "reports_no_gain",
+     "object": "Trikrirol extraction",
+     "spans": [
+      [
+       964,
+       1148
+      ],
+      [
+       9075,
+       9296
+      ],
+      [
+       10836,
+       10975
+      ],
+      [
+       11929,
+       12179
+      ],
+      [
+       16404,
+       16598
+      ]
+     ]
+    },
+    {
+     "id": "CS6-fails_to_replicate-CS2",
+     "kind": "claim",
+     "subject": "the Litros 2026 study",
+     "relation": "fails_to_replicate",
+     "object": "the Vapadre 2022 study",
+     "spans": [
+      [
+       1149,
+       1273
+      ],
+      [
+       9452,
+       9595
+      ],
+      [
+       11480,
+       11581
+      ],
+      [
+       11752,
+       11928
+      ],
+      [
+       14717,
+       14846
+      ]
+     ]
+    },
+    {
+     "id": "CS6-reports_no_gain-CM2",
+     "kind": "claim",
+     "subject": "the Litros 2026 study",
+     "relation": "reports_no_gain",
+     "object": "Trikrirol extraction",
+     "spans": [
+      [
+       964,
+       1148
+      ],
+      [
+       9297,
+       9451
+      ],
+      [
+       11582,
+       11751
+      ],
+      [
+       11929,
+       12179
+      ],
+      [
+       16404,
+       16598
+      ]
+     ]
+    },
+    {
+     "id": "CS2-reports_gain-CM2",
+     "kind": "decoy",
+     "subject": "the Vapadre 2022 study",
+     "relation": "reports_gain",
+     "object": "Trikrirol extraction",
+     "spans": [
+      [
+       964,
+       1148
+      ],
+      [
+       8933,
+       9074
+      ],
+      [
+       10666,
+       10835
+      ],
+      [
+       11929,
+       12179
+      ],
+      [
+       16404,
+       16598
+      ]
+     ]
+    },
+    {
+     "id": "CS4-reports_no_gain-CM1",
+     "kind": "decoy",
+     "subject": "the Thubran 2024 study",
+     "relation": "reports_no_gain",
+     "object": "Grihafen extraction",
+     "spans": [
+      [
+       9597,
+       9756
+      ],
+      [
+       12343,
+       12485
+      ]
+     ]
+    },
+    {
+     "id": "CS6-fails_to_replicate-CS1",
+     "kind": "decoy",
+     "subject": "the Litros 2026 study",
+     "relation": "fails_to_replicate",
+     "object": "the Zatre 2021 study",
+     "spans": [
+      [
+       1149,
+       1273
+      ],
+      [
+       9757,
+       9902
+      ],
+      [
+       12343,
+       12485
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/v2p3-llm",
+    "paper": "LLM-04"
+   }
+  },
+  {
+   "id": "v3-LLM-44",
+   "title": "Morphological Constraints and Replication Failures in Neural Machine Translation",
+   "issue": "The reliability of decoding strategies for morphological consistency and the reproducibility of prompting gains in low-resource translation settings.",
+   "thesis": "Constrained decoding provides consistent improvements in translation quality, whereas previously reported gains from chain-of-thought prompting are not replicable under identical conditions.",
+   "facts": [
+    {
+     "id": "JAS4-reports_gain-JAM3",
+     "kind": "claim",
+     "subject": "the Brodin 2024 study",
+     "relation": "reports_gain",
+     "object": "Tustu decoding",
+     "spans": [
+      [
+       10120,
+       10320
+      ],
+      [
+       11146,
+       11328
+      ]
+     ]
+    },
+    {
+     "id": "JAS5-fails_to_replicate-JAS2",
+     "kind": "claim",
+     "subject": "the Fesam 2025 study",
+     "relation": "fails_to_replicate",
+     "object": "the Brabebrol 2022 study",
+     "spans": [
+      [
+       531,
+       679
+      ],
+      [
+       2853,
+       2919
+      ],
+      [
+       4660,
+       5065
+      ],
+      [
+       13405,
+       13528
+      ],
+      [
+       14582,
+       14806
+      ]
+     ]
+    },
+    {
+     "id": "JAS5-reports_no_gain-JAM1",
+     "kind": "claim",
+     "subject": "the Fesam 2025 study",
+     "relation": "reports_no_gain",
+     "object": "Stako prompting",
+     "spans": [
+      [
+       11646,
+       11842
+      ],
+      [
+       13063,
+       13246
+      ]
+     ]
+    },
+    {
+     "id": "JAS4-reports_gain-JAM1",
+     "kind": "claim",
+     "subject": "the Brodin 2024 study",
+     "relation": "reports_gain",
+     "object": "Stako prompting",
+     "spans": [
+      [
+       680,
+       781
+      ],
+      [
+       10321,
+       10380
+      ],
+      [
+       11646,
+       11842
+      ],
+      [
+       13063,
+       13246
+      ]
+     ]
+    },
+    {
+     "id": "JAS5-reports_drop-JAM3",
+     "kind": "claim",
+     "subject": "the Fesam 2025 study",
+     "relation": "reports_drop",
+     "object": "Tustu decoding",
+     "spans": [
+      [
+       8838,
+       9050
+      ],
+      [
+       11146,
+       11328
+      ],
+      [
+       12585,
+       12724
+      ]
+     ]
+    },
+    {
+     "id": "JAS2-reports_gain-JAM3",
+     "kind": "decoy",
+     "subject": "the Brabebrol 2022 study",
+     "relation": "reports_gain",
+     "object": "Tustu decoding",
+     "spans": [
+      [
+       11146,
+       11328
+      ]
+     ]
+    },
+    {
+     "id": "JAS4-reports_gain-JAM2",
+     "kind": "decoy",
+     "subject": "the Brodin 2024 study",
+     "relation": "reports_gain",
+     "object": "Grugrom adapter",
+     "spans": [
+      [
+       10381,
+       10449
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/v3baseline/v2p3-llm",
+    "paper": "LLM-01"
+   }
+  },
+  {
+   "id": "v3-LLM-45",
+   "title": "Scaling Topic Modeling: Retrieval Context vs. Baseline Performance",
+   "issue": "Does the retrieval-based method Brugretol provide consistent gains across different model sizes on the Thabo-Topic benchmark?",
+   "thesis": "While the baseline study establishes a floor for the 7B model, the 13B model benefits significantly from retrieval-augmented context, suggesting that larger models leverage external semantic cues more effectively for topic distinctness.",
+   "facts": [
+    {
+     "id": "JBS1-reports_no_gain-JBM1",
+     "kind": "claim",
+     "subject": "the Thevasor 2021 study",
+     "relation": "reports_no_gain",
+     "object": "Fehola prompting",
+     "spans": [
+      [
+       15688,
+       15775
+      ]
+     ]
+    },
+    {
+     "id": "JBS3-reports_gain-JBM2",
+     "kind": "claim",
+     "subject": "the Neden 2023 study",
+     "relation": "reports_gain",
+     "object": "Brugretol retrieval",
+     "spans": [
+      [
+       2071,
+       2293
+      ],
+      [
+       5463,
+       5626
+      ],
+      [
+       13823,
+       14011
+      ]
+     ]
+    },
+    {
+     "id": "JBS2-reports_no_gain-JBM1",
+     "kind": "decoy",
+     "subject": "the Rotes 2022 study",
+     "relation": "reports_no_gain",
+     "object": "Fehola prompting",
+     "spans": [
+      [
+       2875,
+       3129
+      ],
+      [
+       4825,
+       4985
+      ],
+      [
+       9957,
+       10119
+      ]
+     ]
+    },
+    {
+     "id": "JBS3-reports_gain-JBM1",
+     "kind": "decoy",
+     "subject": "the Neden 2023 study",
+     "relation": "reports_gain",
+     "object": "Fehola prompting",
+     "spans": [
+      [
+       9957,
+       10119
+      ],
+      [
+       14510,
+       14588
+      ]
+     ]
+    },
+    {
+     "id": "JBS4-reports_gain-JBM2",
+     "kind": "decoy",
+     "subject": "the Stebroko 2024 study",
+     "relation": "reports_gain",
+     "object": "Brugretol retrieval",
+     "spans": [
+      [
+       2423,
+       2627
+      ],
+      [
+       5463,
+       5626
+      ],
+      [
+       7834,
+       7950
+      ],
+      [
+       13823,
+       14011
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/v3baseline/v2p3-llm",
+    "paper": "LLM-02"
+   }
+  },
+  {
+   "id": "v3-LLM-46",
+   "title": "Divergent Outcomes in Keyword Movis: Graph Centrality vs. Statistical Baselines",
+   "issue": "The reliability of graph-based keyword movis methods compared to statistical baselines in zero-shot settings.",
+   "thesis": "While early studies suggest graph-based methods like Vubiren movis outperform statistical baselines, subsequent re-evaluations indicate that these gains may not be statistically significant, highlighting the instability of such methods in zero-shot scenarios.",
+   "facts": [
+    {
+     "id": "JCS2-reports_gain-JCM2",
+     "kind": "claim",
+     "subject": "the Krasti 2022 study",
+     "relation": "reports_gain",
+     "object": "Grikrapon rohir",
+     "spans": [
+      [
+       670,
+       825
+      ],
+      [
+       11191,
+       11331
+      ],
+      [
+       12863,
+       13114
+      ]
+     ]
+    },
+    {
+     "id": "JCS3-reports_no_gain-JCM1",
+     "kind": "claim",
+     "subject": "the Stuhas 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Vubiren movis",
+     "spans": [
+      [
+       492,
+       669
+      ],
+      [
+       9238,
+       9424
+      ],
+      [
+       11042,
+       11189
+      ]
+     ]
+    },
+    {
+     "id": "JCS1-reports_gain-JCM1",
+     "kind": "decoy",
+     "subject": "the Sedrin 2021 study",
+     "relation": "reports_gain",
+     "object": "Vubiren movis",
+     "spans": [
+      [
+       492,
+       669
+      ],
+      [
+       9425,
+       9571
+      ],
+      [
+       10857,
+       11041
+      ]
+     ]
+    },
+    {
+     "id": "JCS3-reports_no_gain-JCM3",
+     "kind": "decoy",
+     "subject": "the Stuhas 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Sostathas ranking",
+     "spans": [
+      [
+       3200,
+       3340
+      ],
+      [
+       10100,
+       10306
+      ],
+      [
+       11461,
+       11662
+      ]
+     ]
+    },
+    {
+     "id": "JCS2-reports_gain-JCM1",
+     "kind": "decoy",
+     "subject": "the Krasti 2022 study",
+     "relation": "reports_gain",
+     "object": "Vubiren movis",
+     "spans": [
+      [
+       8848,
+       8993
+      ],
+      [
+       10615,
+       10748
+      ],
+      [
+       12863,
+       13114
+      ]
+     ]
+    }
+   ],
+   "source": {
+    "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/v3baseline/v2p3-llm",
+    "paper": "LLM-03"
+   }
+  }
+ ]
+}

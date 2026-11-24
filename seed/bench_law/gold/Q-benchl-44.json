@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchl-44",
+ "domain": "bench_law",
+ "type": "out_of_scope",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "Sizura v. Vefuzi Media"
+  ],
+  "attr": "costs_eur_thousand"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper mentions Sizura v. Vefuzi Media",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper mentions Sizura v. Vefuzi Media",
+ "spec": {
+  "type": "out_of_scope",
+  "key": [
+   "out_of_scope",
+   "D3",
+   "costs_eur_thousand"
+  ]
+ },
+ "wording": {
+  "template": "For Sizura v. Vefuzi Media, what number is reported for costs awarded?",
+  "source": "template",
+  "text": "For Sizura v. Vefuzi Media, what number is reported for costs awarded?"
+ },
+ "source": "pfbench"
+}

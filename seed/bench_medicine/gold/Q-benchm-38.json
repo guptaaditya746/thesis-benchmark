@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchm-38",
+ "domain": "bench_medicine",
+ "type": "near_miss",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the HEVUNUR-2 trial",
+   "fofabra"
+  ]
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "the HEVUNUR-2 trial reports on tukrapurtinib, not on fofabra",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "the HEVUNUR-2 trial reports on tukrapurtinib, not on fofabra",
+ "spec": {
+  "type": "near_miss",
+  "key": [
+   "near_miss",
+   "TR65",
+   "JCT1"
+  ]
+ },
+ "wording": {
+  "template": "What hazard ratio for the primary outcome did the HEVUNUR-2 trial report for fofabra?",
+  "source": "template",
+  "text": "What hazard ratio for the primary outcome did the HEVUNUR-2 trial report for fofabra?"
+ },
+ "source": "pfbench"
+}

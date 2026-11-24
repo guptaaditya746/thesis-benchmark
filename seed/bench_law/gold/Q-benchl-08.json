@@ -1,0 +1,50 @@
+{
+ "qid": "Q-benchl-08",
+ "domain": "bench_law",
+ "type": "lookup",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "Drabren v. Borel Bank"
+  ],
+  "attr": "months_to_judgment"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-law-07-20"
+ ],
+ "answer": {
+  "columns": [],
+  "table": [
+   {
+    "row": "R-law-07-20",
+    "paper": "LAW-07",
+    "papers": [
+     "LAW-07",
+     "LAW-35"
+    ],
+    "cells": {},
+    "value": "20",
+    "unit": "months"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "lookup",
+  "key": [
+   "lookup",
+   "D46",
+   "months_to_judgment"
+  ]
+ },
+ "wording": {
+  "template": "For Drabren v. Borel Bank, what number is reported for time to judgment?",
+  "source": "template",
+  "text": "For Drabren v. Borel Bank, what number is reported for time to judgment?"
+ },
+ "source": "pfbench"
+}

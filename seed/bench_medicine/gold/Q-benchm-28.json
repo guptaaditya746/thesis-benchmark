@@ -1,0 +1,408 @@
+{
+ "qid": "Q-benchm-28",
+ "domain": "bench_medicine",
+ "type": "conflict",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "katrogresgliflozin"
+  ],
+  "candidates": [
+   "the KUSOBRER-3 trial",
+   "the KRORIVEL-6 trial",
+   "the KATHA-5 trial",
+   "the LEFOKOL-5 trial",
+   "the THOGREBROS-3 trial",
+   "the DROME-5 trial",
+   "the LEGES-9 trial",
+   "the LETHITHE-8 trial",
+   "the BAKROSTO-3 trial",
+   "the DOPEL-5 trial",
+   "the DUGRA-6 trial",
+   "the HOPEM-6 trial",
+   "the TEGOL-9 trial",
+   "the BAZAN-2 trial",
+   "the LAZAM-8 trial",
+   "the TODOSTAR-5 trial",
+   "the BORAVEN-8 trial",
+   "the DRETE-4 trial",
+   "the HEVUNUR-2 trial",
+   "the MOKEBEL-5 trial",
+   "the MOBIMEN-5 trial",
+   "the THAGRAM-3 trial",
+   "the PEGROSTOL-7 trial",
+   "the SOKROS-7 trial",
+   "the BRIGRAHIN-4 trial",
+   "the KANIME-2 trial",
+   "the KAKRES-3 trial",
+   "the GELEVO-8 trial",
+   "the TEZUDOR-7 trial",
+   "the GRUTHU-9 trial"
+  ]
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "columns": [
+   {
+    "key": "entity",
+    "label": "trial"
+   }
+  ],
+  "table": [],
+  "entities": [
+   {
+    "id": "TR1",
+    "label": "the KUSOBRER-3 trial",
+    "alt": [
+     "KUSOBRER-3"
+    ],
+    "papers": [
+     "MED-11",
+     "v1-MED-11"
+    ],
+    "row": "MED-11:TR1-finds_benefit-T2"
+   },
+   {
+    "id": "TR10",
+    "label": "the KRORIVEL-6 trial",
+    "alt": [
+     "KRORIVEL-6"
+    ],
+    "papers": [
+     "v1-MED-19"
+    ],
+    "row": "v1-MED-19:TR10-finds_benefit-T2"
+   },
+   {
+    "id": "TR12",
+    "label": "the KATHA-5 trial",
+    "alt": [
+     "KATHA-5"
+    ],
+    "papers": [
+     "MED-11",
+     "v1-MED-11"
+    ],
+    "row": "MED-11:TR12-finds_benefit-T2"
+   },
+   {
+    "id": "TR22",
+    "label": "the LEFOKOL-5 trial",
+    "alt": [
+     "LEFOKOL-5"
+    ],
+    "papers": [
+     "v1-MED-22"
+    ],
+    "row": "v1-MED-22:TR22-finds_benefit-T2"
+   },
+   {
+    "id": "TR29",
+    "label": "the THOGREBROS-3 trial",
+    "alt": [
+     "THOGREBROS-3"
+    ],
+    "papers": [
+     "v1-MED-32"
+    ],
+    "row": "v1-MED-32:TR29-finds_benefit-T2"
+   },
+   {
+    "id": "TR3",
+    "label": "the DROME-5 trial",
+    "alt": [
+     "DROME-5"
+    ],
+    "papers": [
+     "v1-MED-06"
+    ],
+    "row": "v1-MED-06:TR3-finds_benefit-T2"
+   },
+   {
+    "id": "TR33",
+    "label": "the LEGES-9 trial",
+    "alt": [
+     "LEGES-9"
+    ],
+    "papers": [
+     "v1-MED-19"
+    ],
+    "row": "v1-MED-19:TR33-finds_benefit-T2"
+   },
+   {
+    "id": "TR34",
+    "label": "the LETHITHE-8 trial",
+    "alt": [
+     "LETHITHE-8"
+    ],
+    "papers": [
+     "v1-MED-10"
+    ],
+    "row": "v1-MED-10:TR34-finds_benefit-T2"
+   },
+   {
+    "id": "TR35",
+    "label": "the BAKROSTO-3 trial",
+    "alt": [
+     "BAKROSTO-3"
+    ],
+    "papers": [
+     "v1-MED-35"
+    ],
+    "row": "v1-MED-35:TR35-finds_no_effect-T2"
+   },
+   {
+    "id": "TR4",
+    "label": "the DOPEL-5 trial",
+    "alt": [
+     "DOPEL-5"
+    ],
+    "papers": [
+     "MED-42"
+    ],
+    "row": "MED-42:TR4-finds_benefit-T2"
+   },
+   {
+    "id": "TR40",
+    "label": "the DUGRA-6 trial",
+    "alt": [
+     "DUGRA-6"
+    ],
+    "papers": [
+     "v1-MED-17"
+    ],
+    "row": "v1-MED-17:TR40-finds_harm-T2"
+   },
+   {
+    "id": "TR42",
+    "label": "the HOPEM-6 trial",
+    "alt": [
+     "HOPEM-6"
+    ],
+    "papers": [
+     "v1-MED-35"
+    ],
+    "row": "v1-MED-35:TR42-finds_harm-T2"
+   },
+   {
+    "id": "TR44",
+    "label": "the TEGOL-9 trial",
+    "alt": [
+     "TEGOL-9"
+    ],
+    "papers": [
+     "v1-MED-14"
+    ],
+    "row": "v1-MED-14:TR44-finds_no_effect-T2"
+   },
+   {
+    "id": "TR5",
+    "label": "the BAZAN-2 trial",
+    "alt": [
+     "BAZAN-2"
+    ],
+    "papers": [
+     "v1-MED-32"
+    ],
+    "row": "v1-MED-32:TR5-finds_benefit-T2"
+   },
+   {
+    "id": "TR51",
+    "label": "the LAZAM-8 trial",
+    "alt": [
+     "LAZAM-8"
+    ],
+    "papers": [
+     "MED-33"
+    ],
+    "row": "MED-33:TR51-finds_no_effect-T2"
+   },
+   {
+    "id": "TR53",
+    "label": "the TODOSTAR-5 trial",
+    "alt": [
+     "TODOSTAR-5"
+    ],
+    "papers": [
+     "MED-33"
+    ],
+    "row": "MED-33:TR53-finds_benefit-T2"
+   },
+   {
+    "id": "TR54",
+    "label": "the BORAVEN-8 trial",
+    "alt": [
+     "BORAVEN-8"
+    ],
+    "papers": [
+     "v1-MED-23"
+    ],
+    "row": "v1-MED-23:TR54-finds_benefit-T2"
+   },
+   {
+    "id": "TR57",
+    "label": "the DRETE-4 trial",
+    "alt": [
+     "DRETE-4"
+    ],
+    "papers": [
+     "v1-MED-29"
+    ],
+    "row": "v1-MED-29:TR57-finds_no_effect-T2"
+   },
+   {
+    "id": "TR65",
+    "label": "the HEVUNUR-2 trial",
+    "alt": [
+     "HEVUNUR-2"
+    ],
+    "papers": [
+     "MED-43",
+     "v1-MED-43"
+    ],
+    "row": "MED-43:TR65-finds_no_effect-T2"
+   },
+   {
+    "id": "TR67",
+    "label": "the MOKEBEL-5 trial",
+    "alt": [
+     "MOKEBEL-5"
+    ],
+    "papers": [
+     "MED-42"
+    ],
+    "row": "MED-42:TR67-finds_benefit-T2"
+   },
+   {
+    "id": "TR68",
+    "label": "the MOBIMEN-5 trial",
+    "alt": [
+     "MOBIMEN-5"
+    ],
+    "papers": [
+     "v1-MED-06",
+     "v1-MED-17"
+    ],
+    "row": "v1-MED-06:TR68-finds_no_effect-T2"
+   },
+   {
+    "id": "TR71",
+    "label": "the THAGRAM-3 trial",
+    "alt": [
+     "THAGRAM-3"
+    ],
+    "papers": [
+     "v1-MED-10"
+    ],
+    "row": "v1-MED-10:TR71-finds_benefit-T2"
+   },
+   {
+    "id": "TR73",
+    "label": "the PEGROSTOL-7 trial",
+    "alt": [
+     "PEGROSTOL-7"
+    ],
+    "papers": [
+     "MED-07",
+     "v1-MED-07"
+    ],
+    "row": "MED-07:TR73-finds_no_effect-T2"
+   },
+   {
+    "id": "TR74",
+    "label": "the SOKROS-7 trial",
+    "alt": [
+     "SOKROS-7"
+    ],
+    "papers": [
+     "v1-MED-22"
+    ],
+    "row": "v1-MED-22:TR74-finds_benefit-T2"
+   },
+   {
+    "id": "TR75",
+    "label": "the BRIGRAHIN-4 trial",
+    "alt": [
+     "BRIGRAHIN-4"
+    ],
+    "papers": [
+     "v1-MED-23"
+    ],
+    "row": "v1-MED-23:TR75-finds_harm-T2"
+   },
+   {
+    "id": "TR76",
+    "label": "the KANIME-2 trial",
+    "alt": [
+     "KANIME-2"
+    ],
+    "papers": [
+     "v1-MED-17"
+    ],
+    "row": "v1-MED-17:TR76-finds_no_effect-T2"
+   },
+   {
+    "id": "TR78",
+    "label": "the KAKRES-3 trial",
+    "alt": [
+     "KAKRES-3"
+    ],
+    "papers": [
+     "v1-MED-13"
+    ],
+    "row": "v1-MED-13:TR78-finds_harm-T2"
+   },
+   {
+    "id": "TR79",
+    "label": "the GELEVO-8 trial",
+    "alt": [
+     "GELEVO-8"
+    ],
+    "papers": [
+     "v1-MED-14"
+    ],
+    "row": "v1-MED-14:TR79-finds_no_effect-T2"
+   },
+   {
+    "id": "TR8",
+    "label": "the TEZUDOR-7 trial",
+    "alt": [
+     "TEZUDOR-7"
+    ],
+    "papers": [
+     "v1-MED-13"
+    ],
+    "row": "v1-MED-13:TR8-finds_benefit-T2"
+   },
+   {
+    "id": "TR9",
+    "label": "the GRUTHU-9 trial",
+    "alt": [
+     "GRUTHU-9"
+    ],
+    "papers": [
+     "v1-MED-29"
+    ],
+    "row": "v1-MED-29:TR9-finds_benefit-T2"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "conflict",
+  "key": [
+   "conflict",
+   "T2"
+  ]
+ },
+ "wording": {
+  "template": "Do the trials agree about katrogresgliflozin? What does each one report?",
+  "source": "template",
+  "text": "Do the trials agree about katrogresgliflozin? What does each one report?"
+ },
+ "source": "pfbench"
+}

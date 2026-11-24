@@ -1,0 +1,86 @@
+{
+ "qid": "Q-benchm-10",
+ "domain": "bench_medicine",
+ "type": "effect",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "the KROROM-7 trial",
+   "drebrabestinib"
+  ],
+  "relation": "finds_no_effect"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-med-28-31",
+  "R-med-28-32",
+  "R-med-28-33"
+ ],
+ "answer": {
+  "columns": [
+   {
+    "key": "statistic",
+    "label": "statistic"
+   }
+  ],
+  "table": [
+   {
+    "row": "R-med-28-31",
+    "paper": "MED-28",
+    "papers": [
+     "MED-28",
+     "MED-38"
+    ],
+    "cells": {
+     "statistic": "estimate"
+    },
+    "value": "0.98",
+    "unit": "HR"
+   },
+   {
+    "row": "R-med-28-32",
+    "paper": "MED-28",
+    "papers": [
+     "MED-28",
+     "MED-38"
+    ],
+    "cells": {
+     "statistic": "95% CI lower bound"
+    },
+    "value": "0.54",
+    "unit": "HR"
+   },
+   {
+    "row": "R-med-28-33",
+    "paper": "MED-28",
+    "papers": [
+     "MED-28",
+     "MED-38"
+    ],
+    "cells": {
+     "statistic": "95% CI upper bound"
+    },
+    "value": "1.76",
+    "unit": "HR"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "effect",
+  "key": [
+   "effect",
+   "TR59",
+   "T4"
+  ]
+ },
+ "wording": {
+  "template": "What hazard ratio for the primary outcome did the KROROM-7 trial report for drebrabestinib, with its 95% confidence interval?",
+  "source": "template",
+  "text": "What hazard ratio for the primary outcome did the KROROM-7 trial report for drebrabestinib, with its 95% confidence interval?"
+ },
+ "source": "pfbench"
+}

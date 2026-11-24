@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchm-43",
+ "domain": "bench_medicine",
+ "type": "near_miss",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the TODOSTAR-5 trial",
+   "potrocet"
+  ]
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "the TODOSTAR-5 trial reports on tukrapurtinib, not on potrocet",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "the TODOSTAR-5 trial reports on tukrapurtinib, not on potrocet",
+ "spec": {
+  "type": "near_miss",
+  "key": [
+   "near_miss",
+   "TR53",
+   "AT1"
+  ]
+ },
+ "wording": {
+  "template": "What hazard ratio for the primary outcome did the TODOSTAR-5 trial report for potrocet?",
+  "source": "template",
+  "text": "What hazard ratio for the primary outcome did the TODOSTAR-5 trial report for potrocet?"
+ },
+ "source": "pfbench"
+}

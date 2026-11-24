@@ -1,0 +1,71 @@
+{
+ "qid": "Q-benchm-28",
+ "domain": "bench_materials",
+ "type": "conflict",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "alloy Tugedrum-6"
+  ],
+  "candidates": [
+   "the Dithe Lab 2018 study",
+   "the Fusal Lab 2022 study"
+  ]
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-mat-43-14",
+  "R-mat-43-08"
+ ],
+ "answer": {
+  "columns": [
+   {
+    "key": "candidate",
+    "label": "study"
+   }
+  ],
+  "table": [
+   {
+    "row": "R-mat-43-14",
+    "paper": "MAT-43",
+    "papers": [
+     "MAT-43"
+    ],
+    "cells": {
+     "candidate": "the Dithe Lab 2018 study"
+    },
+    "value": "-0.5",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-43-08",
+    "paper": "MAT-43",
+    "papers": [
+     "MAT-43"
+    ],
+    "cells": {
+     "candidate": "the Fusal Lab 2022 study"
+    },
+    "value": "12.0",
+    "unit": "%"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "conflict",
+  "key": [
+   "conflict",
+   "AM1"
+  ]
+ },
+ "wording": {
+  "template": "Do the studies agree about alloy Tugedrum-6? What does each one report?",
+  "source": "template",
+  "text": "Do the studies agree about alloy Tugedrum-6? What does each one report?"
+ },
+ "source": "pfbench"
+}

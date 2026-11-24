@@ -1,0 +1,83 @@
+{
+ "qid": "Q-benchm-09",
+ "domain": "bench_medicine",
+ "type": "effect",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "the FUKRON-6 trial",
+   "tukrapurtinib"
+  ],
+  "relation": "finds_no_effect"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-med-05-30",
+  "R-med-05-31",
+  "R-med-05-32"
+ ],
+ "answer": {
+  "columns": [
+   {
+    "key": "statistic",
+    "label": "statistic"
+   }
+  ],
+  "table": [
+   {
+    "row": "R-med-05-30",
+    "paper": "MED-05",
+    "papers": [
+     "MED-05"
+    ],
+    "cells": {
+     "statistic": "estimate"
+    },
+    "value": "0.99",
+    "unit": "HR"
+   },
+   {
+    "row": "R-med-05-31",
+    "paper": "MED-05",
+    "papers": [
+     "MED-05"
+    ],
+    "cells": {
+     "statistic": "95% CI lower bound"
+    },
+    "value": "0.55",
+    "unit": "HR"
+   },
+   {
+    "row": "R-med-05-32",
+    "paper": "MED-05",
+    "papers": [
+     "MED-05"
+    ],
+    "cells": {
+     "statistic": "95% CI upper bound"
+    },
+    "value": "1.77",
+    "unit": "HR"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "effect",
+  "key": [
+   "effect",
+   "TR64",
+   "T3"
+  ]
+ },
+ "wording": {
+  "template": "What hazard ratio for the primary outcome did the FUKRON-6 trial report for tukrapurtinib, with its 95% confidence interval?",
+  "source": "template",
+  "text": "What hazard ratio for the primary outcome did the FUKRON-6 trial report for tukrapurtinib, with its 95% confidence interval?"
+ },
+ "source": "pfbench"
+}

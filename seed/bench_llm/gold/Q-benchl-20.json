@@ -1,0 +1,129 @@
+{
+ "qid": "Q-benchl-20",
+ "domain": "bench_llm",
+ "type": "list",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "Gofabran decoding"
+  ],
+  "relation": "reports_no_gain"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "columns": [
+   {
+    "key": "entity",
+    "label": "study"
+   }
+  ],
+  "table": [],
+  "entities": [
+   {
+    "id": "S15",
+    "label": "the Trasor 2021 study",
+    "alt": [
+     "Trasor 2021"
+    ],
+    "papers": [
+     "v1-LLM-27"
+    ],
+    "row": "v1-LLM-27:S15-reports_no_gain-M6"
+   },
+   {
+    "id": "S24",
+    "label": "the Femem 2023 study",
+    "alt": [
+     "Femem 2023"
+    ],
+    "papers": [
+     "LLM-15",
+     "v1-LLM-15"
+    ],
+    "row": "LLM-15:S24-reports_no_gain-M6"
+   },
+   {
+    "id": "S27",
+    "label": "the Nodabril 2023 study",
+    "alt": [
+     "Nodabril 2023"
+    ],
+    "papers": [
+     "LLM-31",
+     "v1-LLM-31"
+    ],
+    "row": "LLM-31:S27-reports_no_gain-M6"
+   },
+   {
+    "id": "S32",
+    "label": "the Lulos 2024 study",
+    "alt": [
+     "Lulos 2024"
+    ],
+    "papers": [
+     "v1-LLM-21"
+    ],
+    "row": "v1-LLM-21:S32-reports_no_gain-M6"
+   },
+   {
+    "id": "S58",
+    "label": "the Fastum 2022 study",
+    "alt": [
+     "Fastum 2022"
+    ],
+    "papers": [
+     "LLM-19",
+     "v1-LLM-19"
+    ],
+    "row": "LLM-19:S58-reports_no_gain-M6"
+   },
+   {
+    "id": "S59",
+    "label": "the Putrus 2022 study",
+    "alt": [
+     "Putrus 2022"
+    ],
+    "papers": [
+     "LLM-06",
+     "LLM-15",
+     "LLM-19",
+     "v1-LLM-06",
+     "v1-LLM-15",
+     "v1-LLM-19"
+    ],
+    "row": "LLM-06:S59-reports_no_gain-M6"
+   },
+   {
+    "id": "S77",
+    "label": "the Logrim 2022 study",
+    "alt": [
+     "Logrim 2022"
+    ],
+    "papers": [
+     "LLM-19",
+     "v1-LLM-19"
+    ],
+    "row": "LLM-19:S77-reports_no_gain-M6"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "list",
+  "key": [
+   "list",
+   "reports_no_gain",
+   "M6"
+  ]
+ },
+ "wording": {
+  "template": "Which studies reported no gain from Gofabran decoding?",
+  "source": "template",
+  "text": "Which studies reported no gain from Gofabran decoding?"
+ },
+ "source": "pfbench"
+}

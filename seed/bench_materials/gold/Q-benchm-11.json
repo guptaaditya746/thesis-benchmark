@@ -1,0 +1,73 @@
+{
+ "qid": "Q-benchm-11",
+ "domain": "bench_materials",
+ "type": "best",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "alloy Bimeke-2"
+  ],
+  "candidates": [
+   "the Dithe Lab 2018 study",
+   "the Fusal Lab 2022 study"
+  ],
+  "measure": "effect"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-mat-43-17",
+  "R-mat-43-20"
+ ],
+ "answer": {
+  "columns": [
+   {
+    "key": "candidate",
+    "label": "study"
+   }
+  ],
+  "table": [
+   {
+    "row": "R-mat-43-17",
+    "paper": "MAT-43",
+    "papers": [
+     "MAT-43"
+    ],
+    "cells": {
+     "candidate": "the Dithe Lab 2018 study"
+    },
+    "value": "1.3",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-43-20",
+    "paper": "MAT-43",
+    "papers": [
+     "MAT-43"
+    ],
+    "cells": {
+     "candidate": "the Fusal Lab 2022 study"
+    },
+    "value": "6.3",
+    "unit": "%"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "best",
+  "key": [
+   "best",
+   "AM2",
+   "effect"
+  ]
+ },
+ "wording": {
+  "template": "Among the studies that report a change in the tested property relative to the reference (%, positive = better) for alloy Bimeke-2, which reports the highest value?",
+  "source": "template",
+  "text": "Among the studies that report a change in the tested property relative to the reference (%, positive = better) for alloy Bimeke-2, which reports the highest value?"
+ },
+ "source": "pfbench"
+}

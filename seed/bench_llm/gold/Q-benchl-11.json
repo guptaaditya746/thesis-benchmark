@@ -1,0 +1,87 @@
+{
+ "qid": "Q-benchl-11",
+ "domain": "bench_llm",
+ "type": "best",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "Trikrirol extraction"
+  ],
+  "candidates": [
+   "the Vapadre 2022 study",
+   "the Thubran 2024 study",
+   "the Litros 2026 study"
+  ],
+  "measure": "effect"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-llm-43-34",
+  "R-llm-43-29",
+  "R-llm-43-19"
+ ],
+ "answer": {
+  "columns": [
+   {
+    "key": "candidate",
+    "label": "study"
+   }
+  ],
+  "table": [
+   {
+    "row": "R-llm-43-34",
+    "paper": "LLM-43",
+    "papers": [
+     "LLM-43"
+    ],
+    "cells": {
+     "candidate": "the Vapadre 2022 study"
+    },
+    "value": "4.6",
+    "unit": "%"
+   },
+   {
+    "row": "R-llm-43-29",
+    "paper": "LLM-43",
+    "papers": [
+     "LLM-43"
+    ],
+    "cells": {
+     "candidate": "the Thubran 2024 study"
+    },
+    "value": "-0.3",
+    "unit": "%"
+   },
+   {
+    "row": "R-llm-43-19",
+    "paper": "LLM-43",
+    "papers": [
+     "LLM-43"
+    ],
+    "cells": {
+     "candidate": "the Litros 2026 study"
+    },
+    "value": "-0.2",
+    "unit": "%"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "best",
+  "key": [
+   "best",
+   "CM2",
+   "effect"
+  ]
+ },
+ "wording": {
+  "template": "Among the studies that report a change in accuracy (percentage points) for Trikrirol extraction, which reports the highest value?",
+  "source": "template",
+  "text": "Among the studies that report a change in accuracy (percentage points) for Trikrirol extraction, which reports the highest value?"
+ },
+ "source": "pfbench"
+}

@@ -1,0 +1,79 @@
+{
+ "qid": "Q-benchm-26",
+ "domain": "bench_materials",
+ "type": "conflict",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "polymer Grostotem-9"
+  ],
+  "candidates": [
+   "the Gribor Lab 2014 study",
+   "the Hobrom Lab 2020 study",
+   "the Padar Lab 2022 study"
+  ]
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "columns": [
+   {
+    "key": "entity",
+    "label": "study"
+   }
+  ],
+  "table": [],
+  "entities": [
+   {
+    "id": "JCS1",
+    "label": "the Gribor Lab 2014 study",
+    "alt": [
+     "Gribor Lab 2014"
+    ],
+    "papers": [
+     "v3-MAT-48"
+    ],
+    "row": "v3-MAT-48:JCS1-reports_no_change-JCM1"
+   },
+   {
+    "id": "JCS4",
+    "label": "the Hobrom Lab 2020 study",
+    "alt": [
+     "Hobrom Lab 2020"
+    ],
+    "papers": [
+     "v3-MAT-48"
+    ],
+    "row": "v3-MAT-48:JCS4-reports_no_change-JCM1"
+   },
+   {
+    "id": "JCS5",
+    "label": "the Padar Lab 2022 study",
+    "alt": [
+     "Padar Lab 2022"
+    ],
+    "papers": [
+     "v3-MAT-48"
+    ],
+    "row": "v3-MAT-48:JCS5-reports_improvement-JCM1"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "conflict",
+  "key": [
+   "conflict",
+   "JCM1"
+  ]
+ },
+ "wording": {
+  "template": "Do the studies agree about polymer Grostotem-9? What does each one report?",
+  "source": "template",
+  "text": "Do the studies agree about polymer Grostotem-9? What does each one report?"
+ },
+ "source": "pfbench"
+}

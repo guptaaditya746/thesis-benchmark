@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchl-36",
+ "domain": "bench_law",
+ "type": "absent",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "Stades v. Kolin Bank"
+  ],
+  "attr": "pages"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper reports the length of the judgment of Stades v. Kolin Bank (its papers report: costs awarded, damages awarded, hearing days)",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper reports the length of the judgment of Stades v. Kolin Bank (its papers report: costs awarded, damages awarded, hearing days)",
+ "spec": {
+  "type": "absent",
+  "key": [
+   "absent",
+   "D66",
+   "pages"
+  ]
+ },
+ "wording": {
+  "template": "For Stades v. Kolin Bank, what number is reported for length of the judgment?",
+  "source": "template",
+  "text": "For Stades v. Kolin Bank, what number is reported for length of the judgment?"
+ },
+ "source": "pfbench"
+}

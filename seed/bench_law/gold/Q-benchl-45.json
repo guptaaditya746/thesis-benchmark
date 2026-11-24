@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchl-45",
+ "domain": "bench_law",
+ "type": "out_of_scope",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "Gavufa v. Patane Health"
+  ],
+  "attr": "award_eur_thousand"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper mentions Gavufa v. Patane Health",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper mentions Gavufa v. Patane Health",
+ "spec": {
+  "type": "out_of_scope",
+  "key": [
+   "out_of_scope",
+   "D2",
+   "award_eur_thousand"
+  ]
+ },
+ "wording": {
+  "template": "For Gavufa v. Patane Health, what number is reported for damages awarded?",
+  "source": "template",
+  "text": "For Gavufa v. Patane Health, what number is reported for damages awarded?"
+ },
+ "source": "pfbench"
+}

@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchl-40",
+ "domain": "bench_llm",
+ "type": "near_miss",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the Kretather 2023 study",
+   "Thohethi retrieval"
+  ]
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "the Kretather 2023 study reports on Kabaso prompting, not on Thohethi retrieval",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "the Kretather 2023 study reports on Kabaso prompting, not on Thohethi retrieval",
+ "spec": {
+  "type": "near_miss",
+  "key": [
+   "near_miss",
+   "S62",
+   "BM2"
+  ]
+ },
+ "wording": {
+  "template": "What change in accuracy (percentage points) did the Kretather 2023 study report for Thohethi retrieval?",
+  "source": "template",
+  "text": "What change in accuracy (percentage points) did the Kretather 2023 study report for Thohethi retrieval?"
+ },
+ "source": "pfbench"
+}

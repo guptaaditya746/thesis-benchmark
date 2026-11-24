@@ -1,0 +1,49 @@
+{
+ "qid": "Q-benchl-10",
+ "domain": "bench_law",
+ "type": "lookup",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "Kuhizun v. Trefezer Insurance"
+  ],
+  "attr": "award_eur_thousand"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-law-15-11"
+ ],
+ "answer": {
+  "columns": [],
+  "table": [
+   {
+    "row": "R-law-15-11",
+    "paper": "LAW-15",
+    "papers": [
+     "LAW-15"
+    ],
+    "cells": {},
+    "value": "121",
+    "unit": "EUR thousand"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "lookup",
+  "key": [
+   "lookup",
+   "D4",
+   "award_eur_thousand"
+  ]
+ },
+ "wording": {
+  "template": "For Kuhizun v. Trefezer Insurance, what number is reported for damages awarded?",
+  "source": "template",
+  "text": "For Kuhizun v. Trefezer Insurance, what number is reported for damages awarded?"
+ },
+ "source": "pfbench"
+}

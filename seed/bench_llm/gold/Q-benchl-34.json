@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchl-34",
+ "domain": "bench_llm",
+ "type": "absent",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the Tilutron 2020 study"
+  ],
+  "attr": "tasks"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper reports the tasks of the Tilutron 2020 study (its papers report: compute, context length, seeds, test items)",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper reports the tasks of the Tilutron 2020 study (its papers report: compute, context length, seeds, test items)",
+ "spec": {
+  "type": "absent",
+  "key": [
+   "absent",
+   "S7",
+   "tasks"
+  ]
+ },
+ "wording": {
+  "template": "For the Tilutron 2020 study, what number is reported for tasks?",
+  "source": "template",
+  "text": "For the Tilutron 2020 study, what number is reported for tasks?"
+ },
+ "source": "pfbench"
+}

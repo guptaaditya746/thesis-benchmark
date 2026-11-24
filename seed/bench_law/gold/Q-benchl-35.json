@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchl-35",
+ "domain": "bench_law",
+ "type": "absent",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "Stonan v. Tredum Insurance"
+  ],
+  "attr": "hearing_days"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper reports the hearing days of Stonan v. Tredum Insurance (its papers report: claimants, damages awarded, judges)",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper reports the hearing days of Stonan v. Tredum Insurance (its papers report: claimants, damages awarded, judges)",
+ "spec": {
+  "type": "absent",
+  "key": [
+   "absent",
+   "D34",
+   "hearing_days"
+  ]
+ },
+ "wording": {
+  "template": "For Stonan v. Tredum Insurance, what number is reported for hearing days?",
+  "source": "template",
+  "text": "For Stonan v. Tredum Insurance, what number is reported for hearing days?"
+ },
+ "source": "pfbench"
+}

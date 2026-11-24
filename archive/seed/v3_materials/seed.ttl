@@ -1,0 +1,384 @@
+@prefix ex: <https://example.org/paperfactory/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:AS1-reports_degradation-AM3 a ex:Fact ;
+    ex:inPaper ex:MAT-01 ;
+    ex:object ex:AM3 ;
+    ex:relation ex:reports_degradation ;
+    ex:subject ex:AS1 .
+
+ex:AS2 a ex:Entity,
+        ex:Study ;
+    skos:altLabel "Kekrun Lab 2016" ;
+    skos:prefLabel "the Kekrun Lab 2016 study" ;
+    ex:method "constant volume variable pressure" ;
+    ex:property "hydrogen desorption kinetics" ;
+    ex:reference "unmodified magnesium-iron alloy" ;
+    ex:summary "tracked pressure decay over 2 hours at 400 K" ;
+    ex:year 2016 .
+
+ex:AS3-reports_degradation-AM3 a ex:Fact ;
+    ex:inPaper ex:MAT-01 ;
+    ex:object ex:AM3 ;
+    ex:relation ex:reports_degradation ;
+    ex:subject ex:AS3 .
+
+ex:AS3-reports_no_change-AM1 a ex:Fact ;
+    ex:inPaper ex:MAT-01 ;
+    ex:object ex:AM1 ;
+    ex:relation ex:reports_no_change ;
+    ex:subject ex:AS3 .
+
+ex:AS3-reports_no_change-AM2 a ex:Fact ;
+    ex:inPaper ex:MAT-01 ;
+    ex:object ex:AM2 ;
+    ex:relation ex:reports_no_change ;
+    ex:subject ex:AS3 .
+
+ex:AS4-reports_improvement-AM1 a ex:Fact ;
+    ex:inPaper ex:MAT-01 ;
+    ex:object ex:AM1 ;
+    ex:relation ex:reports_improvement ;
+    ex:subject ex:AS4 .
+
+ex:AS5-reports_improvement-AM1 a ex:Fact ;
+    ex:inPaper ex:MAT-01 ;
+    ex:object ex:AM1 ;
+    ex:relation ex:reports_improvement ;
+    ex:subject ex:AS5 .
+
+ex:AS5-reports_improvement-AM2 a ex:Fact ;
+    ex:inPaper ex:MAT-01 ;
+    ex:object ex:AM2 ;
+    ex:relation ex:reports_improvement ;
+    ex:subject ex:AS5 .
+
+ex:AS5-reports_no_change-AM3 a ex:Fact ;
+    ex:inPaper ex:MAT-01 ;
+    ex:object ex:AM3 ;
+    ex:relation ex:reports_no_change ;
+    ex:subject ex:AS5 .
+
+ex:AS6 a ex:Entity,
+        ex:Study ;
+    skos:altLabel "Rehonor Lab 2024" ;
+    skos:prefLabel "the Rehonor Lab 2024 study" ;
+    ex:method "constant volume variable pressure" ;
+    ex:property "hydrogen desorption kinetics" ;
+    ex:reference "magnesium-iron alloy" ;
+    ex:summary "compared release rates against the 2016 baseline data" ;
+    ex:year 2024 .
+
+ex:BM3 a ex:Entity,
+        ex:Material ;
+    skos:altLabel "Grogro-2" ;
+    skos:prefLabel "coating Grogro-2" ;
+    ex:family "thermal barrier coatings" ;
+    ex:summary "a laser-deposited lanthanum zirconate top coat on a cobalt-chromium bond coat" .
+
+ex:BS1-reports_improvement-BM1 a ex:Fact ;
+    ex:inPaper ex:MAT-02 ;
+    ex:object ex:BM1 ;
+    ex:relation ex:reports_improvement ;
+    ex:subject ex:BS1 .
+
+ex:BS1-reports_improvement-BM2 a ex:Fact ;
+    ex:inPaper ex:MAT-02 ;
+    ex:object ex:BM2 ;
+    ex:relation ex:reports_improvement ;
+    ex:subject ex:BS1 .
+
+ex:BS2-reports_degradation-BM2 a ex:Fact ;
+    ex:inPaper ex:MAT-02 ;
+    ex:object ex:BM2 ;
+    ex:relation ex:reports_degradation ;
+    ex:subject ex:BS2 .
+
+ex:BS3-reports_improvement-BM1 a ex:Fact ;
+    ex:inPaper ex:MAT-02 ;
+    ex:object ex:BM1 ;
+    ex:relation ex:reports_improvement ;
+    ex:subject ex:BS3 .
+
+ex:BS4 a ex:Entity,
+        ex:Study ;
+    skos:altLabel "Zefos Lab 2020" ;
+    skos:prefLabel "the Zefos Lab 2020 study" ;
+    ex:method "molten salt exposure" ;
+    ex:property "high-temperature corrosion" ;
+    ex:reference "BM3" ;
+    ex:summary "tested lanthanum zirconate coating in molten vanadium pentoxide at 900C" ;
+    ex:year 2020 .
+
+ex:BS5-reports_degradation-BM2 a ex:Fact ;
+    ex:inPaper ex:MAT-02 ;
+    ex:object ex:BM2 ;
+    ex:relation ex:reports_degradation ;
+    ex:subject ex:BS5 .
+
+ex:BS5-reports_no_change-BM1 a ex:Fact ;
+    ex:inPaper ex:MAT-02 ;
+    ex:object ex:BM1 ;
+    ex:relation ex:reports_no_change ;
+    ex:subject ex:BS5 .
+
+ex:BS6 a ex:Entity,
+        ex:Study ;
+    skos:altLabel "Begrur Lab 2024" ;
+    skos:prefLabel "the Begrur Lab 2024 study" ;
+    ex:method "shear test" ;
+    ex:property "bond strength" ;
+    ex:reference "BM3" ;
+    ex:summary "measured interfacial bond strength of laser-deposited lanthanum zirconate" ;
+    ex:year 2024 .
+
+ex:CM2 a ex:Entity,
+        ex:Material ;
+    skos:altLabel "Pedenes-2" ;
+    skos:prefLabel "polymer Pedenes-2" ;
+    ex:family "hydrophilic polymer fibers" ;
+    ex:summary "a blended polyester-polypropylene fiber designed for rapid moisture transport" .
+
+ex:CS1-reports_no_change-CM1 a ex:Fact ;
+    ex:inPaper ex:MAT-03 ;
+    ex:object ex:CM1 ;
+    ex:relation ex:reports_no_change ;
+    ex:subject ex:CS1 .
+
+ex:CS2-reports_improvement-CM3 a ex:Fact ;
+    ex:inPaper ex:MAT-03 ;
+    ex:object ex:CM3 ;
+    ex:relation ex:reports_improvement ;
+    ex:subject ex:CS2 .
+
+ex:CS3 a ex:Entity,
+        ex:Study ;
+    skos:altLabel "Putro Lab 2018" ;
+    skos:prefLabel "the Putro Lab 2018 study" ;
+    ex:method "ASTM E1805 thermal resistance test" ;
+    ex:property "thermal resistance" ;
+    ex:reference "CM2" ;
+    ex:summary "assessed the insulating capability of the blended fabric under steady-state conditions" ;
+    ex:year 2018 .
+
+ex:CS4-fails_to_replicate-CS1 a ex:Fact ;
+    ex:inPaper ex:MAT-03 ;
+    ex:object ex:CS1 ;
+    ex:relation ex:fails_to_replicate ;
+    ex:subject ex:CS4 .
+
+ex:CS4-fails_to_replicate-CS2 a ex:Fact ;
+    ex:inPaper ex:MAT-03 ;
+    ex:object ex:CS2 ;
+    ex:relation ex:fails_to_replicate ;
+    ex:subject ex:CS4 .
+
+ex:CS4-reports_no_change-CM1 a ex:Fact ;
+    ex:inPaper ex:MAT-03 ;
+    ex:object ex:CM1 ;
+    ex:relation ex:reports_no_change ;
+    ex:subject ex:CS4 .
+
+ex:CS5-reports_improvement-CM1 a ex:Fact ;
+    ex:inPaper ex:MAT-03 ;
+    ex:object ex:CM1 ;
+    ex:relation ex:reports_improvement ;
+    ex:subject ex:CS5 .
+
+ex:CS5-reports_improvement-CM3 a ex:Fact ;
+    ex:inPaper ex:MAT-03 ;
+    ex:object ex:CM3 ;
+    ex:relation ex:reports_improvement ;
+    ex:subject ex:CS5 .
+
+ex:CS6 a ex:Entity,
+        ex:Study ;
+    skos:altLabel "Dikrur Lab 2024" ;
+    skos:prefLabel "the Dikrur Lab 2024 study" ;
+    ex:method "ASTM E1805 thermal resistance test" ;
+    ex:property "thermal resistance" ;
+    ex:reference "CM2" ;
+    ex:summary "investigated the impact of blending ratio on the thermal insulation properties of the polyester-polypropylene fabric" ;
+    ex:year 2024 .
+
+ex:AS1 a ex:Entity,
+        ex:Study ;
+    skos:altLabel "Bumom Lab 2014" ;
+    skos:prefLabel "the Bumom Lab 2014 study" ;
+    ex:method "sieve tube method" ;
+    ex:property "hydrogen absorption capacity" ;
+    ex:reference "pure magnesium hydride" ;
+    ex:summary "measured gravimetric uptake at 300 K and 100 bar" ;
+    ex:year 2014 .
+
+ex:AS4 a ex:Entity,
+        ex:Study ;
+    skos:altLabel "Feves Lab 2020" ;
+    skos:prefLabel "the Feves Lab 2020 study" ;
+    ex:method "quasi-elastic neutron scattering" ;
+    ex:property "hydrogen diffusion coefficient" ;
+    ex:reference "magnesium-nickel alloy" ;
+    ex:summary "determined atomic mobility within the lattice structure" ;
+    ex:year 2020 .
+
+ex:BS2 a ex:Entity,
+        ex:Study ;
+    skos:altLabel "Stasto Lab 2016" ;
+    skos:prefLabel "the Stasto Lab 2016 study" ;
+    ex:method "isothermal oxidation test" ;
+    ex:property "oxidation resistance" ;
+    ex:reference "BM2" ;
+    ex:summary "exposed yttria-stabilized zirconia coating to 1100C air for 500 hours" ;
+    ex:year 2016 .
+
+ex:BS3 a ex:Entity,
+        ex:Study ;
+    skos:altLabel "Stoher Lab 2018" ;
+    skos:prefLabel "the Stoher Lab 2018 study" ;
+    ex:method "laser flash analysis" ;
+    ex:property "thermal conductivity" ;
+    ex:reference "BM1" ;
+    ex:summary "repeated thermal conductivity measurement of cold-sprayed gadolinium-doped ceria" ;
+    ex:year 2018 .
+
+ex:AM2 a ex:Entity,
+        ex:Material ;
+    skos:altLabel "Sapifin-2" ;
+    skos:prefLabel "alloy Sapifin-2" ;
+    ex:family "magnesium-based metal hydrides" ;
+    ex:summary "a magnesium-iron alloy designed for faster hydrogen desorption kinetics" .
+
+ex:BS1 a ex:Entity,
+        ex:Study ;
+    skos:altLabel "Thipenus Lab 2014" ;
+    skos:prefLabel "the Thipenus Lab 2014 study" ;
+    ex:method "laser flash analysis" ;
+    ex:property "thermal conductivity" ;
+    ex:reference "BM1" ;
+    ex:summary "measured thermal conductivity of cold-sprayed gadolinium-doped ceria at 1000C" ;
+    ex:year 2014 .
+
+ex:BS5 a ex:Entity,
+        ex:Study ;
+    skos:altLabel "Panos Lab 2022" ;
+    skos:prefLabel "the Panos Lab 2022 study" ;
+    ex:method "cyclic oxidation test" ;
+    ex:property "oxidation resistance" ;
+    ex:reference "BM2" ;
+    ex:summary "cycled yttria-stabilized zirconia coating between 25C and 1200C for 200 cycles" ;
+    ex:year 2022 .
+
+ex:CM3 a ex:Entity,
+        ex:Material ;
+    skos:altLabel "Vuger-8" ;
+    skos:prefLabel "polymer Vuger-8" ;
+    ex:family "hydrophilic polymer fibers" ;
+    ex:summary "a cellulose-based nonwoven fabric with high air permeability" .
+
+ex:CS1 a ex:Entity,
+        ex:Study ;
+    skos:altLabel "Kanam Lab 2014" ;
+    skos:prefLabel "the Kanam Lab 2014 study" ;
+    ex:method "AATM 1957 capillary rise test" ;
+    ex:property "moisture wicking rate" ;
+    ex:reference "CM1" ;
+    ex:summary "measured the speed of water absorption along the fiber axis under standard humidity" ;
+    ex:year 2014 .
+
+ex:CS2 a ex:Entity,
+        ex:Study ;
+    skos:altLabel "Mebrikim Lab 2016" ;
+    skos:prefLabel "the Mebrikim Lab 2016 study" ;
+    ex:method "ASTM D737 air permeability test" ;
+    ex:property "air permeability" ;
+    ex:reference "CM3" ;
+    ex:summary "evaluated airflow through the nonwoven structure at various pressure differentials" ;
+    ex:year 2016 .
+
+ex:CS5 a ex:Entity,
+        ex:Study ;
+    skos:altLabel "Dratefar Lab 2022" ;
+    skos:prefLabel "the Dratefar Lab 2022 study" ;
+    ex:method "ASTM D737 air permeability test" ;
+    ex:property "air permeability" ;
+    ex:reference "CM3" ;
+    ex:summary "tested the effect of fiber orientation on airflow resistance in the nonwoven fabric" ;
+    ex:year 2022 .
+
+ex:AM1 a ex:Entity,
+        ex:Material ;
+    skos:altLabel "Stetrugel-6" ;
+    skos:prefLabel "alloy Stetrugel-6" ;
+    ex:family "magnesium-based metal hydrides" ;
+    ex:summary "a magnesium-nickel alloy with a high hydrogen absorption capacity" .
+
+ex:AM3 a ex:Entity,
+        ex:Material ;
+    skos:altLabel "Kogal-8" ;
+    skos:prefLabel "compound Kogal-8" ;
+    ex:family "magnesium-based metal hydrides" ;
+    ex:summary "a magnesium hydride compound doped with titanium nanoparticles" .
+
+ex:AS3 a ex:Entity,
+        ex:Study ;
+    skos:altLabel "Dithe Lab 2018" ;
+    skos:prefLabel "the Dithe Lab 2018 study" ;
+    ex:method "automated pressure-composition-temperature analysis" ;
+    ex:property "cycling stability" ;
+    ex:reference "titanium-doped magnesium hydride" ;
+    ex:summary "evaluated capacity retention over 50 charge-discharge cycles" ;
+    ex:year 2018 .
+
+ex:AS5 a ex:Entity,
+        ex:Study ;
+    skos:altLabel "Fusal Lab 2022" ;
+    skos:prefLabel "the Fusal Lab 2022 study" ;
+    ex:method "sieve tube method" ;
+    ex:property "hydrogen absorption capacity" ;
+    ex:reference "magnesium-nickel alloy" ;
+    ex:summary "repeated the 2014 protocol to verify uptake values" ;
+    ex:year 2022 .
+
+ex:BM1 a ex:Entity,
+        ex:Material ;
+    skos:altLabel "Dozado-4" ;
+    skos:prefLabel "coating Dozado-4" ;
+    ex:family "thermal barrier coatings" ;
+    ex:summary "a cold-sprayed gadolinium-doped ceria top coat on a molybdenum bond coat" .
+
+ex:BM2 a ex:Entity,
+        ex:Material ;
+    skos:altLabel "Faletre-6" ;
+    skos:prefLabel "coating Faletre-6" ;
+    ex:family "thermal barrier coatings" ;
+    ex:summary "an atmospheric plasma-sprayed yttria-stabilized zirconia top coat with a nickel-aluminum bond coat" .
+
+ex:CM1 a ex:Entity,
+        ex:Material ;
+    skos:altLabel "Bropulon-9" ;
+    skos:prefLabel "polymer Bropulon-9" ;
+    ex:family "hydrophilic polymer fibers" ;
+    ex:summary "a modified polyamide fiber with enhanced hydrophilicity for moisture wicking" .
+
+ex:CS4 a ex:Entity,
+        ex:Study ;
+    skos:altLabel "Kevastur Lab 2020" ;
+    skos:prefLabel "the Kevastur Lab 2020 study" ;
+    ex:method "AATM 1957 capillary rise test" ;
+    ex:property "moisture wicking rate" ;
+    ex:reference "CM1" ;
+    ex:summary "repeated the capillary rise protocol to verify previous findings on hydrophilic modification" ;
+    ex:year 2020 .
+
+ex:MAT-02 a ex:Paper .
+
+ex:MAT-03 a ex:Paper .
+
+ex:MAT-01 a ex:Paper .
+
+ex:Material rdfs:subClassOf ex:Entity .
+
+ex:Study rdfs:subClassOf ex:Entity .
+

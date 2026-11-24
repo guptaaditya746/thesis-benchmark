@@ -1,0 +1,346 @@
+{
+ "qid": "Q-benchl-28",
+ "domain": "bench_llm",
+ "type": "conflict",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "Thoradram retrieval"
+  ],
+  "candidates": [
+   "the Nozur 2021 study",
+   "the Gragol 2022 study",
+   "the Kolal 2022 study",
+   "the Togobe 2022 study",
+   "the Rakes 2023 study",
+   "the Nodabril 2023 study",
+   "the Lulos 2024 study",
+   "the Trigras 2024 study",
+   "the Tekos 2025 study",
+   "the Vomobral 2025 study",
+   "the Totin 2025 study",
+   "the Fodra 2026 study",
+   "the Bivam 2026 study",
+   "the Bririro 2026 study",
+   "the Robidrum 2021 study",
+   "the Fastum 2022 study",
+   "the Rothihen 2023 study",
+   "the Bifel 2023 study",
+   "the Mopel 2025 study",
+   "the Grugofel 2025 study",
+   "the Higos 2026 study",
+   "the Brustekru 2022 study",
+   "the Grudes 2022 study"
+  ]
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "columns": [
+   {
+    "key": "entity",
+    "label": "study"
+   }
+  ],
+  "table": [],
+  "entities": [
+   {
+    "id": "S14",
+    "label": "the Nozur 2021 study",
+    "alt": [
+     "Nozur 2021"
+    ],
+    "papers": [
+     "v1-LLM-35"
+    ],
+    "row": "v1-LLM-35:S14-reports_no_gain-M5"
+   },
+   {
+    "id": "S17",
+    "label": "the Gragol 2022 study",
+    "alt": [
+     "Gragol 2022"
+    ],
+    "papers": [
+     "v1-LLM-25"
+    ],
+    "row": "v1-LLM-25:S17-reports_gain-M5"
+   },
+   {
+    "id": "S18",
+    "label": "the Kolal 2022 study",
+    "alt": [
+     "Kolal 2022"
+    ],
+    "papers": [
+     "v1-LLM-30"
+    ],
+    "row": "v1-LLM-30:S18-reports_gain-M5"
+   },
+   {
+    "id": "S20",
+    "label": "the Togobe 2022 study",
+    "alt": [
+     "Togobe 2022"
+    ],
+    "papers": [
+     "LLM-07",
+     "v1-LLM-07"
+    ],
+    "row": "LLM-07:S20-reports_no_gain-M5"
+   },
+   {
+    "id": "S26",
+    "label": "the Rakes 2023 study",
+    "alt": [
+     "Rakes 2023"
+    ],
+    "papers": [
+     "LLM-02",
+     "v1-LLM-09"
+    ],
+    "row": "LLM-02:S26-reports_gain-M5"
+   },
+   {
+    "id": "S27",
+    "label": "the Nodabril 2023 study",
+    "alt": [
+     "Nodabril 2023"
+    ],
+    "papers": [
+     "LLM-02",
+     "LLM-31",
+     "v1-LLM-31"
+    ],
+    "row": "LLM-02:S27-reports_gain-M5"
+   },
+   {
+    "id": "S32",
+    "label": "the Lulos 2024 study",
+    "alt": [
+     "Lulos 2024"
+    ],
+    "papers": [
+     "v1-LLM-21"
+    ],
+    "row": "v1-LLM-21:S32-reports_gain-M5"
+   },
+   {
+    "id": "S34",
+    "label": "the Trigras 2024 study",
+    "alt": [
+     "Trigras 2024"
+    ],
+    "papers": [
+     "v1-LLM-26"
+    ],
+    "row": "v1-LLM-26:S34-reports_no_gain-M5"
+   },
+   {
+    "id": "S37",
+    "label": "the Tekos 2025 study",
+    "alt": [
+     "Tekos 2025"
+    ],
+    "papers": [
+     "LLM-04",
+     "v1-LLM-04",
+     "v1-LLM-09"
+    ],
+    "row": "LLM-04:S37-reports_gain-M5"
+   },
+   {
+    "id": "S39",
+    "label": "the Vomobral 2025 study",
+    "alt": [
+     "Vomobral 2025"
+    ],
+    "papers": [
+     "LLM-04",
+     "LLM-07",
+     "LLM-28",
+     "v1-LLM-04",
+     "v1-LLM-07"
+    ],
+    "row": "LLM-04:S39-reports_gain-M5"
+   },
+   {
+    "id": "S45",
+    "label": "the Totin 2025 study",
+    "alt": [
+     "Totin 2025"
+    ],
+    "papers": [
+     "LLM-10",
+     "LLM-12",
+     "v1-LLM-12"
+    ],
+    "row": "LLM-10:S45-reports_no_gain-M5"
+   },
+   {
+    "id": "S46",
+    "label": "the Fodra 2026 study",
+    "alt": [
+     "Fodra 2026"
+    ],
+    "papers": [
+     "v1-LLM-16",
+     "v1-LLM-33"
+    ],
+    "row": "v1-LLM-16:S46-reports_no_gain-M5"
+   },
+   {
+    "id": "S47",
+    "label": "the Bivam 2026 study",
+    "alt": [
+     "Bivam 2026"
+    ],
+    "papers": [
+     "v1-LLM-16",
+     "v1-LLM-26"
+    ],
+    "row": "v1-LLM-16:S47-reports_no_gain-M5"
+   },
+   {
+    "id": "S48",
+    "label": "the Bririro 2026 study",
+    "alt": [
+     "Bririro 2026"
+    ],
+    "papers": [
+     "v1-LLM-25"
+    ],
+    "row": "v1-LLM-25:S48-reports_gain-M5"
+   },
+   {
+    "id": "S56",
+    "label": "the Robidrum 2021 study",
+    "alt": [
+     "Robidrum 2021"
+    ],
+    "papers": [
+     "v1-LLM-09"
+    ],
+    "row": "v1-LLM-09:S56-reports_gain-M5"
+   },
+   {
+    "id": "S58",
+    "label": "the Fastum 2022 study",
+    "alt": [
+     "Fastum 2022"
+    ],
+    "papers": [
+     "LLM-19",
+     "v1-LLM-19"
+    ],
+    "row": "LLM-19:S58-reports_no_gain-M5"
+   },
+   {
+    "id": "S61",
+    "label": "the Rothihen 2023 study",
+    "alt": [
+     "Rothihen 2023"
+    ],
+    "papers": [
+     "LLM-07",
+     "v1-LLM-07"
+    ],
+    "row": "LLM-07:S61-reports_gain-M5"
+   },
+   {
+    "id": "S63",
+    "label": "the Bifel 2023 study",
+    "alt": [
+     "Bifel 2023"
+    ],
+    "papers": [
+     "v1-LLM-26"
+    ],
+    "row": "v1-LLM-26:S63-reports_gain-M5"
+   },
+   {
+    "id": "S67",
+    "label": "the Mopel 2025 study",
+    "alt": [
+     "Mopel 2025"
+    ],
+    "papers": [
+     "LLM-04",
+     "LLM-07",
+     "LLM-12",
+     "v1-LLM-04",
+     "v1-LLM-07",
+     "v1-LLM-12"
+    ],
+    "row": "LLM-04:S67-reports_no_gain-M5"
+   },
+   {
+    "id": "S69",
+    "label": "the Grugofel 2025 study",
+    "alt": [
+     "Grugofel 2025"
+    ],
+    "papers": [
+     "LLM-04",
+     "LLM-12",
+     "v1-LLM-04",
+     "v1-LLM-12"
+    ],
+    "row": "LLM-04:S69-reports_no_gain-M5"
+   },
+   {
+    "id": "S71",
+    "label": "the Higos 2026 study",
+    "alt": [
+     "Higos 2026"
+    ],
+    "papers": [
+     "LLM-12",
+     "v1-LLM-12"
+    ],
+    "row": "LLM-12:S71-reports_no_gain-M5"
+   },
+   {
+    "id": "S76",
+    "label": "the Brustekru 2022 study",
+    "alt": [
+     "Brustekru 2022"
+    ],
+    "papers": [
+     "LLM-31",
+     "v1-LLM-31"
+    ],
+    "row": "LLM-31:S76-reports_gain-M5"
+   },
+   {
+    "id": "S78",
+    "label": "the Grudes 2022 study",
+    "alt": [
+     "Grudes 2022"
+    ],
+    "papers": [
+     "LLM-40",
+     "v1-LLM-40"
+    ],
+    "row": "LLM-40:S78-reports_gain-M5"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "conflict",
+  "key": [
+   "conflict",
+   "M5"
+  ]
+ },
+ "wording": {
+  "template": "Do the studies agree about Thoradram retrieval? What does each one report?",
+  "source": "template",
+  "text": "Do the studies agree about Thoradram retrieval? What does each one report?"
+ },
+ "source": "pfbench"
+}

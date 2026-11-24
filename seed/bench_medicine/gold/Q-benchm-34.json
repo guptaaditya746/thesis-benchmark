@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchm-34",
+ "domain": "bench_medicine",
+ "type": "absent",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the DROKRAL-8 trial"
+  ],
+  "attr": "sites"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper reports the study sites of the DROKRAL-8 trial (its papers report: discontinued treatment, mean age, patients randomised, run-in period, women)",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper reports the study sites of the DROKRAL-8 trial (its papers report: discontinued treatment, mean age, patients randomised, run-in period, women)",
+ "spec": {
+  "type": "absent",
+  "key": [
+   "absent",
+   "TR21",
+   "sites"
+  ]
+ },
+ "wording": {
+  "template": "For the DROKRAL-8 trial, what number is reported for study sites?",
+  "source": "template",
+  "text": "For the DROKRAL-8 trial, what number is reported for study sites?"
+ },
+ "source": "pfbench"
+}

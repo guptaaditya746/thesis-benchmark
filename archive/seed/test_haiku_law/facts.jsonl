@@ -1,0 +1,18 @@
+{"id": "LAW-01:D25-relies_on-P2", "paper": "LAW-01", "what": "relation", "subject": "D25", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "LAW-01:D8-relies_on-P1", "paper": "LAW-01", "what": "relation", "subject": "D8", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "LAW-01:D25-distinguishes-D18", "paper": "LAW-01", "what": "relation", "subject": "D25", "relation": "distinguishes", "object": "D18", "role": "claim", "conflict": false}
+{"id": "LAW-01:D26-relies_on-P2", "paper": "LAW-01", "what": "relation", "subject": "D26", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "LAW-01:D9-relies_on-P1", "paper": "LAW-01", "what": "relation", "subject": "D9", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "LAW-01:D25-distinguishes-D19", "paper": "LAW-01", "what": "relation", "subject": "D25", "relation": "distinguishes", "object": "D19", "role": "decoy", "conflict": false}
+{"id": "R-law-01-01", "paper": "LAW-01", "value": "147", "unit": "pages", "label": "Setrisas v. Tribrim Systems: pages", "what": "attr", "subject": "D25", "attr": "pages"}
+{"id": "R-law-01-02", "paper": "LAW-01", "value": "856", "unit": "EUR thousand", "label": "Setrisas v. Tribrim Systems: award", "what": "attr", "subject": "D25", "attr": "award_eur_thousand"}
+{"id": "R-law-01-03", "paper": "LAW-01", "value": "58", "unit": "pages", "label": "Gothukur v. Didota Insurance: pages", "what": "attr", "subject": "D9", "attr": "pages"}
+{"id": "R-law-01-04", "paper": "LAW-01", "value": "677", "unit": "EUR thousand", "label": "Gothukur v. Didota Insurance: award", "what": "attr", "subject": "D9", "attr": "award_eur_thousand"}
+{"id": "R-law-01-05", "paper": "LAW-01", "value": "99", "unit": "pages", "label": "Laper v. Dravun Media: pages", "what": "attr", "subject": "D8", "attr": "pages"}
+{"id": "R-law-01-06", "paper": "LAW-01", "value": "116", "unit": "EUR thousand", "label": "Laper v. Dravun Media: award", "what": "attr", "subject": "D8", "attr": "award_eur_thousand"}
+{"id": "R-law-01-07", "paper": "LAW-01", "value": "82", "unit": "pages", "label": "Lofilom v. Rizal Media: pages", "what": "attr", "subject": "D18", "attr": "pages"}
+{"id": "R-law-01-08", "paper": "LAW-01", "value": "362", "unit": "EUR thousand", "label": "Lofilom v. Rizal Media: award", "what": "attr", "subject": "D18", "attr": "award_eur_thousand"}
+{"id": "R-law-01-09", "paper": "LAW-01", "value": "84", "unit": "pages", "label": "Hosom v. Tavul Bank: pages", "what": "attr", "subject": "D26", "attr": "pages"}
+{"id": "R-law-01-10", "paper": "LAW-01", "value": "28", "unit": "EUR thousand", "label": "Hosom v. Tavul Bank: award", "what": "attr", "subject": "D26", "attr": "award_eur_thousand"}
+{"id": "R-law-01-11", "paper": "LAW-01", "value": "123", "unit": "pages", "label": "Drusethis v. Thuthiki Insurance: pages", "what": "attr", "subject": "D19", "attr": "pages"}
+{"id": "R-law-01-12", "paper": "LAW-01", "value": "504", "unit": "EUR thousand", "label": "Drusethis v. Thuthiki Insurance: award", "what": "attr", "subject": "D19", "attr": "award_eur_thousand"}

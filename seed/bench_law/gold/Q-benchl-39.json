@@ -1,0 +1,40 @@
+{
+ "qid": "Q-benchl-39",
+ "domain": "bench_law",
+ "type": "near_miss",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "Krerer v. Beketrel Health",
+   "Tetre Supreme Court"
+  ],
+  "attr": "award_eur_thousand"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "Krerer v. Beketrel Health was decided by the Tetre District Court, not the Tetre Supreme Court",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "Krerer v. Beketrel Health was decided by the Tetre District Court, not the Tetre Supreme Court",
+ "spec": {
+  "type": "near_miss",
+  "key": [
+   "near_miss",
+   "BD1",
+   "award_eur_thousand",
+   "C3"
+  ]
+ },
+ "wording": {
+  "template": "In Krerer v. Beketrel Health before the Tetre Supreme Court, what number is reported for damages awarded?",
+  "source": "template",
+  "text": "In Krerer v. Beketrel Health before the Tetre Supreme Court, what number is reported for damages awarded?"
+ },
+ "source": "pfbench"
+}

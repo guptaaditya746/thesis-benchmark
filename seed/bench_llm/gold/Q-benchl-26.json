@@ -1,0 +1,67 @@
+{
+ "qid": "Q-benchl-26",
+ "domain": "bench_llm",
+ "type": "conflict",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "Stako prompting"
+  ],
+  "candidates": [
+   "the Brodin 2024 study",
+   "the Fesam 2025 study"
+  ]
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "columns": [
+   {
+    "key": "entity",
+    "label": "study"
+   }
+  ],
+  "table": [],
+  "entities": [
+   {
+    "id": "JAS4",
+    "label": "the Brodin 2024 study",
+    "alt": [
+     "Brodin 2024"
+    ],
+    "papers": [
+     "v3-LLM-44"
+    ],
+    "row": "v3-LLM-44:JAS4-reports_gain-JAM1"
+   },
+   {
+    "id": "JAS5",
+    "label": "the Fesam 2025 study",
+    "alt": [
+     "Fesam 2025"
+    ],
+    "papers": [
+     "v3-LLM-44"
+    ],
+    "row": "v3-LLM-44:JAS5-reports_no_gain-JAM1"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "conflict",
+  "key": [
+   "conflict",
+   "JAM1"
+  ]
+ },
+ "wording": {
+  "template": "Do the studies agree about Stako prompting? What does each one report?",
+  "source": "template",
+  "text": "Do the studies agree about Stako prompting? What does each one report?"
+ },
+ "source": "pfbench"
+}

@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchl-29",
+ "domain": "bench_law",
+ "type": "absent",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "Medar v. Truvin Bank"
+  ],
+  "attr": "award_eur_thousand"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper reports the damages awarded of Medar v. Truvin Bank (its papers report: claimants, costs awarded, hearing days, length of the judgment)",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper reports the damages awarded of Medar v. Truvin Bank (its papers report: claimants, costs awarded, hearing days, length of the judgment)",
+ "spec": {
+  "type": "absent",
+  "key": [
+   "absent",
+   "D16",
+   "award_eur_thousand"
+  ]
+ },
+ "wording": {
+  "template": "For Medar v. Truvin Bank, what number is reported for damages awarded?",
+  "source": "template",
+  "text": "For Medar v. Truvin Bank, what number is reported for damages awarded?"
+ },
+ "source": "pfbench"
+}

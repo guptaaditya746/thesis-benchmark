@@ -1,0 +1,50 @@
+{
+ "qid": "Q-benchl-03",
+ "domain": "bench_llm",
+ "type": "lookup",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "the Dukinal 2025 study"
+  ],
+  "attr": "models_compared"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-llm-01-01"
+ ],
+ "answer": {
+  "columns": [],
+  "table": [
+   {
+    "row": "R-llm-01-01",
+    "paper": "LLM-01",
+    "papers": [
+     "LLM-01",
+     "LLM-40"
+    ],
+    "cells": {},
+    "value": "3",
+    "unit": "models"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "lookup",
+  "key": [
+   "lookup",
+   "S40",
+   "models_compared"
+  ]
+ },
+ "wording": {
+  "template": "For the Dukinal 2025 study, what number is reported for models compared?",
+  "source": "template",
+  "text": "For the Dukinal 2025 study, what number is reported for models compared?"
+ },
+ "source": "pfbench"
+}

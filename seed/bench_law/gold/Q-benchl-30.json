@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchl-30",
+ "domain": "bench_law",
+ "type": "absent",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "Hosom v. Tavul Bank"
+  ],
+  "attr": "claimants"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper reports the claimants of Hosom v. Tavul Bank (its papers report: damages awarded, length of the judgment)",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper reports the claimants of Hosom v. Tavul Bank (its papers report: damages awarded, length of the judgment)",
+ "spec": {
+  "type": "absent",
+  "key": [
+   "absent",
+   "D26",
+   "claimants"
+  ]
+ },
+ "wording": {
+  "template": "For Hosom v. Tavul Bank, what number is reported for claimants?",
+  "source": "template",
+  "text": "For Hosom v. Tavul Bank, what number is reported for claimants?"
+ },
+ "source": "pfbench"
+}

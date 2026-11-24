@@ -1,0 +1,40 @@
+{
+ "qid": "Q-benchl-43",
+ "domain": "bench_law",
+ "type": "near_miss",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "Drekre v. Tedros Retail",
+   "Tetre Supreme Court"
+  ],
+  "attr": "claimants"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "Drekre v. Tedros Retail was decided by the Tetre District Court, not the Tetre Supreme Court",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "Drekre v. Tedros Retail was decided by the Tetre District Court, not the Tetre Supreme Court",
+ "spec": {
+  "type": "near_miss",
+  "key": [
+   "near_miss",
+   "CD3",
+   "claimants",
+   "C3"
+  ]
+ },
+ "wording": {
+  "template": "In Drekre v. Tedros Retail before the Tetre Supreme Court, what number is reported for claimants?",
+  "source": "template",
+  "text": "In Drekre v. Tedros Retail before the Tetre Supreme Court, what number is reported for claimants?"
+ },
+ "source": "pfbench"
+}

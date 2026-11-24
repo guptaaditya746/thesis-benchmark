@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchl-46",
+ "domain": "bench_llm",
+ "type": "out_of_scope",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the Fogelo 2021 study"
+  ],
+  "attr": "test_items"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper mentions the Fogelo 2021 study",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper mentions the Fogelo 2021 study",
+ "spec": {
+  "type": "out_of_scope",
+  "key": [
+   "out_of_scope",
+   "CS1",
+   "test_items"
+  ]
+ },
+ "wording": {
+  "template": "For the Fogelo 2021 study, what number is reported for test items?",
+  "source": "template",
+  "text": "For the Fogelo 2021 study, what number is reported for test items?"
+ },
+ "source": "pfbench"
+}

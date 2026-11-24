@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchl-47",
+ "domain": "bench_llm",
+ "type": "out_of_scope",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the Tavogo 2022 study"
+  ],
+  "attr": "models_compared"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper mentions the Tavogo 2022 study",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper mentions the Tavogo 2022 study",
+ "spec": {
+  "type": "out_of_scope",
+  "key": [
+   "out_of_scope",
+   "AS2",
+   "models_compared"
+  ]
+ },
+ "wording": {
+  "template": "For the Tavogo 2022 study, what number is reported for models compared?",
+  "source": "template",
+  "text": "For the Tavogo 2022 study, what number is reported for models compared?"
+ },
+ "source": "pfbench"
+}

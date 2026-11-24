@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchl-35",
+ "domain": "bench_llm",
+ "type": "absent",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the Grokre 2021 study"
+  ],
+  "attr": "seeds"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper reports the seeds of the Grokre 2021 study (its papers report: compute, test items)",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper reports the seeds of the Grokre 2021 study (its papers report: compute, test items)",
+ "spec": {
+  "type": "absent",
+  "key": [
+   "absent",
+   "BS1",
+   "seeds"
+  ]
+ },
+ "wording": {
+  "template": "For the Grokre 2021 study, what number is reported for seeds?",
+  "source": "template",
+  "text": "For the Grokre 2021 study, what number is reported for seeds?"
+ },
+ "source": "pfbench"
+}

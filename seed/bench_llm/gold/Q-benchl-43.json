@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchl-43",
+ "domain": "bench_llm",
+ "type": "near_miss",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the Dukinal 2025 study",
+   "Fehola prompting"
+  ]
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "the Dukinal 2025 study reports on Ragrer decoding, not on Fehola prompting",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "the Dukinal 2025 study reports on Ragrer decoding, not on Fehola prompting",
+ "spec": {
+  "type": "near_miss",
+  "key": [
+   "near_miss",
+   "S40",
+   "JBM1"
+  ]
+ },
+ "wording": {
+  "template": "What change in accuracy (percentage points) did the Dukinal 2025 study report for Fehola prompting?",
+  "source": "template",
+  "text": "What change in accuracy (percentage points) did the Dukinal 2025 study report for Fehola prompting?"
+ },
+ "source": "pfbench"
+}

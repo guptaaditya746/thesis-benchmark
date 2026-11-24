@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchl-50",
+ "domain": "bench_law",
+ "type": "out_of_scope",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "Meliti v. Vorese Bank"
+  ],
+  "attr": "costs_eur_thousand"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper mentions Meliti v. Vorese Bank",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper mentions Meliti v. Vorese Bank",
+ "spec": {
+  "type": "out_of_scope",
+  "key": [
+   "out_of_scope",
+   "D76",
+   "costs_eur_thousand"
+  ]
+ },
+ "wording": {
+  "template": "For Meliti v. Vorese Bank, what number is reported for costs awarded?",
+  "source": "template",
+  "text": "For Meliti v. Vorese Bank, what number is reported for costs awarded?"
+ },
+ "source": "pfbench"
+}

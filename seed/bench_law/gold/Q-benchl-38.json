@@ -1,0 +1,40 @@
+{
+ "qid": "Q-benchl-38",
+ "domain": "bench_law",
+ "type": "near_miss",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "Fogol v. Kufen Health",
+   "Tetre Court of Appeal"
+  ],
+  "attr": "months_to_judgment"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "Fogol v. Kufen Health was decided by the Tetre District Court, not the Tetre Court of Appeal",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "Fogol v. Kufen Health was decided by the Tetre District Court, not the Tetre Court of Appeal",
+ "spec": {
+  "type": "near_miss",
+  "key": [
+   "near_miss",
+   "D52",
+   "months_to_judgment",
+   "C2"
+  ]
+ },
+ "wording": {
+  "template": "In Fogol v. Kufen Health before the Tetre Court of Appeal, what number is reported for time to judgment?",
+  "source": "template",
+  "text": "In Fogol v. Kufen Health before the Tetre Court of Appeal, what number is reported for time to judgment?"
+ },
+ "source": "pfbench"
+}

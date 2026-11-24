@@ -1,0 +1,49 @@
+{
+ "qid": "Q-benchm-05",
+ "domain": "bench_medicine",
+ "type": "lookup",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "the DROKRAL-8 trial"
+  ],
+  "attr": "mean_age"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-med-28-03"
+ ],
+ "answer": {
+  "columns": [],
+  "table": [
+   {
+    "row": "R-med-28-03",
+    "paper": "MED-28",
+    "papers": [
+     "MED-28"
+    ],
+    "cells": {},
+    "value": "54.7",
+    "unit": "years"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "lookup",
+  "key": [
+   "lookup",
+   "TR21",
+   "mean_age"
+  ]
+ },
+ "wording": {
+  "template": "For the DROKRAL-8 trial, what number is reported for mean age?",
+  "source": "template",
+  "text": "For the DROKRAL-8 trial, what number is reported for mean age?"
+ },
+ "source": "pfbench"
+}

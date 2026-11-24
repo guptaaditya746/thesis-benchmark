@@ -1,0 +1,353 @@
+@prefix ex: <https://example.org/paperfactory/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:AD1-relies_on-AP4 a ex:Fact ;
+    ex:inPaper ex:LAW-01 ;
+    ex:object ex:AP4 ;
+    ex:relation ex:relies_on ;
+    ex:subject ex:AD1 .
+
+ex:AD2-relies_on-AP2 a ex:Fact ;
+    ex:inPaper ex:LAW-01 ;
+    ex:object ex:AP2 ;
+    ex:relation ex:relies_on ;
+    ex:subject ex:AD2 .
+
+ex:AD3 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Pomuthel v. Hemem Systems" ;
+    ex:court ex:C2 ;
+    ex:facts "a technology company argued that a specific supply contract was not executory and thus could not be rejected under the statute" ;
+    ex:outcome "court ruled the contract was executory and upheld the debtor's right to reject it" ;
+    ex:year 2018 .
+
+ex:AD4 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Kuhizun v. Trefezer Media" ;
+    ex:court ex:C2 ;
+    ex:facts "a media group challenged the appointment of the unsecured creditors committee, arguing the process was biased" ;
+    ex:outcome "court dismissed the challenge and confirmed the committee's appointment" ;
+    ex:year 2020 .
+
+ex:AD6-distinguishes-AD5 a ex:Fact ;
+    ex:inPaper ex:LAW-01 ;
+    ex:object ex:AD5 ;
+    ex:relation ex:distinguishes ;
+    ex:subject ex:AD6 .
+
+ex:AD6-rejects-AD2 a ex:Fact ;
+    ex:inPaper ex:LAW-01 ;
+    ex:object ex:AD2 ;
+    ex:relation ex:rejects ;
+    ex:subject ex:AD6 .
+
+ex:AD6-relies_on-AP2 a ex:Fact ;
+    ex:inPaper ex:LAW-01 ;
+    ex:object ex:AP2 ;
+    ex:relation ex:relies_on ;
+    ex:subject ex:AD6 .
+
+ex:AP1 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 4 of the Tetre Corporate Insolvency Act" ;
+    ex:summary "a court may open insolvency proceedings if the debtor is unable to pay its debts as they fall due" ;
+    ex:topic "commencement of insolvency proceedings" .
+
+ex:AP3 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 25 of the Tetre Corporate Insolvency Act" ;
+    ex:summary "a committee of unsecured creditors shall be appointed to represent the interests of creditors in the insolvency proceedings" ;
+    ex:topic "creditor committee formation" .
+
+ex:BD1-relies_on-BP1 a ex:Fact ;
+    ex:inPaper ex:LAW-02 ;
+    ex:object ex:BP1 ;
+    ex:relation ex:relies_on ;
+    ex:subject ex:BD1 .
+
+ex:BD1-relies_on-BP3 a ex:Fact ;
+    ex:inPaper ex:LAW-02 ;
+    ex:object ex:BP3 ;
+    ex:relation ex:relies_on ;
+    ex:subject ex:BD1 .
+
+ex:BD2-rejects-BP1 a ex:Fact ;
+    ex:inPaper ex:LAW-02 ;
+    ex:object ex:BP1 ;
+    ex:relation ex:rejects ;
+    ex:subject ex:BD2 .
+
+ex:BD2-relies_on-BP3 a ex:Fact ;
+    ex:inPaper ex:LAW-02 ;
+    ex:object ex:BP3 ;
+    ex:relation ex:relies_on ;
+    ex:subject ex:BD2 .
+
+ex:BD3-relies_on-BP1 a ex:Fact ;
+    ex:inPaper ex:LAW-02 ;
+    ex:object ex:BP1 ;
+    ex:relation ex:relies_on ;
+    ex:subject ex:BD3 .
+
+ex:BD4-rejects-BP1 a ex:Fact ;
+    ex:inPaper ex:LAW-02 ;
+    ex:object ex:BP1 ;
+    ex:relation ex:rejects ;
+    ex:subject ex:BD4 .
+
+ex:BD5 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Begon v. Bomebros Housing" ;
+    ex:court ex:C3 ;
+    ex:facts "a tenant challenged an eviction order, arguing the housing authority did not provide specific reasons for the breach of tenancy terms" ;
+    ex:outcome "eviction quashed; the court held that vague reasons do not satisfy the duty to give reasons" ;
+    ex:year 2022 .
+
+ex:BD6 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Thisas v. Ribror Transport" ;
+    ex:court ex:C3 ;
+    ex:facts "a logistics company challenged a fine for late delivery, arguing the penalty was disproportionate to the delay and that the access to information provision should allow them to see the enforcement logs" ;
+    ex:outcome "fine upheld; the court rejected the argument that access to logs was required for the penalty to be valid" ;
+    ex:year 2024 .
+
+ex:BP2 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 12 of the Tetre Administrative Procedure Act" ;
+    ex:summary "before a final decision is made, the affected person must be given a reasonable opportunity to present their case and respond to evidence" ;
+    ex:topic "right to be heard" .
+
+ex:BP4 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 35 of the Tetre Administrative Procedure Act" ;
+    ex:summary "citizens have a right to access administrative records unless disclosure would harm national security or personal privacy" ;
+    ex:topic "access to information" .
+
+ex:CD1-relies_on-CP1 a ex:Fact ;
+    ex:inPaper ex:LAW-03 ;
+    ex:object ex:CP1 ;
+    ex:relation ex:relies_on ;
+    ex:subject ex:CD1 .
+
+ex:CD1-relies_on-CP2 a ex:Fact ;
+    ex:inPaper ex:LAW-03 ;
+    ex:object ex:CP2 ;
+    ex:relation ex:relies_on ;
+    ex:subject ex:CD1 .
+
+ex:CD2 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Stogretron v. Stadrer Media" ;
+    ex:court ex:C2 ;
+    ex:facts "a film critic used substantial excerpts from a novel in a review, providing full citation and context" ;
+    ex:outcome "no infringement found; fair dealing for criticism established" ;
+    ex:year 2015 .
+
+ex:CD3-relies_on-CP4 a ex:Fact ;
+    ex:inPaper ex:LAW-03 ;
+    ex:object ex:CP4 ;
+    ex:relation ex:relies_on ;
+    ex:subject ex:CD3 .
+
+ex:CD4-relies_on-CP3 a ex:Fact ;
+    ex:inPaper ex:LAW-03 ;
+    ex:object ex:CP3 ;
+    ex:relation ex:relies_on ;
+    ex:subject ex:CD4 .
+
+ex:CD4-relies_on-CP4 a ex:Fact ;
+    ex:inPaper ex:LAW-03 ;
+    ex:object ex:CP4 ;
+    ex:relation ex:relies_on ;
+    ex:subject ex:CD4 .
+
+ex:CD5-relies_on-CP1 a ex:Fact ;
+    ex:inPaper ex:LAW-03 ;
+    ex:object ex:CP1 ;
+    ex:relation ex:relies_on ;
+    ex:subject ex:CD5 .
+
+ex:CD6 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Lofilom v. Rizal Broadcasting" ;
+    ex:court ex:C1 ;
+    ex:facts "a news channel used a short clip from a documentary for a factual report, without explicit permission but with on-screen attribution" ;
+    ex:outcome "infringement found; fair dealing defense rejected due to commercial nature" ;
+    ex:year 2024 .
+
+ex:AD1 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Sadepo v. Rubrothes Bank" ;
+    ex:court ex:C1 ;
+    ex:facts "a manufacturing firm sought court approval to reject a long-term supply contract that had become burdensome due to market shifts" ;
+    ex:outcome "court approved the rejection and ordered the debtor to pay damages to the supplier" ;
+    ex:year 2012 .
+
+ex:AD5 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Bruse v. Kikom Health" ;
+    ex:court ex:C3 ;
+    ex:facts "a hospital network sought to reject a lease agreement for a facility that was no longer needed, citing financial distress" ;
+    ex:outcome "court rejected the application, finding the lease was not sufficiently burdensome to warrant rejection" ;
+    ex:year 2022 .
+
+ex:AP4 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 31 of the Tetre Corporate Insolvency Act" ;
+    ex:summary "the debtor may reject executory contracts that are burdensome, subject to court approval and payment of damages to the counterparty" ;
+    ex:topic "rejection of executory contracts" .
+
+ex:BD3 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Gothukur v. Didota Tax" ;
+    ex:court ex:C2 ;
+    ex:facts "a taxpayer requested access to audit files of a competitor, claiming a right to transparency in public administration" ;
+    ex:outcome "request denied; the court prioritized commercial privacy over general access rights" ;
+    ex:year 2018 .
+
+ex:BD4 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Mokrol v. Vubravum Environment" ;
+    ex:court ex:C2 ;
+    ex:facts "an environmental group sought to review a permit for a factory, arguing they were not given a chance to comment on the draft impact assessment" ;
+    ex:outcome "permit suspended; the court ruled the failure to allow public comment violated procedural rights" ;
+    ex:year 2020 .
+
+ex:CD3 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Roham v. Polotrim Retail" ;
+    ex:court ex:C1 ;
+    ex:facts "a retailer sold goods bearing a logo identical to a registered trademark for the same category of products" ;
+    ex:outcome "infringement confirmed; injunction granted" ;
+    ex:year 2018 .
+
+ex:CD5 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Sunen v. Thegom Software" ;
+    ex:court ex:C2 ;
+    ex:facts "a developer argued that a software module created under a contract was not made in the course of employment, seeking to retain copyright" ;
+    ex:outcome "claim upheld; copyright remained with the developer" ;
+    ex:year 2022 .
+
+ex:CP2 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 12 of the Tetre Intellectual Property Act" ;
+    ex:summary "fair dealing with a work for the purpose of criticism or review does not infringe copyright, provided that sufficient acknowledgment is given" ;
+    ex:topic "fair dealing for criticism" .
+
+ex:CP3 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 25 of the Tetre Intellectual Property Act" ;
+    ex:summary "a person infringes a registered trademark if they use a sign in the course of trade that is identical to the trademark in relation to identical goods or services" ;
+    ex:topic "trademark infringement" .
+
+ex:AD2 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Zudur v. Stupus Insurance" ;
+    ex:court ex:C1 ;
+    ex:facts "a retail chain applied for debtor-in-possession financing to keep operations running while restructuring its debt" ;
+    ex:outcome "court granted the financing with super-priority status over existing secured claims" ;
+    ex:year 2015 .
+
+ex:AP2 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 12 of the Tetre Corporate Insolvency Act" ;
+    ex:summary "the court may authorize new financing for a debtor in possession, granting such financing super-priority status over existing secured claims" ;
+    ex:topic "debtor-in-possession financing" .
+
+ex:BD1 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Pugram v. Povul Planning" ;
+    ex:court ex:C1 ;
+    ex:facts "a resident challenged a zoning decision that denied a permit for a community garden, arguing the authority failed to explain why the land was unsuitable" ;
+    ex:outcome "claim dismissed; the court found the written notice sufficient" ;
+    ex:year 2012 .
+
+ex:BD2 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Laper v. Dravun Health" ;
+    ex:court ex:C1 ;
+    ex:facts "a clinic owner was fined for minor record-keeping errors and argued the penalty was excessive compared to the harm caused" ;
+    ex:outcome "penalty reduced; the court applied the proportionality principle strictly" ;
+    ex:year 2015 .
+
+ex:BP3 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 21 of the Tetre Administrative Procedure Act" ;
+    ex:summary "administrative penalties must be proportionate to the gravity of the breach and the culpability of the offender" ;
+    ex:topic "proportionality of sanctions" .
+
+ex:CD1 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Graro v. Drede Publishing" ;
+    ex:court ex:C1 ;
+    ex:facts "a freelance journalist claimed ownership of a feature article written for a magazine, arguing the work was not made in the course of employment" ;
+    ex:outcome "claim dismissed; copyright vested in the publisher as the employer" ;
+    ex:year 2012 .
+
+ex:CD4 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Medar v. Truvin Tech" ;
+    ex:court ex:C3 ;
+    ex:facts "a patent was challenged on the grounds that the core algorithm was known in prior art before the filing date" ;
+    ex:outcome "patent revoked; lack of novelty established" ;
+    ex:year 2020 .
+
+ex:CP1 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 4 of the Tetre Intellectual Property Act" ;
+    ex:summary "the author of a work is the first owner of the copyright in that work, unless the work is made in the course of employment" ;
+    ex:topic "copyright ownership" .
+
+ex:CP4 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 31 of the Tetre Intellectual Property Act" ;
+    ex:summary "a patent shall be revoked if the invention was not novel at the date of filing, having regard to the state of the art" ;
+    ex:topic "patent validity" .
+
+ex:AD6 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Hutheno v. Pagre Bank" ;
+    ex:court ex:C3 ;
+    ex:facts "a financial services firm disputed the super-priority status of new financing, claiming it undermined existing secured creditors' rights" ;
+    ex:outcome "court upheld the super-priority status of the new financing as required by the statute" ;
+    ex:year 2024 .
+
+ex:Court rdfs:subClassOf ex:Entity .
+
+ex:BP1 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 4 of the Tetre Administrative Procedure Act" ;
+    ex:summary "every adverse administrative decision must be accompanied by a written statement of the facts and legal grounds relied upon" ;
+    ex:topic "duty to give reasons" .
+
+ex:C3 a ex:Court,
+        ex:Entity ;
+    skos:altLabel "Supreme Court" ;
+    skos:prefLabel "Tetre Supreme Court" ;
+    ex:level 3 .
+
+ex:LAW-01 a ex:Paper .
+
+ex:C2 a ex:Court,
+        ex:Entity ;
+    skos:altLabel "Court of Appeal" ;
+    skos:prefLabel "Tetre Court of Appeal" ;
+    ex:level 2 .
+
+ex:LAW-02 a ex:Paper .
+
+ex:LAW-03 a ex:Paper .
+
+ex:C1 a ex:Court,
+        ex:Entity ;
+    skos:altLabel "District Court" ;
+    skos:prefLabel "Tetre District Court" ;
+    ex:level 1 .
+
+ex:Provision rdfs:subClassOf ex:Entity .
+
+ex:Decision rdfs:subClassOf ex:Entity .
+

@@ -1,0 +1,51 @@
+{
+ "qid": "Q-benchl-01",
+ "domain": "bench_llm",
+ "type": "lookup",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "the Rakes 2023 study"
+  ],
+  "attr": "test_items"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-llm-02-12"
+ ],
+ "answer": {
+  "columns": [],
+  "table": [
+   {
+    "row": "R-llm-02-12",
+    "paper": "LLM-02",
+    "papers": [
+     "LLM-02",
+     "LLM-06",
+     "LLM-13"
+    ],
+    "cells": {},
+    "value": "6000",
+    "unit": "n"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "lookup",
+  "key": [
+   "lookup",
+   "S26",
+   "test_items"
+  ]
+ },
+ "wording": {
+  "template": "For the Rakes 2023 study, what number is reported for test items?",
+  "source": "template",
+  "text": "For the Rakes 2023 study, what number is reported for test items?"
+ },
+ "source": "pfbench"
+}

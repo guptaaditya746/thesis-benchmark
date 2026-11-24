@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchm-41",
+ "domain": "bench_medicine",
+ "type": "near_miss",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the HATREN-3 trial",
+   "nukokrontinib"
+  ]
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "the HATREN-3 trial reports on drebrabestinib, not on nukokrontinib",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "the HATREN-3 trial reports on drebrabestinib, not on nukokrontinib",
+ "spec": {
+  "type": "near_miss",
+  "key": [
+   "near_miss",
+   "TR63",
+   "BT3"
+  ]
+ },
+ "wording": {
+  "template": "What hazard ratio for the primary outcome did the HATREN-3 trial report for nukokrontinib?",
+  "source": "template",
+  "text": "What hazard ratio for the primary outcome did the HATREN-3 trial report for nukokrontinib?"
+ },
+ "source": "pfbench"
+}

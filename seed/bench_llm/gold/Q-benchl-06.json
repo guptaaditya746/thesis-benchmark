@@ -1,0 +1,92 @@
+{
+ "qid": "Q-benchl-06",
+ "domain": "bench_llm",
+ "type": "effect",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "the Mitra 2023 study",
+   "Thetran prompting"
+  ],
+  "relation": "reports_no_gain"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-llm-02-53",
+  "R-llm-02-54",
+  "R-llm-02-55"
+ ],
+ "answer": {
+  "columns": [
+   {
+    "key": "statistic",
+    "label": "statistic"
+   }
+  ],
+  "table": [
+   {
+    "row": "R-llm-02-53",
+    "paper": "LLM-02",
+    "papers": [
+     "LLM-02",
+     "LLM-06",
+     "LLM-13",
+     "LLM-20"
+    ],
+    "cells": {
+     "statistic": "estimate"
+    },
+    "value": "0.4",
+    "unit": "%"
+   },
+   {
+    "row": "R-llm-02-54",
+    "paper": "LLM-02",
+    "papers": [
+     "LLM-02",
+     "LLM-06",
+     "LLM-13",
+     "LLM-20"
+    ],
+    "cells": {
+     "statistic": "95% CI lower bound"
+    },
+    "value": "-2.0",
+    "unit": "%"
+   },
+   {
+    "row": "R-llm-02-55",
+    "paper": "LLM-02",
+    "papers": [
+     "LLM-02",
+     "LLM-06",
+     "LLM-13",
+     "LLM-20"
+    ],
+    "cells": {
+     "statistic": "95% CI upper bound"
+    },
+    "value": "2.8",
+    "unit": "%"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "effect",
+  "key": [
+   "effect",
+   "S28",
+   "M2"
+  ]
+ },
+ "wording": {
+  "template": "What change in accuracy (percentage points) did the Mitra 2023 study report for Thetran prompting, with its 95% confidence interval?",
+  "source": "template",
+  "text": "What change in accuracy (percentage points) did the Mitra 2023 study report for Thetran prompting, with its 95% confidence interval?"
+ },
+ "source": "pfbench"
+}

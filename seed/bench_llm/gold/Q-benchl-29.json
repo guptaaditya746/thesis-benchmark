@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchl-29",
+ "domain": "bench_llm",
+ "type": "absent",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the Vapadre 2022 study"
+  ],
+  "attr": "seeds"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper reports the seeds of the Vapadre 2022 study (its papers report: annotators, compute, models compared, test items)",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper reports the seeds of the Vapadre 2022 study (its papers report: annotators, compute, models compared, test items)",
+ "spec": {
+  "type": "absent",
+  "key": [
+   "absent",
+   "CS2",
+   "seeds"
+  ]
+ },
+ "wording": {
+  "template": "For the Vapadre 2022 study, what number is reported for seeds?",
+  "source": "template",
+  "text": "For the Vapadre 2022 study, what number is reported for seeds?"
+ },
+ "source": "pfbench"
+}

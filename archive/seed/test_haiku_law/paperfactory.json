@@ -1,0 +1,127 @@
+{
+ "source": "paperfactory",
+ "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/haiku-test-law",
+ "field": "law",
+ "genre": "argument",
+ "planned": 1,
+ "papers": [
+  {
+   "id": "LAW-01",
+   "title": "The Divergent Paths of Data Monetization in Media and Systems",
+   "issue": "How courts have treated the commercial exploitation of user data by different types of organizations.",
+   "thesis": "While both media and systems companies face scrutiny for data monetization, the legal basis for their liability differs significantly based on the nature of the data and the consent mechanisms employed.",
+   "facts": [
+    {
+     "id": "D25-relies_on-P2",
+     "kind": "claim",
+     "subject": "Setrisas v. Tribrim Systems",
+     "relation": "relies_on",
+     "object": "section 2 of the Tetre Data Privacy Act",
+     "spans": [
+      [
+       3910,
+       4116
+      ]
+     ]
+    },
+    {
+     "id": "D8-relies_on-P1",
+     "kind": "claim",
+     "subject": "Laper v. Dravun Media",
+     "relation": "relies_on",
+     "object": "section 1 of the Tetre Data Privacy Act",
+     "spans": [
+      [
+       10874,
+       10957
+      ]
+     ]
+    },
+    {
+     "id": "D25-distinguishes-D18",
+     "kind": "claim",
+     "subject": "Setrisas v. Tribrim Systems",
+     "relation": "distinguishes",
+     "object": "Lofilom v. Rizal Media",
+     "spans": [
+      [
+       9402,
+       9636
+      ],
+      [
+       9698,
+       9845
+      ],
+      [
+       13453,
+       13546
+      ]
+     ]
+    },
+    {
+     "id": "D26-relies_on-P2",
+     "kind": "decoy",
+     "subject": "Hosom v. Tavul Bank",
+     "relation": "relies_on",
+     "object": "section 2 of the Tetre Data Privacy Act",
+     "spans": [
+      [
+       12359,
+       12508
+      ],
+      [
+       12658,
+       12813
+      ],
+      [
+       15016,
+       15119
+      ]
+     ]
+    },
+    {
+     "id": "D9-relies_on-P1",
+     "kind": "decoy",
+     "subject": "Gothukur v. Didota Insurance",
+     "relation": "relies_on",
+     "object": "section 1 of the Tetre Data Privacy Act",
+     "spans": [
+      [
+       8831,
+       9026
+      ],
+      [
+       12586,
+       12657
+      ],
+      [
+       12658,
+       12813
+      ],
+      [
+       13667,
+       13734
+      ]
+     ]
+    },
+    {
+     "id": "D25-distinguishes-D19",
+     "kind": "decoy",
+     "subject": "Setrisas v. Tribrim Systems",
+     "relation": "distinguishes",
+     "object": "Drusethis v. Thuthiki Insurance",
+     "spans": [
+      [
+       13010,
+       13196
+      ],
+      [
+       13250,
+       13377
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

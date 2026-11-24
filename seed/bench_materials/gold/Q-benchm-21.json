@@ -1,0 +1,76 @@
+{
+ "qid": "Q-benchm-21",
+ "domain": "bench_materials",
+ "type": "list",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "coating Trastol-4"
+  ],
+  "relation": "reports_improvement"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "columns": [
+   {
+    "key": "entity",
+    "label": "study"
+   }
+  ],
+  "table": [],
+  "entities": [
+   {
+    "id": "BS1",
+    "label": "the Thipenus Lab 2014 study",
+    "alt": [
+     "Thipenus Lab 2014"
+    ],
+    "papers": [
+     "v2-MAT-44"
+    ],
+    "row": "v2-MAT-44:BS1-reports_improvement-BM1"
+   },
+   {
+    "id": "BS3",
+    "label": "the Stoher Lab 2018 study",
+    "alt": [
+     "Stoher Lab 2018"
+    ],
+    "papers": [
+     "v2-MAT-44"
+    ],
+    "row": "v2-MAT-44:BS3-reports_improvement-BM1"
+   },
+   {
+    "id": "BS5",
+    "label": "the Stosimam Lab 2022 study",
+    "alt": [
+     "Stosimam Lab 2022"
+    ],
+    "papers": [
+     "v2-MAT-44"
+    ],
+    "row": "v2-MAT-44:BS5-reports_improvement-BM1"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "list",
+  "key": [
+   "list",
+   "reports_improvement",
+   "BM1"
+  ]
+ },
+ "wording": {
+  "template": "Which studies reported an improvement with coating Trastol-4?",
+  "source": "template",
+  "text": "Which studies reported an improvement with coating Trastol-4?"
+ },
+ "source": "pfbench"
+}

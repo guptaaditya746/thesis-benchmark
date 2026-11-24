@@ -1,0 +1,307 @@
+{
+ "qid": "Q-benchl-15",
+ "domain": "bench_law",
+ "type": "best",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "section 1 of the Tetre Data Privacy Act"
+  ],
+  "candidates": [
+   "Sadepo v. Rubrothes Bank",
+   "Sunen v. Thegom Health",
+   "Lofilom v. Rizal Media",
+   "Drusethis v. Thuthiki Insurance",
+   "Zudur v. Stupus Health",
+   "Pomuthel v. Hemem Media",
+   "Stonan v. Tredum Insurance",
+   "Mizun v. Manostal Health",
+   "Pedim v. Detam Media",
+   "Hapar v. Brapil Insurance",
+   "Kuhizun v. Trefezer Insurance",
+   "Trostotham v. Grefesel Health",
+   "Trabror v. Dikikris Insurance",
+   "Lolahan v. Rikroben Health",
+   "Brufegro v. Zogrus Media",
+   "Sostohen v. Vatros Systems",
+   "Stegrepor v. Hakruze Bank",
+   "Budrem v. Gokraka Media"
+  ],
+  "measure": "judges"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-law-07-06",
+  "R-law-27-24",
+  "R-law-27-09",
+  "R-law-27-04",
+  "R-law-07-21",
+  "R-law-15-06",
+  "R-law-38-06",
+  "R-law-11-17",
+  "R-law-11-21",
+  "R-law-38-02",
+  "R-law-15-12",
+  "R-law-11-13",
+  "R-law-11-05",
+  "R-law-07-26",
+  "R-law-27-14",
+  "R-law-11-09",
+  "R-law-11-01",
+  "R-law-38-04"
+ ],
+ "answer": {
+  "columns": [
+   {
+    "key": "candidate",
+    "label": "decision"
+   }
+  ],
+  "table": [
+   {
+    "row": "R-law-07-06",
+    "paper": "LAW-07",
+    "papers": [
+     "LAW-07",
+     "LAW-15",
+     "LAW-35",
+     "LAW-44"
+    ],
+    "cells": {
+     "candidate": "Sadepo v. Rubrothes Bank"
+    },
+    "value": "7",
+    "unit": "judges"
+   },
+   {
+    "row": "R-law-27-24",
+    "paper": "LAW-27",
+    "papers": [
+     "LAW-27",
+     "LAW-35"
+    ],
+    "cells": {
+     "candidate": "Sunen v. Thegom Health"
+    },
+    "value": "3",
+    "unit": "judges"
+   },
+   {
+    "row": "R-law-27-09",
+    "paper": "LAW-27",
+    "papers": [
+     "LAW-27",
+     "LAW-35",
+     "LAW-44"
+    ],
+    "cells": {
+     "candidate": "Lofilom v. Rizal Media"
+    },
+    "value": "5",
+    "unit": "judges"
+   },
+   {
+    "row": "R-law-27-04",
+    "paper": "LAW-27",
+    "papers": [
+     "LAW-27",
+     "LAW-44"
+    ],
+    "cells": {
+     "candidate": "Drusethis v. Thuthiki Insurance"
+    },
+    "value": "7",
+    "unit": "judges"
+   },
+   {
+    "row": "R-law-07-21",
+    "paper": "LAW-07",
+    "papers": [
+     "LAW-07",
+     "LAW-15",
+     "LAW-44"
+    ],
+    "cells": {
+     "candidate": "Zudur v. Stupus Health"
+    },
+    "value": "3",
+    "unit": "judges"
+   },
+   {
+    "row": "R-law-15-06",
+    "paper": "LAW-15",
+    "papers": [
+     "LAW-15"
+    ],
+    "cells": {
+     "candidate": "Pomuthel v. Hemem Media"
+    },
+    "value": "5",
+    "unit": "judges"
+   },
+   {
+    "row": "R-law-38-06",
+    "paper": "LAW-38",
+    "papers": [
+     "LAW-38"
+    ],
+    "cells": {
+     "candidate": "Stonan v. Tredum Insurance"
+    },
+    "value": "1",
+    "unit": "judges"
+   },
+   {
+    "row": "R-law-11-17",
+    "paper": "LAW-11",
+    "papers": [
+     "LAW-11"
+    ],
+    "cells": {
+     "candidate": "Mizun v. Manostal Health"
+    },
+    "value": "1",
+    "unit": "judges"
+   },
+   {
+    "row": "R-law-11-21",
+    "paper": "LAW-11",
+    "papers": [
+     "LAW-11"
+    ],
+    "cells": {
+     "candidate": "Pedim v. Detam Media"
+    },
+    "value": "5",
+    "unit": "judges"
+   },
+   {
+    "row": "R-law-38-02",
+    "paper": "LAW-38",
+    "papers": [
+     "LAW-38"
+    ],
+    "cells": {
+     "candidate": "Hapar v. Brapil Insurance"
+    },
+    "value": "1",
+    "unit": "judges"
+   },
+   {
+    "row": "R-law-15-12",
+    "paper": "LAW-15",
+    "papers": [
+     "LAW-15"
+    ],
+    "cells": {
+     "candidate": "Kuhizun v. Trefezer Insurance"
+    },
+    "value": "3",
+    "unit": "judges"
+   },
+   {
+    "row": "R-law-11-13",
+    "paper": "LAW-11",
+    "papers": [
+     "LAW-11"
+    ],
+    "cells": {
+     "candidate": "Trostotham v. Grefesel Health"
+    },
+    "value": "3",
+    "unit": "judges"
+   },
+   {
+    "row": "R-law-11-05",
+    "paper": "LAW-11",
+    "papers": [
+     "LAW-11"
+    ],
+    "cells": {
+     "candidate": "Trabror v. Dikikris Insurance"
+    },
+    "value": "7",
+    "unit": "judges"
+   },
+   {
+    "row": "R-law-07-26",
+    "paper": "LAW-07",
+    "papers": [
+     "LAW-07",
+     "LAW-27"
+    ],
+    "cells": {
+     "candidate": "Lolahan v. Rikroben Health"
+    },
+    "value": "1",
+    "unit": "judges"
+   },
+   {
+    "row": "R-law-27-14",
+    "paper": "LAW-27",
+    "papers": [
+     "LAW-27"
+    ],
+    "cells": {
+     "candidate": "Brufegro v. Zogrus Media"
+    },
+    "value": "1",
+    "unit": "judges"
+   },
+   {
+    "row": "R-law-11-09",
+    "paper": "LAW-11",
+    "papers": [
+     "LAW-11"
+    ],
+    "cells": {
+     "candidate": "Sostohen v. Vatros Systems"
+    },
+    "value": "5",
+    "unit": "judges"
+   },
+   {
+    "row": "R-law-11-01",
+    "paper": "LAW-11",
+    "papers": [
+     "LAW-11"
+    ],
+    "cells": {
+     "candidate": "Stegrepor v. Hakruze Bank"
+    },
+    "value": "3",
+    "unit": "judges"
+   },
+   {
+    "row": "R-law-38-04",
+    "paper": "LAW-38",
+    "papers": [
+     "LAW-38"
+    ],
+    "cells": {
+     "candidate": "Budrem v. Gokraka Media"
+    },
+    "value": "1",
+    "unit": "judges"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "best",
+  "key": [
+   "best",
+   "P1",
+   "judges"
+  ]
+ },
+ "wording": {
+  "template": "Among the decisions that concern section 1 of the Tetre Data Privacy Act, which has the highest number for judges?",
+  "source": "template",
+  "text": "Among the decisions that concern section 1 of the Tetre Data Privacy Act, which has the highest number for judges?"
+ },
+ "source": "pfbench"
+}

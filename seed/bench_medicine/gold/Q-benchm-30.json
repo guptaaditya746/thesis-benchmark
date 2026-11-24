@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchm-30",
+ "domain": "bench_medicine",
+ "type": "absent",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the ZIMOR-3 trial"
+  ],
+  "attr": "countries"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper reports the countries of the ZIMOR-3 trial (its papers report: discontinued treatment, mean age, patients randomised, study sites)",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper reports the countries of the ZIMOR-3 trial (its papers report: discontinued treatment, mean age, patients randomised, study sites)",
+ "spec": {
+  "type": "absent",
+  "key": [
+   "absent",
+   "TR37",
+   "countries"
+  ]
+ },
+ "wording": {
+  "template": "For the ZIMOR-3 trial, what number is reported for countries?",
+  "source": "template",
+  "text": "For the ZIMOR-3 trial, what number is reported for countries?"
+ },
+ "source": "pfbench"
+}

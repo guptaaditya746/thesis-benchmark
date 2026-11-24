@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchm-35",
+ "domain": "bench_materials",
+ "type": "absent",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the Krestos Lab 2025 study"
+  ],
+  "attr": "grain_size_um"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper reports the grain size of the Krestos Lab 2025 study (its papers report: batches, gauge length, samples tested, test temperature)",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper reports the grain size of the Krestos Lab 2025 study (its papers report: batches, gauge length, samples tested, test temperature)",
+ "spec": {
+  "type": "absent",
+  "key": [
+   "absent",
+   "S42",
+   "grain_size_um"
+  ]
+ },
+ "wording": {
+  "template": "For the Krestos Lab 2025 study, what number is reported for grain size?",
+  "source": "template",
+  "text": "For the Krestos Lab 2025 study, what number is reported for grain size?"
+ },
+ "source": "pfbench"
+}

@@ -1,0 +1,94 @@
+{
+ "qid": "Q-benchm-19",
+ "domain": "bench_medicine",
+ "type": "trend",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "katrogrestinib"
+  ],
+  "candidates": [
+   "the DREBRABES-4 trial",
+   "the NAZOTO-9 trial",
+   "the LODON-3 trial"
+  ],
+  "measure": "effect"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-med-44-16",
+  "R-med-44-10",
+  "R-med-44-22"
+ ],
+ "answer": {
+  "columns": [
+   {
+    "key": "candidate",
+    "label": "trial"
+   },
+   {
+    "key": "year",
+    "label": "year"
+   }
+  ],
+  "table": [
+   {
+    "row": "R-med-44-16",
+    "paper": "MED-44",
+    "papers": [
+     "MED-44"
+    ],
+    "cells": {
+     "candidate": "the DREBRABES-4 trial",
+     "year": "2014"
+    },
+    "value": "0.69",
+    "unit": "HR"
+   },
+   {
+    "row": "R-med-44-10",
+    "paper": "MED-44",
+    "papers": [
+     "MED-44"
+    ],
+    "cells": {
+     "candidate": "the NAZOTO-9 trial",
+     "year": "2018"
+    },
+    "value": "0.96",
+    "unit": "HR"
+   },
+   {
+    "row": "R-med-44-22",
+    "paper": "MED-44",
+    "papers": [
+     "MED-44"
+    ],
+    "cells": {
+     "candidate": "the LODON-3 trial",
+     "year": "2022"
+    },
+    "value": "0.97",
+    "unit": "HR"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "trend",
+  "key": [
+   "trend",
+   "AT2",
+   "effect"
+  ]
+ },
+ "wording": {
+  "template": "How has the hazard ratio for the primary outcome reported for katrogrestinib changed across trials over the years?",
+  "source": "template",
+  "text": "How has the hazard ratio for the primary outcome reported for katrogrestinib changed across trials over the years?"
+ },
+ "source": "pfbench"
+}

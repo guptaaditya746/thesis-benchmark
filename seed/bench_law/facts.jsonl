@@ -1,0 +1,677 @@
+{"id": "LAW-01:D25-relies_on-P2", "paper": "LAW-01", "what": "relation", "subject": "D25", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "LAW-01:D8-relies_on-P1", "paper": "LAW-01", "what": "relation", "subject": "D8", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "LAW-01:D25-distinguishes-D18", "paper": "LAW-01", "what": "relation", "subject": "D25", "relation": "distinguishes", "object": "D18", "role": "claim", "conflict": false}
+{"id": "LAW-01:D26-relies_on-P2", "paper": "LAW-01", "what": "relation", "subject": "D26", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "LAW-01:D9-relies_on-P1", "paper": "LAW-01", "what": "relation", "subject": "D9", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "LAW-01:D25-distinguishes-D19", "paper": "LAW-01", "what": "relation", "subject": "D25", "relation": "distinguishes", "object": "D19", "role": "decoy", "conflict": false}
+{"id": "R-law-01-01", "paper": "LAW-01", "value": "147", "unit": "pages", "label": "Setrisas v. Tribrim Systems: pages", "what": "attr", "subject": "D25", "attr": "pages"}
+{"id": "R-law-01-02", "paper": "LAW-01", "value": "856", "unit": "EUR thousand", "label": "Setrisas v. Tribrim Systems: award", "what": "attr", "subject": "D25", "attr": "award_eur_thousand"}
+{"id": "R-law-01-03", "paper": "LAW-01", "value": "58", "unit": "pages", "label": "Gothukur v. Didota Insurance: pages", "what": "attr", "subject": "D9", "attr": "pages"}
+{"id": "R-law-01-04", "paper": "LAW-01", "value": "677", "unit": "EUR thousand", "label": "Gothukur v. Didota Insurance: award", "what": "attr", "subject": "D9", "attr": "award_eur_thousand"}
+{"id": "R-law-01-05", "paper": "LAW-01", "value": "99", "unit": "pages", "label": "Laper v. Dravun Media: pages", "what": "attr", "subject": "D8", "attr": "pages"}
+{"id": "R-law-01-06", "paper": "LAW-01", "value": "116", "unit": "EUR thousand", "label": "Laper v. Dravun Media: award", "what": "attr", "subject": "D8", "attr": "award_eur_thousand"}
+{"id": "R-law-01-07", "paper": "LAW-01", "value": "82", "unit": "pages", "label": "Lofilom v. Rizal Media: pages", "what": "attr", "subject": "D18", "attr": "pages"}
+{"id": "R-law-01-08", "paper": "LAW-01", "value": "362", "unit": "EUR thousand", "label": "Lofilom v. Rizal Media: award", "what": "attr", "subject": "D18", "attr": "award_eur_thousand"}
+{"id": "R-law-01-09", "paper": "LAW-01", "value": "84", "unit": "pages", "label": "Hosom v. Tavul Bank: pages", "what": "attr", "subject": "D26", "attr": "pages"}
+{"id": "R-law-01-10", "paper": "LAW-01", "value": "28", "unit": "EUR thousand", "label": "Hosom v. Tavul Bank: award", "what": "attr", "subject": "D26", "attr": "award_eur_thousand"}
+{"id": "R-law-01-11", "paper": "LAW-01", "value": "123", "unit": "pages", "label": "Drusethis v. Thuthiki Insurance: pages", "what": "attr", "subject": "D19", "attr": "pages"}
+{"id": "R-law-01-12", "paper": "LAW-01", "value": "504", "unit": "EUR thousand", "label": "Drusethis v. Thuthiki Insurance: award", "what": "attr", "subject": "D19", "attr": "award_eur_thousand"}
+{"id": "LAW-07:D46-relies_on-P2", "paper": "LAW-07", "what": "relation", "subject": "D46", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "LAW-07:D50-relies_on-P2", "paper": "LAW-07", "what": "relation", "subject": "D50", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "LAW-07:D50-distinguishes-D1", "paper": "LAW-07", "what": "relation", "subject": "D50", "relation": "distinguishes", "object": "D1", "role": "claim", "conflict": false}
+{"id": "LAW-07:D47-relies_on-P2", "paper": "LAW-07", "what": "relation", "subject": "D47", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "LAW-07:D51-relies_on-P2", "paper": "LAW-07", "what": "relation", "subject": "D51", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "LAW-07:D50-distinguishes-D2", "paper": "LAW-07", "what": "relation", "subject": "D50", "relation": "distinguishes", "object": "D2", "role": "decoy", "conflict": false}
+{"id": "R-law-07-01", "paper": "LAW-07", "value": "3", "unit": "judges", "label": "Thalul v. Loritom Systems: size of the bench", "what": "attr", "subject": "D50", "attr": "judges"}
+{"id": "R-law-07-02", "paper": "LAW-07", "value": "25", "unit": "EUR thousand", "label": "Thalul v. Loritom Systems: sum awarded", "what": "attr", "subject": "D50", "attr": "award_eur_thousand"}
+{"id": "R-law-07-03", "paper": "LAW-07", "value": "3", "unit": "claimants", "label": "Thalul v. Loritom Systems: number of claimants", "what": "attr", "subject": "D50", "attr": "claimants"}
+{"id": "R-law-07-04", "paper": "LAW-07", "value": "7", "unit": "days", "label": "Thalul v. Loritom Systems: days of hearing", "what": "attr", "subject": "D50", "attr": "hearing_days"}
+{"id": "R-law-07-05", "paper": "LAW-07", "value": "20", "unit": "months", "label": "Thalul v. Loritom Systems: duration of the proceedings", "what": "attr", "subject": "D50", "attr": "months_to_judgment"}
+{"id": "R-law-07-06", "paper": "LAW-07", "value": "7", "unit": "judges", "label": "Sadepo v. Rubrothes Bank: size of the bench", "what": "attr", "subject": "D1", "attr": "judges"}
+{"id": "R-law-07-07", "paper": "LAW-07", "value": "640", "unit": "EUR thousand", "label": "Sadepo v. Rubrothes Bank: sum awarded", "what": "attr", "subject": "D1", "attr": "award_eur_thousand"}
+{"id": "R-law-07-08", "paper": "LAW-07", "value": "7", "unit": "claimants", "label": "Sadepo v. Rubrothes Bank: number of claimants", "what": "attr", "subject": "D1", "attr": "claimants"}
+{"id": "R-law-07-09", "paper": "LAW-07", "value": "3", "unit": "days", "label": "Sadepo v. Rubrothes Bank: days of hearing", "what": "attr", "subject": "D1", "attr": "hearing_days"}
+{"id": "R-law-07-10", "paper": "LAW-07", "value": "32", "unit": "months", "label": "Sadepo v. Rubrothes Bank: duration of the proceedings", "what": "attr", "subject": "D1", "attr": "months_to_judgment"}
+{"id": "R-law-07-11", "paper": "LAW-07", "value": "3", "unit": "judges", "label": "Drudetos v. Grostum Bank: size of the bench", "what": "attr", "subject": "D51", "attr": "judges"}
+{"id": "R-law-07-12", "paper": "LAW-07", "value": "434", "unit": "EUR thousand", "label": "Drudetos v. Grostum Bank: sum awarded", "what": "attr", "subject": "D51", "attr": "award_eur_thousand"}
+{"id": "R-law-07-13", "paper": "LAW-07", "value": "10", "unit": "claimants", "label": "Drudetos v. Grostum Bank: number of claimants", "what": "attr", "subject": "D51", "attr": "claimants"}
+{"id": "R-law-07-14", "paper": "LAW-07", "value": "1", "unit": "days", "label": "Drudetos v. Grostum Bank: days of hearing", "what": "attr", "subject": "D51", "attr": "hearing_days"}
+{"id": "R-law-07-15", "paper": "LAW-07", "value": "15", "unit": "months", "label": "Drudetos v. Grostum Bank: duration of the proceedings", "what": "attr", "subject": "D51", "attr": "months_to_judgment"}
+{"id": "R-law-07-16", "paper": "LAW-07", "value": "7", "unit": "judges", "label": "Drabren v. Borel Bank: size of the bench", "what": "attr", "subject": "D46", "attr": "judges"}
+{"id": "R-law-07-17", "paper": "LAW-07", "value": "169", "unit": "EUR thousand", "label": "Drabren v. Borel Bank: sum awarded", "what": "attr", "subject": "D46", "attr": "award_eur_thousand"}
+{"id": "R-law-07-18", "paper": "LAW-07", "value": "5", "unit": "claimants", "label": "Drabren v. Borel Bank: number of claimants", "what": "attr", "subject": "D46", "attr": "claimants"}
+{"id": "R-law-07-19", "paper": "LAW-07", "value": "1", "unit": "days", "label": "Drabren v. Borel Bank: days of hearing", "what": "attr", "subject": "D46", "attr": "hearing_days"}
+{"id": "R-law-07-20", "paper": "LAW-07", "value": "20", "unit": "months", "label": "Drabren v. Borel Bank: duration of the proceedings", "what": "attr", "subject": "D46", "attr": "months_to_judgment"}
+{"id": "R-law-07-21", "paper": "LAW-07", "value": "3", "unit": "judges", "label": "Zudur v. Stupus Health: size of the bench", "what": "attr", "subject": "D2", "attr": "judges"}
+{"id": "R-law-07-22", "paper": "LAW-07", "value": "787", "unit": "EUR thousand", "label": "Zudur v. Stupus Health: sum awarded", "what": "attr", "subject": "D2", "attr": "award_eur_thousand"}
+{"id": "R-law-07-23", "paper": "LAW-07", "value": "11", "unit": "claimants", "label": "Zudur v. Stupus Health: number of claimants", "what": "attr", "subject": "D2", "attr": "claimants"}
+{"id": "R-law-07-24", "paper": "LAW-07", "value": "9", "unit": "days", "label": "Zudur v. Stupus Health: days of hearing", "what": "attr", "subject": "D2", "attr": "hearing_days"}
+{"id": "R-law-07-25", "paper": "LAW-07", "value": "16", "unit": "months", "label": "Zudur v. Stupus Health: duration of the proceedings", "what": "attr", "subject": "D2", "attr": "months_to_judgment"}
+{"id": "R-law-07-26", "paper": "LAW-07", "value": "1", "unit": "judges", "label": "Lolahan v. Rikroben Health: size of the bench", "what": "attr", "subject": "D47", "attr": "judges"}
+{"id": "R-law-07-27", "paper": "LAW-07", "value": "651", "unit": "EUR thousand", "label": "Lolahan v. Rikroben Health: sum awarded", "what": "attr", "subject": "D47", "attr": "award_eur_thousand"}
+{"id": "R-law-07-28", "paper": "LAW-07", "value": "8", "unit": "claimants", "label": "Lolahan v. Rikroben Health: number of claimants", "what": "attr", "subject": "D47", "attr": "claimants"}
+{"id": "R-law-07-29", "paper": "LAW-07", "value": "1", "unit": "days", "label": "Lolahan v. Rikroben Health: days of hearing", "what": "attr", "subject": "D47", "attr": "hearing_days"}
+{"id": "R-law-07-30", "paper": "LAW-07", "value": "6", "unit": "months", "label": "Lolahan v. Rikroben Health: duration of the proceedings", "what": "attr", "subject": "D47", "attr": "months_to_judgment"}
+{"id": "LAW-10:D43-relies_on-P1", "paper": "LAW-10", "what": "relation", "subject": "D43", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "LAW-10:D66-relies_on-P2", "paper": "LAW-10", "what": "relation", "subject": "D66", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "LAW-10:D43-distinguishes-D38", "paper": "LAW-10", "what": "relation", "subject": "D43", "relation": "distinguishes", "object": "D38", "role": "claim", "conflict": false}
+{"id": "LAW-10:D44-relies_on-P1", "paper": "LAW-10", "what": "relation", "subject": "D44", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "LAW-10:D67-relies_on-P2", "paper": "LAW-10", "what": "relation", "subject": "D67", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "LAW-10:D43-distinguishes-D39", "paper": "LAW-10", "what": "relation", "subject": "D43", "relation": "distinguishes", "object": "D39", "role": "decoy", "conflict": false}
+{"id": "R-law-10-01", "paper": "LAW-10", "value": "464", "unit": "EUR thousand", "label": "Trumadu v. Zetruhal Health: award", "what": "attr", "subject": "D67", "attr": "award_eur_thousand"}
+{"id": "R-law-10-02", "paper": "LAW-10", "value": "2", "unit": "days", "label": "Trumadu v. Zetruhal Health: length of the hearing", "what": "attr", "subject": "D67", "attr": "hearing_days"}
+{"id": "R-law-10-03", "paper": "LAW-10", "value": "129", "unit": "EUR thousand", "label": "Trumadu v. Zetruhal Health: costs", "what": "attr", "subject": "D67", "attr": "costs_eur_thousand"}
+{"id": "R-law-10-04", "paper": "LAW-10", "value": "443", "unit": "EUR thousand", "label": "Stades v. Kolin Bank: award", "what": "attr", "subject": "D66", "attr": "award_eur_thousand"}
+{"id": "R-law-10-05", "paper": "LAW-10", "value": "1", "unit": "days", "label": "Stades v. Kolin Bank: length of the hearing", "what": "attr", "subject": "D66", "attr": "hearing_days"}
+{"id": "R-law-10-06", "paper": "LAW-10", "value": "145", "unit": "EUR thousand", "label": "Stades v. Kolin Bank: costs", "what": "attr", "subject": "D66", "attr": "costs_eur_thousand"}
+{"id": "R-law-10-07", "paper": "LAW-10", "value": "504", "unit": "EUR thousand", "label": "Retron v. Nosor Media: award", "what": "attr", "subject": "D43", "attr": "award_eur_thousand"}
+{"id": "R-law-10-08", "paper": "LAW-10", "value": "1", "unit": "days", "label": "Retron v. Nosor Media: length of the hearing", "what": "attr", "subject": "D43", "attr": "hearing_days"}
+{"id": "R-law-10-09", "paper": "LAW-10", "value": "58", "unit": "EUR thousand", "label": "Retron v. Nosor Media: costs", "what": "attr", "subject": "D43", "attr": "costs_eur_thousand"}
+{"id": "R-law-10-10", "paper": "LAW-10", "value": "684", "unit": "EUR thousand", "label": "Hapar v. Brapil Insurance: award", "what": "attr", "subject": "D39", "attr": "award_eur_thousand"}
+{"id": "R-law-10-11", "paper": "LAW-10", "value": "9", "unit": "days", "label": "Hapar v. Brapil Insurance: length of the hearing", "what": "attr", "subject": "D39", "attr": "hearing_days"}
+{"id": "R-law-10-12", "paper": "LAW-10", "value": "122", "unit": "EUR thousand", "label": "Hapar v. Brapil Insurance: costs", "what": "attr", "subject": "D39", "attr": "costs_eur_thousand"}
+{"id": "R-law-10-13", "paper": "LAW-10", "value": "20", "unit": "EUR thousand", "label": "Trabror v. Dikikris Insurance: award", "what": "attr", "subject": "D44", "attr": "award_eur_thousand"}
+{"id": "R-law-10-14", "paper": "LAW-10", "value": "2", "unit": "days", "label": "Trabror v. Dikikris Insurance: length of the hearing", "what": "attr", "subject": "D44", "attr": "hearing_days"}
+{"id": "R-law-10-15", "paper": "LAW-10", "value": "11", "unit": "EUR thousand", "label": "Trabror v. Dikikris Insurance: costs", "what": "attr", "subject": "D44", "attr": "costs_eur_thousand"}
+{"id": "R-law-10-16", "paper": "LAW-10", "value": "87", "unit": "EUR thousand", "label": "Pedim v. Detam Media: award", "what": "attr", "subject": "D38", "attr": "award_eur_thousand"}
+{"id": "R-law-10-17", "paper": "LAW-10", "value": "3", "unit": "days", "label": "Pedim v. Detam Media: length of the hearing", "what": "attr", "subject": "D38", "attr": "hearing_days"}
+{"id": "R-law-10-18", "paper": "LAW-10", "value": "94", "unit": "EUR thousand", "label": "Pedim v. Detam Media: costs", "what": "attr", "subject": "D38", "attr": "costs_eur_thousand"}
+{"id": "LAW-11:D42-relies_on-P1", "paper": "LAW-11", "what": "relation", "subject": "D42", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "LAW-11:D42-distinguishes-D37", "paper": "LAW-11", "what": "relation", "subject": "D42", "relation": "distinguishes", "object": "D37", "role": "claim", "conflict": false}
+{"id": "LAW-11:D61-relies_on-P1", "paper": "LAW-11", "what": "relation", "subject": "D61", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "LAW-11:D44-relies_on-P1", "paper": "LAW-11", "what": "relation", "subject": "D44", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "LAW-11:D42-distinguishes-D38", "paper": "LAW-11", "what": "relation", "subject": "D42", "relation": "distinguishes", "object": "D38", "role": "decoy", "conflict": false}
+{"id": "LAW-11:D60-relies_on-P1", "paper": "LAW-11", "what": "relation", "subject": "D60", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "R-law-11-01", "paper": "LAW-11", "value": "3", "unit": "judges", "label": "Stegrepor v. Hakruze Bank: size of the bench", "what": "attr", "subject": "D61", "attr": "judges"}
+{"id": "R-law-11-02", "paper": "LAW-11", "value": "1", "unit": "EUR thousand", "label": "Stegrepor v. Hakruze Bank: costs order", "what": "attr", "subject": "D61", "attr": "costs_eur_thousand"}
+{"id": "R-law-11-03", "paper": "LAW-11", "value": "32", "unit": "months", "label": "Stegrepor v. Hakruze Bank: time to judgment", "what": "attr", "subject": "D61", "attr": "months_to_judgment"}
+{"id": "R-law-11-04", "paper": "LAW-11", "value": "7", "unit": "days", "label": "Stegrepor v. Hakruze Bank: days of hearing", "what": "attr", "subject": "D61", "attr": "hearing_days"}
+{"id": "R-law-11-05", "paper": "LAW-11", "value": "7", "unit": "judges", "label": "Trabror v. Dikikris Insurance: size of the bench", "what": "attr", "subject": "D44", "attr": "judges"}
+{"id": "R-law-11-06", "paper": "LAW-11", "value": "11", "unit": "EUR thousand", "label": "Trabror v. Dikikris Insurance: costs order", "what": "attr", "subject": "D44", "attr": "costs_eur_thousand"}
+{"id": "R-law-11-07", "paper": "LAW-11", "value": "22", "unit": "months", "label": "Trabror v. Dikikris Insurance: time to judgment", "what": "attr", "subject": "D44", "attr": "months_to_judgment"}
+{"id": "R-law-11-08", "paper": "LAW-11", "value": "2", "unit": "days", "label": "Trabror v. Dikikris Insurance: days of hearing", "what": "attr", "subject": "D44", "attr": "hearing_days"}
+{"id": "R-law-11-09", "paper": "LAW-11", "value": "5", "unit": "judges", "label": "Sostohen v. Vatros Systems: size of the bench", "what": "attr", "subject": "D60", "attr": "judges"}
+{"id": "R-law-11-10", "paper": "LAW-11", "value": "122", "unit": "EUR thousand", "label": "Sostohen v. Vatros Systems: costs order", "what": "attr", "subject": "D60", "attr": "costs_eur_thousand"}
+{"id": "R-law-11-11", "paper": "LAW-11", "value": "12", "unit": "months", "label": "Sostohen v. Vatros Systems: time to judgment", "what": "attr", "subject": "D60", "attr": "months_to_judgment"}
+{"id": "R-law-11-12", "paper": "LAW-11", "value": "2", "unit": "days", "label": "Sostohen v. Vatros Systems: days of hearing", "what": "attr", "subject": "D60", "attr": "hearing_days"}
+{"id": "R-law-11-13", "paper": "LAW-11", "value": "3", "unit": "judges", "label": "Trostotham v. Grefesel Health: size of the bench", "what": "attr", "subject": "D42", "attr": "judges"}
+{"id": "R-law-11-14", "paper": "LAW-11", "value": "130", "unit": "EUR thousand", "label": "Trostotham v. Grefesel Health: costs order", "what": "attr", "subject": "D42", "attr": "costs_eur_thousand"}
+{"id": "R-law-11-15", "paper": "LAW-11", "value": "41", "unit": "months", "label": "Trostotham v. Grefesel Health: time to judgment", "what": "attr", "subject": "D42", "attr": "months_to_judgment"}
+{"id": "R-law-11-16", "paper": "LAW-11", "value": "7", "unit": "days", "label": "Trostotham v. Grefesel Health: days of hearing", "what": "attr", "subject": "D42", "attr": "hearing_days"}
+{"id": "R-law-11-17", "paper": "LAW-11", "value": "1", "unit": "judges", "label": "Mizun v. Manostal Health: size of the bench", "what": "attr", "subject": "D37", "attr": "judges"}
+{"id": "R-law-11-18", "paper": "LAW-11", "value": "56", "unit": "EUR thousand", "label": "Mizun v. Manostal Health: costs order", "what": "attr", "subject": "D37", "attr": "costs_eur_thousand"}
+{"id": "R-law-11-19", "paper": "LAW-11", "value": "5", "unit": "months", "label": "Mizun v. Manostal Health: time to judgment", "what": "attr", "subject": "D37", "attr": "months_to_judgment"}
+{"id": "R-law-11-20", "paper": "LAW-11", "value": "5", "unit": "days", "label": "Mizun v. Manostal Health: days of hearing", "what": "attr", "subject": "D37", "attr": "hearing_days"}
+{"id": "R-law-11-21", "paper": "LAW-11", "value": "5", "unit": "judges", "label": "Pedim v. Detam Media: size of the bench", "what": "attr", "subject": "D38", "attr": "judges"}
+{"id": "R-law-11-22", "paper": "LAW-11", "value": "94", "unit": "EUR thousand", "label": "Pedim v. Detam Media: costs order", "what": "attr", "subject": "D38", "attr": "costs_eur_thousand"}
+{"id": "R-law-11-23", "paper": "LAW-11", "value": "28", "unit": "months", "label": "Pedim v. Detam Media: time to judgment", "what": "attr", "subject": "D38", "attr": "months_to_judgment"}
+{"id": "R-law-11-24", "paper": "LAW-11", "value": "3", "unit": "days", "label": "Pedim v. Detam Media: days of hearing", "what": "attr", "subject": "D38", "attr": "hearing_days"}
+{"id": "LAW-14:D2-relies_on-P1", "paper": "LAW-14", "what": "relation", "subject": "D2", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "LAW-14:D2-distinguishes-D1", "paper": "LAW-14", "what": "relation", "subject": "D2", "relation": "distinguishes", "object": "D1", "role": "claim", "conflict": false}
+{"id": "LAW-14:D69-relies_on-P1", "paper": "LAW-14", "what": "relation", "subject": "D69", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "LAW-14:D3-relies_on-P1", "paper": "LAW-14", "what": "relation", "subject": "D3", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "LAW-14:D2-distinguishes-D46", "paper": "LAW-14", "what": "relation", "subject": "D2", "relation": "distinguishes", "object": "D46", "role": "decoy", "conflict": false}
+{"id": "LAW-14:D68-relies_on-P1", "paper": "LAW-14", "what": "relation", "subject": "D68", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "R-law-14-01", "paper": "LAW-14", "value": "162", "unit": "EUR thousand", "label": "Fakes v. Sebovim Insurance: costs", "what": "attr", "subject": "D69", "attr": "costs_eur_thousand"}
+{"id": "R-law-14-02", "paper": "LAW-14", "value": "634", "unit": "EUR thousand", "label": "Fakes v. Sebovim Insurance: damages awarded", "what": "attr", "subject": "D69", "attr": "award_eur_thousand"}
+{"id": "R-law-14-03", "paper": "LAW-14", "value": "70", "unit": "pages", "label": "Fakes v. Sebovim Insurance: judgment length", "what": "attr", "subject": "D69", "attr": "pages"}
+{"id": "R-law-14-04", "paper": "LAW-14", "value": "3", "unit": "claimants", "label": "Fakes v. Sebovim Insurance: number of claimants", "what": "attr", "subject": "D69", "attr": "claimants"}
+{"id": "R-law-14-05", "paper": "LAW-14", "value": "102", "unit": "EUR thousand", "label": "Zudur v. Stupus Health: costs", "what": "attr", "subject": "D2", "attr": "costs_eur_thousand"}
+{"id": "R-law-14-06", "paper": "LAW-14", "value": "787", "unit": "EUR thousand", "label": "Zudur v. Stupus Health: damages awarded", "what": "attr", "subject": "D2", "attr": "award_eur_thousand"}
+{"id": "R-law-14-07", "paper": "LAW-14", "value": "146", "unit": "pages", "label": "Zudur v. Stupus Health: judgment length", "what": "attr", "subject": "D2", "attr": "pages"}
+{"id": "R-law-14-08", "paper": "LAW-14", "value": "11", "unit": "claimants", "label": "Zudur v. Stupus Health: number of claimants", "what": "attr", "subject": "D2", "attr": "claimants"}
+{"id": "R-law-14-09", "paper": "LAW-14", "value": "155", "unit": "EUR thousand", "label": "Sadepo v. Rubrothes Bank: costs", "what": "attr", "subject": "D1", "attr": "costs_eur_thousand"}
+{"id": "R-law-14-10", "paper": "LAW-14", "value": "640", "unit": "EUR thousand", "label": "Sadepo v. Rubrothes Bank: damages awarded", "what": "attr", "subject": "D1", "attr": "award_eur_thousand"}
+{"id": "R-law-14-11", "paper": "LAW-14", "value": "9", "unit": "pages", "label": "Sadepo v. Rubrothes Bank: judgment length", "what": "attr", "subject": "D1", "attr": "pages"}
+{"id": "R-law-14-12", "paper": "LAW-14", "value": "7", "unit": "claimants", "label": "Sadepo v. Rubrothes Bank: number of claimants", "what": "attr", "subject": "D1", "attr": "claimants"}
+{"id": "R-law-14-13", "paper": "LAW-14", "value": "138", "unit": "EUR thousand", "label": "Drabren v. Borel Bank: costs", "what": "attr", "subject": "D46", "attr": "costs_eur_thousand"}
+{"id": "R-law-14-14", "paper": "LAW-14", "value": "169", "unit": "EUR thousand", "label": "Drabren v. Borel Bank: damages awarded", "what": "attr", "subject": "D46", "attr": "award_eur_thousand"}
+{"id": "R-law-14-15", "paper": "LAW-14", "value": "45", "unit": "pages", "label": "Drabren v. Borel Bank: judgment length", "what": "attr", "subject": "D46", "attr": "pages"}
+{"id": "R-law-14-16", "paper": "LAW-14", "value": "5", "unit": "claimants", "label": "Drabren v. Borel Bank: number of claimants", "what": "attr", "subject": "D46", "attr": "claimants"}
+{"id": "R-law-14-17", "paper": "LAW-14", "value": "113", "unit": "EUR thousand", "label": "Pomuthel v. Hemem Media: costs", "what": "attr", "subject": "D3", "attr": "costs_eur_thousand"}
+{"id": "R-law-14-18", "paper": "LAW-14", "value": "862", "unit": "EUR thousand", "label": "Pomuthel v. Hemem Media: damages awarded", "what": "attr", "subject": "D3", "attr": "award_eur_thousand"}
+{"id": "R-law-14-19", "paper": "LAW-14", "value": "29", "unit": "pages", "label": "Pomuthel v. Hemem Media: judgment length", "what": "attr", "subject": "D3", "attr": "pages"}
+{"id": "R-law-14-20", "paper": "LAW-14", "value": "10", "unit": "claimants", "label": "Pomuthel v. Hemem Media: number of claimants", "what": "attr", "subject": "D3", "attr": "claimants"}
+{"id": "R-law-14-21", "paper": "LAW-14", "value": "33", "unit": "EUR thousand", "label": "Dogekrem v. Gikriso Media: costs", "what": "attr", "subject": "D68", "attr": "costs_eur_thousand"}
+{"id": "R-law-14-22", "paper": "LAW-14", "value": "587", "unit": "EUR thousand", "label": "Dogekrem v. Gikriso Media: damages awarded", "what": "attr", "subject": "D68", "attr": "award_eur_thousand"}
+{"id": "R-law-14-23", "paper": "LAW-14", "value": "36", "unit": "pages", "label": "Dogekrem v. Gikriso Media: judgment length", "what": "attr", "subject": "D68", "attr": "pages"}
+{"id": "R-law-14-24", "paper": "LAW-14", "value": "3", "unit": "claimants", "label": "Dogekrem v. Gikriso Media: number of claimants", "what": "attr", "subject": "D68", "attr": "claimants"}
+{"id": "LAW-15:D3-relies_on-P1", "paper": "LAW-15", "what": "relation", "subject": "D3", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "LAW-15:D3-distinguishes-D2", "paper": "LAW-15", "what": "relation", "subject": "D3", "relation": "distinguishes", "object": "D2", "role": "claim", "conflict": false}
+{"id": "LAW-15:D52-relies_on-P2", "paper": "LAW-15", "what": "relation", "subject": "D52", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "LAW-15:D4-relies_on-P1", "paper": "LAW-15", "what": "relation", "subject": "D4", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "LAW-15:D3-distinguishes-D1", "paper": "LAW-15", "what": "relation", "subject": "D3", "relation": "distinguishes", "object": "D1", "role": "decoy", "conflict": false}
+{"id": "LAW-15:D51-relies_on-P2", "paper": "LAW-15", "what": "relation", "subject": "D51", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "R-law-15-01", "paper": "LAW-15", "value": "10", "unit": "pages", "label": "Drudetos v. Grostum Bank: length of the judgment", "what": "attr", "subject": "D51", "attr": "pages"}
+{"id": "R-law-15-02", "paper": "LAW-15", "value": "434", "unit": "EUR thousand", "label": "Drudetos v. Grostum Bank: sum awarded", "what": "attr", "subject": "D51", "attr": "award_eur_thousand"}
+{"id": "R-law-15-03", "paper": "LAW-15", "value": "3", "unit": "judges", "label": "Drudetos v. Grostum Bank: judges", "what": "attr", "subject": "D51", "attr": "judges"}
+{"id": "R-law-15-04", "paper": "LAW-15", "value": "29", "unit": "pages", "label": "Pomuthel v. Hemem Media: length of the judgment", "what": "attr", "subject": "D3", "attr": "pages"}
+{"id": "R-law-15-05", "paper": "LAW-15", "value": "862", "unit": "EUR thousand", "label": "Pomuthel v. Hemem Media: sum awarded", "what": "attr", "subject": "D3", "attr": "award_eur_thousand"}
+{"id": "R-law-15-06", "paper": "LAW-15", "value": "5", "unit": "judges", "label": "Pomuthel v. Hemem Media: judges", "what": "attr", "subject": "D3", "attr": "judges"}
+{"id": "R-law-15-07", "paper": "LAW-15", "value": "9", "unit": "pages", "label": "Sadepo v. Rubrothes Bank: length of the judgment", "what": "attr", "subject": "D1", "attr": "pages"}
+{"id": "R-law-15-08", "paper": "LAW-15", "value": "640", "unit": "EUR thousand", "label": "Sadepo v. Rubrothes Bank: sum awarded", "what": "attr", "subject": "D1", "attr": "award_eur_thousand"}
+{"id": "R-law-15-09", "paper": "LAW-15", "value": "7", "unit": "judges", "label": "Sadepo v. Rubrothes Bank: judges", "what": "attr", "subject": "D1", "attr": "judges"}
+{"id": "R-law-15-10", "paper": "LAW-15", "value": "50", "unit": "pages", "label": "Kuhizun v. Trefezer Insurance: length of the judgment", "what": "attr", "subject": "D4", "attr": "pages"}
+{"id": "R-law-15-11", "paper": "LAW-15", "value": "121", "unit": "EUR thousand", "label": "Kuhizun v. Trefezer Insurance: sum awarded", "what": "attr", "subject": "D4", "attr": "award_eur_thousand"}
+{"id": "R-law-15-12", "paper": "LAW-15", "value": "3", "unit": "judges", "label": "Kuhizun v. Trefezer Insurance: judges", "what": "attr", "subject": "D4", "attr": "judges"}
+{"id": "R-law-15-13", "paper": "LAW-15", "value": "122", "unit": "pages", "label": "Fogol v. Kufen Health: length of the judgment", "what": "attr", "subject": "D52", "attr": "pages"}
+{"id": "R-law-15-14", "paper": "LAW-15", "value": "582", "unit": "EUR thousand", "label": "Fogol v. Kufen Health: sum awarded", "what": "attr", "subject": "D52", "attr": "award_eur_thousand"}
+{"id": "R-law-15-15", "paper": "LAW-15", "value": "5", "unit": "judges", "label": "Fogol v. Kufen Health: judges", "what": "attr", "subject": "D52", "attr": "judges"}
+{"id": "R-law-15-16", "paper": "LAW-15", "value": "146", "unit": "pages", "label": "Zudur v. Stupus Health: length of the judgment", "what": "attr", "subject": "D2", "attr": "pages"}
+{"id": "R-law-15-17", "paper": "LAW-15", "value": "787", "unit": "EUR thousand", "label": "Zudur v. Stupus Health: sum awarded", "what": "attr", "subject": "D2", "attr": "award_eur_thousand"}
+{"id": "R-law-15-18", "paper": "LAW-15", "value": "3", "unit": "judges", "label": "Zudur v. Stupus Health: judges", "what": "attr", "subject": "D2", "attr": "judges"}
+{"id": "LAW-17:D38-relies_on-P1", "paper": "LAW-17", "what": "relation", "subject": "D38", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "LAW-17:D38-distinguishes-D33", "paper": "LAW-17", "what": "relation", "subject": "D38", "relation": "distinguishes", "object": "D33", "role": "claim", "conflict": false}
+{"id": "LAW-17:D68-relies_on-P1", "paper": "LAW-17", "what": "relation", "subject": "D68", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "LAW-17:D38-relies_on-P2", "paper": "LAW-17", "what": "relation", "subject": "D38", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "LAW-17:D68-relies_on-P2", "paper": "LAW-17", "what": "relation", "subject": "D68", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "LAW-17:D69-relies_on-P1", "paper": "LAW-17", "what": "relation", "subject": "D69", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "R-law-17-01", "paper": "LAW-17", "value": "70", "unit": "pages", "label": "Fakes v. Sebovim Insurance: pages", "what": "attr", "subject": "D69", "attr": "pages"}
+{"id": "R-law-17-02", "paper": "LAW-17", "value": "634", "unit": "EUR thousand", "label": "Fakes v. Sebovim Insurance: sum awarded", "what": "attr", "subject": "D69", "attr": "award_eur_thousand"}
+{"id": "R-law-17-03", "paper": "LAW-17", "value": "5", "unit": "days", "label": "Fakes v. Sebovim Insurance: hearing days", "what": "attr", "subject": "D69", "attr": "hearing_days"}
+{"id": "R-law-17-04", "paper": "LAW-17", "value": "145", "unit": "pages", "label": "Pedim v. Detam Media: pages", "what": "attr", "subject": "D38", "attr": "pages"}
+{"id": "R-law-17-05", "paper": "LAW-17", "value": "87", "unit": "EUR thousand", "label": "Pedim v. Detam Media: sum awarded", "what": "attr", "subject": "D38", "attr": "award_eur_thousand"}
+{"id": "R-law-17-06", "paper": "LAW-17", "value": "3", "unit": "days", "label": "Pedim v. Detam Media: hearing days", "what": "attr", "subject": "D38", "attr": "hearing_days"}
+{"id": "R-law-17-07", "paper": "LAW-17", "value": "124", "unit": "pages", "label": "Krodos v. Pavus Media: pages", "what": "attr", "subject": "D33", "attr": "pages"}
+{"id": "R-law-17-08", "paper": "LAW-17", "value": "375", "unit": "EUR thousand", "label": "Krodos v. Pavus Media: sum awarded", "what": "attr", "subject": "D33", "attr": "award_eur_thousand"}
+{"id": "R-law-17-09", "paper": "LAW-17", "value": "7", "unit": "days", "label": "Krodos v. Pavus Media: hearing days", "what": "attr", "subject": "D33", "attr": "hearing_days"}
+{"id": "R-law-17-10", "paper": "LAW-17", "value": "36", "unit": "pages", "label": "Dogekrem v. Gikriso Media: pages", "what": "attr", "subject": "D68", "attr": "pages"}
+{"id": "R-law-17-11", "paper": "LAW-17", "value": "587", "unit": "EUR thousand", "label": "Dogekrem v. Gikriso Media: sum awarded", "what": "attr", "subject": "D68", "attr": "award_eur_thousand"}
+{"id": "R-law-17-12", "paper": "LAW-17", "value": "2", "unit": "days", "label": "Dogekrem v. Gikriso Media: hearing days", "what": "attr", "subject": "D68", "attr": "hearing_days"}
+{"id": "LAW-18:D16-relies_on-P1", "paper": "LAW-18", "what": "relation", "subject": "D16", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "LAW-18:D16-distinguishes-D1", "paper": "LAW-18", "what": "relation", "subject": "D16", "relation": "distinguishes", "object": "D1", "role": "claim", "conflict": false}
+{"id": "LAW-18:D73-relies_on-P2", "paper": "LAW-18", "what": "relation", "subject": "D73", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "LAW-18:D16-relies_on-P2", "paper": "LAW-18", "what": "relation", "subject": "D16", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "LAW-18:D73-relies_on-P1", "paper": "LAW-18", "what": "relation", "subject": "D73", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "LAW-18:D72-relies_on-P2", "paper": "LAW-18", "what": "relation", "subject": "D72", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "R-law-18-01", "paper": "LAW-18", "value": "4", "unit": "days", "label": "Gathana v. Kristur Media: length of the hearing", "what": "attr", "subject": "D73", "attr": "hearing_days"}
+{"id": "R-law-18-02", "paper": "LAW-18", "value": "1", "unit": "claimants", "label": "Gathana v. Kristur Media: claimants", "what": "attr", "subject": "D73", "attr": "claimants"}
+{"id": "R-law-18-03", "paper": "LAW-18", "value": "159", "unit": "pages", "label": "Gathana v. Kristur Media: judgment length", "what": "attr", "subject": "D73", "attr": "pages"}
+{"id": "R-law-18-04", "paper": "LAW-18", "value": "86", "unit": "EUR thousand", "label": "Gathana v. Kristur Media: costs awarded", "what": "attr", "subject": "D73", "attr": "costs_eur_thousand"}
+{"id": "R-law-18-05", "paper": "LAW-18", "value": "1", "unit": "days", "label": "Medar v. Truvin Bank: length of the hearing", "what": "attr", "subject": "D16", "attr": "hearing_days"}
+{"id": "R-law-18-06", "paper": "LAW-18", "value": "5", "unit": "claimants", "label": "Medar v. Truvin Bank: claimants", "what": "attr", "subject": "D16", "attr": "claimants"}
+{"id": "R-law-18-07", "paper": "LAW-18", "value": "27", "unit": "pages", "label": "Medar v. Truvin Bank: judgment length", "what": "attr", "subject": "D16", "attr": "pages"}
+{"id": "R-law-18-08", "paper": "LAW-18", "value": "54", "unit": "EUR thousand", "label": "Medar v. Truvin Bank: costs awarded", "what": "attr", "subject": "D16", "attr": "costs_eur_thousand"}
+{"id": "R-law-18-09", "paper": "LAW-18", "value": "6", "unit": "days", "label": "Tredrer v. Rikrus Health: length of the hearing", "what": "attr", "subject": "D72", "attr": "hearing_days"}
+{"id": "R-law-18-10", "paper": "LAW-18", "value": "7", "unit": "claimants", "label": "Tredrer v. Rikrus Health: claimants", "what": "attr", "subject": "D72", "attr": "claimants"}
+{"id": "R-law-18-11", "paper": "LAW-18", "value": "132", "unit": "pages", "label": "Tredrer v. Rikrus Health: judgment length", "what": "attr", "subject": "D72", "attr": "pages"}
+{"id": "R-law-18-12", "paper": "LAW-18", "value": "55", "unit": "EUR thousand", "label": "Tredrer v. Rikrus Health: costs awarded", "what": "attr", "subject": "D72", "attr": "costs_eur_thousand"}
+{"id": "R-law-18-13", "paper": "LAW-18", "value": "3", "unit": "days", "label": "Sadepo v. Rubrothes Bank: length of the hearing", "what": "attr", "subject": "D1", "attr": "hearing_days"}
+{"id": "R-law-18-14", "paper": "LAW-18", "value": "7", "unit": "claimants", "label": "Sadepo v. Rubrothes Bank: claimants", "what": "attr", "subject": "D1", "attr": "claimants"}
+{"id": "R-law-18-15", "paper": "LAW-18", "value": "9", "unit": "pages", "label": "Sadepo v. Rubrothes Bank: judgment length", "what": "attr", "subject": "D1", "attr": "pages"}
+{"id": "R-law-18-16", "paper": "LAW-18", "value": "155", "unit": "EUR thousand", "label": "Sadepo v. Rubrothes Bank: costs awarded", "what": "attr", "subject": "D1", "attr": "costs_eur_thousand"}
+{"id": "LAW-20:D31-relies_on-P2", "paper": "LAW-20", "what": "relation", "subject": "D31", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "LAW-20:D34-relies_on-P1", "paper": "LAW-20", "what": "relation", "subject": "D34", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "LAW-20:D34-distinguishes-D1", "paper": "LAW-20", "what": "relation", "subject": "D34", "relation": "distinguishes", "object": "D1", "role": "claim", "conflict": false}
+{"id": "LAW-20:D31-relies_on-P1", "paper": "LAW-20", "what": "relation", "subject": "D31", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "LAW-20:D34-relies_on-P2", "paper": "LAW-20", "what": "relation", "subject": "D34", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "LAW-20:D33-relies_on-P1", "paper": "LAW-20", "what": "relation", "subject": "D33", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "R-law-20-01", "paper": "LAW-20", "value": "11", "unit": "claimants", "label": "Krodos v. Pavus Media: claimants", "what": "attr", "subject": "D33", "attr": "claimants"}
+{"id": "R-law-20-02", "paper": "LAW-20", "value": "375", "unit": "EUR thousand", "label": "Krodos v. Pavus Media: sum awarded", "what": "attr", "subject": "D33", "attr": "award_eur_thousand"}
+{"id": "R-law-20-03", "paper": "LAW-20", "value": "12", "unit": "claimants", "label": "Stonan v. Tredum Insurance: claimants", "what": "attr", "subject": "D34", "attr": "claimants"}
+{"id": "R-law-20-04", "paper": "LAW-20", "value": "25", "unit": "EUR thousand", "label": "Stonan v. Tredum Insurance: sum awarded", "what": "attr", "subject": "D34", "attr": "award_eur_thousand"}
+{"id": "R-law-20-05", "paper": "LAW-20", "value": "7", "unit": "claimants", "label": "Sadepo v. Rubrothes Bank: claimants", "what": "attr", "subject": "D1", "attr": "claimants"}
+{"id": "R-law-20-06", "paper": "LAW-20", "value": "640", "unit": "EUR thousand", "label": "Sadepo v. Rubrothes Bank: sum awarded", "what": "attr", "subject": "D1", "attr": "award_eur_thousand"}
+{"id": "R-law-20-07", "paper": "LAW-20", "value": "6", "unit": "claimants", "label": "Dibres v. Hastas Bank: claimants", "what": "attr", "subject": "D31", "attr": "claimants"}
+{"id": "R-law-20-08", "paper": "LAW-20", "value": "250", "unit": "EUR thousand", "label": "Dibres v. Hastas Bank: sum awarded", "what": "attr", "subject": "D31", "attr": "award_eur_thousand"}
+{"id": "LAW-23:D48-relies_on-P2", "paper": "LAW-23", "what": "relation", "subject": "D48", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "LAW-23:D9-relies_on-P1", "paper": "LAW-23", "what": "relation", "subject": "D9", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "LAW-23:D9-distinguishes-D3", "paper": "LAW-23", "what": "relation", "subject": "D9", "relation": "distinguishes", "object": "D3", "role": "claim", "conflict": false}
+{"id": "LAW-23:D48-relies_on-P1", "paper": "LAW-23", "what": "relation", "subject": "D48", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "LAW-23:D9-relies_on-P2", "paper": "LAW-23", "what": "relation", "subject": "D9", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "LAW-23:D9-distinguishes-D4", "paper": "LAW-23", "what": "relation", "subject": "D9", "relation": "distinguishes", "object": "D4", "role": "decoy", "conflict": false}
+{"id": "R-law-23-01", "paper": "LAW-23", "value": "3", "unit": "days", "label": "Gothukur v. Didota Insurance: days of hearing", "what": "attr", "subject": "D9", "attr": "hearing_days"}
+{"id": "R-law-23-02", "paper": "LAW-23", "value": "19", "unit": "months", "label": "Gothukur v. Didota Insurance: duration of the proceedings", "what": "attr", "subject": "D9", "attr": "months_to_judgment"}
+{"id": "R-law-23-03", "paper": "LAW-23", "value": "1", "unit": "claimants", "label": "Gothukur v. Didota Insurance: number of claimants", "what": "attr", "subject": "D9", "attr": "claimants"}
+{"id": "R-law-23-04", "paper": "LAW-23", "value": "9", "unit": "days", "label": "Kuhizun v. Trefezer Insurance: days of hearing", "what": "attr", "subject": "D4", "attr": "hearing_days"}
+{"id": "R-law-23-05", "paper": "LAW-23", "value": "12", "unit": "months", "label": "Kuhizun v. Trefezer Insurance: duration of the proceedings", "what": "attr", "subject": "D4", "attr": "months_to_judgment"}
+{"id": "R-law-23-06", "paper": "LAW-23", "value": "3", "unit": "claimants", "label": "Kuhizun v. Trefezer Insurance: number of claimants", "what": "attr", "subject": "D4", "attr": "claimants"}
+{"id": "R-law-23-07", "paper": "LAW-23", "value": "9", "unit": "days", "label": "Brufegro v. Zogrus Media: days of hearing", "what": "attr", "subject": "D48", "attr": "hearing_days"}
+{"id": "R-law-23-08", "paper": "LAW-23", "value": "26", "unit": "months", "label": "Brufegro v. Zogrus Media: duration of the proceedings", "what": "attr", "subject": "D48", "attr": "months_to_judgment"}
+{"id": "R-law-23-09", "paper": "LAW-23", "value": "6", "unit": "claimants", "label": "Brufegro v. Zogrus Media: number of claimants", "what": "attr", "subject": "D48", "attr": "claimants"}
+{"id": "R-law-23-10", "paper": "LAW-23", "value": "1", "unit": "days", "label": "Pomuthel v. Hemem Media: days of hearing", "what": "attr", "subject": "D3", "attr": "hearing_days"}
+{"id": "R-law-23-11", "paper": "LAW-23", "value": "4", "unit": "months", "label": "Pomuthel v. Hemem Media: duration of the proceedings", "what": "attr", "subject": "D3", "attr": "months_to_judgment"}
+{"id": "R-law-23-12", "paper": "LAW-23", "value": "10", "unit": "claimants", "label": "Pomuthel v. Hemem Media: number of claimants", "what": "attr", "subject": "D3", "attr": "claimants"}
+{"id": "LAW-27:D19-relies_on-P1", "paper": "LAW-27", "what": "relation", "subject": "D19", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "LAW-27:D47-relies_on-P1", "paper": "LAW-27", "what": "relation", "subject": "D47", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "LAW-27:D19-distinguishes-D18", "paper": "LAW-27", "what": "relation", "subject": "D19", "relation": "distinguishes", "object": "D18", "role": "claim", "conflict": false}
+{"id": "LAW-27:D18-relies_on-P1", "paper": "LAW-27", "what": "relation", "subject": "D18", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "LAW-27:D48-relies_on-P1", "paper": "LAW-27", "what": "relation", "subject": "D48", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "LAW-27:D19-distinguishes-D17", "paper": "LAW-27", "what": "relation", "subject": "D19", "relation": "distinguishes", "object": "D17", "role": "decoy", "conflict": false}
+{"id": "R-law-27-01", "paper": "LAW-27", "value": "4", "unit": "claimants", "label": "Drusethis v. Thuthiki Insurance: number of claimants", "what": "attr", "subject": "D19", "attr": "claimants"}
+{"id": "R-law-27-02", "paper": "LAW-27", "value": "31", "unit": "months", "label": "Drusethis v. Thuthiki Insurance: time to judgment", "what": "attr", "subject": "D19", "attr": "months_to_judgment"}
+{"id": "R-law-27-03", "paper": "LAW-27", "value": "4", "unit": "days", "label": "Drusethis v. Thuthiki Insurance: hearing days", "what": "attr", "subject": "D19", "attr": "hearing_days"}
+{"id": "R-law-27-04", "paper": "LAW-27", "value": "7", "unit": "judges", "label": "Drusethis v. Thuthiki Insurance: size of the bench", "what": "attr", "subject": "D19", "attr": "judges"}
+{"id": "R-law-27-05", "paper": "LAW-27", "value": "123", "unit": "pages", "label": "Drusethis v. Thuthiki Insurance: pages", "what": "attr", "subject": "D19", "attr": "pages"}
+{"id": "R-law-27-06", "paper": "LAW-27", "value": "6", "unit": "claimants", "label": "Lofilom v. Rizal Media: number of claimants", "what": "attr", "subject": "D18", "attr": "claimants"}
+{"id": "R-law-27-07", "paper": "LAW-27", "value": "18", "unit": "months", "label": "Lofilom v. Rizal Media: time to judgment", "what": "attr", "subject": "D18", "attr": "months_to_judgment"}
+{"id": "R-law-27-08", "paper": "LAW-27", "value": "7", "unit": "days", "label": "Lofilom v. Rizal Media: hearing days", "what": "attr", "subject": "D18", "attr": "hearing_days"}
+{"id": "R-law-27-09", "paper": "LAW-27", "value": "5", "unit": "judges", "label": "Lofilom v. Rizal Media: size of the bench", "what": "attr", "subject": "D18", "attr": "judges"}
+{"id": "R-law-27-10", "paper": "LAW-27", "value": "82", "unit": "pages", "label": "Lofilom v. Rizal Media: pages", "what": "attr", "subject": "D18", "attr": "pages"}
+{"id": "R-law-27-11", "paper": "LAW-27", "value": "6", "unit": "claimants", "label": "Brufegro v. Zogrus Media: number of claimants", "what": "attr", "subject": "D48", "attr": "claimants"}
+{"id": "R-law-27-12", "paper": "LAW-27", "value": "26", "unit": "months", "label": "Brufegro v. Zogrus Media: time to judgment", "what": "attr", "subject": "D48", "attr": "months_to_judgment"}
+{"id": "R-law-27-13", "paper": "LAW-27", "value": "9", "unit": "days", "label": "Brufegro v. Zogrus Media: hearing days", "what": "attr", "subject": "D48", "attr": "hearing_days"}
+{"id": "R-law-27-14", "paper": "LAW-27", "value": "1", "unit": "judges", "label": "Brufegro v. Zogrus Media: size of the bench", "what": "attr", "subject": "D48", "attr": "judges"}
+{"id": "R-law-27-15", "paper": "LAW-27", "value": "151", "unit": "pages", "label": "Brufegro v. Zogrus Media: pages", "what": "attr", "subject": "D48", "attr": "pages"}
+{"id": "R-law-27-16", "paper": "LAW-27", "value": "8", "unit": "claimants", "label": "Lolahan v. Rikroben Health: number of claimants", "what": "attr", "subject": "D47", "attr": "claimants"}
+{"id": "R-law-27-17", "paper": "LAW-27", "value": "6", "unit": "months", "label": "Lolahan v. Rikroben Health: time to judgment", "what": "attr", "subject": "D47", "attr": "months_to_judgment"}
+{"id": "R-law-27-18", "paper": "LAW-27", "value": "1", "unit": "days", "label": "Lolahan v. Rikroben Health: hearing days", "what": "attr", "subject": "D47", "attr": "hearing_days"}
+{"id": "R-law-27-19", "paper": "LAW-27", "value": "1", "unit": "judges", "label": "Lolahan v. Rikroben Health: size of the bench", "what": "attr", "subject": "D47", "attr": "judges"}
+{"id": "R-law-27-20", "paper": "LAW-27", "value": "15", "unit": "pages", "label": "Lolahan v. Rikroben Health: pages", "what": "attr", "subject": "D47", "attr": "pages"}
+{"id": "R-law-27-21", "paper": "LAW-27", "value": "1", "unit": "claimants", "label": "Sunen v. Thegom Health: number of claimants", "what": "attr", "subject": "D17", "attr": "claimants"}
+{"id": "R-law-27-22", "paper": "LAW-27", "value": "31", "unit": "months", "label": "Sunen v. Thegom Health: time to judgment", "what": "attr", "subject": "D17", "attr": "months_to_judgment"}
+{"id": "R-law-27-23", "paper": "LAW-27", "value": "2", "unit": "days", "label": "Sunen v. Thegom Health: hearing days", "what": "attr", "subject": "D17", "attr": "hearing_days"}
+{"id": "R-law-27-24", "paper": "LAW-27", "value": "3", "unit": "judges", "label": "Sunen v. Thegom Health: size of the bench", "what": "attr", "subject": "D17", "attr": "judges"}
+{"id": "R-law-27-25", "paper": "LAW-27", "value": "69", "unit": "pages", "label": "Sunen v. Thegom Health: pages", "what": "attr", "subject": "D17", "attr": "pages"}
+{"id": "LAW-31:D24-relies_on-P2", "paper": "LAW-31", "what": "relation", "subject": "D24", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "LAW-31:D71-relies_on-P2", "paper": "LAW-31", "what": "relation", "subject": "D71", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "LAW-31:D24-distinguishes-D19", "paper": "LAW-31", "what": "relation", "subject": "D24", "relation": "distinguishes", "object": "D19", "role": "claim", "conflict": false}
+{"id": "LAW-31:D25-relies_on-P2", "paper": "LAW-31", "what": "relation", "subject": "D25", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "LAW-31:D72-relies_on-P2", "paper": "LAW-31", "what": "relation", "subject": "D72", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "LAW-31:D24-distinguishes-D18", "paper": "LAW-31", "what": "relation", "subject": "D24", "relation": "distinguishes", "object": "D18", "role": "decoy", "conflict": false}
+{"id": "R-law-31-01", "paper": "LAW-31", "value": "126", "unit": "pages", "label": "Bretha v. Ladem Bank: length of the judgment", "what": "attr", "subject": "D71", "attr": "pages"}
+{"id": "R-law-31-02", "paper": "LAW-31", "value": "100", "unit": "EUR thousand", "label": "Bretha v. Ladem Bank: costs order", "what": "attr", "subject": "D71", "attr": "costs_eur_thousand"}
+{"id": "R-law-31-03", "paper": "LAW-31", "value": "6", "unit": "days", "label": "Bretha v. Ladem Bank: hearing days", "what": "attr", "subject": "D71", "attr": "hearing_days"}
+{"id": "R-law-31-04", "paper": "LAW-31", "value": "708", "unit": "EUR thousand", "label": "Bretha v. Ladem Bank: damages awarded", "what": "attr", "subject": "D71", "attr": "award_eur_thousand"}
+{"id": "R-law-31-05", "paper": "LAW-31", "value": "44", "unit": "months", "label": "Bretha v. Ladem Bank: duration of the proceedings", "what": "attr", "subject": "D71", "attr": "months_to_judgment"}
+{"id": "R-law-31-06", "paper": "LAW-31", "value": "22", "unit": "pages", "label": "Zothopar v. Bramotrer Insurance: length of the judgment", "what": "attr", "subject": "D24", "attr": "pages"}
+{"id": "R-law-31-07", "paper": "LAW-31", "value": "46", "unit": "EUR thousand", "label": "Zothopar v. Bramotrer Insurance: costs order", "what": "attr", "subject": "D24", "attr": "costs_eur_thousand"}
+{"id": "R-law-31-08", "paper": "LAW-31", "value": "3", "unit": "days", "label": "Zothopar v. Bramotrer Insurance: hearing days", "what": "attr", "subject": "D24", "attr": "hearing_days"}
+{"id": "R-law-31-09", "paper": "LAW-31", "value": "403", "unit": "EUR thousand", "label": "Zothopar v. Bramotrer Insurance: damages awarded", "what": "attr", "subject": "D24", "attr": "award_eur_thousand"}
+{"id": "R-law-31-10", "paper": "LAW-31", "value": "24", "unit": "months", "label": "Zothopar v. Bramotrer Insurance: duration of the proceedings", "what": "attr", "subject": "D24", "attr": "months_to_judgment"}
+{"id": "R-law-31-11", "paper": "LAW-31", "value": "82", "unit": "pages", "label": "Lofilom v. Rizal Media: length of the judgment", "what": "attr", "subject": "D18", "attr": "pages"}
+{"id": "R-law-31-12", "paper": "LAW-31", "value": "15", "unit": "EUR thousand", "label": "Lofilom v. Rizal Media: costs order", "what": "attr", "subject": "D18", "attr": "costs_eur_thousand"}
+{"id": "R-law-31-13", "paper": "LAW-31", "value": "7", "unit": "days", "label": "Lofilom v. Rizal Media: hearing days", "what": "attr", "subject": "D18", "attr": "hearing_days"}
+{"id": "R-law-31-14", "paper": "LAW-31", "value": "362", "unit": "EUR thousand", "label": "Lofilom v. Rizal Media: damages awarded", "what": "attr", "subject": "D18", "attr": "award_eur_thousand"}
+{"id": "R-law-31-15", "paper": "LAW-31", "value": "18", "unit": "months", "label": "Lofilom v. Rizal Media: duration of the proceedings", "what": "attr", "subject": "D18", "attr": "months_to_judgment"}
+{"id": "R-law-31-16", "paper": "LAW-31", "value": "147", "unit": "pages", "label": "Setrisas v. Tribrim Systems: length of the judgment", "what": "attr", "subject": "D25", "attr": "pages"}
+{"id": "R-law-31-17", "paper": "LAW-31", "value": "160", "unit": "EUR thousand", "label": "Setrisas v. Tribrim Systems: costs order", "what": "attr", "subject": "D25", "attr": "costs_eur_thousand"}
+{"id": "R-law-31-18", "paper": "LAW-31", "value": "4", "unit": "days", "label": "Setrisas v. Tribrim Systems: hearing days", "what": "attr", "subject": "D25", "attr": "hearing_days"}
+{"id": "R-law-31-19", "paper": "LAW-31", "value": "856", "unit": "EUR thousand", "label": "Setrisas v. Tribrim Systems: damages awarded", "what": "attr", "subject": "D25", "attr": "award_eur_thousand"}
+{"id": "R-law-31-20", "paper": "LAW-31", "value": "35", "unit": "months", "label": "Setrisas v. Tribrim Systems: duration of the proceedings", "what": "attr", "subject": "D25", "attr": "months_to_judgment"}
+{"id": "R-law-31-21", "paper": "LAW-31", "value": "132", "unit": "pages", "label": "Tredrer v. Rikrus Health: length of the judgment", "what": "attr", "subject": "D72", "attr": "pages"}
+{"id": "R-law-31-22", "paper": "LAW-31", "value": "55", "unit": "EUR thousand", "label": "Tredrer v. Rikrus Health: costs order", "what": "attr", "subject": "D72", "attr": "costs_eur_thousand"}
+{"id": "R-law-31-23", "paper": "LAW-31", "value": "6", "unit": "days", "label": "Tredrer v. Rikrus Health: hearing days", "what": "attr", "subject": "D72", "attr": "hearing_days"}
+{"id": "R-law-31-24", "paper": "LAW-31", "value": "661", "unit": "EUR thousand", "label": "Tredrer v. Rikrus Health: damages awarded", "what": "attr", "subject": "D72", "attr": "award_eur_thousand"}
+{"id": "R-law-31-25", "paper": "LAW-31", "value": "24", "unit": "months", "label": "Tredrer v. Rikrus Health: duration of the proceedings", "what": "attr", "subject": "D72", "attr": "months_to_judgment"}
+{"id": "R-law-31-26", "paper": "LAW-31", "value": "123", "unit": "pages", "label": "Drusethis v. Thuthiki Insurance: length of the judgment", "what": "attr", "subject": "D19", "attr": "pages"}
+{"id": "R-law-31-27", "paper": "LAW-31", "value": "75", "unit": "EUR thousand", "label": "Drusethis v. Thuthiki Insurance: costs order", "what": "attr", "subject": "D19", "attr": "costs_eur_thousand"}
+{"id": "R-law-31-28", "paper": "LAW-31", "value": "4", "unit": "days", "label": "Drusethis v. Thuthiki Insurance: hearing days", "what": "attr", "subject": "D19", "attr": "hearing_days"}
+{"id": "R-law-31-29", "paper": "LAW-31", "value": "504", "unit": "EUR thousand", "label": "Drusethis v. Thuthiki Insurance: damages awarded", "what": "attr", "subject": "D19", "attr": "award_eur_thousand"}
+{"id": "R-law-31-30", "paper": "LAW-31", "value": "31", "unit": "months", "label": "Drusethis v. Thuthiki Insurance: duration of the proceedings", "what": "attr", "subject": "D19", "attr": "months_to_judgment"}
+{"id": "LAW-35:D17-relies_on-P1", "paper": "LAW-35", "what": "relation", "subject": "D17", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "LAW-35:D51-relies_on-P2", "paper": "LAW-35", "what": "relation", "subject": "D51", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "LAW-35:D17-distinguishes-D1", "paper": "LAW-35", "what": "relation", "subject": "D17", "relation": "distinguishes", "object": "D1", "role": "claim", "conflict": false}
+{"id": "LAW-35:D18-relies_on-P1", "paper": "LAW-35", "what": "relation", "subject": "D18", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "LAW-35:D52-relies_on-P2", "paper": "LAW-35", "what": "relation", "subject": "D52", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "LAW-35:D17-distinguishes-D46", "paper": "LAW-35", "what": "relation", "subject": "D17", "relation": "distinguishes", "object": "D46", "role": "decoy", "conflict": false}
+{"id": "R-law-35-01", "paper": "LAW-35", "value": "7", "unit": "days", "label": "Fogol v. Kufen Health: hearing days", "what": "attr", "subject": "D52", "attr": "hearing_days"}
+{"id": "R-law-35-02", "paper": "LAW-35", "value": "15", "unit": "months", "label": "Fogol v. Kufen Health: months from filing to judgment", "what": "attr", "subject": "D52", "attr": "months_to_judgment"}
+{"id": "R-law-35-03", "paper": "LAW-35", "value": "5", "unit": "claimants", "label": "Fogol v. Kufen Health: number of claimants", "what": "attr", "subject": "D52", "attr": "claimants"}
+{"id": "R-law-35-04", "paper": "LAW-35", "value": "5", "unit": "judges", "label": "Fogol v. Kufen Health: judges", "what": "attr", "subject": "D52", "attr": "judges"}
+{"id": "R-law-35-05", "paper": "LAW-35", "value": "582", "unit": "EUR thousand", "label": "Fogol v. Kufen Health: damages awarded", "what": "attr", "subject": "D52", "attr": "award_eur_thousand"}
+{"id": "R-law-35-06", "paper": "LAW-35", "value": "7", "unit": "days", "label": "Lofilom v. Rizal Media: hearing days", "what": "attr", "subject": "D18", "attr": "hearing_days"}
+{"id": "R-law-35-07", "paper": "LAW-35", "value": "18", "unit": "months", "label": "Lofilom v. Rizal Media: months from filing to judgment", "what": "attr", "subject": "D18", "attr": "months_to_judgment"}
+{"id": "R-law-35-08", "paper": "LAW-35", "value": "6", "unit": "claimants", "label": "Lofilom v. Rizal Media: number of claimants", "what": "attr", "subject": "D18", "attr": "claimants"}
+{"id": "R-law-35-09", "paper": "LAW-35", "value": "5", "unit": "judges", "label": "Lofilom v. Rizal Media: judges", "what": "attr", "subject": "D18", "attr": "judges"}
+{"id": "R-law-35-10", "paper": "LAW-35", "value": "362", "unit": "EUR thousand", "label": "Lofilom v. Rizal Media: damages awarded", "what": "attr", "subject": "D18", "attr": "award_eur_thousand"}
+{"id": "R-law-35-11", "paper": "LAW-35", "value": "2", "unit": "days", "label": "Sunen v. Thegom Health: hearing days", "what": "attr", "subject": "D17", "attr": "hearing_days"}
+{"id": "R-law-35-12", "paper": "LAW-35", "value": "31", "unit": "months", "label": "Sunen v. Thegom Health: months from filing to judgment", "what": "attr", "subject": "D17", "attr": "months_to_judgment"}
+{"id": "R-law-35-13", "paper": "LAW-35", "value": "1", "unit": "claimants", "label": "Sunen v. Thegom Health: number of claimants", "what": "attr", "subject": "D17", "attr": "claimants"}
+{"id": "R-law-35-14", "paper": "LAW-35", "value": "3", "unit": "judges", "label": "Sunen v. Thegom Health: judges", "what": "attr", "subject": "D17", "attr": "judges"}
+{"id": "R-law-35-15", "paper": "LAW-35", "value": "133", "unit": "EUR thousand", "label": "Sunen v. Thegom Health: damages awarded", "what": "attr", "subject": "D17", "attr": "award_eur_thousand"}
+{"id": "R-law-35-16", "paper": "LAW-35", "value": "1", "unit": "days", "label": "Drabren v. Borel Bank: hearing days", "what": "attr", "subject": "D46", "attr": "hearing_days"}
+{"id": "R-law-35-17", "paper": "LAW-35", "value": "20", "unit": "months", "label": "Drabren v. Borel Bank: months from filing to judgment", "what": "attr", "subject": "D46", "attr": "months_to_judgment"}
+{"id": "R-law-35-18", "paper": "LAW-35", "value": "5", "unit": "claimants", "label": "Drabren v. Borel Bank: number of claimants", "what": "attr", "subject": "D46", "attr": "claimants"}
+{"id": "R-law-35-19", "paper": "LAW-35", "value": "7", "unit": "judges", "label": "Drabren v. Borel Bank: judges", "what": "attr", "subject": "D46", "attr": "judges"}
+{"id": "R-law-35-20", "paper": "LAW-35", "value": "169", "unit": "EUR thousand", "label": "Drabren v. Borel Bank: damages awarded", "what": "attr", "subject": "D46", "attr": "award_eur_thousand"}
+{"id": "R-law-35-21", "paper": "LAW-35", "value": "3", "unit": "days", "label": "Sadepo v. Rubrothes Bank: hearing days", "what": "attr", "subject": "D1", "attr": "hearing_days"}
+{"id": "R-law-35-22", "paper": "LAW-35", "value": "32", "unit": "months", "label": "Sadepo v. Rubrothes Bank: months from filing to judgment", "what": "attr", "subject": "D1", "attr": "months_to_judgment"}
+{"id": "R-law-35-23", "paper": "LAW-35", "value": "7", "unit": "claimants", "label": "Sadepo v. Rubrothes Bank: number of claimants", "what": "attr", "subject": "D1", "attr": "claimants"}
+{"id": "R-law-35-24", "paper": "LAW-35", "value": "7", "unit": "judges", "label": "Sadepo v. Rubrothes Bank: judges", "what": "attr", "subject": "D1", "attr": "judges"}
+{"id": "R-law-35-25", "paper": "LAW-35", "value": "640", "unit": "EUR thousand", "label": "Sadepo v. Rubrothes Bank: damages awarded", "what": "attr", "subject": "D1", "attr": "award_eur_thousand"}
+{"id": "R-law-35-26", "paper": "LAW-35", "value": "1", "unit": "days", "label": "Drudetos v. Grostum Bank: hearing days", "what": "attr", "subject": "D51", "attr": "hearing_days"}
+{"id": "R-law-35-27", "paper": "LAW-35", "value": "15", "unit": "months", "label": "Drudetos v. Grostum Bank: months from filing to judgment", "what": "attr", "subject": "D51", "attr": "months_to_judgment"}
+{"id": "R-law-35-28", "paper": "LAW-35", "value": "10", "unit": "claimants", "label": "Drudetos v. Grostum Bank: number of claimants", "what": "attr", "subject": "D51", "attr": "claimants"}
+{"id": "R-law-35-29", "paper": "LAW-35", "value": "3", "unit": "judges", "label": "Drudetos v. Grostum Bank: judges", "what": "attr", "subject": "D51", "attr": "judges"}
+{"id": "R-law-35-30", "paper": "LAW-35", "value": "434", "unit": "EUR thousand", "label": "Drudetos v. Grostum Bank: damages awarded", "what": "attr", "subject": "D51", "attr": "award_eur_thousand"}
+{"id": "LAW-36:D33-relies_on-P1", "paper": "LAW-36", "what": "relation", "subject": "D33", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "LAW-36:D76-relies_on-P1", "paper": "LAW-36", "what": "relation", "subject": "D76", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "LAW-36:D76-relies_on-P2", "paper": "LAW-36", "what": "relation", "subject": "D76", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "LAW-36:D38-relies_on-P1", "paper": "LAW-36", "what": "relation", "subject": "D38", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "LAW-36:D31-relies_on-P1", "paper": "LAW-36", "what": "relation", "subject": "D31", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "LAW-36:D76-relies_on-P3", "paper": "LAW-36", "what": "relation", "subject": "D76", "relation": "relies_on", "object": "P3", "role": "decoy", "conflict": false}
+{"id": "R-law-36-01", "paper": "LAW-36", "value": "1", "unit": "days", "label": "Dibres v. Hastas Bank: days of hearing", "what": "attr", "subject": "D31", "attr": "hearing_days"}
+{"id": "R-law-36-02", "paper": "LAW-36", "value": "6", "unit": "claimants", "label": "Dibres v. Hastas Bank: number of claimants", "what": "attr", "subject": "D31", "attr": "claimants"}
+{"id": "R-law-36-03", "paper": "LAW-36", "value": "114", "unit": "pages", "label": "Dibres v. Hastas Bank: judgment length", "what": "attr", "subject": "D31", "attr": "pages"}
+{"id": "R-law-36-04", "paper": "LAW-36", "value": "35", "unit": "EUR thousand", "label": "Dibres v. Hastas Bank: costs awarded", "what": "attr", "subject": "D31", "attr": "costs_eur_thousand"}
+{"id": "R-law-36-05", "paper": "LAW-36", "value": "31", "unit": "months", "label": "Dibres v. Hastas Bank: months from filing to judgment", "what": "attr", "subject": "D31", "attr": "months_to_judgment"}
+{"id": "R-law-36-06", "paper": "LAW-36", "value": "6", "unit": "days", "label": "Stodol v. Zelis Bank: days of hearing", "what": "attr", "subject": "D76", "attr": "hearing_days"}
+{"id": "R-law-36-07", "paper": "LAW-36", "value": "6", "unit": "claimants", "label": "Stodol v. Zelis Bank: number of claimants", "what": "attr", "subject": "D76", "attr": "claimants"}
+{"id": "R-law-36-08", "paper": "LAW-36", "value": "153", "unit": "pages", "label": "Stodol v. Zelis Bank: judgment length", "what": "attr", "subject": "D76", "attr": "pages"}
+{"id": "R-law-36-09", "paper": "LAW-36", "value": "110", "unit": "EUR thousand", "label": "Stodol v. Zelis Bank: costs awarded", "what": "attr", "subject": "D76", "attr": "costs_eur_thousand"}
+{"id": "R-law-36-10", "paper": "LAW-36", "value": "25", "unit": "months", "label": "Stodol v. Zelis Bank: months from filing to judgment", "what": "attr", "subject": "D76", "attr": "months_to_judgment"}
+{"id": "R-law-36-11", "paper": "LAW-36", "value": "3", "unit": "days", "label": "Pedim v. Detam Media: days of hearing", "what": "attr", "subject": "D38", "attr": "hearing_days"}
+{"id": "R-law-36-12", "paper": "LAW-36", "value": "6", "unit": "claimants", "label": "Pedim v. Detam Media: number of claimants", "what": "attr", "subject": "D38", "attr": "claimants"}
+{"id": "R-law-36-13", "paper": "LAW-36", "value": "145", "unit": "pages", "label": "Pedim v. Detam Media: judgment length", "what": "attr", "subject": "D38", "attr": "pages"}
+{"id": "R-law-36-14", "paper": "LAW-36", "value": "94", "unit": "EUR thousand", "label": "Pedim v. Detam Media: costs awarded", "what": "attr", "subject": "D38", "attr": "costs_eur_thousand"}
+{"id": "R-law-36-15", "paper": "LAW-36", "value": "28", "unit": "months", "label": "Pedim v. Detam Media: months from filing to judgment", "what": "attr", "subject": "D38", "attr": "months_to_judgment"}
+{"id": "R-law-36-16", "paper": "LAW-36", "value": "7", "unit": "days", "label": "Krodos v. Pavus Media: days of hearing", "what": "attr", "subject": "D33", "attr": "hearing_days"}
+{"id": "R-law-36-17", "paper": "LAW-36", "value": "11", "unit": "claimants", "label": "Krodos v. Pavus Media: number of claimants", "what": "attr", "subject": "D33", "attr": "claimants"}
+{"id": "R-law-36-18", "paper": "LAW-36", "value": "124", "unit": "pages", "label": "Krodos v. Pavus Media: judgment length", "what": "attr", "subject": "D33", "attr": "pages"}
+{"id": "R-law-36-19", "paper": "LAW-36", "value": "125", "unit": "EUR thousand", "label": "Krodos v. Pavus Media: costs awarded", "what": "attr", "subject": "D33", "attr": "costs_eur_thousand"}
+{"id": "R-law-36-20", "paper": "LAW-36", "value": "43", "unit": "months", "label": "Krodos v. Pavus Media: months from filing to judgment", "what": "attr", "subject": "D33", "attr": "months_to_judgment"}
+{"id": "LAW-38:D39-relies_on-P1", "paper": "LAW-38", "what": "relation", "subject": "D39", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "LAW-38:D63-relies_on-P1", "paper": "LAW-38", "what": "relation", "subject": "D63", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "LAW-38:D39-relies_on-P2", "paper": "LAW-38", "what": "relation", "subject": "D39", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "LAW-38:D34-relies_on-P1", "paper": "LAW-38", "what": "relation", "subject": "D34", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "LAW-38:D63-relies_on-P2", "paper": "LAW-38", "what": "relation", "subject": "D63", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "LAW-38:D39-relies_on-P3", "paper": "LAW-38", "what": "relation", "subject": "D39", "relation": "relies_on", "object": "P3", "role": "decoy", "conflict": false}
+{"id": "R-law-38-01", "paper": "LAW-38", "value": "684", "unit": "EUR thousand", "label": "Hapar v. Brapil Insurance: sum awarded", "what": "attr", "subject": "D39", "attr": "award_eur_thousand"}
+{"id": "R-law-38-02", "paper": "LAW-38", "value": "1", "unit": "judges", "label": "Hapar v. Brapil Insurance: judges sitting", "what": "attr", "subject": "D39", "attr": "judges"}
+{"id": "R-law-38-03", "paper": "LAW-38", "value": "625", "unit": "EUR thousand", "label": "Budrem v. Gokraka Media: sum awarded", "what": "attr", "subject": "D63", "attr": "award_eur_thousand"}
+{"id": "R-law-38-04", "paper": "LAW-38", "value": "1", "unit": "judges", "label": "Budrem v. Gokraka Media: judges sitting", "what": "attr", "subject": "D63", "attr": "judges"}
+{"id": "R-law-38-05", "paper": "LAW-38", "value": "25", "unit": "EUR thousand", "label": "Stonan v. Tredum Insurance: sum awarded", "what": "attr", "subject": "D34", "attr": "award_eur_thousand"}
+{"id": "R-law-38-06", "paper": "LAW-38", "value": "1", "unit": "judges", "label": "Stonan v. Tredum Insurance: judges sitting", "what": "attr", "subject": "D34", "attr": "judges"}
+{"id": "LAW-41:D33-relies_on-P1", "paper": "LAW-41", "what": "relation", "subject": "D33", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "LAW-41:D42-relies_on-P1", "paper": "LAW-41", "what": "relation", "subject": "D42", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "LAW-41:D42-relies_on-P2", "paper": "LAW-41", "what": "relation", "subject": "D42", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "LAW-41:D38-relies_on-P1", "paper": "LAW-41", "what": "relation", "subject": "D38", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "LAW-41:D37-relies_on-P1", "paper": "LAW-41", "what": "relation", "subject": "D37", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "LAW-41:D42-relies_on-P3", "paper": "LAW-41", "what": "relation", "subject": "D42", "relation": "relies_on", "object": "P3", "role": "decoy", "conflict": false}
+{"id": "R-law-41-01", "paper": "LAW-41", "value": "130", "unit": "EUR thousand", "label": "Trostotham v. Grefesel Health: costs", "what": "attr", "subject": "D42", "attr": "costs_eur_thousand"}
+{"id": "R-law-41-02", "paper": "LAW-41", "value": "58", "unit": "pages", "label": "Trostotham v. Grefesel Health: judgment length", "what": "attr", "subject": "D42", "attr": "pages"}
+{"id": "R-law-41-03", "paper": "LAW-41", "value": "11", "unit": "claimants", "label": "Trostotham v. Grefesel Health: claimants", "what": "attr", "subject": "D42", "attr": "claimants"}
+{"id": "R-law-41-04", "paper": "LAW-41", "value": "125", "unit": "EUR thousand", "label": "Krodos v. Pavus Media: costs", "what": "attr", "subject": "D33", "attr": "costs_eur_thousand"}
+{"id": "R-law-41-05", "paper": "LAW-41", "value": "124", "unit": "pages", "label": "Krodos v. Pavus Media: judgment length", "what": "attr", "subject": "D33", "attr": "pages"}
+{"id": "R-law-41-06", "paper": "LAW-41", "value": "11", "unit": "claimants", "label": "Krodos v. Pavus Media: claimants", "what": "attr", "subject": "D33", "attr": "claimants"}
+{"id": "R-law-41-07", "paper": "LAW-41", "value": "94", "unit": "EUR thousand", "label": "Pedim v. Detam Media: costs", "what": "attr", "subject": "D38", "attr": "costs_eur_thousand"}
+{"id": "R-law-41-08", "paper": "LAW-41", "value": "145", "unit": "pages", "label": "Pedim v. Detam Media: judgment length", "what": "attr", "subject": "D38", "attr": "pages"}
+{"id": "R-law-41-09", "paper": "LAW-41", "value": "6", "unit": "claimants", "label": "Pedim v. Detam Media: claimants", "what": "attr", "subject": "D38", "attr": "claimants"}
+{"id": "R-law-41-10", "paper": "LAW-41", "value": "56", "unit": "EUR thousand", "label": "Mizun v. Manostal Health: costs", "what": "attr", "subject": "D37", "attr": "costs_eur_thousand"}
+{"id": "R-law-41-11", "paper": "LAW-41", "value": "85", "unit": "pages", "label": "Mizun v. Manostal Health: judgment length", "what": "attr", "subject": "D37", "attr": "pages"}
+{"id": "R-law-41-12", "paper": "LAW-41", "value": "3", "unit": "claimants", "label": "Mizun v. Manostal Health: claimants", "what": "attr", "subject": "D37", "attr": "claimants"}
+{"id": "LAW-44:D1-relies_on-P1", "paper": "LAW-44", "what": "relation", "subject": "D1", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "LAW-44:D24-relies_on-P2", "paper": "LAW-44", "what": "relation", "subject": "D24", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "LAW-44:D24-distinguishes-D18", "paper": "LAW-44", "what": "relation", "subject": "D24", "relation": "distinguishes", "object": "D18", "role": "claim", "conflict": false}
+{"id": "LAW-44:D2-relies_on-P1", "paper": "LAW-44", "what": "relation", "subject": "D2", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "LAW-44:D25-relies_on-P2", "paper": "LAW-44", "what": "relation", "subject": "D25", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "LAW-44:D24-distinguishes-D19", "paper": "LAW-44", "what": "relation", "subject": "D24", "relation": "distinguishes", "object": "D19", "role": "decoy", "conflict": false}
+{"id": "R-law-44-01", "paper": "LAW-44", "value": "403", "unit": "EUR thousand", "label": "Zothopar v. Bramotrer Insurance: damages awarded", "what": "attr", "subject": "D24", "attr": "award_eur_thousand"}
+{"id": "R-law-44-02", "paper": "LAW-44", "value": "5", "unit": "judges", "label": "Zothopar v. Bramotrer Insurance: judges sitting", "what": "attr", "subject": "D24", "attr": "judges"}
+{"id": "R-law-44-03", "paper": "LAW-44", "value": "3", "unit": "days", "label": "Zothopar v. Bramotrer Insurance: length of the hearing", "what": "attr", "subject": "D24", "attr": "hearing_days"}
+{"id": "R-law-44-04", "paper": "LAW-44", "value": "22", "unit": "pages", "label": "Zothopar v. Bramotrer Insurance: pages", "what": "attr", "subject": "D24", "attr": "pages"}
+{"id": "R-law-44-05", "paper": "LAW-44", "value": "24", "unit": "months", "label": "Zothopar v. Bramotrer Insurance: time to judgment", "what": "attr", "subject": "D24", "attr": "months_to_judgment"}
+{"id": "R-law-44-06", "paper": "LAW-44", "value": "504", "unit": "EUR thousand", "label": "Drusethis v. Thuthiki Insurance: damages awarded", "what": "attr", "subject": "D19", "attr": "award_eur_thousand"}
+{"id": "R-law-44-07", "paper": "LAW-44", "value": "7", "unit": "judges", "label": "Drusethis v. Thuthiki Insurance: judges sitting", "what": "attr", "subject": "D19", "attr": "judges"}
+{"id": "R-law-44-08", "paper": "LAW-44", "value": "4", "unit": "days", "label": "Drusethis v. Thuthiki Insurance: length of the hearing", "what": "attr", "subject": "D19", "attr": "hearing_days"}
+{"id": "R-law-44-09", "paper": "LAW-44", "value": "123", "unit": "pages", "label": "Drusethis v. Thuthiki Insurance: pages", "what": "attr", "subject": "D19", "attr": "pages"}
+{"id": "R-law-44-10", "paper": "LAW-44", "value": "31", "unit": "months", "label": "Drusethis v. Thuthiki Insurance: time to judgment", "what": "attr", "subject": "D19", "attr": "months_to_judgment"}
+{"id": "R-law-44-11", "paper": "LAW-44", "value": "640", "unit": "EUR thousand", "label": "Sadepo v. Rubrothes Bank: damages awarded", "what": "attr", "subject": "D1", "attr": "award_eur_thousand"}
+{"id": "R-law-44-12", "paper": "LAW-44", "value": "7", "unit": "judges", "label": "Sadepo v. Rubrothes Bank: judges sitting", "what": "attr", "subject": "D1", "attr": "judges"}
+{"id": "R-law-44-13", "paper": "LAW-44", "value": "3", "unit": "days", "label": "Sadepo v. Rubrothes Bank: length of the hearing", "what": "attr", "subject": "D1", "attr": "hearing_days"}
+{"id": "R-law-44-14", "paper": "LAW-44", "value": "9", "unit": "pages", "label": "Sadepo v. Rubrothes Bank: pages", "what": "attr", "subject": "D1", "attr": "pages"}
+{"id": "R-law-44-15", "paper": "LAW-44", "value": "32", "unit": "months", "label": "Sadepo v. Rubrothes Bank: time to judgment", "what": "attr", "subject": "D1", "attr": "months_to_judgment"}
+{"id": "R-law-44-16", "paper": "LAW-44", "value": "362", "unit": "EUR thousand", "label": "Lofilom v. Rizal Media: damages awarded", "what": "attr", "subject": "D18", "attr": "award_eur_thousand"}
+{"id": "R-law-44-17", "paper": "LAW-44", "value": "5", "unit": "judges", "label": "Lofilom v. Rizal Media: judges sitting", "what": "attr", "subject": "D18", "attr": "judges"}
+{"id": "R-law-44-18", "paper": "LAW-44", "value": "7", "unit": "days", "label": "Lofilom v. Rizal Media: length of the hearing", "what": "attr", "subject": "D18", "attr": "hearing_days"}
+{"id": "R-law-44-19", "paper": "LAW-44", "value": "82", "unit": "pages", "label": "Lofilom v. Rizal Media: pages", "what": "attr", "subject": "D18", "attr": "pages"}
+{"id": "R-law-44-20", "paper": "LAW-44", "value": "18", "unit": "months", "label": "Lofilom v. Rizal Media: time to judgment", "what": "attr", "subject": "D18", "attr": "months_to_judgment"}
+{"id": "R-law-44-21", "paper": "LAW-44", "value": "787", "unit": "EUR thousand", "label": "Zudur v. Stupus Health: damages awarded", "what": "attr", "subject": "D2", "attr": "award_eur_thousand"}
+{"id": "R-law-44-22", "paper": "LAW-44", "value": "3", "unit": "judges", "label": "Zudur v. Stupus Health: judges sitting", "what": "attr", "subject": "D2", "attr": "judges"}
+{"id": "R-law-44-23", "paper": "LAW-44", "value": "9", "unit": "days", "label": "Zudur v. Stupus Health: length of the hearing", "what": "attr", "subject": "D2", "attr": "hearing_days"}
+{"id": "R-law-44-24", "paper": "LAW-44", "value": "146", "unit": "pages", "label": "Zudur v. Stupus Health: pages", "what": "attr", "subject": "D2", "attr": "pages"}
+{"id": "R-law-44-25", "paper": "LAW-44", "value": "16", "unit": "months", "label": "Zudur v. Stupus Health: time to judgment", "what": "attr", "subject": "D2", "attr": "months_to_judgment"}
+{"id": "R-law-44-26", "paper": "LAW-44", "value": "856", "unit": "EUR thousand", "label": "Setrisas v. Tribrim Systems: damages awarded", "what": "attr", "subject": "D25", "attr": "award_eur_thousand"}
+{"id": "R-law-44-27", "paper": "LAW-44", "value": "3", "unit": "judges", "label": "Setrisas v. Tribrim Systems: judges sitting", "what": "attr", "subject": "D25", "attr": "judges"}
+{"id": "R-law-44-28", "paper": "LAW-44", "value": "4", "unit": "days", "label": "Setrisas v. Tribrim Systems: length of the hearing", "what": "attr", "subject": "D25", "attr": "hearing_days"}
+{"id": "R-law-44-29", "paper": "LAW-44", "value": "147", "unit": "pages", "label": "Setrisas v. Tribrim Systems: pages", "what": "attr", "subject": "D25", "attr": "pages"}
+{"id": "R-law-44-30", "paper": "LAW-44", "value": "35", "unit": "months", "label": "Setrisas v. Tribrim Systems: time to judgment", "what": "attr", "subject": "D25", "attr": "months_to_judgment"}
+{"id": "LAW-48:AD1-relies_on-AP1", "paper": "LAW-48", "what": "relation", "subject": "AD1", "relation": "relies_on", "object": "AP1", "role": "claim", "conflict": false}
+{"id": "LAW-48:AD6-rejects-AP1", "paper": "LAW-48", "what": "relation", "subject": "AD6", "relation": "rejects", "object": "AP1", "role": "claim", "conflict": false}
+{"id": "LAW-48:AD6-distinguishes-AD1", "paper": "LAW-48", "what": "relation", "subject": "AD6", "relation": "distinguishes", "object": "AD1", "role": "claim", "conflict": false}
+{"id": "LAW-48:AD2-relies_on-AP1", "paper": "LAW-48", "what": "relation", "subject": "AD2", "relation": "relies_on", "object": "AP1", "role": "decoy", "conflict": false}
+{"id": "LAW-48:AD6-distinguishes-AD2", "paper": "LAW-48", "what": "relation", "subject": "AD6", "relation": "distinguishes", "object": "AD2", "role": "decoy", "conflict": false}
+{"id": "LAW-48:AD6-rejects-AP2", "paper": "LAW-48", "what": "relation", "subject": "AD6", "relation": "rejects", "object": "AP2", "role": "decoy", "conflict": false}
+{"id": "R-law-48-01", "paper": "LAW-48", "value": "3", "unit": "judges", "label": "Bepor v. Gipol Systems: size of the bench", "what": "attr", "subject": "AD2", "attr": "judges"}
+{"id": "R-law-48-02", "paper": "LAW-48", "value": "1", "unit": "days", "label": "Bepor v. Gipol Systems: length of the hearing", "what": "attr", "subject": "AD2", "attr": "hearing_days"}
+{"id": "R-law-48-03", "paper": "LAW-48", "value": "152", "unit": "pages", "label": "Bepor v. Gipol Systems: pages", "what": "attr", "subject": "AD2", "attr": "pages"}
+{"id": "R-law-48-04", "paper": "LAW-48", "value": "695", "unit": "EUR thousand", "label": "Bepor v. Gipol Systems: sum awarded", "what": "attr", "subject": "AD2", "attr": "award_eur_thousand"}
+{"id": "R-law-48-05", "paper": "LAW-48", "value": "1", "unit": "judges", "label": "Thome v. Stako Bank: size of the bench", "what": "attr", "subject": "AD6", "attr": "judges"}
+{"id": "R-law-48-06", "paper": "LAW-48", "value": "8", "unit": "days", "label": "Thome v. Stako Bank: length of the hearing", "what": "attr", "subject": "AD6", "attr": "hearing_days"}
+{"id": "R-law-48-07", "paper": "LAW-48", "value": "61", "unit": "pages", "label": "Thome v. Stako Bank: pages", "what": "attr", "subject": "AD6", "attr": "pages"}
+{"id": "R-law-48-08", "paper": "LAW-48", "value": "458", "unit": "EUR thousand", "label": "Thome v. Stako Bank: sum awarded", "what": "attr", "subject": "AD6", "attr": "award_eur_thousand"}
+{"id": "R-law-48-09", "paper": "LAW-48", "value": "3", "unit": "judges", "label": "Fudro v. Teman Bank: size of the bench", "what": "attr", "subject": "AD1", "attr": "judges"}
+{"id": "R-law-48-10", "paper": "LAW-48", "value": "7", "unit": "days", "label": "Fudro v. Teman Bank: length of the hearing", "what": "attr", "subject": "AD1", "attr": "hearing_days"}
+{"id": "R-law-48-11", "paper": "LAW-48", "value": "72", "unit": "pages", "label": "Fudro v. Teman Bank: pages", "what": "attr", "subject": "AD1", "attr": "pages"}
+{"id": "R-law-48-12", "paper": "LAW-48", "value": "135", "unit": "EUR thousand", "label": "Fudro v. Teman Bank: sum awarded", "what": "attr", "subject": "AD1", "attr": "award_eur_thousand"}
+{"id": "LAW-49:BD5-relies_on-BP3", "paper": "LAW-49", "what": "relation", "subject": "BD5", "relation": "relies_on", "object": "BP3", "role": "claim", "conflict": false}
+{"id": "LAW-49:BD1-relies_on-BP4", "paper": "LAW-49", "what": "relation", "subject": "BD1", "relation": "relies_on", "object": "BP4", "role": "claim", "conflict": true}
+{"id": "LAW-49:BD5-rejects-BP4", "paper": "LAW-49", "what": "relation", "subject": "BD5", "relation": "rejects", "object": "BP4", "role": "claim", "conflict": true}
+{"id": "LAW-49:BD2-relies_on-BP3", "paper": "LAW-49", "what": "relation", "subject": "BD2", "relation": "relies_on", "object": "BP3", "role": "decoy", "conflict": false}
+{"id": "LAW-49:BD4-relies_on-BP4", "paper": "LAW-49", "what": "relation", "subject": "BD4", "relation": "relies_on", "object": "BP4", "role": "decoy", "conflict": false}
+{"id": "LAW-49:BD5-rejects-BP1", "paper": "LAW-49", "what": "relation", "subject": "BD5", "relation": "rejects", "object": "BP1", "role": "decoy", "conflict": false}
+{"id": "R-law-49-01", "paper": "LAW-49", "value": "782", "unit": "EUR thousand", "label": "Thohim v. Tupem Systems: sum awarded", "what": "attr", "subject": "BD5", "attr": "award_eur_thousand"}
+{"id": "R-law-49-02", "paper": "LAW-49", "value": "8", "unit": "claimants", "label": "Thohim v. Tupem Systems: number of claimants", "what": "attr", "subject": "BD5", "attr": "claimants"}
+{"id": "R-law-49-03", "paper": "LAW-49", "value": "492", "unit": "EUR thousand", "label": "Bragres v. Dagize Bank: sum awarded", "what": "attr", "subject": "BD2", "attr": "award_eur_thousand"}
+{"id": "R-law-49-04", "paper": "LAW-49", "value": "7", "unit": "claimants", "label": "Bragres v. Dagize Bank: number of claimants", "what": "attr", "subject": "BD2", "attr": "claimants"}
+{"id": "R-law-49-05", "paper": "LAW-49", "value": "552", "unit": "EUR thousand", "label": "Stogro v. Fopemar Insurance: sum awarded", "what": "attr", "subject": "BD4", "attr": "award_eur_thousand"}
+{"id": "R-law-49-06", "paper": "LAW-49", "value": "5", "unit": "claimants", "label": "Stogro v. Fopemar Insurance: number of claimants", "what": "attr", "subject": "BD4", "attr": "claimants"}
+{"id": "R-law-49-07", "paper": "LAW-49", "value": "764", "unit": "EUR thousand", "label": "Krerer v. Beketrel Health: sum awarded", "what": "attr", "subject": "BD1", "attr": "award_eur_thousand"}
+{"id": "R-law-49-08", "paper": "LAW-49", "value": "4", "unit": "claimants", "label": "Krerer v. Beketrel Health: number of claimants", "what": "attr", "subject": "BD1", "attr": "claimants"}
+{"id": "LAW-50:CD1-relies_on-CP1", "paper": "LAW-50", "what": "relation", "subject": "CD1", "relation": "relies_on", "object": "CP1", "role": "claim", "conflict": false}
+{"id": "LAW-50:CD3-relies_on-CP3", "paper": "LAW-50", "what": "relation", "subject": "CD3", "relation": "relies_on", "object": "CP3", "role": "claim", "conflict": true}
+{"id": "LAW-50:CD1-rejects-CP3", "paper": "LAW-50", "what": "relation", "subject": "CD1", "relation": "rejects", "object": "CP3", "role": "claim", "conflict": true}
+{"id": "LAW-50:CD3-relies_on-CP1", "paper": "LAW-50", "what": "relation", "subject": "CD3", "relation": "relies_on", "object": "CP1", "role": "decoy", "conflict": false}
+{"id": "LAW-50:CD1-relies_on-CP2", "paper": "LAW-50", "what": "relation", "subject": "CD1", "relation": "relies_on", "object": "CP2", "role": "decoy", "conflict": false}
+{"id": "LAW-50:CD3-relies_on-CP4", "paper": "LAW-50", "what": "relation", "subject": "CD3", "relation": "relies_on", "object": "CP4", "role": "decoy", "conflict": false}
+{"id": "R-law-50-01", "paper": "LAW-50", "value": "164", "unit": "EUR thousand", "label": "Nuveden v. Trokruver Publishing: costs awarded", "what": "attr", "subject": "CD1", "attr": "costs_eur_thousand"}
+{"id": "R-law-50-02", "paper": "LAW-50", "value": "6", "unit": "days", "label": "Nuveden v. Trokruver Publishing: days of hearing", "what": "attr", "subject": "CD1", "attr": "hearing_days"}
+{"id": "R-law-50-03", "paper": "LAW-50", "value": "1", "unit": "claimants", "label": "Nuveden v. Trokruver Publishing: claimants", "what": "attr", "subject": "CD1", "attr": "claimants"}
+{"id": "R-law-50-04", "paper": "LAW-50", "value": "172", "unit": "EUR thousand", "label": "Drekre v. Tedros Retail: costs awarded", "what": "attr", "subject": "CD3", "attr": "costs_eur_thousand"}
+{"id": "R-law-50-05", "paper": "LAW-50", "value": "8", "unit": "days", "label": "Drekre v. Tedros Retail: days of hearing", "what": "attr", "subject": "CD3", "attr": "hearing_days"}
+{"id": "R-law-50-06", "paper": "LAW-50", "value": "5", "unit": "claimants", "label": "Drekre v. Tedros Retail: claimants", "what": "attr", "subject": "CD3", "attr": "claimants"}
+{"id": "v1-LAW-01:D25-relies_on-P2", "paper": "v1-LAW-01", "what": "relation", "subject": "D25", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "v1-LAW-01:D8-relies_on-P1", "paper": "v1-LAW-01", "what": "relation", "subject": "D8", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-01:D25-distinguishes-D18", "paper": "v1-LAW-01", "what": "relation", "subject": "D25", "relation": "distinguishes", "object": "D18", "role": "claim", "conflict": false}
+{"id": "v1-LAW-01:D26-relies_on-P2", "paper": "v1-LAW-01", "what": "relation", "subject": "D26", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-01:D9-relies_on-P1", "paper": "v1-LAW-01", "what": "relation", "subject": "D9", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-01:D25-distinguishes-D19", "paper": "v1-LAW-01", "what": "relation", "subject": "D25", "relation": "distinguishes", "object": "D19", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-03:D20-rejects-P4", "paper": "v1-LAW-03", "what": "relation", "subject": "D20", "relation": "rejects", "object": "P4", "role": "claim", "conflict": false}
+{"id": "v1-LAW-03:D35-rejects-P4", "paper": "v1-LAW-03", "what": "relation", "subject": "D35", "relation": "rejects", "object": "P4", "role": "claim", "conflict": false}
+{"id": "v1-LAW-03:D20-relies_on-P1", "paper": "v1-LAW-03", "what": "relation", "subject": "D20", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-03:D21-rejects-P4", "paper": "v1-LAW-03", "what": "relation", "subject": "D21", "relation": "rejects", "object": "P4", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-03:D36-rejects-P4", "paper": "v1-LAW-03", "what": "relation", "subject": "D36", "relation": "rejects", "object": "P4", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-03:D20-relies_on-P2", "paper": "v1-LAW-03", "what": "relation", "subject": "D20", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-04:D54-relies_on-P2", "paper": "v1-LAW-04", "what": "relation", "subject": "D54", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "v1-LAW-04:D78-rejects-P2", "paper": "v1-LAW-04", "what": "relation", "subject": "D78", "relation": "rejects", "object": "P2", "role": "claim", "conflict": false}
+{"id": "v1-LAW-04:D54-distinguishes-D53", "paper": "v1-LAW-04", "what": "relation", "subject": "D54", "relation": "distinguishes", "object": "D53", "role": "claim", "conflict": false}
+{"id": "v1-LAW-04:D55-relies_on-P2", "paper": "v1-LAW-04", "what": "relation", "subject": "D55", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-04:D79-rejects-P2", "paper": "v1-LAW-04", "what": "relation", "subject": "D79", "relation": "rejects", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-04:D54-distinguishes-D52", "paper": "v1-LAW-04", "what": "relation", "subject": "D54", "relation": "distinguishes", "object": "D52", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-06:D22-relies_on-P3", "paper": "v1-LAW-06", "what": "relation", "subject": "D22", "relation": "relies_on", "object": "P3", "role": "claim", "conflict": false}
+{"id": "v1-LAW-06:D7-relies_on-P3", "paper": "v1-LAW-06", "what": "relation", "subject": "D7", "relation": "relies_on", "object": "P3", "role": "claim", "conflict": false}
+{"id": "v1-LAW-06:D22-distinguishes-D5", "paper": "v1-LAW-06", "what": "relation", "subject": "D22", "relation": "distinguishes", "object": "D5", "role": "claim", "conflict": false}
+{"id": "v1-LAW-06:D21-relies_on-P3", "paper": "v1-LAW-06", "what": "relation", "subject": "D21", "relation": "relies_on", "object": "P3", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-06:D6-relies_on-P3", "paper": "v1-LAW-06", "what": "relation", "subject": "D6", "relation": "relies_on", "object": "P3", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-06:D22-distinguishes-D4", "paper": "v1-LAW-06", "what": "relation", "subject": "D22", "relation": "distinguishes", "object": "D4", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-07:D46-relies_on-P2", "paper": "v1-LAW-07", "what": "relation", "subject": "D46", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "v1-LAW-07:D50-relies_on-P2", "paper": "v1-LAW-07", "what": "relation", "subject": "D50", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "v1-LAW-07:D50-distinguishes-D1", "paper": "v1-LAW-07", "what": "relation", "subject": "D50", "relation": "distinguishes", "object": "D1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-07:D47-relies_on-P2", "paper": "v1-LAW-07", "what": "relation", "subject": "D47", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-07:D51-relies_on-P2", "paper": "v1-LAW-07", "what": "relation", "subject": "D51", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-07:D50-distinguishes-D2", "paper": "v1-LAW-07", "what": "relation", "subject": "D50", "relation": "distinguishes", "object": "D2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-08:D56-relies_on-P2", "paper": "v1-LAW-08", "what": "relation", "subject": "D56", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "v1-LAW-08:D59-rejects-P2", "paper": "v1-LAW-08", "what": "relation", "subject": "D59", "relation": "rejects", "object": "P2", "role": "claim", "conflict": false}
+{"id": "v1-LAW-08:D56-distinguishes-D54", "paper": "v1-LAW-08", "what": "relation", "subject": "D56", "relation": "distinguishes", "object": "D54", "role": "claim", "conflict": false}
+{"id": "v1-LAW-08:D57-relies_on-P2", "paper": "v1-LAW-08", "what": "relation", "subject": "D57", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-08:D58-rejects-P2", "paper": "v1-LAW-08", "what": "relation", "subject": "D58", "relation": "rejects", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-08:D56-distinguishes-D55", "paper": "v1-LAW-08", "what": "relation", "subject": "D56", "relation": "distinguishes", "object": "D55", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-09:D18-relies_on-P1", "paper": "v1-LAW-09", "what": "relation", "subject": "D18", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-09:D21-rejects-P4", "paper": "v1-LAW-09", "what": "relation", "subject": "D21", "relation": "rejects", "object": "P4", "role": "claim", "conflict": false}
+{"id": "v1-LAW-09:D21-distinguishes-D18", "paper": "v1-LAW-09", "what": "relation", "subject": "D21", "relation": "distinguishes", "object": "D18", "role": "claim", "conflict": false}
+{"id": "v1-LAW-09:D19-relies_on-P1", "paper": "v1-LAW-09", "what": "relation", "subject": "D19", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-09:D20-rejects-P4", "paper": "v1-LAW-09", "what": "relation", "subject": "D20", "relation": "rejects", "object": "P4", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-09:D21-distinguishes-D19", "paper": "v1-LAW-09", "what": "relation", "subject": "D21", "relation": "distinguishes", "object": "D19", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-11:D42-relies_on-P1", "paper": "v1-LAW-11", "what": "relation", "subject": "D42", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-11:D42-distinguishes-D37", "paper": "v1-LAW-11", "what": "relation", "subject": "D42", "relation": "distinguishes", "object": "D37", "role": "claim", "conflict": false}
+{"id": "v1-LAW-11:D61-relies_on-P1", "paper": "v1-LAW-11", "what": "relation", "subject": "D61", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-11:D44-relies_on-P1", "paper": "v1-LAW-11", "what": "relation", "subject": "D44", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-11:D42-distinguishes-D38", "paper": "v1-LAW-11", "what": "relation", "subject": "D42", "relation": "distinguishes", "object": "D38", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-11:D60-relies_on-P1", "paper": "v1-LAW-11", "what": "relation", "subject": "D60", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-12:D27-relies_on-P2", "paper": "v1-LAW-12", "what": "relation", "subject": "D27", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "v1-LAW-12:D27-distinguishes-D22", "paper": "v1-LAW-12", "what": "relation", "subject": "D27", "relation": "distinguishes", "object": "D22", "role": "claim", "conflict": false}
+{"id": "v1-LAW-12:D70-relies_on-P2", "paper": "v1-LAW-12", "what": "relation", "subject": "D70", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "v1-LAW-12:D26-relies_on-P2", "paper": "v1-LAW-12", "what": "relation", "subject": "D26", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-12:D27-distinguishes-D21", "paper": "v1-LAW-12", "what": "relation", "subject": "D27", "relation": "distinguishes", "object": "D21", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-12:D71-relies_on-P2", "paper": "v1-LAW-12", "what": "relation", "subject": "D71", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-14:D2-relies_on-P1", "paper": "v1-LAW-14", "what": "relation", "subject": "D2", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-14:D2-distinguishes-D1", "paper": "v1-LAW-14", "what": "relation", "subject": "D2", "relation": "distinguishes", "object": "D1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-14:D69-relies_on-P1", "paper": "v1-LAW-14", "what": "relation", "subject": "D69", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-14:D3-relies_on-P1", "paper": "v1-LAW-14", "what": "relation", "subject": "D3", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-14:D2-distinguishes-D46", "paper": "v1-LAW-14", "what": "relation", "subject": "D2", "relation": "distinguishes", "object": "D46", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-14:D68-relies_on-P1", "paper": "v1-LAW-14", "what": "relation", "subject": "D68", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-15:D3-relies_on-P1", "paper": "v1-LAW-15", "what": "relation", "subject": "D3", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-15:D3-distinguishes-D2", "paper": "v1-LAW-15", "what": "relation", "subject": "D3", "relation": "distinguishes", "object": "D2", "role": "claim", "conflict": false}
+{"id": "v1-LAW-15:D52-relies_on-P2", "paper": "v1-LAW-15", "what": "relation", "subject": "D52", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "v1-LAW-15:D4-relies_on-P1", "paper": "v1-LAW-15", "what": "relation", "subject": "D4", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-15:D3-distinguishes-D1", "paper": "v1-LAW-15", "what": "relation", "subject": "D3", "relation": "distinguishes", "object": "D1", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-15:D51-relies_on-P2", "paper": "v1-LAW-15", "what": "relation", "subject": "D51", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-17:D38-relies_on-P1", "paper": "v1-LAW-17", "what": "relation", "subject": "D38", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-17:D38-distinguishes-D33", "paper": "v1-LAW-17", "what": "relation", "subject": "D38", "relation": "distinguishes", "object": "D33", "role": "claim", "conflict": false}
+{"id": "v1-LAW-17:D68-relies_on-P1", "paper": "v1-LAW-17", "what": "relation", "subject": "D68", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-17:D38-relies_on-P2", "paper": "v1-LAW-17", "what": "relation", "subject": "D38", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-17:D68-relies_on-P2", "paper": "v1-LAW-17", "what": "relation", "subject": "D68", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-17:D69-relies_on-P1", "paper": "v1-LAW-17", "what": "relation", "subject": "D69", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-18:D16-relies_on-P1", "paper": "v1-LAW-18", "what": "relation", "subject": "D16", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-18:D16-distinguishes-D1", "paper": "v1-LAW-18", "what": "relation", "subject": "D16", "relation": "distinguishes", "object": "D1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-18:D73-relies_on-P2", "paper": "v1-LAW-18", "what": "relation", "subject": "D73", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "v1-LAW-18:D16-relies_on-P2", "paper": "v1-LAW-18", "what": "relation", "subject": "D16", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-18:D73-relies_on-P1", "paper": "v1-LAW-18", "what": "relation", "subject": "D73", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-18:D72-relies_on-P2", "paper": "v1-LAW-18", "what": "relation", "subject": "D72", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-20:D31-relies_on-P2", "paper": "v1-LAW-20", "what": "relation", "subject": "D31", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "v1-LAW-20:D34-relies_on-P1", "paper": "v1-LAW-20", "what": "relation", "subject": "D34", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-20:D34-distinguishes-D1", "paper": "v1-LAW-20", "what": "relation", "subject": "D34", "relation": "distinguishes", "object": "D1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-20:D31-relies_on-P1", "paper": "v1-LAW-20", "what": "relation", "subject": "D31", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-20:D34-relies_on-P2", "paper": "v1-LAW-20", "what": "relation", "subject": "D34", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-20:D33-relies_on-P1", "paper": "v1-LAW-20", "what": "relation", "subject": "D33", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-21:D37-relies_on-P2", "paper": "v1-LAW-21", "what": "relation", "subject": "D37", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "v1-LAW-21:D37-distinguishes-D32", "paper": "v1-LAW-21", "what": "relation", "subject": "D37", "relation": "distinguishes", "object": "D32", "role": "claim", "conflict": false}
+{"id": "v1-LAW-21:D49-relies_on-P2", "paper": "v1-LAW-21", "what": "relation", "subject": "D49", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "v1-LAW-21:D37-relies_on-P1", "paper": "v1-LAW-21", "what": "relation", "subject": "D37", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-21:D49-relies_on-P1", "paper": "v1-LAW-21", "what": "relation", "subject": "D49", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-21:D49-distinguishes-D48", "paper": "v1-LAW-21", "what": "relation", "subject": "D49", "relation": "distinguishes", "object": "D48", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-23:D48-relies_on-P2", "paper": "v1-LAW-23", "what": "relation", "subject": "D48", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "v1-LAW-23:D9-relies_on-P1", "paper": "v1-LAW-23", "what": "relation", "subject": "D9", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-23:D9-distinguishes-D3", "paper": "v1-LAW-23", "what": "relation", "subject": "D9", "relation": "distinguishes", "object": "D3", "role": "claim", "conflict": false}
+{"id": "v1-LAW-23:D48-relies_on-P1", "paper": "v1-LAW-23", "what": "relation", "subject": "D48", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-23:D9-relies_on-P2", "paper": "v1-LAW-23", "what": "relation", "subject": "D9", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-23:D9-distinguishes-D4", "paper": "v1-LAW-23", "what": "relation", "subject": "D9", "relation": "distinguishes", "object": "D4", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-24:D41-relies_on-P1", "paper": "v1-LAW-24", "what": "relation", "subject": "D41", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-24:D44-relies_on-P1", "paper": "v1-LAW-24", "what": "relation", "subject": "D44", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-24:D41-distinguishes-D36", "paper": "v1-LAW-24", "what": "relation", "subject": "D41", "relation": "distinguishes", "object": "D36", "role": "claim", "conflict": false}
+{"id": "v1-LAW-24:D41-relies_on-P2", "paper": "v1-LAW-24", "what": "relation", "subject": "D41", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-24:D44-relies_on-P2", "paper": "v1-LAW-24", "what": "relation", "subject": "D44", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-24:D44-distinguishes-D39", "paper": "v1-LAW-24", "what": "relation", "subject": "D44", "relation": "distinguishes", "object": "D39", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-26:D11-relies_on-P2", "paper": "v1-LAW-26", "what": "relation", "subject": "D11", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "v1-LAW-26:D57-relies_on-P2", "paper": "v1-LAW-26", "what": "relation", "subject": "D57", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "v1-LAW-26:D11-distinguishes-D10", "paper": "v1-LAW-26", "what": "relation", "subject": "D11", "relation": "distinguishes", "object": "D10", "role": "claim", "conflict": false}
+{"id": "v1-LAW-26:D12-relies_on-P2", "paper": "v1-LAW-26", "what": "relation", "subject": "D12", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-26:D56-relies_on-P2", "paper": "v1-LAW-26", "what": "relation", "subject": "D56", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-26:D11-distinguishes-D9", "paper": "v1-LAW-26", "what": "relation", "subject": "D11", "relation": "distinguishes", "object": "D9", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-27:D19-relies_on-P1", "paper": "v1-LAW-27", "what": "relation", "subject": "D19", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-27:D47-relies_on-P1", "paper": "v1-LAW-27", "what": "relation", "subject": "D47", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-27:D19-distinguishes-D18", "paper": "v1-LAW-27", "what": "relation", "subject": "D19", "relation": "distinguishes", "object": "D18", "role": "claim", "conflict": false}
+{"id": "v1-LAW-27:D18-relies_on-P1", "paper": "v1-LAW-27", "what": "relation", "subject": "D18", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-27:D48-relies_on-P1", "paper": "v1-LAW-27", "what": "relation", "subject": "D48", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-27:D19-distinguishes-D17", "paper": "v1-LAW-27", "what": "relation", "subject": "D19", "relation": "distinguishes", "object": "D17", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-28:D28-relies_on-P2", "paper": "v1-LAW-28", "what": "relation", "subject": "D28", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "v1-LAW-28:D72-relies_on-P2", "paper": "v1-LAW-28", "what": "relation", "subject": "D72", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "v1-LAW-28:D28-distinguishes-D27", "paper": "v1-LAW-28", "what": "relation", "subject": "D28", "relation": "distinguishes", "object": "D27", "role": "claim", "conflict": false}
+{"id": "v1-LAW-28:D27-relies_on-P2", "paper": "v1-LAW-28", "what": "relation", "subject": "D27", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-28:D71-relies_on-P2", "paper": "v1-LAW-28", "what": "relation", "subject": "D71", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-28:D28-distinguishes-D26", "paper": "v1-LAW-28", "what": "relation", "subject": "D28", "relation": "distinguishes", "object": "D26", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-29:D14-rejects-P4", "paper": "v1-LAW-29", "what": "relation", "subject": "D14", "relation": "rejects", "object": "P4", "role": "claim", "conflict": false}
+{"id": "v1-LAW-29:D26-relies_on-P2", "paper": "v1-LAW-29", "what": "relation", "subject": "D26", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "v1-LAW-29:D14-distinguishes-D13", "paper": "v1-LAW-29", "what": "relation", "subject": "D14", "relation": "distinguishes", "object": "D13", "role": "claim", "conflict": false}
+{"id": "v1-LAW-29:D15-rejects-P4", "paper": "v1-LAW-29", "what": "relation", "subject": "D15", "relation": "rejects", "object": "P4", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-29:D25-relies_on-P2", "paper": "v1-LAW-29", "what": "relation", "subject": "D25", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-29:D14-distinguishes-D12", "paper": "v1-LAW-29", "what": "relation", "subject": "D14", "relation": "distinguishes", "object": "D12", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-31:D24-relies_on-P2", "paper": "v1-LAW-31", "what": "relation", "subject": "D24", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "v1-LAW-31:D71-relies_on-P2", "paper": "v1-LAW-31", "what": "relation", "subject": "D71", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "v1-LAW-31:D24-distinguishes-D19", "paper": "v1-LAW-31", "what": "relation", "subject": "D24", "relation": "distinguishes", "object": "D19", "role": "claim", "conflict": false}
+{"id": "v1-LAW-31:D25-relies_on-P2", "paper": "v1-LAW-31", "what": "relation", "subject": "D25", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-31:D72-relies_on-P2", "paper": "v1-LAW-31", "what": "relation", "subject": "D72", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-31:D24-distinguishes-D18", "paper": "v1-LAW-31", "what": "relation", "subject": "D24", "relation": "distinguishes", "object": "D18", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-33:D5-rejects-P2", "paper": "v1-LAW-33", "what": "relation", "subject": "D5", "relation": "rejects", "object": "P2", "role": "claim", "conflict": false}
+{"id": "v1-LAW-33:D58-rejects-P2", "paper": "v1-LAW-33", "what": "relation", "subject": "D58", "relation": "rejects", "object": "P2", "role": "claim", "conflict": false}
+{"id": "v1-LAW-33:D5-distinguishes-D1", "paper": "v1-LAW-33", "what": "relation", "subject": "D5", "relation": "distinguishes", "object": "D1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-33:D6-rejects-P2", "paper": "v1-LAW-33", "what": "relation", "subject": "D6", "relation": "rejects", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-33:D59-rejects-P2", "paper": "v1-LAW-33", "what": "relation", "subject": "D59", "relation": "rejects", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-33:D5-distinguishes-D2", "paper": "v1-LAW-33", "what": "relation", "subject": "D5", "relation": "distinguishes", "object": "D2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-34:D29-relies_on-P1", "paper": "v1-LAW-34", "what": "relation", "subject": "D29", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-34:D36-relies_on-P5", "paper": "v1-LAW-34", "what": "relation", "subject": "D36", "relation": "relies_on", "object": "P5", "role": "claim", "conflict": false}
+{"id": "v1-LAW-34:D29-distinguishes-D21", "paper": "v1-LAW-34", "what": "relation", "subject": "D29", "relation": "distinguishes", "object": "D21", "role": "claim", "conflict": false}
+{"id": "v1-LAW-34:D30-relies_on-P1", "paper": "v1-LAW-34", "what": "relation", "subject": "D30", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-34:D37-relies_on-P5", "paper": "v1-LAW-34", "what": "relation", "subject": "D37", "relation": "relies_on", "object": "P5", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-34:D29-distinguishes-D22", "paper": "v1-LAW-34", "what": "relation", "subject": "D29", "relation": "distinguishes", "object": "D22", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-35:D17-relies_on-P1", "paper": "v1-LAW-35", "what": "relation", "subject": "D17", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-35:D51-relies_on-P2", "paper": "v1-LAW-35", "what": "relation", "subject": "D51", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "v1-LAW-35:D17-distinguishes-D1", "paper": "v1-LAW-35", "what": "relation", "subject": "D17", "relation": "distinguishes", "object": "D1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-35:D18-relies_on-P1", "paper": "v1-LAW-35", "what": "relation", "subject": "D18", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-35:D52-relies_on-P2", "paper": "v1-LAW-35", "what": "relation", "subject": "D52", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-35:D17-distinguishes-D46", "paper": "v1-LAW-35", "what": "relation", "subject": "D17", "relation": "distinguishes", "object": "D46", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-37:D4-relies_on-P1", "paper": "v1-LAW-37", "what": "relation", "subject": "D4", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-37:D53-relies_on-P1", "paper": "v1-LAW-37", "what": "relation", "subject": "D53", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-37:D53-relies_on-P2", "paper": "v1-LAW-37", "what": "relation", "subject": "D53", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "v1-LAW-37:D4-relies_on-P2", "paper": "v1-LAW-37", "what": "relation", "subject": "D4", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-37:D53-relies_on-P3", "paper": "v1-LAW-37", "what": "relation", "subject": "D53", "relation": "relies_on", "object": "P3", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-37:D49-relies_on-P1", "paper": "v1-LAW-37", "what": "relation", "subject": "D49", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-38:D39-relies_on-P1", "paper": "v1-LAW-38", "what": "relation", "subject": "D39", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-38:D63-relies_on-P1", "paper": "v1-LAW-38", "what": "relation", "subject": "D63", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-38:D39-relies_on-P2", "paper": "v1-LAW-38", "what": "relation", "subject": "D39", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "v1-LAW-38:D34-relies_on-P1", "paper": "v1-LAW-38", "what": "relation", "subject": "D34", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-38:D63-relies_on-P2", "paper": "v1-LAW-38", "what": "relation", "subject": "D63", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-38:D39-relies_on-P3", "paper": "v1-LAW-38", "what": "relation", "subject": "D39", "relation": "relies_on", "object": "P3", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-41:D33-relies_on-P1", "paper": "v1-LAW-41", "what": "relation", "subject": "D33", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-41:D42-relies_on-P1", "paper": "v1-LAW-41", "what": "relation", "subject": "D42", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-41:D42-relies_on-P2", "paper": "v1-LAW-41", "what": "relation", "subject": "D42", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "v1-LAW-41:D38-relies_on-P1", "paper": "v1-LAW-41", "what": "relation", "subject": "D38", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-41:D37-relies_on-P1", "paper": "v1-LAW-41", "what": "relation", "subject": "D37", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-41:D42-relies_on-P3", "paper": "v1-LAW-41", "what": "relation", "subject": "D42", "relation": "relies_on", "object": "P3", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-44:D1-relies_on-P1", "paper": "v1-LAW-44", "what": "relation", "subject": "D1", "relation": "relies_on", "object": "P1", "role": "claim", "conflict": false}
+{"id": "v1-LAW-44:D24-relies_on-P2", "paper": "v1-LAW-44", "what": "relation", "subject": "D24", "relation": "relies_on", "object": "P2", "role": "claim", "conflict": false}
+{"id": "v1-LAW-44:D24-distinguishes-D18", "paper": "v1-LAW-44", "what": "relation", "subject": "D24", "relation": "distinguishes", "object": "D18", "role": "claim", "conflict": false}
+{"id": "v1-LAW-44:D2-relies_on-P1", "paper": "v1-LAW-44", "what": "relation", "subject": "D2", "relation": "relies_on", "object": "P1", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-44:D25-relies_on-P2", "paper": "v1-LAW-44", "what": "relation", "subject": "D25", "relation": "relies_on", "object": "P2", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-44:D24-distinguishes-D19", "paper": "v1-LAW-44", "what": "relation", "subject": "D24", "relation": "distinguishes", "object": "D19", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-47:D14-rejects-P4", "paper": "v1-LAW-47", "what": "relation", "subject": "D14", "relation": "rejects", "object": "P4", "role": "claim", "conflict": true}
+{"id": "v1-LAW-47:D6-relies_on-P4", "paper": "v1-LAW-47", "what": "relation", "subject": "D6", "relation": "relies_on", "object": "P4", "role": "claim", "conflict": true}
+{"id": "v1-LAW-47:D14-distinguishes-D12", "paper": "v1-LAW-47", "what": "relation", "subject": "D14", "relation": "distinguishes", "object": "D12", "role": "claim", "conflict": false}
+{"id": "v1-LAW-47:D15-rejects-P4", "paper": "v1-LAW-47", "what": "relation", "subject": "D15", "relation": "rejects", "object": "P4", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-47:D5-relies_on-P4", "paper": "v1-LAW-47", "what": "relation", "subject": "D5", "relation": "relies_on", "object": "P4", "role": "decoy", "conflict": false}
+{"id": "v1-LAW-47:D13-distinguishes-D12", "paper": "v1-LAW-47", "what": "relation", "subject": "D13", "relation": "distinguishes", "object": "D12", "role": "decoy", "conflict": false}
+{"id": "v2-LAW-49:BD5-relies_on-BP3", "paper": "v2-LAW-49", "what": "relation", "subject": "BD5", "relation": "relies_on", "object": "BP3", "role": "claim", "conflict": false}
+{"id": "v2-LAW-49:BD1-relies_on-BP4", "paper": "v2-LAW-49", "what": "relation", "subject": "BD1", "relation": "relies_on", "object": "BP4", "role": "claim", "conflict": true}
+{"id": "v2-LAW-49:BD5-rejects-BP4", "paper": "v2-LAW-49", "what": "relation", "subject": "BD5", "relation": "rejects", "object": "BP4", "role": "claim", "conflict": true}
+{"id": "v2-LAW-49:BD2-relies_on-BP3", "paper": "v2-LAW-49", "what": "relation", "subject": "BD2", "relation": "relies_on", "object": "BP3", "role": "decoy", "conflict": false}
+{"id": "v2-LAW-49:BD4-relies_on-BP4", "paper": "v2-LAW-49", "what": "relation", "subject": "BD4", "relation": "relies_on", "object": "BP4", "role": "decoy", "conflict": false}
+{"id": "v2-LAW-49:BD5-rejects-BP1", "paper": "v2-LAW-49", "what": "relation", "subject": "BD5", "relation": "rejects", "object": "BP1", "role": "decoy", "conflict": false}
+{"id": "v2-LAW-50:CD1-relies_on-CP1", "paper": "v2-LAW-50", "what": "relation", "subject": "CD1", "relation": "relies_on", "object": "CP1", "role": "claim", "conflict": false}
+{"id": "v2-LAW-50:CD3-relies_on-CP3", "paper": "v2-LAW-50", "what": "relation", "subject": "CD3", "relation": "relies_on", "object": "CP3", "role": "claim", "conflict": true}
+{"id": "v2-LAW-50:CD1-rejects-CP3", "paper": "v2-LAW-50", "what": "relation", "subject": "CD1", "relation": "rejects", "object": "CP3", "role": "claim", "conflict": true}
+{"id": "v2-LAW-50:CD3-relies_on-CP1", "paper": "v2-LAW-50", "what": "relation", "subject": "CD3", "relation": "relies_on", "object": "CP1", "role": "decoy", "conflict": false}
+{"id": "v2-LAW-50:CD1-relies_on-CP2", "paper": "v2-LAW-50", "what": "relation", "subject": "CD1", "relation": "relies_on", "object": "CP2", "role": "decoy", "conflict": false}
+{"id": "v2-LAW-50:CD3-relies_on-CP4", "paper": "v2-LAW-50", "what": "relation", "subject": "CD3", "relation": "relies_on", "object": "CP4", "role": "decoy", "conflict": false}
+{"id": "v3-LAW-52:JBD1-relies_on-JBP1", "paper": "v3-LAW-52", "what": "relation", "subject": "JBD1", "relation": "relies_on", "object": "JBP1", "role": "claim", "conflict": true}
+{"id": "v3-LAW-52:JBD2-relies_on-JBP3", "paper": "v3-LAW-52", "what": "relation", "subject": "JBD2", "relation": "relies_on", "object": "JBP3", "role": "claim", "conflict": false}
+{"id": "v3-LAW-52:JBD2-rejects-JBP1", "paper": "v3-LAW-52", "what": "relation", "subject": "JBD2", "relation": "rejects", "object": "JBP1", "role": "claim", "conflict": true}
+{"id": "v3-LAW-52:JBD1-relies_on-JBP3", "paper": "v3-LAW-52", "what": "relation", "subject": "JBD1", "relation": "relies_on", "object": "JBP3", "role": "decoy", "conflict": false}
+{"id": "v3-LAW-52:JBD4-rejects-JBP1", "paper": "v3-LAW-52", "what": "relation", "subject": "JBD4", "relation": "rejects", "object": "JBP1", "role": "decoy", "conflict": false}
+{"id": "v3-LAW-52:JBD3-relies_on-JBP1", "paper": "v3-LAW-52", "what": "relation", "subject": "JBD3", "relation": "relies_on", "object": "JBP1", "role": "decoy", "conflict": false}
+{"id": "v3-LAW-53:JCD1-relies_on-JCP1", "paper": "v3-LAW-53", "what": "relation", "subject": "JCD1", "relation": "relies_on", "object": "JCP1", "role": "claim", "conflict": false}
+{"id": "v3-LAW-53:JCD4-relies_on-JCP4", "paper": "v3-LAW-53", "what": "relation", "subject": "JCD4", "relation": "relies_on", "object": "JCP4", "role": "claim", "conflict": false}
+{"id": "v3-LAW-53:JCD5-relies_on-JCP1", "paper": "v3-LAW-53", "what": "relation", "subject": "JCD5", "relation": "relies_on", "object": "JCP1", "role": "decoy", "conflict": false}
+{"id": "v3-LAW-53:JCD1-relies_on-CP2", "paper": "v3-LAW-53", "what": "relation", "subject": "JCD1", "relation": "relies_on", "object": "CP2", "role": "decoy", "conflict": false}
+{"id": "v3-LAW-53:JCD4-relies_on-CP3", "paper": "v3-LAW-53", "what": "relation", "subject": "JCD4", "relation": "relies_on", "object": "CP3", "role": "decoy", "conflict": false}
+{"id": "v3-LAW-53:JCD3-relies_on-JCP4", "paper": "v3-LAW-53", "what": "relation", "subject": "JCD3", "relation": "relies_on", "object": "JCP4", "role": "decoy", "conflict": false}

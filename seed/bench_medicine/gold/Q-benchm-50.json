@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchm-50",
+ "domain": "bench_medicine",
+ "type": "out_of_scope",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the BOSOVO-3 trial"
+  ],
+  "attr": "discontinued_pct"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper mentions the BOSOVO-3 trial",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper mentions the BOSOVO-3 trial",
+ "spec": {
+  "type": "out_of_scope",
+  "key": [
+   "out_of_scope",
+   "TR63",
+   "discontinued_pct"
+  ]
+ },
+ "wording": {
+  "template": "For the BOSOVO-3 trial, what number is reported for discontinued treatment?",
+  "source": "template",
+  "text": "For the BOSOVO-3 trial, what number is reported for discontinued treatment?"
+ },
+ "source": "pfbench"
+}

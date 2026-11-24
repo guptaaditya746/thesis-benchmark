@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchl-44",
+ "domain": "bench_llm",
+ "type": "out_of_scope",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the Mumele 2025 study"
+  ],
+  "attr": "gpu_hours"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper mentions the Mumele 2025 study",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper mentions the Mumele 2025 study",
+ "spec": {
+  "type": "out_of_scope",
+  "key": [
+   "out_of_scope",
+   "S37",
+   "gpu_hours"
+  ]
+ },
+ "wording": {
+  "template": "For the Mumele 2025 study, what number is reported for compute?",
+  "source": "template",
+  "text": "For the Mumele 2025 study, what number is reported for compute?"
+ },
+ "source": "pfbench"
+}

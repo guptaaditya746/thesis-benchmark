@@ -1,0 +1,130 @@
+{
+ "field": "llm",
+ "words": {
+  "paper_kind": "a critical survey of language model research",
+  "venue": "machine learning venue",
+  "subject_kind": "study",
+  "subject_plural": "studies",
+  "source_kinds": "evaluation studies and the methods and earlier studies they assess",
+  "actor": "the authors",
+  "framework_section": "Background on the Methods and Benchmarks",
+  "analysis_section": "Analysis of the Reported Results",
+  "fact": "finding",
+  "facts": "findings",
+  "action": "result",
+  "actions": "results",
+  "line_of_authority": "line of empirical evidence"
+ },
+ "effect": {
+  "name": "accuracy",
+  "short": "accuracy",
+  "unit": "%",
+  "scale": "difference",
+  "better_side": "higher",
+  "decimals": 1,
+  "base": [
+   31.0,
+   82.0
+  ],
+  "better": [
+   1.8,
+   9.5
+  ],
+  "none": [
+   -0.6,
+   0.6
+  ],
+  "worse": [
+   -7.5,
+   -1.6
+  ],
+  "ci_half": [
+   0.4,
+   1.3
+  ],
+  "pool_label": "mean gain (inverse-variance)",
+  "delta_unit": "percentage points",
+  "se_from": {
+   "attr": "test_items",
+   "k": [
+    40.0,
+    70.0
+   ]
+  }
+ },
+ "relations": {
+  "reports_gain": {
+   "words": "reported a gain from",
+   "effect": "better"
+  },
+  "reports_no_gain": {
+   "words": "reported no gain from",
+   "effect": "none"
+  },
+  "reports_drop": {
+   "words": "reported a drop with",
+   "effect": "worse"
+  },
+  "fails_to_replicate": {
+   "words": "failed to replicate",
+   "effect": null
+  }
+ },
+ "conflict_pairs": [
+  [
+   "reports_gain",
+   "reports_no_gain"
+  ],
+  [
+   "reports_gain",
+   "reports_drop"
+  ]
+ ],
+ "kinds": {
+  "method": {
+   "about": "an invented method for language models",
+   "numbers": {}
+  },
+  "model": {
+   "about": "an invented language model",
+   "numbers": {}
+  },
+  "benchmark": {
+   "about": "an invented benchmark",
+   "numbers": {}
+  },
+  "study": {
+   "about": "an invented evaluation study, named by its first author and year",
+   "numbers": {
+    "seeds": {
+     "label": "seeds",
+     "unit": "n"
+    },
+    "test_items": {
+     "label": "test items",
+     "unit": "n"
+    },
+    "tasks": {
+     "label": "tasks",
+     "unit": "tasks"
+    },
+    "models_compared": {
+     "label": "models compared",
+     "unit": "models"
+    },
+    "context_tokens": {
+     "label": "context length",
+     "unit": "tokens"
+    },
+    "annotators": {
+     "label": "annotators",
+     "unit": "annotators"
+    },
+    "gpu_hours": {
+     "label": "compute",
+     "unit": "GPU-h"
+    }
+   }
+  }
+ }
+}

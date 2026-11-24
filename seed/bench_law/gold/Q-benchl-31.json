@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchl-31",
+ "domain": "bench_law",
+ "type": "absent",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "Bragres v. Dagize Bank"
+  ],
+  "attr": "judges"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper reports the judges of Bragres v. Dagize Bank (its papers report: claimants, damages awarded)",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper reports the judges of Bragres v. Dagize Bank (its papers report: claimants, damages awarded)",
+ "spec": {
+  "type": "absent",
+  "key": [
+   "absent",
+   "BD2",
+   "judges"
+  ]
+ },
+ "wording": {
+  "template": "For Bragres v. Dagize Bank, what number is reported for judges?",
+  "source": "template",
+  "text": "For Bragres v. Dagize Bank, what number is reported for judges?"
+ },
+ "source": "pfbench"
+}

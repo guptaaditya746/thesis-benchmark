@@ -1,0 +1,49 @@
+{
+ "qid": "Q-benchl-03",
+ "domain": "bench_law",
+ "type": "lookup",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "Bretha v. Ladem Bank"
+  ],
+  "attr": "hearing_days"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-law-31-03"
+ ],
+ "answer": {
+  "columns": [],
+  "table": [
+   {
+    "row": "R-law-31-03",
+    "paper": "LAW-31",
+    "papers": [
+     "LAW-31"
+    ],
+    "cells": {},
+    "value": "6",
+    "unit": "days"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "lookup",
+  "key": [
+   "lookup",
+   "D71",
+   "hearing_days"
+  ]
+ },
+ "wording": {
+  "template": "For Bretha v. Ladem Bank, what number is reported for hearing days?",
+  "source": "template",
+  "text": "For Bretha v. Ladem Bank, what number is reported for hearing days?"
+ },
+ "source": "pfbench"
+}

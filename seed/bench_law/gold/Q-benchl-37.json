@@ -1,0 +1,40 @@
+{
+ "qid": "Q-benchl-37",
+ "domain": "bench_law",
+ "type": "near_miss",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "Krodos v. Pavus Media",
+   "Tetre District Court"
+  ],
+  "attr": "costs_eur_thousand"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "Krodos v. Pavus Media was decided by the Tetre Supreme Court, not the Tetre District Court",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "Krodos v. Pavus Media was decided by the Tetre Supreme Court, not the Tetre District Court",
+ "spec": {
+  "type": "near_miss",
+  "key": [
+   "near_miss",
+   "D33",
+   "costs_eur_thousand",
+   "C1"
+  ]
+ },
+ "wording": {
+  "template": "In Krodos v. Pavus Media before the Tetre District Court, what number is reported for costs awarded?",
+  "source": "template",
+  "text": "In Krodos v. Pavus Media before the Tetre District Court, what number is reported for costs awarded?"
+ },
+ "source": "pfbench"
+}

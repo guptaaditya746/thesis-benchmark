@@ -1,0 +1,51 @@
+{
+ "qid": "Q-benchl-02",
+ "domain": "bench_llm",
+ "type": "lookup",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "the Dedrola 2021 study"
+  ],
+  "attr": "annotators"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-llm-05-01"
+ ],
+ "answer": {
+  "columns": [],
+  "table": [
+   {
+    "row": "R-llm-05-01",
+    "paper": "LLM-05",
+    "papers": [
+     "LLM-05",
+     "LLM-08",
+     "LLM-10"
+    ],
+    "cells": {},
+    "value": "3",
+    "unit": "annotators"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "lookup",
+  "key": [
+   "lookup",
+   "S12",
+   "annotators"
+  ]
+ },
+ "wording": {
+  "template": "For the Dedrola 2021 study, what number is reported for annotators?",
+  "source": "template",
+  "text": "For the Dedrola 2021 study, what number is reported for annotators?"
+ },
+ "source": "pfbench"
+}

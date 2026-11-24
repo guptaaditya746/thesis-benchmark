@@ -1,0 +1,67 @@
+{
+ "qid": "Q-benchm-23",
+ "domain": "bench_medicine",
+ "type": "list",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "katrogrestinib"
+  ],
+  "relation": "finds_no_effect"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "columns": [
+   {
+    "key": "entity",
+    "label": "trial"
+   }
+  ],
+  "table": [],
+  "entities": [
+   {
+    "id": "ATR2",
+    "label": "the NAZOTO-9 trial",
+    "alt": [
+     "NAZOTO-9"
+    ],
+    "papers": [
+     "MED-44",
+     "v2-MED-44"
+    ],
+    "row": "MED-44:ATR2-finds_no_effect-AT2"
+   },
+   {
+    "id": "ATR4",
+    "label": "the LODON-3 trial",
+    "alt": [
+     "LODON-3"
+    ],
+    "papers": [
+     "MED-44",
+     "v2-MED-44"
+    ],
+    "row": "MED-44:ATR4-finds_no_effect-AT2"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "list",
+  "key": [
+   "list",
+   "finds_no_effect",
+   "AT2"
+  ]
+ },
+ "wording": {
+  "template": "Which trials found no effect of katrogrestinib?",
+  "source": "template",
+  "text": "Which trials found no effect of katrogrestinib?"
+ },
+ "source": "pfbench"
+}

@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchl-39",
+ "domain": "bench_llm",
+ "type": "near_miss",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the Mopel 2025 study",
+   "Grikrapon rohir"
+  ]
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "the Mopel 2025 study reports on Ragrer decoding, not on Grikrapon rohir",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "the Mopel 2025 study reports on Ragrer decoding, not on Grikrapon rohir",
+ "spec": {
+  "type": "near_miss",
+  "key": [
+   "near_miss",
+   "S67",
+   "JCM2"
+  ]
+ },
+ "wording": {
+  "template": "What change in accuracy (percentage points) did the Mopel 2025 study report for Grikrapon rohir?",
+  "source": "template",
+  "text": "What change in accuracy (percentage points) did the Mopel 2025 study report for Grikrapon rohir?"
+ },
+ "source": "pfbench"
+}

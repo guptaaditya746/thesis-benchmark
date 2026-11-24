@@ -1,0 +1,388 @@
+{
+ "qid": "Q-benchm-14",
+ "domain": "bench_materials",
+ "type": "best",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "coating Bumom-7"
+  ],
+  "candidates": [
+   "the Stamen Lab 2019 study",
+   "the Mebrikim Lab 2020 study",
+   "the Kudram Lab 2023 study",
+   "the Stomestim Lab 2023 study",
+   "the Brudes Lab 2024 study",
+   "the Legrer Lab 2012 study",
+   "the Kronor Lab 2013 study",
+   "the Vogem Lab 2013 study",
+   "the Kuhazo Lab 2014 study",
+   "the Krestos Lab 2025 study",
+   "the Dresta Lab 2014 study",
+   "the Nistipun Lab 2016 study",
+   "the Drithekra Lab 2014 study",
+   "the Megrekron Lab 2021 study",
+   "the Gilor Lab 2022 study",
+   "the Stipuma Lab 2025 study",
+   "the Brusizal Lab 2014 study",
+   "the Grebrom Lab 2015 study",
+   "the Krebro Lab 2023 study",
+   "the Zekistam Lab 2024 study",
+   "the Brogathin Lab 2015 study",
+   "the Budrol Lab 2013 study",
+   "the Diper Lab 2016 study",
+   "the Papoden Lab 2019 study"
+  ],
+  "measure": "effect"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-mat-14-31",
+  "R-mat-07-20",
+  "R-mat-24-24",
+  "R-mat-11-10",
+  "R-mat-01-36",
+  "R-mat-09-16",
+  "R-mat-18-29",
+  "R-mat-25-07",
+  "R-mat-23-11",
+  "R-mat-20-29",
+  "R-mat-37-14",
+  "R-mat-21-14",
+  "R-mat-07-29",
+  "R-mat-01-24",
+  "R-mat-24-09",
+  "R-mat-11-19",
+  "R-mat-25-13",
+  "R-mat-18-26",
+  "R-mat-09-07",
+  "R-mat-01-33",
+  "R-mat-21-11",
+  "R-mat-26-16",
+  "R-mat-22-13",
+  "R-mat-02-21"
+ ],
+ "answer": {
+  "columns": [
+   {
+    "key": "candidate",
+    "label": "study"
+   }
+  ],
+  "table": [
+   {
+    "row": "R-mat-14-31",
+    "paper": "MAT-14",
+    "papers": [
+     "MAT-14"
+    ],
+    "cells": {
+     "candidate": "the Stamen Lab 2019 study"
+    },
+    "value": "-23.7",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-07-20",
+    "paper": "MAT-07",
+    "papers": [
+     "MAT-07"
+    ],
+    "cells": {
+     "candidate": "the Mebrikim Lab 2020 study"
+    },
+    "value": "-20.4",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-24-24",
+    "paper": "MAT-24",
+    "papers": [
+     "MAT-24"
+    ],
+    "cells": {
+     "candidate": "the Kudram Lab 2023 study"
+    },
+    "value": "10.5",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-11-10",
+    "paper": "MAT-11",
+    "papers": [
+     "MAT-11",
+     "MAT-18"
+    ],
+    "cells": {
+     "candidate": "the Stomestim Lab 2023 study"
+    },
+    "value": "-1.0",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-01-36",
+    "paper": "MAT-01",
+    "papers": [
+     "MAT-01",
+     "MAT-18"
+    ],
+    "cells": {
+     "candidate": "the Brudes Lab 2024 study"
+    },
+    "value": "0.2",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-09-16",
+    "paper": "MAT-09",
+    "papers": [
+     "MAT-09"
+    ],
+    "cells": {
+     "candidate": "the Legrer Lab 2012 study"
+    },
+    "value": "23.4",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-18-29",
+    "paper": "MAT-18",
+    "papers": [
+     "MAT-18"
+    ],
+    "cells": {
+     "candidate": "the Kronor Lab 2013 study"
+    },
+    "value": "-0.4",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-25-07",
+    "paper": "MAT-25",
+    "papers": [
+     "MAT-25"
+    ],
+    "cells": {
+     "candidate": "the Vogem Lab 2013 study"
+    },
+    "value": "0.2",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-23-11",
+    "paper": "MAT-23",
+    "papers": [
+     "MAT-23"
+    ],
+    "cells": {
+     "candidate": "the Kuhazo Lab 2014 study"
+    },
+    "value": "1.0",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-20-29",
+    "paper": "MAT-20",
+    "papers": [
+     "MAT-20"
+    ],
+    "cells": {
+     "candidate": "the Krestos Lab 2025 study"
+    },
+    "value": "1.8",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-37-14",
+    "paper": "MAT-37",
+    "papers": [
+     "MAT-37"
+    ],
+    "cells": {
+     "candidate": "the Dresta Lab 2014 study"
+    },
+    "value": "-15.5",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-21-14",
+    "paper": "MAT-21",
+    "papers": [
+     "MAT-21"
+    ],
+    "cells": {
+     "candidate": "the Nistipun Lab 2016 study"
+    },
+    "value": "36.3",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-07-29",
+    "paper": "MAT-07",
+    "papers": [
+     "MAT-07"
+    ],
+    "cells": {
+     "candidate": "the Drithekra Lab 2014 study"
+    },
+    "value": "25.7",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-01-24",
+    "paper": "MAT-01",
+    "papers": [
+     "MAT-01",
+     "MAT-37"
+    ],
+    "cells": {
+     "candidate": "the Megrekron Lab 2021 study"
+    },
+    "value": "0.0",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-24-09",
+    "paper": "MAT-24",
+    "papers": [
+     "MAT-24"
+    ],
+    "cells": {
+     "candidate": "the Gilor Lab 2022 study"
+    },
+    "value": "33.2",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-11-19",
+    "paper": "MAT-11",
+    "papers": [
+     "MAT-11"
+    ],
+    "cells": {
+     "candidate": "the Stipuma Lab 2025 study"
+    },
+    "value": "-7.4",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-25-13",
+    "paper": "MAT-25",
+    "papers": [
+     "MAT-25",
+     "MAT-26"
+    ],
+    "cells": {
+     "candidate": "the Brusizal Lab 2014 study"
+    },
+    "value": "32.2",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-18-26",
+    "paper": "MAT-18",
+    "papers": [
+     "MAT-18"
+    ],
+    "cells": {
+     "candidate": "the Grebrom Lab 2015 study"
+    },
+    "value": "-1.2",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-09-07",
+    "paper": "MAT-09",
+    "papers": [
+     "MAT-09",
+     "MAT-11"
+    ],
+    "cells": {
+     "candidate": "the Krebro Lab 2023 study"
+    },
+    "value": "0.2",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-01-33",
+    "paper": "MAT-01",
+    "papers": [
+     "MAT-01",
+     "MAT-20",
+     "MAT-26"
+    ],
+    "cells": {
+     "candidate": "the Zekistam Lab 2024 study"
+    },
+    "value": "-0.3",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-21-11",
+    "paper": "MAT-21",
+    "papers": [
+     "MAT-21"
+    ],
+    "cells": {
+     "candidate": "the Brogathin Lab 2015 study"
+    },
+    "value": "-0.8",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-26-16",
+    "paper": "MAT-26",
+    "papers": [
+     "MAT-26"
+    ],
+    "cells": {
+     "candidate": "the Budrol Lab 2013 study"
+    },
+    "value": "26.3",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-22-13",
+    "paper": "MAT-22",
+    "papers": [
+     "MAT-22"
+    ],
+    "cells": {
+     "candidate": "the Diper Lab 2016 study"
+    },
+    "value": "-23.7",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-02-21",
+    "paper": "MAT-02",
+    "papers": [
+     "MAT-02"
+    ],
+    "cells": {
+     "candidate": "the Papoden Lab 2019 study"
+    },
+    "value": "32.7",
+    "unit": "%"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "best",
+  "key": [
+   "best",
+   "M4",
+   "effect"
+  ]
+ },
+ "wording": {
+  "template": "Among the studies that report a change in the tested property relative to the reference (%, positive = better) for coating Bumom-7, which reports the highest value?",
+  "source": "template",
+  "text": "Among the studies that report a change in the tested property relative to the reference (%, positive = better) for coating Bumom-7, which reports the highest value?"
+ },
+ "source": "pfbench"
+}

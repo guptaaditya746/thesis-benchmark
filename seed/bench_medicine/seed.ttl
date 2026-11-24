@@ -1,0 +1,429 @@
+@prefix ex: <https://example.org/paperfactory/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AT1 a ex:Entity ; ex:kind "treatment" ; rdfs:label "potrocet" .
+ex:AT2 a ex:Entity ; ex:kind "treatment" ; rdfs:label "katrogrestinib" .
+ex:AT3 a ex:Entity ; ex:kind "treatment" ; rdfs:label "tukrapurpar" .
+ex:ATR1 a ex:Entity ; ex:kind "trial" ; rdfs:label "the DREBRABES-4 trial" .
+ex:ATR2 a ex:Entity ; ex:kind "trial" ; rdfs:label "the NAZOTO-9 trial" .
+ex:ATR3 a ex:Entity ; ex:kind "trial" ; rdfs:label "the HEVESO-8 trial" .
+ex:ATR4 a ex:Entity ; ex:kind "trial" ; rdfs:label "the LODON-3 trial" .
+ex:ATR5 a ex:Entity ; ex:kind "trial" ; rdfs:label "the MIBAZAN-2 trial" .
+ex:ATR6 a ex:Entity ; ex:kind "trial" ; rdfs:label "the TROFIL-2 trial" .
+ex:BT1 a ex:Entity ; ex:kind "treatment" ; rdfs:label "krethebrutinib" .
+ex:BT2 a ex:Entity ; ex:kind "treatment" ; rdfs:label "gredrertinib" .
+ex:BT3 a ex:Entity ; ex:kind "treatment" ; rdfs:label "nukokrontinib" .
+ex:BTR1 a ex:Entity ; ex:kind "trial" ; rdfs:label "the KRIVEDRU-2 trial" .
+ex:BTR2 a ex:Entity ; ex:kind "trial" ; rdfs:label "the TROTHAN-4 trial" .
+ex:BTR3 a ex:Entity ; ex:kind "trial" ; rdfs:label "the THAFO-3 trial" .
+ex:BTR4 a ex:Entity ; ex:kind "trial" ; rdfs:label "the LEGEGRUM-3 trial" .
+ex:BTR5 a ex:Entity ; ex:kind "trial" ; rdfs:label "the GRENAM-7 trial" .
+ex:BTR6 a ex:Entity ; ex:kind "trial" ; rdfs:label "the ZIFES-9 trial" .
+ex:CT1 a ex:Entity ; ex:kind "treatment" ; rdfs:label "labreltinib" .
+ex:CT2 a ex:Entity ; ex:kind "treatment" ; rdfs:label "lifostinib" .
+ex:CT3 a ex:Entity ; ex:kind "treatment" ; rdfs:label "dagostinib" .
+ex:CTR1 a ex:Entity ; ex:kind "trial" ; rdfs:label "the DUGRAN-4 trial" .
+ex:CTR2 a ex:Entity ; ex:kind "trial" ; rdfs:label "the SIPEM-7 trial" .
+ex:CTR3 a ex:Entity ; ex:kind "trial" ; rdfs:label "the BRASTE-8 trial" .
+ex:CTR4 a ex:Entity ; ex:kind "trial" ; rdfs:label "the VOHOKRAL-8 trial" .
+ex:CTR5 a ex:Entity ; ex:kind "trial" ; rdfs:label "the BRAZU-5 trial" .
+ex:CTR6 a ex:Entity ; ex:kind "trial" ; rdfs:label "the MUGRON-2 trial" .
+ex:JATR1 a ex:Entity ; ex:kind "trial" ; rdfs:label "the TIFUN-4 trial" .
+ex:JATR2 a ex:Entity ; ex:kind "trial" ; rdfs:label "the THADASA-9 trial" .
+ex:JATR3 a ex:Entity ; ex:kind "trial" ; rdfs:label "the NAFER-8 trial" .
+ex:JATR4 a ex:Entity ; ex:kind "trial" ; rdfs:label "the THUFU-3 trial" .
+ex:JATR5 a ex:Entity ; ex:kind "trial" ; rdfs:label "the VOGEN-2 trial" .
+ex:JATR6 a ex:Entity ; ex:kind "trial" ; rdfs:label "the FADRO-2 trial" .
+ex:JBT1 a ex:Entity ; ex:kind "treatment" ; rdfs:label "bezohal" .
+ex:JBT2 a ex:Entity ; ex:kind "treatment" ; rdfs:label "trasan" .
+ex:JBT3 a ex:Entity ; ex:kind "treatment" ; rdfs:label "krotrur" .
+ex:JBTR1 a ex:Entity ; ex:kind "trial" ; rdfs:label "the PIBRODEL-2 trial" .
+ex:JBTR2 a ex:Entity ; ex:kind "trial" ; rdfs:label "the VETREL-4 trial" .
+ex:JBTR3 a ex:Entity ; ex:kind "trial" ; rdfs:label "the BRETITRO-3 trial" .
+ex:JBTR4 a ex:Entity ; ex:kind "trial" ; rdfs:label "the ZATHADUS-3 trial" .
+ex:JBTR5 a ex:Entity ; ex:kind "trial" ; rdfs:label "the STOKADIL-7 trial" .
+ex:JBTR6 a ex:Entity ; ex:kind "trial" ; rdfs:label "the KRUZOR-9 trial" .
+ex:JCT1 a ex:Entity ; ex:kind "treatment" ; rdfs:label "fofabra" .
+ex:JCT2 a ex:Entity ; ex:kind "treatment" ; rdfs:label "fadova" .
+ex:JCT3 a ex:Entity ; ex:kind "treatment" ; rdfs:label "dagosmab" .
+ex:JCTR1 a ex:Entity ; ex:kind "trial" ; rdfs:label "the NUDRAGUR-4 trial" .
+ex:JCTR2 a ex:Entity ; ex:kind "trial" ; rdfs:label "the HAZEFIL-7 trial" .
+ex:JCTR3 a ex:Entity ; ex:kind "trial" ; rdfs:label "the FUGRIHU-8 trial" .
+ex:JCTR4 a ex:Entity ; ex:kind "trial" ; rdfs:label "the KRESTAL-8 trial" .
+ex:JCTR5 a ex:Entity ; ex:kind "trial" ; rdfs:label "the DOTRO-5 trial" .
+ex:JCTR6 a ex:Entity ; ex:kind "trial" ; rdfs:label "the STOVAR-2 trial" .
+ex:T1 a ex:Entity ; ex:kind "treatment" ; rdfs:label "potrogliflozin" .
+ex:T2 a ex:Entity ; ex:kind "treatment" ; rdfs:label "katrogresgliflozin" .
+ex:T3 a ex:Entity ; ex:kind "treatment" ; rdfs:label "tukrapurtinib" .
+ex:T4 a ex:Entity ; ex:kind "treatment" ; rdfs:label "drebrabestinib" .
+ex:TR1 a ex:Entity ; ex:kind "trial" ; rdfs:label "the KUSOBRER-3 trial" .
+ex:TR10 a ex:Entity ; ex:kind "trial" ; rdfs:label "the KRORIVEL-6 trial" .
+ex:TR11 a ex:Entity ; ex:kind "trial" ; rdfs:label "the DETROS-2 trial" .
+ex:TR12 a ex:Entity ; ex:kind "trial" ; rdfs:label "the KATHA-5 trial" .
+ex:TR13 a ex:Entity ; ex:kind "trial" ; rdfs:label "the GOGRE-3 trial" .
+ex:TR14 a ex:Entity ; ex:kind "trial" ; rdfs:label "the NESENAM-7 trial" .
+ex:TR15 a ex:Entity ; ex:kind "trial" ; rdfs:label "the HADOBRE-9 trial" .
+ex:TR16 a ex:Entity ; ex:kind "trial" ; rdfs:label "the LABREL-3 trial" .
+ex:TR17 a ex:Entity ; ex:kind "trial" ; rdfs:label "the GOSTE-6 trial" .
+ex:TR18 a ex:Entity ; ex:kind "trial" ; rdfs:label "the RATHIRA-6 trial" .
+ex:TR19 a ex:Entity ; ex:kind "trial" ; rdfs:label "the GREREBRAS-3 trial" .
+ex:TR2 a ex:Entity ; ex:kind "trial" ; rdfs:label "the DRIFES-3 trial" .
+ex:TR20 a ex:Entity ; ex:kind "trial" ; rdfs:label "the DREGREL-9 trial" .
+ex:TR21 a ex:Entity ; ex:kind "trial" ; rdfs:label "the DROKRAL-8 trial" .
+ex:TR22 a ex:Entity ; ex:kind "trial" ; rdfs:label "the LEFOKOL-5 trial" .
+ex:TR23 a ex:Entity ; ex:kind "trial" ; rdfs:label "the THAREL-2 trial" .
+ex:TR24 a ex:Entity ; ex:kind "trial" ; rdfs:label "the GRIZEHU-9 trial" .
+ex:TR25 a ex:Entity ; ex:kind "trial" ; rdfs:label "the ROPEL-8 trial" .
+ex:TR26 a ex:Entity ; ex:kind "trial" ; rdfs:label "the MOTIFO-7 trial" .
+ex:TR27 a ex:Entity ; ex:kind "trial" ; rdfs:label "the DOZEMUL-8 trial" .
+ex:TR28 a ex:Entity ; ex:kind "trial" ; rdfs:label "the THOKAM-7 trial" .
+ex:TR29 a ex:Entity ; ex:kind "trial" ; rdfs:label "the THOGREBROS-3 trial" .
+ex:TR3 a ex:Entity ; ex:kind "trial" ; rdfs:label "the DROME-5 trial" .
+ex:TR30 a ex:Entity ; ex:kind "trial" ; rdfs:label "the TROTHAR-9 trial" .
+ex:TR31 a ex:Entity ; ex:kind "trial" ; rdfs:label "the SUTHO-5 trial" .
+ex:TR32 a ex:Entity ; ex:kind "trial" ; rdfs:label "the BRUMON-6 trial" .
+ex:TR33 a ex:Entity ; ex:kind "trial" ; rdfs:label "the LEGES-9 trial" .
+ex:TR34 a ex:Entity ; ex:kind "trial" ; rdfs:label "the LETHITHE-8 trial" .
+ex:TR35 a ex:Entity ; ex:kind "trial" ; rdfs:label "the BAKROSTO-3 trial" .
+ex:TR36 a ex:Entity ; ex:kind "trial" ; rdfs:label "the ZITHEM-7 trial" .
+ex:TR37 a ex:Entity ; ex:kind "trial" ; rdfs:label "the ZIMOR-3 trial" .
+ex:TR38 a ex:Entity ; ex:kind "trial" ; rdfs:label "the VIDRER-8 trial" .
+ex:TR39 a ex:Entity ; ex:kind "trial" ; rdfs:label "the RIGAR-6 trial" .
+ex:TR4 a ex:Entity ; ex:kind "trial" ; rdfs:label "the DOPEL-5 trial" .
+ex:TR40 a ex:Entity ; ex:kind "trial" ; rdfs:label "the DUGRA-6 trial" .
+ex:TR41 a ex:Entity ; ex:kind "trial" ; rdfs:label "the THETHUS-6 trial" .
+ex:TR42 a ex:Entity ; ex:kind "trial" ; rdfs:label "the HOPEM-6 trial" .
+ex:TR43 a ex:Entity ; ex:kind "trial" ; rdfs:label "the KIKRUL-9 trial" .
+ex:TR44 a ex:Entity ; ex:kind "trial" ; rdfs:label "the TEGOL-9 trial" .
+ex:TR45 a ex:Entity ; ex:kind "trial" ; rdfs:label "the SEGER-8 trial" .
+ex:TR46 a ex:Entity ; ex:kind "trial" ; rdfs:label "the PUKADRA-2 trial" .
+ex:TR47 a ex:Entity ; ex:kind "trial" ; rdfs:label "the NEHAR-2 trial" .
+ex:TR48 a ex:Entity ; ex:kind "trial" ; rdfs:label "the MABRA-6 trial" .
+ex:TR49 a ex:Entity ; ex:kind "trial" ; rdfs:label "the MUPAZIR-5 trial" .
+ex:TR5 a ex:Entity ; ex:kind "trial" ; rdfs:label "the BAZAN-2 trial" .
+ex:TR50 a ex:Entity ; ex:kind "trial" ; rdfs:label "the DRELA-3 trial" .
+ex:TR51 a ex:Entity ; ex:kind "trial" ; rdfs:label "the LAZAM-8 trial" .
+ex:TR52 a ex:Entity ; ex:kind "trial" ; rdfs:label "the RUDAS-4 trial" .
+ex:TR53 a ex:Entity ; ex:kind "trial" ; rdfs:label "the TODOSTAR-5 trial" .
+ex:TR54 a ex:Entity ; ex:kind "trial" ; rdfs:label "the BORAVEN-8 trial" .
+ex:TR55 a ex:Entity ; ex:kind "trial" ; rdfs:label "the STETE-8 trial" .
+ex:TR56 a ex:Entity ; ex:kind "trial" ; rdfs:label "the LAGEZUS-9 trial" .
+ex:TR57 a ex:Entity ; ex:kind "trial" ; rdfs:label "the DRETE-4 trial" .
+ex:TR58 a ex:Entity ; ex:kind "trial" ; rdfs:label "the STABROR-5 trial" .
+ex:TR59 a ex:Entity ; ex:kind "trial" ; rdfs:label "the KROROM-7 trial" .
+ex:TR6 a ex:Entity ; ex:kind "trial" ; rdfs:label "the THUGRON-2 trial" .
+ex:TR60 a ex:Entity ; ex:kind "trial" ; rdfs:label "the KRABROL-9 trial" .
+ex:TR61 a ex:Entity ; ex:kind "trial" ; rdfs:label "the GOSTAM-2 trial" .
+ex:TR62 a ex:Entity ; ex:kind "trial" ; rdfs:label "the STOKUN-6 trial" .
+ex:TR63 a ex:Entity ; ex:kind "trial" ; rdfs:label "the HATREN-3 trial" .
+ex:TR64 a ex:Entity ; ex:kind "trial" ; rdfs:label "the FUKRON-6 trial" .
+ex:TR65 a ex:Entity ; ex:kind "trial" ; rdfs:label "the HEVUNUR-2 trial" .
+ex:TR66 a ex:Entity ; ex:kind "trial" ; rdfs:label "the BOKUL-3 trial" .
+ex:TR67 a ex:Entity ; ex:kind "trial" ; rdfs:label "the MOKEBEL-5 trial" .
+ex:TR68 a ex:Entity ; ex:kind "trial" ; rdfs:label "the MOBIMEN-5 trial" .
+ex:TR69 a ex:Entity ; ex:kind "trial" ; rdfs:label "the KAVINON-5 trial" .
+ex:TR7 a ex:Entity ; ex:kind "trial" ; rdfs:label "the KRETHEBRU-7 trial" .
+ex:TR70 a ex:Entity ; ex:kind "trial" ; rdfs:label "the BRATHU-4 trial" .
+ex:TR71 a ex:Entity ; ex:kind "trial" ; rdfs:label "the THAGRAM-3 trial" .
+ex:TR72 a ex:Entity ; ex:kind "trial" ; rdfs:label "the DRURON-4 trial" .
+ex:TR73 a ex:Entity ; ex:kind "trial" ; rdfs:label "the PEGROSTOL-7 trial" .
+ex:TR74 a ex:Entity ; ex:kind "trial" ; rdfs:label "the SOKROS-7 trial" .
+ex:TR75 a ex:Entity ; ex:kind "trial" ; rdfs:label "the BRIGRAHIN-4 trial" .
+ex:TR76 a ex:Entity ; ex:kind "trial" ; rdfs:label "the KANIME-2 trial" .
+ex:TR77 a ex:Entity ; ex:kind "trial" ; rdfs:label "the PANER-8 trial" .
+ex:TR78 a ex:Entity ; ex:kind "trial" ; rdfs:label "the KAKRES-3 trial" .
+ex:TR79 a ex:Entity ; ex:kind "trial" ; rdfs:label "the GELEVO-8 trial" .
+ex:TR8 a ex:Entity ; ex:kind "trial" ; rdfs:label "the TEZUDOR-7 trial" .
+ex:TR80 a ex:Entity ; ex:kind "trial" ; rdfs:label "the NITOROR-5 trial" .
+ex:TR9 a ex:Entity ; ex:kind "trial" ; rdfs:label "the GRUTHU-9 trial" .
+<https://example.org/paperfactory/MED-01:TR32-finds_benefit-T3> a ex:Fact ; ex:inPaper ex:MED-01 ; ex:subject ex:TR32 ; ex:relation ex:finds_benefit ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-01:TR37-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:MED-01 ; ex:subject ex:TR37 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-01:TR37-contradicts-TR32> a ex:Fact ; ex:inPaper ex:MED-01 ; ex:subject ex:TR37 ; ex:relation ex:contradicts ; ex:object ex:TR32 .
+<https://example.org/paperfactory/MED-01:TR32-finds_benefit-T4> a ex:Fact ; ex:inPaper ex:MED-01 ; ex:subject ex:TR32 ; ex:relation ex:finds_benefit ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-01:TR37-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:MED-01 ; ex:subject ex:TR37 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-01:TR37-contradicts-TR31> a ex:Fact ; ex:inPaper ex:MED-01 ; ex:subject ex:TR37 ; ex:relation ex:contradicts ; ex:object ex:TR31 .
+<https://example.org/paperfactory/MED-03:TR63-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:MED-03 ; ex:subject ex:TR63 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-03:TR66-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:MED-03 ; ex:subject ex:TR66 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-03:TR66-contradicts-TR65> a ex:Fact ; ex:inPaper ex:MED-03 ; ex:subject ex:TR66 ; ex:relation ex:contradicts ; ex:object ex:TR65 .
+<https://example.org/paperfactory/MED-03:TR63-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:MED-03 ; ex:subject ex:TR63 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-03:TR66-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:MED-03 ; ex:subject ex:TR66 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-03:TR66-contradicts-TR64> a ex:Fact ; ex:inPaper ex:MED-03 ; ex:subject ex:TR66 ; ex:relation ex:contradicts ; ex:object ex:TR64 .
+<https://example.org/paperfactory/MED-05:TR14-finds_benefit-T3> a ex:Fact ; ex:inPaper ex:MED-05 ; ex:subject ex:TR14 ; ex:relation ex:finds_benefit ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-05:TR64-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:MED-05 ; ex:subject ex:TR64 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-05:TR14-contradicts-TR13> a ex:Fact ; ex:inPaper ex:MED-05 ; ex:subject ex:TR14 ; ex:relation ex:contradicts ; ex:object ex:TR13 .
+<https://example.org/paperfactory/MED-05:TR14-finds_benefit-T4> a ex:Fact ; ex:inPaper ex:MED-05 ; ex:subject ex:TR14 ; ex:relation ex:finds_benefit ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-05:TR64-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:MED-05 ; ex:subject ex:TR64 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-05:TR14-contradicts-TR12> a ex:Fact ; ex:inPaper ex:MED-05 ; ex:subject ex:TR14 ; ex:relation ex:contradicts ; ex:object ex:TR12 .
+<https://example.org/paperfactory/MED-07:TR58-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:MED-07 ; ex:subject ex:TR58 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-07:TR73-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:MED-07 ; ex:subject ex:TR73 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-07:TR58-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:MED-07 ; ex:subject ex:TR58 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-07:TR58-finds_no_effect-T1> a ex:Fact ; ex:inPaper ex:MED-07 ; ex:subject ex:TR58 ; ex:relation ex:finds_no_effect ; ex:object ex:T1 .
+<https://example.org/paperfactory/MED-07:TR73-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:MED-07 ; ex:subject ex:TR73 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-07:TR73-finds_no_effect-T2> a ex:Fact ; ex:inPaper ex:MED-07 ; ex:subject ex:TR73 ; ex:relation ex:finds_no_effect ; ex:object ex:T2 .
+<https://example.org/paperfactory/MED-08:TR45-finds_harm-T3> a ex:Fact ; ex:inPaper ex:MED-08 ; ex:subject ex:TR45 ; ex:relation ex:finds_harm ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-08:TR48-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:MED-08 ; ex:subject ex:TR48 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-08:TR45-finds_harm-T4> a ex:Fact ; ex:inPaper ex:MED-08 ; ex:subject ex:TR45 ; ex:relation ex:finds_harm ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-08:TR45-finds_harm-T1> a ex:Fact ; ex:inPaper ex:MED-08 ; ex:subject ex:TR45 ; ex:relation ex:finds_harm ; ex:object ex:T1 .
+<https://example.org/paperfactory/MED-08:TR48-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:MED-08 ; ex:subject ex:TR48 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-08:TR48-finds_no_effect-T1> a ex:Fact ; ex:inPaper ex:MED-08 ; ex:subject ex:TR48 ; ex:relation ex:finds_no_effect ; ex:object ex:T1 .
+<https://example.org/paperfactory/MED-11:TR1-finds_benefit-T1> a ex:Fact ; ex:inPaper ex:MED-11 ; ex:subject ex:TR1 ; ex:relation ex:finds_benefit ; ex:object ex:T1 .
+<https://example.org/paperfactory/MED-11:TR12-finds_benefit-T1> a ex:Fact ; ex:inPaper ex:MED-11 ; ex:subject ex:TR12 ; ex:relation ex:finds_benefit ; ex:object ex:T1 .
+<https://example.org/paperfactory/MED-11:TR12-finds_benefit-T2> a ex:Fact ; ex:inPaper ex:MED-11 ; ex:subject ex:TR12 ; ex:relation ex:finds_benefit ; ex:object ex:T2 .
+<https://example.org/paperfactory/MED-11:TR1-finds_benefit-T2> a ex:Fact ; ex:inPaper ex:MED-11 ; ex:subject ex:TR1 ; ex:relation ex:finds_benefit ; ex:object ex:T2 .
+<https://example.org/paperfactory/MED-11:TR12-finds_benefit-T3> a ex:Fact ; ex:inPaper ex:MED-11 ; ex:subject ex:TR12 ; ex:relation ex:finds_benefit ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-11:TR14-contradicts-TR13> a ex:Fact ; ex:inPaper ex:MED-11 ; ex:subject ex:TR14 ; ex:relation ex:contradicts ; ex:object ex:TR13 .
+<https://example.org/paperfactory/MED-16:TR13-finds_benefit-T3> a ex:Fact ; ex:inPaper ex:MED-16 ; ex:subject ex:TR13 ; ex:relation ex:finds_benefit ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-16:TR13-finds_benefit-T4> a ex:Fact ; ex:inPaper ex:MED-16 ; ex:subject ex:TR13 ; ex:relation ex:finds_benefit ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-16:TR18-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:MED-16 ; ex:subject ex:TR18 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-16:TR13-finds_benefit-T1> a ex:Fact ; ex:inPaper ex:MED-16 ; ex:subject ex:TR13 ; ex:relation ex:finds_benefit ; ex:object ex:T1 .
+<https://example.org/paperfactory/MED-16:TR18-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:MED-16 ; ex:subject ex:TR18 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-16:TR14-contradicts-TR12> a ex:Fact ; ex:inPaper ex:MED-16 ; ex:subject ex:TR14 ; ex:relation ex:contradicts ; ex:object ex:TR12 .
+<https://example.org/paperfactory/MED-18:TR24-finds_benefit-T3> a ex:Fact ; ex:inPaper ex:MED-18 ; ex:subject ex:TR24 ; ex:relation ex:finds_benefit ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-18:TR50-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:MED-18 ; ex:subject ex:TR50 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-18:TR24-finds_benefit-T4> a ex:Fact ; ex:inPaper ex:MED-18 ; ex:subject ex:TR24 ; ex:relation ex:finds_benefit ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-18:TR24-finds_benefit-T1> a ex:Fact ; ex:inPaper ex:MED-18 ; ex:subject ex:TR24 ; ex:relation ex:finds_benefit ; ex:object ex:T1 .
+<https://example.org/paperfactory/MED-18:TR50-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:MED-18 ; ex:subject ex:TR50 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-18:TR14-finds_benefit-T4> a ex:Fact ; ex:inPaper ex:MED-18 ; ex:subject ex:TR14 ; ex:relation ex:finds_benefit ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-20:TR72-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:MED-20 ; ex:subject ex:TR72 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-20:TR80-finds_harm-T4> a ex:Fact ; ex:inPaper ex:MED-20 ; ex:subject ex:TR80 ; ex:relation ex:finds_harm ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-20:TR72-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:MED-20 ; ex:subject ex:TR72 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-20:TR72-finds_no_effect-T1> a ex:Fact ; ex:inPaper ex:MED-20 ; ex:subject ex:TR72 ; ex:relation ex:finds_no_effect ; ex:object ex:T1 .
+<https://example.org/paperfactory/MED-20:TR80-finds_harm-T3> a ex:Fact ; ex:inPaper ex:MED-20 ; ex:subject ex:TR80 ; ex:relation ex:finds_harm ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-20:TR58-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:MED-20 ; ex:subject ex:TR58 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-28:TR21-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:MED-28 ; ex:subject ex:TR21 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-28:TR21-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:MED-28 ; ex:subject ex:TR21 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-28:TR59-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:MED-28 ; ex:subject ex:TR59 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-28:TR21-finds_no_effect-T1> a ex:Fact ; ex:inPaper ex:MED-28 ; ex:subject ex:TR21 ; ex:relation ex:finds_no_effect ; ex:object ex:T1 .
+<https://example.org/paperfactory/MED-28:TR59-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:MED-28 ; ex:subject ex:TR59 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-28:TR48-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:MED-28 ; ex:subject ex:TR48 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-30:TR16-finds_harm-T3> a ex:Fact ; ex:inPaper ex:MED-30 ; ex:subject ex:TR16 ; ex:relation ex:finds_harm ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-30:TR16-finds_harm-T4> a ex:Fact ; ex:inPaper ex:MED-30 ; ex:subject ex:TR16 ; ex:relation ex:finds_harm ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-30:TR49-finds_harm-T3> a ex:Fact ; ex:inPaper ex:MED-30 ; ex:subject ex:TR49 ; ex:relation ex:finds_harm ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-30:TR16-finds_harm-T1> a ex:Fact ; ex:inPaper ex:MED-30 ; ex:subject ex:TR16 ; ex:relation ex:finds_harm ; ex:object ex:T1 .
+<https://example.org/paperfactory/MED-30:TR49-finds_harm-T4> a ex:Fact ; ex:inPaper ex:MED-30 ; ex:subject ex:TR49 ; ex:relation ex:finds_harm ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-30:TR45-finds_harm-T3> a ex:Fact ; ex:inPaper ex:MED-30 ; ex:subject ex:TR45 ; ex:relation ex:finds_harm ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-31:TR65-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:MED-31 ; ex:subject ex:TR65 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-31:TR65-finds_harm-T4> a ex:Fact ; ex:inPaper ex:MED-31 ; ex:subject ex:TR65 ; ex:relation ex:finds_harm ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-31:TR77-finds_benefit-T4> a ex:Fact ; ex:inPaper ex:MED-31 ; ex:subject ex:TR77 ; ex:relation ex:finds_benefit ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-31:TR65-finds_no_effect-T1> a ex:Fact ; ex:inPaper ex:MED-31 ; ex:subject ex:TR65 ; ex:relation ex:finds_no_effect ; ex:object ex:T1 .
+<https://example.org/paperfactory/MED-31:TR77-finds_benefit-T3> a ex:Fact ; ex:inPaper ex:MED-31 ; ex:subject ex:TR77 ; ex:relation ex:finds_benefit ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-31:TR37-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:MED-31 ; ex:subject ex:TR37 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-33:TR51-finds_no_effect-T1> a ex:Fact ; ex:inPaper ex:MED-33 ; ex:subject ex:TR51 ; ex:relation ex:finds_no_effect ; ex:object ex:T1 .
+<https://example.org/paperfactory/MED-33:TR51-finds_no_effect-T2> a ex:Fact ; ex:inPaper ex:MED-33 ; ex:subject ex:TR51 ; ex:relation ex:finds_no_effect ; ex:object ex:T2 .
+<https://example.org/paperfactory/MED-33:TR53-finds_benefit-T1> a ex:Fact ; ex:inPaper ex:MED-33 ; ex:subject ex:TR53 ; ex:relation ex:finds_benefit ; ex:object ex:T1 .
+<https://example.org/paperfactory/MED-33:TR51-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:MED-33 ; ex:subject ex:TR51 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-33:TR51-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:MED-33 ; ex:subject ex:TR51 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-33:TR53-finds_benefit-T2> a ex:Fact ; ex:inPaper ex:MED-33 ; ex:subject ex:TR53 ; ex:relation ex:finds_benefit ; ex:object ex:T2 .
+<https://example.org/paperfactory/MED-36:TR25-finds_harm-T3> a ex:Fact ; ex:inPaper ex:MED-36 ; ex:subject ex:TR25 ; ex:relation ex:finds_harm ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-36:TR25-finds_harm-T4> a ex:Fact ; ex:inPaper ex:MED-36 ; ex:subject ex:TR25 ; ex:relation ex:finds_harm ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-36:TR61-finds_harm-T3> a ex:Fact ; ex:inPaper ex:MED-36 ; ex:subject ex:TR61 ; ex:relation ex:finds_harm ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-36:TR25-finds_harm-T1> a ex:Fact ; ex:inPaper ex:MED-36 ; ex:subject ex:TR25 ; ex:relation ex:finds_harm ; ex:object ex:T1 .
+<https://example.org/paperfactory/MED-36:TR61-finds_harm-T4> a ex:Fact ; ex:inPaper ex:MED-36 ; ex:subject ex:TR61 ; ex:relation ex:finds_harm ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-36:TR65-finds_harm-T4> a ex:Fact ; ex:inPaper ex:MED-36 ; ex:subject ex:TR65 ; ex:relation ex:finds_harm ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-38:TR31-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:MED-38 ; ex:subject ex:TR31 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-38:TR67-finds_benefit-T3> a ex:Fact ; ex:inPaper ex:MED-38 ; ex:subject ex:TR67 ; ex:relation ex:finds_benefit ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-38:TR31-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:MED-38 ; ex:subject ex:TR31 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-38:TR31-finds_no_effect-T1> a ex:Fact ; ex:inPaper ex:MED-38 ; ex:subject ex:TR31 ; ex:relation ex:finds_no_effect ; ex:object ex:T1 .
+<https://example.org/paperfactory/MED-38:TR67-finds_benefit-T4> a ex:Fact ; ex:inPaper ex:MED-38 ; ex:subject ex:TR67 ; ex:relation ex:finds_benefit ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-38:TR59-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:MED-38 ; ex:subject ex:TR59 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-42:TR67-finds_benefit-T3> a ex:Fact ; ex:inPaper ex:MED-42 ; ex:subject ex:TR67 ; ex:relation ex:finds_benefit ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-42:TR67-finds_benefit-T4> a ex:Fact ; ex:inPaper ex:MED-42 ; ex:subject ex:TR67 ; ex:relation ex:finds_benefit ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-42:TR4-finds_benefit-T1> a ex:Fact ; ex:inPaper ex:MED-42 ; ex:subject ex:TR4 ; ex:relation ex:finds_benefit ; ex:object ex:T1 .
+<https://example.org/paperfactory/MED-42:TR67-finds_benefit-T1> a ex:Fact ; ex:inPaper ex:MED-42 ; ex:subject ex:TR67 ; ex:relation ex:finds_benefit ; ex:object ex:T1 .
+<https://example.org/paperfactory/MED-42:TR67-finds_benefit-T2> a ex:Fact ; ex:inPaper ex:MED-42 ; ex:subject ex:TR67 ; ex:relation ex:finds_benefit ; ex:object ex:T2 .
+<https://example.org/paperfactory/MED-42:TR4-finds_benefit-T2> a ex:Fact ; ex:inPaper ex:MED-42 ; ex:subject ex:TR4 ; ex:relation ex:finds_benefit ; ex:object ex:T2 .
+<https://example.org/paperfactory/MED-43:TR53-finds_benefit-T1> a ex:Fact ; ex:inPaper ex:MED-43 ; ex:subject ex:TR53 ; ex:relation ex:finds_benefit ; ex:object ex:T1 .
+<https://example.org/paperfactory/MED-43:TR65-finds_no_effect-T1> a ex:Fact ; ex:inPaper ex:MED-43 ; ex:subject ex:TR65 ; ex:relation ex:finds_no_effect ; ex:object ex:T1 .
+<https://example.org/paperfactory/MED-43:TR65-finds_harm-T4> a ex:Fact ; ex:inPaper ex:MED-43 ; ex:subject ex:TR65 ; ex:relation ex:finds_harm ; ex:object ex:T4 .
+<https://example.org/paperfactory/MED-43:TR53-finds_benefit-T3> a ex:Fact ; ex:inPaper ex:MED-43 ; ex:subject ex:TR53 ; ex:relation ex:finds_benefit ; ex:object ex:T3 .
+<https://example.org/paperfactory/MED-43:TR65-finds_no_effect-T2> a ex:Fact ; ex:inPaper ex:MED-43 ; ex:subject ex:TR65 ; ex:relation ex:finds_no_effect ; ex:object ex:T2 .
+<https://example.org/paperfactory/MED-43:TR13-finds_benefit-T1> a ex:Fact ; ex:inPaper ex:MED-43 ; ex:subject ex:TR13 ; ex:relation ex:finds_benefit ; ex:object ex:T1 .
+<https://example.org/paperfactory/MED-44:ATR1-finds_benefit-AT1> a ex:Fact ; ex:inPaper ex:MED-44 ; ex:subject ex:ATR1 ; ex:relation ex:finds_benefit ; ex:object ex:AT1 .
+<https://example.org/paperfactory/MED-44:ATR2-finds_no_effect-AT2> a ex:Fact ; ex:inPaper ex:MED-44 ; ex:subject ex:ATR2 ; ex:relation ex:finds_no_effect ; ex:object ex:AT2 .
+<https://example.org/paperfactory/MED-44:ATR2-contradicts-ATR1> a ex:Fact ; ex:inPaper ex:MED-44 ; ex:subject ex:ATR2 ; ex:relation ex:contradicts ; ex:object ex:ATR1 .
+<https://example.org/paperfactory/MED-44:ATR1-finds_benefit-AT2> a ex:Fact ; ex:inPaper ex:MED-44 ; ex:subject ex:ATR1 ; ex:relation ex:finds_benefit ; ex:object ex:AT2 .
+<https://example.org/paperfactory/MED-44:ATR2-finds_no_effect-AT1> a ex:Fact ; ex:inPaper ex:MED-44 ; ex:subject ex:ATR2 ; ex:relation ex:finds_no_effect ; ex:object ex:AT1 .
+<https://example.org/paperfactory/MED-44:ATR4-finds_no_effect-AT2> a ex:Fact ; ex:inPaper ex:MED-44 ; ex:subject ex:ATR4 ; ex:relation ex:finds_no_effect ; ex:object ex:AT2 .
+<https://example.org/paperfactory/MED-45:BTR4-finds_benefit-BT1> a ex:Fact ; ex:inPaper ex:MED-45 ; ex:subject ex:BTR4 ; ex:relation ex:finds_benefit ; ex:object ex:BT1 .
+<https://example.org/paperfactory/MED-45:BTR5-finds_no_effect-BT3> a ex:Fact ; ex:inPaper ex:MED-45 ; ex:subject ex:BTR5 ; ex:relation ex:finds_no_effect ; ex:object ex:BT3 .
+<https://example.org/paperfactory/MED-45:BTR5-contradicts-BTR4> a ex:Fact ; ex:inPaper ex:MED-45 ; ex:subject ex:BTR5 ; ex:relation ex:contradicts ; ex:object ex:BTR4 .
+<https://example.org/paperfactory/MED-45:BTR4-finds_benefit-BT2> a ex:Fact ; ex:inPaper ex:MED-45 ; ex:subject ex:BTR4 ; ex:relation ex:finds_benefit ; ex:object ex:BT2 .
+<https://example.org/paperfactory/MED-45:BTR5-finds_no_effect-BT1> a ex:Fact ; ex:inPaper ex:MED-45 ; ex:subject ex:BTR5 ; ex:relation ex:finds_no_effect ; ex:object ex:BT1 .
+<https://example.org/paperfactory/MED-45:BTR5-contradicts-BTR3> a ex:Fact ; ex:inPaper ex:MED-45 ; ex:subject ex:BTR5 ; ex:relation ex:contradicts ; ex:object ex:BTR3 .
+<https://example.org/paperfactory/MED-46:CTR2-finds_benefit-CT2> a ex:Fact ; ex:inPaper ex:MED-46 ; ex:subject ex:CTR2 ; ex:relation ex:finds_benefit ; ex:object ex:CT2 .
+<https://example.org/paperfactory/MED-46:CTR5-finds_benefit-CT3> a ex:Fact ; ex:inPaper ex:MED-46 ; ex:subject ex:CTR5 ; ex:relation ex:finds_benefit ; ex:object ex:CT3 .
+<https://example.org/paperfactory/MED-46:CTR5-contradicts-CTR4> a ex:Fact ; ex:inPaper ex:MED-46 ; ex:subject ex:CTR5 ; ex:relation ex:contradicts ; ex:object ex:CTR4 .
+<https://example.org/paperfactory/MED-46:CTR2-finds_benefit-CT1> a ex:Fact ; ex:inPaper ex:MED-46 ; ex:subject ex:CTR2 ; ex:relation ex:finds_benefit ; ex:object ex:CT1 .
+<https://example.org/paperfactory/MED-46:CTR5-finds_benefit-CT2> a ex:Fact ; ex:inPaper ex:MED-46 ; ex:subject ex:CTR5 ; ex:relation ex:finds_benefit ; ex:object ex:CT2 .
+<https://example.org/paperfactory/MED-46:CTR5-contradicts-CTR3> a ex:Fact ; ex:inPaper ex:MED-46 ; ex:subject ex:CTR5 ; ex:relation ex:contradicts ; ex:object ex:CTR3 .
+<https://example.org/paperfactory/v1-MED-01:TR32-finds_benefit-T3> a ex:Fact ; ex:inPaper ex:v1-MED-01 ; ex:subject ex:TR32 ; ex:relation ex:finds_benefit ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-01:TR37-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:v1-MED-01 ; ex:subject ex:TR37 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-01:TR37-contradicts-TR32> a ex:Fact ; ex:inPaper ex:v1-MED-01 ; ex:subject ex:TR37 ; ex:relation ex:contradicts ; ex:object ex:TR32 .
+<https://example.org/paperfactory/v1-MED-01:TR32-finds_benefit-T4> a ex:Fact ; ex:inPaper ex:v1-MED-01 ; ex:subject ex:TR32 ; ex:relation ex:finds_benefit ; ex:object ex:T4 .
+<https://example.org/paperfactory/v1-MED-01:TR37-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:v1-MED-01 ; ex:subject ex:TR37 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/v1-MED-01:TR37-contradicts-TR31> a ex:Fact ; ex:inPaper ex:v1-MED-01 ; ex:subject ex:TR37 ; ex:relation ex:contradicts ; ex:object ex:TR31 .
+<https://example.org/paperfactory/v1-MED-06:TR3-finds_benefit-T1> a ex:Fact ; ex:inPaper ex:v1-MED-06 ; ex:subject ex:TR3 ; ex:relation ex:finds_benefit ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-06:TR68-finds_no_effect-T2> a ex:Fact ; ex:inPaper ex:v1-MED-06 ; ex:subject ex:TR68 ; ex:relation ex:finds_no_effect ; ex:object ex:T2 .
+<https://example.org/paperfactory/v1-MED-06:TR68-finds_no_effect-T1> a ex:Fact ; ex:inPaper ex:v1-MED-06 ; ex:subject ex:TR68 ; ex:relation ex:finds_no_effect ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-06:TR3-finds_benefit-T2> a ex:Fact ; ex:inPaper ex:v1-MED-06 ; ex:subject ex:TR3 ; ex:relation ex:finds_benefit ; ex:object ex:T2 .
+<https://example.org/paperfactory/v1-MED-06:TR68-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:v1-MED-06 ; ex:subject ex:TR68 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-06:TR69-contradicts-TR68> a ex:Fact ; ex:inPaper ex:v1-MED-06 ; ex:subject ex:TR69 ; ex:relation ex:contradicts ; ex:object ex:TR68 .
+<https://example.org/paperfactory/v1-MED-07:TR58-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:v1-MED-07 ; ex:subject ex:TR58 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-07:TR73-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:v1-MED-07 ; ex:subject ex:TR73 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/v1-MED-07:TR58-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:v1-MED-07 ; ex:subject ex:TR58 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/v1-MED-07:TR58-finds_no_effect-T1> a ex:Fact ; ex:inPaper ex:v1-MED-07 ; ex:subject ex:TR58 ; ex:relation ex:finds_no_effect ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-07:TR73-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:v1-MED-07 ; ex:subject ex:TR73 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-07:TR73-finds_no_effect-T2> a ex:Fact ; ex:inPaper ex:v1-MED-07 ; ex:subject ex:TR73 ; ex:relation ex:finds_no_effect ; ex:object ex:T2 .
+<https://example.org/paperfactory/v1-MED-08:TR45-finds_harm-T3> a ex:Fact ; ex:inPaper ex:v1-MED-08 ; ex:subject ex:TR45 ; ex:relation ex:finds_harm ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-08:TR48-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:v1-MED-08 ; ex:subject ex:TR48 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/v1-MED-08:TR45-finds_harm-T4> a ex:Fact ; ex:inPaper ex:v1-MED-08 ; ex:subject ex:TR45 ; ex:relation ex:finds_harm ; ex:object ex:T4 .
+<https://example.org/paperfactory/v1-MED-08:TR45-finds_harm-T1> a ex:Fact ; ex:inPaper ex:v1-MED-08 ; ex:subject ex:TR45 ; ex:relation ex:finds_harm ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-08:TR48-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:v1-MED-08 ; ex:subject ex:TR48 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-08:TR48-finds_no_effect-T1> a ex:Fact ; ex:inPaper ex:v1-MED-08 ; ex:subject ex:TR48 ; ex:relation ex:finds_no_effect ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-10:TR34-finds_benefit-T2> a ex:Fact ; ex:inPaper ex:v1-MED-10 ; ex:subject ex:TR34 ; ex:relation ex:finds_benefit ; ex:object ex:T2 .
+<https://example.org/paperfactory/v1-MED-10:TR71-finds_benefit-T2> a ex:Fact ; ex:inPaper ex:v1-MED-10 ; ex:subject ex:TR71 ; ex:relation ex:finds_benefit ; ex:object ex:T2 .
+<https://example.org/paperfactory/v1-MED-10:TR34-finds_benefit-T1> a ex:Fact ; ex:inPaper ex:v1-MED-10 ; ex:subject ex:TR34 ; ex:relation ex:finds_benefit ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-10:TR34-finds_benefit-T3> a ex:Fact ; ex:inPaper ex:v1-MED-10 ; ex:subject ex:TR34 ; ex:relation ex:finds_benefit ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-10:TR71-finds_benefit-T1> a ex:Fact ; ex:inPaper ex:v1-MED-10 ; ex:subject ex:TR71 ; ex:relation ex:finds_benefit ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-10:TR71-finds_benefit-T3> a ex:Fact ; ex:inPaper ex:v1-MED-10 ; ex:subject ex:TR71 ; ex:relation ex:finds_benefit ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-11:TR1-finds_benefit-T1> a ex:Fact ; ex:inPaper ex:v1-MED-11 ; ex:subject ex:TR1 ; ex:relation ex:finds_benefit ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-11:TR12-finds_benefit-T1> a ex:Fact ; ex:inPaper ex:v1-MED-11 ; ex:subject ex:TR12 ; ex:relation ex:finds_benefit ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-11:TR12-finds_benefit-T2> a ex:Fact ; ex:inPaper ex:v1-MED-11 ; ex:subject ex:TR12 ; ex:relation ex:finds_benefit ; ex:object ex:T2 .
+<https://example.org/paperfactory/v1-MED-11:TR1-finds_benefit-T2> a ex:Fact ; ex:inPaper ex:v1-MED-11 ; ex:subject ex:TR1 ; ex:relation ex:finds_benefit ; ex:object ex:T2 .
+<https://example.org/paperfactory/v1-MED-11:TR12-finds_benefit-T3> a ex:Fact ; ex:inPaper ex:v1-MED-11 ; ex:subject ex:TR12 ; ex:relation ex:finds_benefit ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-11:TR14-contradicts-TR13> a ex:Fact ; ex:inPaper ex:v1-MED-11 ; ex:subject ex:TR14 ; ex:relation ex:contradicts ; ex:object ex:TR13 .
+<https://example.org/paperfactory/v1-MED-12:TR20-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:v1-MED-12 ; ex:subject ex:TR20 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-12:TR7-finds_benefit-T4> a ex:Fact ; ex:inPaper ex:v1-MED-12 ; ex:subject ex:TR7 ; ex:relation ex:finds_benefit ; ex:object ex:T4 .
+<https://example.org/paperfactory/v1-MED-12:TR20-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:v1-MED-12 ; ex:subject ex:TR20 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/v1-MED-12:TR20-finds_no_effect-T1> a ex:Fact ; ex:inPaper ex:v1-MED-12 ; ex:subject ex:TR20 ; ex:relation ex:finds_no_effect ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-12:TR7-finds_benefit-T3> a ex:Fact ; ex:inPaper ex:v1-MED-12 ; ex:subject ex:TR7 ; ex:relation ex:finds_benefit ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-12:TR7-finds_benefit-T1> a ex:Fact ; ex:inPaper ex:v1-MED-12 ; ex:subject ex:TR7 ; ex:relation ex:finds_benefit ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-13:TR78-finds_harm-T1> a ex:Fact ; ex:inPaper ex:v1-MED-13 ; ex:subject ex:TR78 ; ex:relation ex:finds_harm ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-13:TR8-finds_benefit-T1> a ex:Fact ; ex:inPaper ex:v1-MED-13 ; ex:subject ex:TR8 ; ex:relation ex:finds_benefit ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-13:TR78-finds_harm-T2> a ex:Fact ; ex:inPaper ex:v1-MED-13 ; ex:subject ex:TR78 ; ex:relation ex:finds_harm ; ex:object ex:T2 .
+<https://example.org/paperfactory/v1-MED-13:TR78-finds_harm-T3> a ex:Fact ; ex:inPaper ex:v1-MED-13 ; ex:subject ex:TR78 ; ex:relation ex:finds_harm ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-13:TR8-finds_benefit-T2> a ex:Fact ; ex:inPaper ex:v1-MED-13 ; ex:subject ex:TR8 ; ex:relation ex:finds_benefit ; ex:object ex:T2 .
+<https://example.org/paperfactory/v1-MED-13:TR8-finds_benefit-T3> a ex:Fact ; ex:inPaper ex:v1-MED-13 ; ex:subject ex:TR8 ; ex:relation ex:finds_benefit ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-14:TR44-finds_no_effect-T2> a ex:Fact ; ex:inPaper ex:v1-MED-14 ; ex:subject ex:TR44 ; ex:relation ex:finds_no_effect ; ex:object ex:T2 .
+<https://example.org/paperfactory/v1-MED-14:TR79-finds_no_effect-T2> a ex:Fact ; ex:inPaper ex:v1-MED-14 ; ex:subject ex:TR79 ; ex:relation ex:finds_no_effect ; ex:object ex:T2 .
+<https://example.org/paperfactory/v1-MED-14:TR44-finds_no_effect-T1> a ex:Fact ; ex:inPaper ex:v1-MED-14 ; ex:subject ex:TR44 ; ex:relation ex:finds_no_effect ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-14:TR44-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:v1-MED-14 ; ex:subject ex:TR44 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-14:TR79-finds_no_effect-T1> a ex:Fact ; ex:inPaper ex:v1-MED-14 ; ex:subject ex:TR79 ; ex:relation ex:finds_no_effect ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-14:TR79-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:v1-MED-14 ; ex:subject ex:TR79 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-16:TR13-finds_benefit-T3> a ex:Fact ; ex:inPaper ex:v1-MED-16 ; ex:subject ex:TR13 ; ex:relation ex:finds_benefit ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-16:TR13-finds_benefit-T4> a ex:Fact ; ex:inPaper ex:v1-MED-16 ; ex:subject ex:TR13 ; ex:relation ex:finds_benefit ; ex:object ex:T4 .
+<https://example.org/paperfactory/v1-MED-16:TR18-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:v1-MED-16 ; ex:subject ex:TR18 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-16:TR13-finds_benefit-T1> a ex:Fact ; ex:inPaper ex:v1-MED-16 ; ex:subject ex:TR13 ; ex:relation ex:finds_benefit ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-16:TR18-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:v1-MED-16 ; ex:subject ex:TR18 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/v1-MED-16:TR14-contradicts-TR12> a ex:Fact ; ex:inPaper ex:v1-MED-16 ; ex:subject ex:TR14 ; ex:relation ex:contradicts ; ex:object ex:TR12 .
+<https://example.org/paperfactory/v1-MED-17:TR40-finds_harm-T1> a ex:Fact ; ex:inPaper ex:v1-MED-17 ; ex:subject ex:TR40 ; ex:relation ex:finds_harm ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-17:TR76-finds_no_effect-T2> a ex:Fact ; ex:inPaper ex:v1-MED-17 ; ex:subject ex:TR76 ; ex:relation ex:finds_no_effect ; ex:object ex:T2 .
+<https://example.org/paperfactory/v1-MED-17:TR40-finds_harm-T2> a ex:Fact ; ex:inPaper ex:v1-MED-17 ; ex:subject ex:TR40 ; ex:relation ex:finds_harm ; ex:object ex:T2 .
+<https://example.org/paperfactory/v1-MED-17:TR40-finds_harm-T3> a ex:Fact ; ex:inPaper ex:v1-MED-17 ; ex:subject ex:TR40 ; ex:relation ex:finds_harm ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-17:TR76-finds_no_effect-T1> a ex:Fact ; ex:inPaper ex:v1-MED-17 ; ex:subject ex:TR76 ; ex:relation ex:finds_no_effect ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-17:TR68-finds_no_effect-T2> a ex:Fact ; ex:inPaper ex:v1-MED-17 ; ex:subject ex:TR68 ; ex:relation ex:finds_no_effect ; ex:object ex:T2 .
+<https://example.org/paperfactory/v1-MED-19:TR10-finds_benefit-T2> a ex:Fact ; ex:inPaper ex:v1-MED-19 ; ex:subject ex:TR10 ; ex:relation ex:finds_benefit ; ex:object ex:T2 .
+<https://example.org/paperfactory/v1-MED-19:TR33-finds_benefit-T2> a ex:Fact ; ex:inPaper ex:v1-MED-19 ; ex:subject ex:TR33 ; ex:relation ex:finds_benefit ; ex:object ex:T2 .
+<https://example.org/paperfactory/v1-MED-19:TR10-finds_benefit-T1> a ex:Fact ; ex:inPaper ex:v1-MED-19 ; ex:subject ex:TR10 ; ex:relation ex:finds_benefit ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-19:TR10-finds_benefit-T3> a ex:Fact ; ex:inPaper ex:v1-MED-19 ; ex:subject ex:TR10 ; ex:relation ex:finds_benefit ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-19:TR33-finds_benefit-T1> a ex:Fact ; ex:inPaper ex:v1-MED-19 ; ex:subject ex:TR33 ; ex:relation ex:finds_benefit ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-19:TR3-finds_benefit-T1> a ex:Fact ; ex:inPaper ex:v1-MED-19 ; ex:subject ex:TR3 ; ex:relation ex:finds_benefit ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-20:TR72-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:v1-MED-20 ; ex:subject ex:TR72 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-20:TR80-finds_harm-T4> a ex:Fact ; ex:inPaper ex:v1-MED-20 ; ex:subject ex:TR80 ; ex:relation ex:finds_harm ; ex:object ex:T4 .
+<https://example.org/paperfactory/v1-MED-20:TR72-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:v1-MED-20 ; ex:subject ex:TR72 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/v1-MED-20:TR72-finds_no_effect-T1> a ex:Fact ; ex:inPaper ex:v1-MED-20 ; ex:subject ex:TR72 ; ex:relation ex:finds_no_effect ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-20:TR80-finds_harm-T3> a ex:Fact ; ex:inPaper ex:v1-MED-20 ; ex:subject ex:TR80 ; ex:relation ex:finds_harm ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-20:TR58-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:v1-MED-20 ; ex:subject ex:TR58 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-21:TR36-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:v1-MED-21 ; ex:subject ex:TR36 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-21:TR36-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:v1-MED-21 ; ex:subject ex:TR36 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/v1-MED-21:TR70-finds_harm-T3> a ex:Fact ; ex:inPaper ex:v1-MED-21 ; ex:subject ex:TR70 ; ex:relation ex:finds_harm ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-21:TR36-finds_no_effect-T1> a ex:Fact ; ex:inPaper ex:v1-MED-21 ; ex:subject ex:TR36 ; ex:relation ex:finds_no_effect ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-21:TR70-finds_harm-T4> a ex:Fact ; ex:inPaper ex:v1-MED-21 ; ex:subject ex:TR70 ; ex:relation ex:finds_harm ; ex:object ex:T4 .
+<https://example.org/paperfactory/v1-MED-21:TR70-finds_harm-T1> a ex:Fact ; ex:inPaper ex:v1-MED-21 ; ex:subject ex:TR70 ; ex:relation ex:finds_harm ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-22:TR22-finds_benefit-T1> a ex:Fact ; ex:inPaper ex:v1-MED-22 ; ex:subject ex:TR22 ; ex:relation ex:finds_benefit ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-22:TR22-finds_benefit-T2> a ex:Fact ; ex:inPaper ex:v1-MED-22 ; ex:subject ex:TR22 ; ex:relation ex:finds_benefit ; ex:object ex:T2 .
+<https://example.org/paperfactory/v1-MED-22:TR74-finds_benefit-T1> a ex:Fact ; ex:inPaper ex:v1-MED-22 ; ex:subject ex:TR74 ; ex:relation ex:finds_benefit ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-22:TR22-finds_benefit-T3> a ex:Fact ; ex:inPaper ex:v1-MED-22 ; ex:subject ex:TR22 ; ex:relation ex:finds_benefit ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-22:TR74-finds_benefit-T2> a ex:Fact ; ex:inPaper ex:v1-MED-22 ; ex:subject ex:TR74 ; ex:relation ex:finds_benefit ; ex:object ex:T2 .
+<https://example.org/paperfactory/v1-MED-22:TR74-finds_benefit-T4> a ex:Fact ; ex:inPaper ex:v1-MED-22 ; ex:subject ex:TR74 ; ex:relation ex:finds_benefit ; ex:object ex:T4 .
+<https://example.org/paperfactory/v1-MED-23:TR54-finds_benefit-T1> a ex:Fact ; ex:inPaper ex:v1-MED-23 ; ex:subject ex:TR54 ; ex:relation ex:finds_benefit ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-23:TR54-finds_benefit-T2> a ex:Fact ; ex:inPaper ex:v1-MED-23 ; ex:subject ex:TR54 ; ex:relation ex:finds_benefit ; ex:object ex:T2 .
+<https://example.org/paperfactory/v1-MED-23:TR75-finds_harm-T1> a ex:Fact ; ex:inPaper ex:v1-MED-23 ; ex:subject ex:TR75 ; ex:relation ex:finds_harm ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-23:TR54-finds_benefit-T3> a ex:Fact ; ex:inPaper ex:v1-MED-23 ; ex:subject ex:TR54 ; ex:relation ex:finds_benefit ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-23:TR75-finds_harm-T2> a ex:Fact ; ex:inPaper ex:v1-MED-23 ; ex:subject ex:TR75 ; ex:relation ex:finds_harm ; ex:object ex:T2 .
+<https://example.org/paperfactory/v1-MED-23:TR75-finds_harm-T3> a ex:Fact ; ex:inPaper ex:v1-MED-23 ; ex:subject ex:TR75 ; ex:relation ex:finds_harm ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-24:TR26-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:v1-MED-24 ; ex:subject ex:TR26 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-24:TR26-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:v1-MED-24 ; ex:subject ex:TR26 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/v1-MED-24:TR28-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:v1-MED-24 ; ex:subject ex:TR28 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-24:TR26-finds_no_effect-T1> a ex:Fact ; ex:inPaper ex:v1-MED-24 ; ex:subject ex:TR26 ; ex:relation ex:finds_no_effect ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-24:TR28-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:v1-MED-24 ; ex:subject ex:TR28 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/v1-MED-24:TR28-finds_no_effect-T1> a ex:Fact ; ex:inPaper ex:v1-MED-24 ; ex:subject ex:TR28 ; ex:relation ex:finds_no_effect ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-26:TR19-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:v1-MED-26 ; ex:subject ex:TR19 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-26:TR19-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:v1-MED-26 ; ex:subject ex:TR19 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/v1-MED-26:TR46-finds_benefit-T3> a ex:Fact ; ex:inPaper ex:v1-MED-26 ; ex:subject ex:TR46 ; ex:relation ex:finds_benefit ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-26:TR19-finds_no_effect-T1> a ex:Fact ; ex:inPaper ex:v1-MED-26 ; ex:subject ex:TR19 ; ex:relation ex:finds_no_effect ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-26:TR46-finds_benefit-T4> a ex:Fact ; ex:inPaper ex:v1-MED-26 ; ex:subject ex:TR46 ; ex:relation ex:finds_benefit ; ex:object ex:T4 .
+<https://example.org/paperfactory/v1-MED-26:TR12-finds_benefit-T3> a ex:Fact ; ex:inPaper ex:v1-MED-26 ; ex:subject ex:TR12 ; ex:relation ex:finds_benefit ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-28:TR21-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:v1-MED-28 ; ex:subject ex:TR21 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-28:TR21-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:v1-MED-28 ; ex:subject ex:TR21 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/v1-MED-28:TR59-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:v1-MED-28 ; ex:subject ex:TR59 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-28:TR21-finds_no_effect-T1> a ex:Fact ; ex:inPaper ex:v1-MED-28 ; ex:subject ex:TR21 ; ex:relation ex:finds_no_effect ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-28:TR59-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:v1-MED-28 ; ex:subject ex:TR59 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/v1-MED-28:TR48-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:v1-MED-28 ; ex:subject ex:TR48 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/v1-MED-29:TR57-finds_no_effect-T1> a ex:Fact ; ex:inPaper ex:v1-MED-29 ; ex:subject ex:TR57 ; ex:relation ex:finds_no_effect ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-29:TR57-finds_no_effect-T2> a ex:Fact ; ex:inPaper ex:v1-MED-29 ; ex:subject ex:TR57 ; ex:relation ex:finds_no_effect ; ex:object ex:T2 .
+<https://example.org/paperfactory/v1-MED-29:TR9-finds_benefit-T1> a ex:Fact ; ex:inPaper ex:v1-MED-29 ; ex:subject ex:TR9 ; ex:relation ex:finds_benefit ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-29:TR57-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:v1-MED-29 ; ex:subject ex:TR57 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-29:TR9-finds_benefit-T2> a ex:Fact ; ex:inPaper ex:v1-MED-29 ; ex:subject ex:TR9 ; ex:relation ex:finds_benefit ; ex:object ex:T2 .
+<https://example.org/paperfactory/v1-MED-29:TR44-finds_no_effect-T1> a ex:Fact ; ex:inPaper ex:v1-MED-29 ; ex:subject ex:TR44 ; ex:relation ex:finds_no_effect ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-30:TR16-finds_harm-T3> a ex:Fact ; ex:inPaper ex:v1-MED-30 ; ex:subject ex:TR16 ; ex:relation ex:finds_harm ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-30:TR16-finds_harm-T4> a ex:Fact ; ex:inPaper ex:v1-MED-30 ; ex:subject ex:TR16 ; ex:relation ex:finds_harm ; ex:object ex:T4 .
+<https://example.org/paperfactory/v1-MED-30:TR49-finds_harm-T3> a ex:Fact ; ex:inPaper ex:v1-MED-30 ; ex:subject ex:TR49 ; ex:relation ex:finds_harm ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-30:TR16-finds_harm-T1> a ex:Fact ; ex:inPaper ex:v1-MED-30 ; ex:subject ex:TR16 ; ex:relation ex:finds_harm ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-30:TR49-finds_harm-T4> a ex:Fact ; ex:inPaper ex:v1-MED-30 ; ex:subject ex:TR49 ; ex:relation ex:finds_harm ; ex:object ex:T4 .
+<https://example.org/paperfactory/v1-MED-30:TR45-finds_harm-T3> a ex:Fact ; ex:inPaper ex:v1-MED-30 ; ex:subject ex:TR45 ; ex:relation ex:finds_harm ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-31:TR65-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:v1-MED-31 ; ex:subject ex:TR65 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-31:TR65-finds_harm-T4> a ex:Fact ; ex:inPaper ex:v1-MED-31 ; ex:subject ex:TR65 ; ex:relation ex:finds_harm ; ex:object ex:T4 .
+<https://example.org/paperfactory/v1-MED-31:TR77-finds_benefit-T4> a ex:Fact ; ex:inPaper ex:v1-MED-31 ; ex:subject ex:TR77 ; ex:relation ex:finds_benefit ; ex:object ex:T4 .
+<https://example.org/paperfactory/v1-MED-31:TR65-finds_no_effect-T1> a ex:Fact ; ex:inPaper ex:v1-MED-31 ; ex:subject ex:TR65 ; ex:relation ex:finds_no_effect ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-31:TR77-finds_benefit-T3> a ex:Fact ; ex:inPaper ex:v1-MED-31 ; ex:subject ex:TR77 ; ex:relation ex:finds_benefit ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-31:TR37-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:v1-MED-31 ; ex:subject ex:TR37 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-32:TR29-finds_benefit-T1> a ex:Fact ; ex:inPaper ex:v1-MED-32 ; ex:subject ex:TR29 ; ex:relation ex:finds_benefit ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-32:TR29-finds_benefit-T2> a ex:Fact ; ex:inPaper ex:v1-MED-32 ; ex:subject ex:TR29 ; ex:relation ex:finds_benefit ; ex:object ex:T2 .
+<https://example.org/paperfactory/v1-MED-32:TR5-finds_benefit-T1> a ex:Fact ; ex:inPaper ex:v1-MED-32 ; ex:subject ex:TR5 ; ex:relation ex:finds_benefit ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-32:TR29-finds_benefit-T3> a ex:Fact ; ex:inPaper ex:v1-MED-32 ; ex:subject ex:TR29 ; ex:relation ex:finds_benefit ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-32:TR29-finds_benefit-T4> a ex:Fact ; ex:inPaper ex:v1-MED-32 ; ex:subject ex:TR29 ; ex:relation ex:finds_benefit ; ex:object ex:T4 .
+<https://example.org/paperfactory/v1-MED-32:TR5-finds_benefit-T2> a ex:Fact ; ex:inPaper ex:v1-MED-32 ; ex:subject ex:TR5 ; ex:relation ex:finds_benefit ; ex:object ex:T2 .
+<https://example.org/paperfactory/v1-MED-35:TR35-finds_no_effect-T1> a ex:Fact ; ex:inPaper ex:v1-MED-35 ; ex:subject ex:TR35 ; ex:relation ex:finds_no_effect ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-35:TR35-finds_no_effect-T2> a ex:Fact ; ex:inPaper ex:v1-MED-35 ; ex:subject ex:TR35 ; ex:relation ex:finds_no_effect ; ex:object ex:T2 .
+<https://example.org/paperfactory/v1-MED-35:TR42-finds_harm-T2> a ex:Fact ; ex:inPaper ex:v1-MED-35 ; ex:subject ex:TR42 ; ex:relation ex:finds_harm ; ex:object ex:T2 .
+<https://example.org/paperfactory/v1-MED-35:TR35-finds_no_effect-T3> a ex:Fact ; ex:inPaper ex:v1-MED-35 ; ex:subject ex:TR35 ; ex:relation ex:finds_no_effect ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-35:TR35-finds_no_effect-T4> a ex:Fact ; ex:inPaper ex:v1-MED-35 ; ex:subject ex:TR35 ; ex:relation ex:finds_no_effect ; ex:object ex:T4 .
+<https://example.org/paperfactory/v1-MED-35:TR42-finds_harm-T1> a ex:Fact ; ex:inPaper ex:v1-MED-35 ; ex:subject ex:TR42 ; ex:relation ex:finds_harm ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-43:TR53-finds_benefit-T1> a ex:Fact ; ex:inPaper ex:v1-MED-43 ; ex:subject ex:TR53 ; ex:relation ex:finds_benefit ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-43:TR65-finds_no_effect-T1> a ex:Fact ; ex:inPaper ex:v1-MED-43 ; ex:subject ex:TR65 ; ex:relation ex:finds_no_effect ; ex:object ex:T1 .
+<https://example.org/paperfactory/v1-MED-43:TR65-finds_harm-T4> a ex:Fact ; ex:inPaper ex:v1-MED-43 ; ex:subject ex:TR65 ; ex:relation ex:finds_harm ; ex:object ex:T4 .
+<https://example.org/paperfactory/v1-MED-43:TR53-finds_benefit-T3> a ex:Fact ; ex:inPaper ex:v1-MED-43 ; ex:subject ex:TR53 ; ex:relation ex:finds_benefit ; ex:object ex:T3 .
+<https://example.org/paperfactory/v1-MED-43:TR65-finds_no_effect-T2> a ex:Fact ; ex:inPaper ex:v1-MED-43 ; ex:subject ex:TR65 ; ex:relation ex:finds_no_effect ; ex:object ex:T2 .
+<https://example.org/paperfactory/v1-MED-43:TR13-finds_benefit-T1> a ex:Fact ; ex:inPaper ex:v1-MED-43 ; ex:subject ex:TR13 ; ex:relation ex:finds_benefit ; ex:object ex:T1 .
+<https://example.org/paperfactory/v2-MED-44:ATR1-finds_benefit-AT1> a ex:Fact ; ex:inPaper ex:v2-MED-44 ; ex:subject ex:ATR1 ; ex:relation ex:finds_benefit ; ex:object ex:AT1 .
+<https://example.org/paperfactory/v2-MED-44:ATR2-finds_no_effect-AT2> a ex:Fact ; ex:inPaper ex:v2-MED-44 ; ex:subject ex:ATR2 ; ex:relation ex:finds_no_effect ; ex:object ex:AT2 .
+<https://example.org/paperfactory/v2-MED-44:ATR2-contradicts-ATR1> a ex:Fact ; ex:inPaper ex:v2-MED-44 ; ex:subject ex:ATR2 ; ex:relation ex:contradicts ; ex:object ex:ATR1 .
+<https://example.org/paperfactory/v2-MED-44:ATR1-finds_benefit-AT2> a ex:Fact ; ex:inPaper ex:v2-MED-44 ; ex:subject ex:ATR1 ; ex:relation ex:finds_benefit ; ex:object ex:AT2 .
+<https://example.org/paperfactory/v2-MED-44:ATR2-finds_no_effect-AT1> a ex:Fact ; ex:inPaper ex:v2-MED-44 ; ex:subject ex:ATR2 ; ex:relation ex:finds_no_effect ; ex:object ex:AT1 .
+<https://example.org/paperfactory/v2-MED-44:ATR4-finds_no_effect-AT2> a ex:Fact ; ex:inPaper ex:v2-MED-44 ; ex:subject ex:ATR4 ; ex:relation ex:finds_no_effect ; ex:object ex:AT2 .
+<https://example.org/paperfactory/v2-MED-45:BTR4-finds_benefit-BT1> a ex:Fact ; ex:inPaper ex:v2-MED-45 ; ex:subject ex:BTR4 ; ex:relation ex:finds_benefit ; ex:object ex:BT1 .
+<https://example.org/paperfactory/v2-MED-45:BTR5-finds_no_effect-BT3> a ex:Fact ; ex:inPaper ex:v2-MED-45 ; ex:subject ex:BTR5 ; ex:relation ex:finds_no_effect ; ex:object ex:BT3 .
+<https://example.org/paperfactory/v2-MED-45:BTR5-contradicts-BTR4> a ex:Fact ; ex:inPaper ex:v2-MED-45 ; ex:subject ex:BTR5 ; ex:relation ex:contradicts ; ex:object ex:BTR4 .
+<https://example.org/paperfactory/v2-MED-45:BTR4-finds_benefit-BT2> a ex:Fact ; ex:inPaper ex:v2-MED-45 ; ex:subject ex:BTR4 ; ex:relation ex:finds_benefit ; ex:object ex:BT2 .
+<https://example.org/paperfactory/v2-MED-45:BTR5-finds_no_effect-BT1> a ex:Fact ; ex:inPaper ex:v2-MED-45 ; ex:subject ex:BTR5 ; ex:relation ex:finds_no_effect ; ex:object ex:BT1 .
+<https://example.org/paperfactory/v2-MED-45:BTR5-contradicts-BTR3> a ex:Fact ; ex:inPaper ex:v2-MED-45 ; ex:subject ex:BTR5 ; ex:relation ex:contradicts ; ex:object ex:BTR3 .
+<https://example.org/paperfactory/v2-MED-46:CTR2-finds_benefit-CT2> a ex:Fact ; ex:inPaper ex:v2-MED-46 ; ex:subject ex:CTR2 ; ex:relation ex:finds_benefit ; ex:object ex:CT2 .
+<https://example.org/paperfactory/v2-MED-46:CTR5-finds_benefit-CT3> a ex:Fact ; ex:inPaper ex:v2-MED-46 ; ex:subject ex:CTR5 ; ex:relation ex:finds_benefit ; ex:object ex:CT3 .
+<https://example.org/paperfactory/v2-MED-46:CTR5-contradicts-CTR4> a ex:Fact ; ex:inPaper ex:v2-MED-46 ; ex:subject ex:CTR5 ; ex:relation ex:contradicts ; ex:object ex:CTR4 .
+<https://example.org/paperfactory/v2-MED-46:CTR2-finds_benefit-CT1> a ex:Fact ; ex:inPaper ex:v2-MED-46 ; ex:subject ex:CTR2 ; ex:relation ex:finds_benefit ; ex:object ex:CT1 .
+<https://example.org/paperfactory/v2-MED-46:CTR5-finds_benefit-CT2> a ex:Fact ; ex:inPaper ex:v2-MED-46 ; ex:subject ex:CTR5 ; ex:relation ex:finds_benefit ; ex:object ex:CT2 .
+<https://example.org/paperfactory/v2-MED-46:CTR5-contradicts-CTR3> a ex:Fact ; ex:inPaper ex:v2-MED-46 ; ex:subject ex:CTR5 ; ex:relation ex:contradicts ; ex:object ex:CTR3 .
+<https://example.org/paperfactory/v3-MED-49:JCTR2-finds_benefit-JCT1> a ex:Fact ; ex:inPaper ex:v3-MED-49 ; ex:subject ex:JCTR2 ; ex:relation ex:finds_benefit ; ex:object ex:JCT1 .
+<https://example.org/paperfactory/v3-MED-49:JCTR5-finds_benefit-JCT2> a ex:Fact ; ex:inPaper ex:v3-MED-49 ; ex:subject ex:JCTR5 ; ex:relation ex:finds_benefit ; ex:object ex:JCT2 .
+<https://example.org/paperfactory/v3-MED-49:JCTR2-finds_benefit-JCT2> a ex:Fact ; ex:inPaper ex:v3-MED-49 ; ex:subject ex:JCTR2 ; ex:relation ex:finds_benefit ; ex:object ex:JCT2 .

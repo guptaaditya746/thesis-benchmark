@@ -1,0 +1,49 @@
+{
+ "qid": "Q-benchl-05",
+ "domain": "bench_law",
+ "type": "lookup",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "Gathana v. Kristur Media"
+  ],
+  "attr": "costs_eur_thousand"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-law-18-04"
+ ],
+ "answer": {
+  "columns": [],
+  "table": [
+   {
+    "row": "R-law-18-04",
+    "paper": "LAW-18",
+    "papers": [
+     "LAW-18"
+    ],
+    "cells": {},
+    "value": "86",
+    "unit": "EUR thousand"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "lookup",
+  "key": [
+   "lookup",
+   "D73",
+   "costs_eur_thousand"
+  ]
+ },
+ "wording": {
+  "template": "For Gathana v. Kristur Media, what number is reported for costs awarded?",
+  "source": "template",
+  "text": "For Gathana v. Kristur Media, what number is reported for costs awarded?"
+ },
+ "source": "pfbench"
+}

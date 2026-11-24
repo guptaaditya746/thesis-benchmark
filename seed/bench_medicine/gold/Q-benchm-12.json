@@ -1,0 +1,73 @@
+{
+ "qid": "Q-benchm-12",
+ "domain": "bench_medicine",
+ "type": "best",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "lifostinib"
+  ],
+  "candidates": [
+   "the SIPEM-7 trial",
+   "the BRAZU-5 trial"
+  ],
+  "measure": "effect"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-med-46-23",
+  "R-med-46-26"
+ ],
+ "answer": {
+  "columns": [
+   {
+    "key": "candidate",
+    "label": "trial"
+   }
+  ],
+  "table": [
+   {
+    "row": "R-med-46-23",
+    "paper": "MED-46",
+    "papers": [
+     "MED-46"
+    ],
+    "cells": {
+     "candidate": "the SIPEM-7 trial"
+    },
+    "value": "0.65",
+    "unit": "HR"
+   },
+   {
+    "row": "R-med-46-26",
+    "paper": "MED-46",
+    "papers": [
+     "MED-46"
+    ],
+    "cells": {
+     "candidate": "the BRAZU-5 trial"
+    },
+    "value": "0.63",
+    "unit": "HR"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "best",
+  "key": [
+   "best",
+   "CT2",
+   "effect"
+  ]
+ },
+ "wording": {
+  "template": "Among the trials that report a hazard ratio for the primary outcome for lifostinib, which reports the lowest value?",
+  "source": "template",
+  "text": "Among the trials that report a hazard ratio for the primary outcome for lifostinib, which reports the lowest value?"
+ },
+ "source": "pfbench"
+}

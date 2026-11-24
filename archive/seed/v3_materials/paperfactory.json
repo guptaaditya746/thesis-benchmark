@@ -1,0 +1,457 @@
+{
+ "source": "paperfactory",
+ "run": "/mnt/ceph/storage/data-tmp/current/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/v3baseline/v2p3-materials",
+ "field": "materials",
+ "genre": "synthesis",
+ "planned": 3,
+ "papers": [
+  {
+   "id": "MAT-01",
+   "title": "Divergent Findings on Cycling Stability and Absorption Capacity in Magnesium Hydrides",
+   "issue": "The reliability of recent data regarding the performance of magnesium-based metal hydrides, specifically concerning cycling stability and absorption capacity.",
+   "thesis": "While the Dithe Lab 2018 study reported degradation in cycling stability for Kogal-8, the Fusal Lab 2022 study reported an improvement in absorption capacity for Stetrugel-6, highlighting inconsistent trends in the field.",
+   "facts": [
+    {
+     "id": "AS3-reports_degradation-AM3",
+     "kind": "claim",
+     "subject": "the Dithe Lab 2018 study",
+     "relation": "reports_degradation",
+     "object": "compound Kogal-8",
+     "spans": [
+      [
+       725,
+       970
+      ],
+      [
+       3347,
+       3550
+      ],
+      [
+       4250,
+       4338
+      ],
+      [
+       18273,
+       18462
+      ]
+     ]
+    },
+    {
+     "id": "AS5-reports_improvement-AM1",
+     "kind": "claim",
+     "subject": "the Fusal Lab 2022 study",
+     "relation": "reports_improvement",
+     "object": "alloy Stetrugel-6",
+     "spans": [
+      [
+       725,
+       970
+      ],
+      [
+       3347,
+       3550
+      ],
+      [
+       4858,
+       4952
+      ],
+      [
+       18273,
+       18462
+      ]
+     ]
+    },
+    {
+     "id": "AS3-reports_no_change-AM1",
+     "kind": "claim",
+     "subject": "the Dithe Lab 2018 study",
+     "relation": "reports_no_change",
+     "object": "alloy Stetrugel-6",
+     "spans": []
+    },
+    {
+     "id": "AS5-reports_no_change-AM3",
+     "kind": "claim",
+     "subject": "the Fusal Lab 2022 study",
+     "relation": "reports_no_change",
+     "object": "compound Kogal-8",
+     "spans": [
+      [
+       11018,
+       11106
+      ]
+     ]
+    },
+    {
+     "id": "AS1-reports_degradation-AM3",
+     "kind": "decoy",
+     "subject": "the Bumom Lab 2014 study",
+     "relation": "reports_degradation",
+     "object": "compound Kogal-8",
+     "spans": [
+      [
+       5447,
+       5546
+      ]
+     ]
+    },
+    {
+     "id": "AS5-reports_improvement-AM2",
+     "kind": "decoy",
+     "subject": "the Fusal Lab 2022 study",
+     "relation": "reports_improvement",
+     "object": "alloy Sapifin-2",
+     "spans": [
+      [
+       10304,
+       10396
+      ]
+     ]
+    },
+    {
+     "id": "AS3-reports_no_change-AM2",
+     "kind": "decoy",
+     "subject": "the Dithe Lab 2018 study",
+     "relation": "reports_no_change",
+     "object": "alloy Sapifin-2",
+     "spans": [
+      [
+       6190,
+       6344
+      ],
+      [
+       9669,
+       9754
+      ],
+      [
+       13545,
+       13610
+      ]
+     ]
+    },
+    {
+     "id": "AS4-reports_improvement-AM1",
+     "kind": "decoy",
+     "subject": "the Feves Lab 2020 study",
+     "relation": "reports_improvement",
+     "object": "alloy Stetrugel-6",
+     "spans": [
+      [
+       15157,
+       15278
+      ],
+      [
+       17494,
+       17599
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MAT-02",
+   "title": "Thermal Conductivity Baselines and Cyclic Oxidation Degradation in Advanced TBCs",
+   "issue": "The stability of thermal conductivity in cold-sprayed gadolinium-doped ceria and the impact of cyclic thermal stress on yttria-stabilized zirconia oxidation resistance.",
+   "thesis": "The Thipenus Lab 2014 study establishes a baseline of improved thermal conductivity for the Dozado-4 coating, while the Panos Lab 2022 study demonstrates that cyclic oxidation testing leads to degradation in the oxidation resistance of the Faletre-6 coating.",
+   "facts": [
+    {
+     "id": "BS1-reports_improvement-BM1",
+     "kind": "claim",
+     "subject": "the Thipenus Lab 2014 study",
+     "relation": "reports_improvement",
+     "object": "coating Dozado-4",
+     "spans": [
+      [
+       1272,
+       1506
+      ],
+      [
+       3612,
+       3827
+      ],
+      [
+       7109,
+       7291
+      ],
+      [
+       9711,
+       9953
+      ]
+     ]
+    },
+    {
+     "id": "BS5-reports_degradation-BM2",
+     "kind": "claim",
+     "subject": "the Panos Lab 2022 study",
+     "relation": "reports_degradation",
+     "object": "coating Faletre-6",
+     "spans": [
+      [
+       1069,
+       1271
+      ],
+      [
+       1272,
+       1506
+      ],
+      [
+       3612,
+       3827
+      ],
+      [
+       7292,
+       7470
+      ],
+      [
+       9711,
+       9953
+      ],
+      [
+       10591,
+       10791
+      ]
+     ]
+    },
+    {
+     "id": "BS5-reports_no_change-BM1",
+     "kind": "claim",
+     "subject": "the Panos Lab 2022 study",
+     "relation": "reports_no_change",
+     "object": "coating Dozado-4",
+     "spans": [
+      [
+       864,
+       1068
+      ],
+      [
+       1835,
+       1923
+      ],
+      [
+       10124,
+       10352
+      ]
+     ]
+    },
+    {
+     "id": "BS3-reports_improvement-BM1",
+     "kind": "decoy",
+     "subject": "the Stoher Lab 2018 study",
+     "relation": "reports_improvement",
+     "object": "coating Dozado-4",
+     "spans": [
+      [
+       7642,
+       7736
+      ]
+     ]
+    },
+    {
+     "id": "BS2-reports_degradation-BM2",
+     "kind": "decoy",
+     "subject": "the Stasto Lab 2016 study",
+     "relation": "reports_degradation",
+     "object": "coating Faletre-6",
+     "spans": [
+      [
+       1069,
+       1271
+      ],
+      [
+       7471,
+       7641
+      ],
+      [
+       10591,
+       10791
+      ]
+     ]
+    },
+    {
+     "id": "BS1-reports_improvement-BM2",
+     "kind": "decoy",
+     "subject": "the Thipenus Lab 2014 study",
+     "relation": "reports_improvement",
+     "object": "coating Faletre-6",
+     "spans": [
+      [
+       8793,
+       8959
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MAT-03",
+   "title": "Divergent Outcomes in Hydrophilic Fiber Performance: Wicking vs. Permeability",
+   "issue": "The reliability of recent textile property tests for hydrophilic polymer fibers, specifically regarding moisture wicking and air permeability.",
+   "thesis": "While the Kevastur Lab 2020 study failed to replicate the earlier moisture wicking improvements, the Dratefar Lab 2022 study confirmed significant improvements in air permeability for Vuger-8, indicating that fiber orientation is a critical variable for nonwoven structures.",
+   "facts": [
+    {
+     "id": "CS4-fails_to_replicate-CS1",
+     "kind": "claim",
+     "subject": "the Kevastur Lab 2020 study",
+     "relation": "fails_to_replicate",
+     "object": "the Kanam Lab 2014 study",
+     "spans": [
+      [
+       14308,
+       14484
+      ]
+     ]
+    },
+    {
+     "id": "CS5-reports_improvement-CM3",
+     "kind": "claim",
+     "subject": "the Dratefar Lab 2022 study",
+     "relation": "reports_improvement",
+     "object": "polymer Vuger-8",
+     "spans": [
+      [
+       678,
+       920
+      ],
+      [
+       6520,
+       6667
+      ],
+      [
+       8431,
+       8640
+      ],
+      [
+       12969,
+       13172
+      ],
+      [
+       14742,
+       15016
+      ]
+     ]
+    },
+    {
+     "id": "CS4-reports_no_change-CM1",
+     "kind": "claim",
+     "subject": "the Kevastur Lab 2020 study",
+     "relation": "reports_no_change",
+     "object": "polymer Bropulon-9",
+     "spans": [
+      [
+       4152,
+       4369
+      ],
+      [
+       10437,
+       10662
+      ],
+      [
+       12357,
+       12655
+      ],
+      [
+       13905,
+       14107
+      ]
+     ]
+    },
+    {
+     "id": "CS2-reports_improvement-CM3",
+     "kind": "decoy",
+     "subject": "the Mebrikim Lab 2016 study",
+     "relation": "reports_improvement",
+     "object": "polymer Vuger-8",
+     "spans": [
+      [
+       3372,
+       3595
+      ],
+      [
+       6520,
+       6667
+      ],
+      [
+       8291,
+       8430
+      ],
+      [
+       12969,
+       13172
+      ],
+      [
+       13436,
+       13640
+      ]
+     ]
+    },
+    {
+     "id": "CS5-reports_improvement-CM1",
+     "kind": "decoy",
+     "subject": "the Dratefar Lab 2022 study",
+     "relation": "reports_improvement",
+     "object": "polymer Bropulon-9",
+     "spans": [
+      [
+       3947,
+       4151
+      ],
+      [
+       10872,
+       11041
+      ],
+      [
+       12357,
+       12655
+      ],
+      [
+       13905,
+       14107
+      ]
+     ]
+    },
+    {
+     "id": "CS4-fails_to_replicate-CS2",
+     "kind": "decoy",
+     "subject": "the Kevastur Lab 2020 study",
+     "relation": "fails_to_replicate",
+     "object": "the Mebrikim Lab 2016 study",
+     "spans": [
+      [
+       4370,
+       4590
+      ]
+     ]
+    },
+    {
+     "id": "CS1-reports_no_change-CM1",
+     "kind": "decoy",
+     "subject": "the Kanam Lab 2014 study",
+     "relation": "reports_no_change",
+     "object": "polymer Bropulon-9",
+     "spans": [
+      [
+       3596,
+       3877
+      ],
+      [
+       9092,
+       9238
+      ],
+      [
+       10300,
+       10436
+      ],
+      [
+       12357,
+       12655
+      ],
+      [
+       13905,
+       14107
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

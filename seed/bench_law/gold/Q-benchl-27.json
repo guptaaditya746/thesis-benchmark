@@ -1,0 +1,83 @@
+{
+ "qid": "Q-benchl-27",
+ "domain": "bench_law",
+ "type": "conflict",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "section 4 of the Tetre Administrative Tokraza Act"
+  ],
+  "candidates": [
+   "Grogukram v. Gigrizam Planning",
+   "Manam v. Grimem Health",
+   "Sototo v. Gamenom Tax",
+   "Thozum v. Tatrol Environment"
+  ]
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "columns": [
+   {
+    "key": "entity",
+    "label": "decision"
+   }
+  ],
+  "table": [],
+  "entities": [
+   {
+    "id": "JBD1",
+    "label": "Grogukram v. Gigrizam Planning",
+    "alt": [],
+    "papers": [
+     "v3-LAW-52"
+    ],
+    "row": "v3-LAW-52:JBD1-relies_on-JBP1"
+   },
+   {
+    "id": "JBD2",
+    "label": "Manam v. Grimem Health",
+    "alt": [],
+    "papers": [
+     "v3-LAW-52"
+    ],
+    "row": "v3-LAW-52:JBD2-rejects-JBP1"
+   },
+   {
+    "id": "JBD3",
+    "label": "Sototo v. Gamenom Tax",
+    "alt": [],
+    "papers": [
+     "v3-LAW-52"
+    ],
+    "row": "v3-LAW-52:JBD3-relies_on-JBP1"
+   },
+   {
+    "id": "JBD4",
+    "label": "Thozum v. Tatrol Environment",
+    "alt": [],
+    "papers": [
+     "v3-LAW-52"
+    ],
+    "row": "v3-LAW-52:JBD4-rejects-JBP1"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "conflict",
+  "key": [
+   "conflict",
+   "JBP1"
+  ]
+ },
+ "wording": {
+  "template": "Do the decisions agree about section 4 of the Tetre Administrative Tokraza Act? What does each one report?",
+  "source": "template",
+  "text": "Do the decisions agree about section 4 of the Tetre Administrative Tokraza Act? What does each one report?"
+ },
+ "source": "pfbench"
+}

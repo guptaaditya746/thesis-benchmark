@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchm-49",
+ "domain": "bench_medicine",
+ "type": "out_of_scope",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the GULULI-6 trial"
+  ],
+  "attr": "sites"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper mentions the GULULI-6 trial",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper mentions the GULULI-6 trial",
+ "spec": {
+  "type": "out_of_scope",
+  "key": [
+   "out_of_scope",
+   "TR32",
+   "sites"
+  ]
+ },
+ "wording": {
+  "template": "For the GULULI-6 trial, what number is reported for study sites?",
+  "source": "template",
+  "text": "For the GULULI-6 trial, what number is reported for study sites?"
+ },
+ "source": "pfbench"
+}

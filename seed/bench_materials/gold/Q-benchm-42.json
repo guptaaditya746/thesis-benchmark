@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchm-42",
+ "domain": "bench_materials",
+ "type": "near_miss",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the Rebru Lab 2017 study",
+   "coating Thirudrir-4"
+  ]
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "the Rebru Lab 2017 study reports on alloy Stetrugel-6, not on coating Thirudrir-4",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "the Rebru Lab 2017 study reports on alloy Stetrugel-6, not on coating Thirudrir-4",
+ "spec": {
+  "type": "near_miss",
+  "key": [
+   "near_miss",
+   "S76",
+   "JBM1"
+  ]
+ },
+ "wording": {
+  "template": "What change in the tested property relative to the reference (%, positive = better) did the Rebru Lab 2017 study report for coating Thirudrir-4?",
+  "source": "template",
+  "text": "What change in the tested property relative to the reference (%, positive = better) did the Rebru Lab 2017 study report for coating Thirudrir-4?"
+ },
+ "source": "pfbench"
+}

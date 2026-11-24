@@ -1,0 +1,76 @@
+{
+ "qid": "Q-benchl-11",
+ "domain": "bench_law",
+ "type": "best",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "Drusethis v. Thuthiki Insurance"
+  ],
+  "candidates": [
+   "Zothopar v. Bramotrer Insurance",
+   "Setrisas v. Tribrim Systems"
+  ],
+  "measure": "pages"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-law-31-06",
+  "R-law-01-01"
+ ],
+ "answer": {
+  "columns": [
+   {
+    "key": "candidate",
+    "label": "decision"
+   }
+  ],
+  "table": [
+   {
+    "row": "R-law-31-06",
+    "paper": "LAW-31",
+    "papers": [
+     "LAW-31",
+     "LAW-44"
+    ],
+    "cells": {
+     "candidate": "Zothopar v. Bramotrer Insurance"
+    },
+    "value": "22",
+    "unit": "pages"
+   },
+   {
+    "row": "R-law-01-01",
+    "paper": "LAW-01",
+    "papers": [
+     "LAW-01",
+     "LAW-31",
+     "LAW-44"
+    ],
+    "cells": {
+     "candidate": "Setrisas v. Tribrim Systems"
+    },
+    "value": "147",
+    "unit": "pages"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "best",
+  "key": [
+   "best",
+   "D19",
+   "pages"
+  ]
+ },
+ "wording": {
+  "template": "Among the decisions that concern Drusethis v. Thuthiki Insurance, which has the highest number for length of the judgment?",
+  "source": "template",
+  "text": "Among the decisions that concern Drusethis v. Thuthiki Insurance, which has the highest number for length of the judgment?"
+ },
+ "source": "pfbench"
+}

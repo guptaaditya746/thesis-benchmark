@@ -1,0 +1,878 @@
+@prefix ex: <https://example.org/paperfactory/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:AD1 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Fudro v. Teman Bank" ;
+    ex:court ex:C1 ;
+    ex:facts "a creditor applied to open insolvency proceedings against a debtor who had missed three consecutive loan payments" ;
+    ex:outcome "proceedings opened; the court found the debtor unable to pay debts as they fell due" ;
+    ex:year 2012 .
+
+ex:AD2 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Bepor v. Gipol Systems" ;
+    ex:court ex:C1 ;
+    ex:facts "the debtor sought authorization for new financing to keep operations running during insolvency, claiming existing secured lenders were not providing adequate support" ;
+    ex:outcome "financing authorized with super-priority status; the court emphasized the need to preserve enterprise value" ;
+    ex:year 2015 .
+
+ex:AD3 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Rahus v. Hatrom Insurance" ;
+    ex:court ex:C2 ;
+    ex:facts "a reorganization plan was submitted, but a class of unsecured creditors voted against it, arguing the plan did not provide sufficient recovery" ;
+    ex:outcome "plan rejected; the court held that the two-thirds in amount threshold was not met in the impaired class" ;
+    ex:year 2018 .
+
+ex:AD4 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Krafego v. Pakis Media" ;
+    ex:court ex:C1 ;
+    ex:facts "a creditor alleged that the debtor had transferred assets to a related party eight months before insolvency proceedings began, with the intent to defraud other creditors" ;
+    ex:outcome "transfer voided; the court found clear evidence of fraudulent intent and ordered the assets returned to the estate" ;
+    ex:year 2020 .
+
+ex:AD5 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Kezer v. Stogrotul Health" ;
+    ex:court ex:C2 ;
+    ex:facts "the debtor argued that a transfer made to a supplier six months before insolvency was a normal business transaction and not fraudulent, despite the debtor being in financial distress" ;
+    ex:outcome "transfer upheld; the court distinguished earlier case law and found no intent to hinder or defraud, as the supplier provided essential services" ;
+    ex:year 2022 .
+
+ex:AD6 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Thome v. Stako Bank" ;
+    ex:court ex:C3 ;
+    ex:facts "a dispute arose over whether a creditor's application to open insolvency proceedings was timely, given that the debtor had recently received a large asset sale" ;
+    ex:outcome "application dismissed; the court held that the debtor was not unable to pay debts as they fell due at the time of the application" ;
+    ex:year 2024 .
+
+ex:AP1 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 4 of the Tetre Corporate Insolvency Act" ;
+    ex:summary "a court may open insolvency proceedings if the debtor is unable to pay its debts as they fall due, upon application by the debtor or a creditor" ;
+    ex:topic "commencement of insolvency proceedings" .
+
+ex:AP2 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 12 of the Tetre Corporate Insolvency Act" ;
+    ex:summary "the court may authorize the debtor to obtain new financing during insolvency proceedings, granting such financing super-priority status over existing secured claims" ;
+    ex:topic "debtor-in-possession financing" .
+
+ex:AP3 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 25 of the Tetre Corporate Insolvency Act" ;
+    ex:summary "a reorganization plan is confirmed only if it is accepted by a majority in number and two-thirds in amount of the voting creditors in each impaired class" ;
+    ex:topic "creditor voting on reorganization plans" .
+
+ex:AP4 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 31 of the Tetre Corporate Insolvency Act" ;
+    ex:summary "transfers made by the debtor within one year before the commencement of proceedings are voidable if made with intent to hinder, delay, or defraud creditors" ;
+    ex:topic "avoidance of pre-insolvency transfers" .
+
+ex:BD1 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Krerer v. Beketrel Health" ;
+    ex:court ex:C1 ;
+    ex:facts "a hospital authority denied a patient access to their medical records citing internal policy" ;
+    ex:outcome "access granted; authority ordered to provide records within 14 days" ;
+    ex:year 2012 .
+
+ex:BD2 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Bragres v. Dagize Bank" ;
+    ex:court ex:C1 ;
+    ex:facts "a bank regulator imposed a fine on a branch for minor procedural errors without providing detailed reasons" ;
+    ex:outcome "fine upheld; court found the summary of reasons sufficient for the gravity of the breach" ;
+    ex:year 2015 .
+
+ex:BD3 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Drodramum v. Faduther Media" ;
+    ex:court ex:C2 ;
+    ex:facts "a broadcasting commission revoked a license without allowing the licensee to respond to new evidence of misconduct" ;
+    ex:outcome "revocation quashed; case remitted for a hearing in accordance with procedural rights" ;
+    ex:year 2018 .
+
+ex:BD4 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Stogro v. Fopemar Insurance" ;
+    ex:court ex:C1 ;
+    ex:facts "an insurance regulator refused to disclose internal audit reports to a policyholder claiming unfair denial of claims" ;
+    ex:outcome "disclosure denied; court accepted the regulator's claim that disclosure would prejudice third-party privacy" ;
+    ex:year 2020 .
+
+ex:BD5 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Thohim v. Tupem Systems" ;
+    ex:court ex:C2 ;
+    ex:facts "a data protection authority fined a tech company for automated decision-making without human review, citing lack of specific legal basis" ;
+    ex:outcome "fine reduced; court found the sanction disproportionate to the initial breach given the company's cooperation" ;
+    ex:year 2022 .
+
+ex:BD6 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Brove v. Rader Health" ;
+    ex:court ex:C3 ;
+    ex:facts "a public health agency issued a directive restricting movement without providing written reasons, relying on emergency powers" ;
+    ex:outcome "directive upheld; court ruled that in emergencies, the duty to give reasons is satisfied by the public announcement of the directive" ;
+    ex:year 2024 .
+
+ex:BP1 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 4 of the Tetre Administrative Procedure Act" ;
+    ex:summary "every administrative decision that adversely affects a person must be accompanied by a written statement of the facts and legal grounds relied upon" ;
+    ex:topic "duty to give reasons" .
+
+ex:BP2 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 12 of the Tetre Administrative Procedure Act" ;
+    ex:summary "before a final decision is made, the affected party must be given a reasonable opportunity to present their case and respond to any adverse evidence" ;
+    ex:topic "right to be heard" .
+
+ex:BP3 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 21 of the Tetre Administrative Procedure Act" ;
+    ex:summary "any administrative sanction imposed must be proportionate to the gravity of the breach and the circumstances of the offender" ;
+    ex:topic "proportionality of sanctions" .
+
+ex:BP4 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 35 of the Tetre Administrative Procedure Act" ;
+    ex:summary "citizens have a right to access administrative records unless disclosure would prejudice national security or the privacy of a third party" ;
+    ex:topic "access to information" .
+
+ex:CD1 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Nuveden v. Trokruver Publishing" ;
+    ex:court ex:C1 ;
+    ex:facts "a publisher claimed ownership of a novel written by a freelance author under a standard contract" ;
+    ex:outcome "claim dismissed; copyright remained with the author as the work was not made in the course of employment" ;
+    ex:year 2012 .
+
+ex:CD2 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Folano v. Thosedrir Media" ;
+    ex:court ex:C2 ;
+    ex:facts "a news outlet used excerpts from a book in a review article without explicit permission" ;
+    ex:outcome "no infringement found; the use qualified as fair dealing for criticism with sufficient acknowledgment" ;
+    ex:year 2015 .
+
+ex:CD3 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Drekre v. Tedros Retail" ;
+    ex:court ex:C1 ;
+    ex:facts "a retailer sold goods bearing a logo identical to a registered trademark for the same category of products" ;
+    ex:outcome "infringement established; injunction granted and damages awarded to the trademark owner" ;
+    ex:year 2018 .
+
+ex:CD4 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Pothar v. Mehur Tech" ;
+    ex:court ex:C3 ;
+    ex:facts "a technology company challenged the validity of a patent on a data processing method, arguing it was obvious" ;
+    ex:outcome "patent upheld; the court found the invention involved an inventive step over the prior art" ;
+    ex:year 2020 .
+
+ex:CD5 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Hoger v. Naser Education" ;
+    ex:court ex:C2 ;
+    ex:facts "a university used a copyrighted image in a lecture slide deck for educational purposes" ;
+    ex:outcome "infringement found; the court rejected the fair dealing defense, stating the use was not for criticism or review" ;
+    ex:year 2022 .
+
+ex:CD6 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Rezithal v. Thakon Logistics" ;
+    ex:court ex:C1 ;
+    ex:facts "a logistics firm used a sign similar to a registered trademark for different goods, arguing no confusion was likely" ;
+    ex:outcome "no infringement; the court distinguished the earlier ruling on identical goods, finding the goods were dissimilar" ;
+    ex:year 2024 .
+
+ex:CP1 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 4 of the Tetre Intellectual Property Act" ;
+    ex:summary "the author of an original work is the first owner of the copyright in that work, unless the work is made in the course of employment" ;
+    ex:topic "copyright ownership" .
+
+ex:CP2 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 12 of the Tetre Intellectual Property Act" ;
+    ex:summary "fair dealing with a work for the purpose of criticism or review does not infringe copyright, provided that sufficient acknowledgment is given" ;
+    ex:topic "fair dealing for criticism" .
+
+ex:CP3 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 25 of the Tetre Intellectual Property Act" ;
+    ex:summary "a person infringes a registered trademark if they use a sign in the course of trade that is identical to the trademark in relation to identical goods or services" ;
+    ex:topic "trademark infringement" .
+
+ex:CP4 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 31 of the Tetre Intellectual Property Act" ;
+    ex:summary "a patent shall be invalid if the invention was not novel or did not involve an inventive step at the date of filing" ;
+    ex:topic "patent validity" .
+
+ex:D1 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Sadepo v. Rubrothes Bank" ;
+    ex:court ex:C1 ;
+    ex:facts "a bank retained customer data after account closure" ;
+    ex:year 2010 .
+
+ex:D10 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Mokrol v. Vubravum Systems" ;
+    ex:court ex:C1 ;
+    ex:facts "a platform transferred user data to a foreign server" ;
+    ex:year 2019 .
+
+ex:D11 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Begon v. Bomebros Bank" ;
+    ex:court ex:C1 ;
+    ex:facts "a bank used automated systems to deny loans without explanation" ;
+    ex:year 2020 .
+
+ex:D12 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Thisas v. Ribror Health" ;
+    ex:court ex:C1 ;
+    ex:facts "a health app shared location data with advertisers" ;
+    ex:year 2021 .
+
+ex:D13 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Graro v. Drede Media" ;
+    ex:court ex:C1 ;
+    ex:facts "a streaming service retained viewing habits after account deletion" ;
+    ex:year 2022 .
+
+ex:D14 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Stogretron v. Stadrer Insurance" ;
+    ex:court ex:C1 ;
+    ex:facts "an insurer used wearable device data to adjust premiums" ;
+    ex:year 2023 .
+
+ex:D15 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Roham v. Polotrim Systems" ;
+    ex:court ex:C1 ;
+    ex:facts "a cloud provider failed to secure backup data" ;
+    ex:year 2024 .
+
+ex:D16 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Medar v. Truvin Bank" ;
+    ex:court ex:C1 ;
+    ex:facts "a bank used biometric data for identity verification" ;
+    ex:year 2025 .
+
+ex:D17 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Sunen v. Thegom Health" ;
+    ex:court ex:C2 ;
+    ex:facts "a hospital network shared anonymized data with a pharma company" ;
+    ex:year 2011 .
+
+ex:D2 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Zudur v. Stupus Health" ;
+    ex:court ex:C1 ;
+    ex:facts "a hospital shared patient records with a research group" ;
+    ex:year 2011 .
+
+ex:D20 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Fepogre v. Kragrehom Systems" ;
+    ex:court ex:C2 ;
+    ex:facts "a software company failed to encrypt user passwords" ;
+    ex:year 2014 .
+
+ex:D21 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Tagustu v. Satritrul Bank" ;
+    ex:court ex:C2 ;
+    ex:facts "a bank used dark patterns to collect extra data" ;
+    ex:year 2015 .
+
+ex:D22 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Hemis v. Hador Health" ;
+    ex:court ex:C2 ;
+    ex:facts "a telemedicine service stored data on unsecured servers" ;
+    ex:year 2016 .
+
+ex:D23 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Thepas v. Zireto Media" ;
+    ex:court ex:C2 ;
+    ex:facts "a social media platform allowed targeted ads based on political views" ;
+    ex:year 2017 .
+
+ex:D24 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Zothopar v. Bramotrer Insurance" ;
+    ex:court ex:C2 ;
+    ex:facts "an insurer used driving data from a connected car" ;
+    ex:year 2018 .
+
+ex:D25-distinguishes-D18 a ex:Fact ;
+    ex:inPaper ex:LAW-01 ;
+    ex:object ex:D18 ;
+    ex:relation ex:distinguishes ;
+    ex:subject ex:D25 .
+
+ex:D25-distinguishes-D19 a ex:Fact ;
+    ex:inPaper ex:LAW-01 ;
+    ex:object ex:D19 ;
+    ex:relation ex:distinguishes ;
+    ex:subject ex:D25 .
+
+ex:D25-relies_on-P2 a ex:Fact ;
+    ex:inPaper ex:LAW-01 ;
+    ex:object ex:P2 ;
+    ex:relation ex:relies_on ;
+    ex:subject ex:D25 .
+
+ex:D26-relies_on-P2 a ex:Fact ;
+    ex:inPaper ex:LAW-01 ;
+    ex:object ex:P2 ;
+    ex:relation ex:relies_on ;
+    ex:subject ex:D26 .
+
+ex:D27 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Grestin v. Gesum Health" ;
+    ex:court ex:C2 ;
+    ex:facts "a fitness tracker shared heart rate data with an employer" ;
+    ex:year 2021 .
+
+ex:D28 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Levahe v. Lithapal Media" ;
+    ex:court ex:C2 ;
+    ex:facts "a podcast network used voice recognition to identify guests" ;
+    ex:year 2022 .
+
+ex:D29 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Depogras v. Gumar Insurance" ;
+    ex:court ex:C2 ;
+    ex:facts "an insurer used mental health app data for underwriting" ;
+    ex:year 2023 .
+
+ex:D3 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Pomuthel v. Hemem Media" ;
+    ex:court ex:C1 ;
+    ex:facts "a news outlet published private emails of a public figure" ;
+    ex:year 2012 .
+
+ex:D30 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Desamur v. Vebopes Systems" ;
+    ex:court ex:C2 ;
+    ex:facts "a smart home device leaked audio recordings" ;
+    ex:year 2024 .
+
+ex:D31 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Dibres v. Hastas Bank" ;
+    ex:court ex:C2 ;
+    ex:facts "a bank used geolocation data for fraud detection" ;
+    ex:year 2025 .
+
+ex:D32 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Bemebi v. Dronir Health" ;
+    ex:court ex:C3 ;
+    ex:facts "a national health database was accessed without consent" ;
+    ex:year 2012 .
+
+ex:D33 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Krodos v. Pavus Media" ;
+    ex:court ex:C3 ;
+    ex:facts "a state broadcaster used surveillance data for news stories" ;
+    ex:year 2013 .
+
+ex:D34 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Stonan v. Tredum Insurance" ;
+    ex:court ex:C3 ;
+    ex:facts "a national insurer used census data for risk assessment" ;
+    ex:year 2014 .
+
+ex:D35 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Zibrogre v. Lifur Systems" ;
+    ex:court ex:C3 ;
+    ex:facts "a government IT system failed to protect citizen records" ;
+    ex:year 2015 .
+
+ex:D36 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Zefes v. Gabrustim Bank" ;
+    ex:court ex:C3 ;
+    ex:facts "a central bank shared financial data with foreign agencies" ;
+    ex:year 2016 .
+
+ex:D37 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Mizun v. Manostal Health" ;
+    ex:court ex:C3 ;
+    ex:facts "a public health agency used contact tracing data for research" ;
+    ex:year 2017 .
+
+ex:D38 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Pedim v. Detam Media" ;
+    ex:court ex:C3 ;
+    ex:facts "a state media outlet used facial recognition in public spaces" ;
+    ex:year 2018 .
+
+ex:D39 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Hapar v. Brapil Insurance" ;
+    ex:court ex:C3 ;
+    ex:facts "a national insurer used tax data for premium calculation" ;
+    ex:year 2019 .
+
+ex:D4 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Kuhizun v. Trefezer Insurance" ;
+    ex:court ex:C1 ;
+    ex:facts "an insurer used genetic data to deny coverage" ;
+    ex:year 2013 .
+
+ex:D40 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Gagan v. Famogras Systems" ;
+    ex:court ex:C3 ;
+    ex:facts "a national ID system failed to secure biometric data" ;
+    ex:year 2020 .
+
+ex:D41 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Zuman v. Stotros Bank" ;
+    ex:court ex:C3 ;
+    ex:facts "a state bank used transaction data for social scoring" ;
+    ex:year 2021 .
+
+ex:D42 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Trostotham v. Grefesel Health" ;
+    ex:court ex:C3 ;
+    ex:facts "a national health service used genetic data for population studies" ;
+    ex:year 2022 .
+
+ex:D43 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Retron v. Nosor Media" ;
+    ex:court ex:C3 ;
+    ex:facts "a state broadcaster used voice data for content moderation" ;
+    ex:year 2023 .
+
+ex:D44 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Trabror v. Dikikris Insurance" ;
+    ex:court ex:C3 ;
+    ex:facts "a national insurer used travel data for risk assessment" ;
+    ex:year 2024 .
+
+ex:D45 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Dregor v. Tetron Systems" ;
+    ex:court ex:C3 ;
+    ex:facts "a national cloud service failed to protect government data" ;
+    ex:year 2025 .
+
+ex:D46 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Drabren v. Borel Bank" ;
+    ex:court ex:C1 ;
+    ex:facts "a bank used customer data for marketing without consent" ;
+    ex:year 2010 .
+
+ex:D47 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Lolahan v. Rikroben Health" ;
+    ex:court ex:C1 ;
+    ex:facts "a hospital used patient data for internal research" ;
+    ex:year 2011 .
+
+ex:D48 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Brufegro v. Zogrus Media" ;
+    ex:court ex:C1 ;
+    ex:facts "a news site used reader data for personalized ads" ;
+    ex:year 2012 .
+
+ex:D49 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Stagelol v. Bikrem Insurance" ;
+    ex:court ex:C1 ;
+    ex:facts "an insurer used health data from a wearable device" ;
+    ex:year 2013 .
+
+ex:D5 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Bruse v. Kikom Systems" ;
+    ex:court ex:C1 ;
+    ex:facts "a tech company failed to notify users of a data breach" ;
+    ex:year 2014 .
+
+ex:D50 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Thalul v. Loritom Systems" ;
+    ex:court ex:C1 ;
+    ex:facts "a tech company used user data for product development" ;
+    ex:year 2014 .
+
+ex:D51 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Drudetos v. Grostum Bank" ;
+    ex:court ex:C1 ;
+    ex:facts "a bank used location data for targeted offers" ;
+    ex:year 2015 .
+
+ex:D52 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Fogol v. Kufen Health" ;
+    ex:court ex:C1 ;
+    ex:facts "a clinic used patient data for quality improvement" ;
+    ex:year 2016 .
+
+ex:D53 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Gonustor v. Hekris Media" ;
+    ex:court ex:C1 ;
+    ex:facts "a magazine used subscriber data for cross-promotion" ;
+    ex:year 2017 .
+
+ex:D54 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Bakiko v. Treham Insurance" ;
+    ex:court ex:C1 ;
+    ex:facts "an insurer used driving data for usage-based insurance" ;
+    ex:year 2018 .
+
+ex:D55 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Thotrun v. Brotem Systems" ;
+    ex:court ex:C1 ;
+    ex:facts "a platform used user data for algorithmic training" ;
+    ex:year 2019 .
+
+ex:D56 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Zapas v. Rathovin Bank" ;
+    ex:court ex:C1 ;
+    ex:facts "a bank used transaction data for credit scoring" ;
+    ex:year 2020 .
+
+ex:D57 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Truvodrim v. Stetrehon Health" ;
+    ex:court ex:C1 ;
+    ex:facts "a hospital used patient data for AI model training" ;
+    ex:year 2021 .
+
+ex:D58 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Stebrin v. Gamor Media" ;
+    ex:court ex:C1 ;
+    ex:facts "a streaming service used viewing data for content recommendations" ;
+    ex:year 2022 .
+
+ex:D59 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Sostothu v. Betham Insurance" ;
+    ex:court ex:C1 ;
+    ex:facts "an insurer used health data for dynamic pricing" ;
+    ex:year 2023 .
+
+ex:D6 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Hutheno v. Pagre Bank" ;
+    ex:court ex:C1 ;
+    ex:facts "a bank sold transaction history to third parties" ;
+    ex:year 2015 .
+
+ex:D60 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Sostohen v. Vatros Systems" ;
+    ex:court ex:C1 ;
+    ex:facts "a tech company used user data for ad targeting" ;
+    ex:year 2024 .
+
+ex:D61 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Stegrepor v. Hakruze Bank" ;
+    ex:court ex:C1 ;
+    ex:facts "a bank used biometric data for transaction verification" ;
+    ex:year 2025 .
+
+ex:D62 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Stukreze v. Krepol Health" ;
+    ex:court ex:C2 ;
+    ex:facts "a hospital network used patient data for research collaboration" ;
+    ex:year 2011 .
+
+ex:D63 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Budrem v. Gokraka Media" ;
+    ex:court ex:C2 ;
+    ex:facts "a news outlet used reader data for content personalization" ;
+    ex:year 2012 .
+
+ex:D64 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Kehetral v. Soves Insurance" ;
+    ex:court ex:C2 ;
+    ex:facts "an insurer used health data for risk stratification" ;
+    ex:year 2013 .
+
+ex:D65 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Krizon v. Thela Systems" ;
+    ex:court ex:C2 ;
+    ex:facts "a tech company used user data for service improvement" ;
+    ex:year 2014 .
+
+ex:D66 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Stades v. Kolin Bank" ;
+    ex:court ex:C2 ;
+    ex:facts "a bank used transaction data for fraud prevention" ;
+    ex:year 2015 .
+
+ex:D67 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Trumadu v. Zetruhal Health" ;
+    ex:court ex:C2 ;
+    ex:facts "a clinic used patient data for clinical trials" ;
+    ex:year 2016 .
+
+ex:D68 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Dogekrem v. Gikriso Media" ;
+    ex:court ex:C2 ;
+    ex:facts "a social media platform used user data for ad optimization" ;
+    ex:year 2017 .
+
+ex:D69 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Fakes v. Sebovim Insurance" ;
+    ex:court ex:C2 ;
+    ex:facts "an insurer used driving data for telematics insurance" ;
+    ex:year 2018 .
+
+ex:D7 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Pugram v. Povul Health" ;
+    ex:court ex:C1 ;
+    ex:facts "a clinic refused to delete patient files upon request" ;
+    ex:year 2016 .
+
+ex:D70 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Bronu v. Bibrer Systems" ;
+    ex:court ex:C2 ;
+    ex:facts "a gaming company used player data for game balancing" ;
+    ex:year 2019 .
+
+ex:D71 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Bretha v. Ladem Bank" ;
+    ex:court ex:C2 ;
+    ex:facts "a bank used employee data for performance monitoring" ;
+    ex:year 2020 .
+
+ex:D72 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Tredrer v. Rikrus Health" ;
+    ex:court ex:C2 ;
+    ex:facts "a fitness tracker used health data for wellness insights" ;
+    ex:year 2021 .
+
+ex:D73 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Gathana v. Kristur Media" ;
+    ex:court ex:C2 ;
+    ex:facts "a podcast network used listener data for content curation" ;
+    ex:year 2022 .
+
+ex:D74 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Dretus v. Ratrethas Insurance" ;
+    ex:court ex:C2 ;
+    ex:facts "an insurer used mental health data for care coordination" ;
+    ex:year 2023 .
+
+ex:D75 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Rapol v. Grememor Systems" ;
+    ex:court ex:C2 ;
+    ex:facts "a smart home device used audio data for voice control" ;
+    ex:year 2024 .
+
+ex:D76 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Stodol v. Zelis Bank" ;
+    ex:court ex:C2 ;
+    ex:facts "a bank used geolocation data for branch optimization" ;
+    ex:year 2025 .
+
+ex:D77 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Krugrama v. Basolem Health" ;
+    ex:court ex:C3 ;
+    ex:facts "a national health database used patient data for public health surveillance" ;
+    ex:year 2012 .
+
+ex:D78 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Nevatrun v. Lerenu Media" ;
+    ex:court ex:C3 ;
+    ex:facts "a state broadcaster used viewer data for programming decisions" ;
+    ex:year 2013 .
+
+ex:D79 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Kozos v. Tenin Insurance" ;
+    ex:court ex:C3 ;
+    ex:facts "a national insurer used census data for actuarial modeling" ;
+    ex:year 2014 .
+
+ex:D8-relies_on-P1 a ex:Fact ;
+    ex:inPaper ex:LAW-01 ;
+    ex:object ex:P1 ;
+    ex:relation ex:relies_on ;
+    ex:subject ex:D8 .
+
+ex:D80 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Gregestel v. Geter Systems" ;
+    ex:court ex:C3 ;
+    ex:facts "a government IT system used citizen data for service delivery" ;
+    ex:year 2015 .
+
+ex:D9-relies_on-P1 a ex:Fact ;
+    ex:inPaper ex:LAW-01 ;
+    ex:object ex:P1 ;
+    ex:relation ex:relies_on ;
+    ex:subject ex:D9 .
+
+ex:P3 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 3 of the Tetre Data Privacy Act" ;
+    ex:topic "right to erasure" .
+
+ex:P4 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 4 of the Tetre Data Privacy Act" ;
+    ex:topic "data breach notification" .
+
+ex:P5 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 5 of the Tetre Data Privacy Act" ;
+    ex:topic "cross-border data transfer" .
+
+ex:P6 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 1 of the Tetre Digital Rights Ordinance" ;
+    ex:topic "access to digital records" .
+
+ex:P7 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 2 of the Tetre Digital Rights Ordinance" ;
+    ex:topic "automated decision making" .
+
+ex:D18 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Lofilom v. Rizal Media" ;
+    ex:court ex:C2 ;
+    ex:facts "a newspaper used metadata to track a journalist's movements" ;
+    ex:year 2012 .
+
+ex:D19 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Drusethis v. Thuthiki Insurance" ;
+    ex:court ex:C2 ;
+    ex:facts "an insurer used credit scores to determine life insurance rates" ;
+    ex:year 2013 .
+
+ex:D26 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Hosom v. Tavul Bank" ;
+    ex:court ex:C2 ;
+    ex:facts "a bank used AI to monitor employee emails" ;
+    ex:year 2020 .
+
+ex:D8 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Laper v. Dravun Media" ;
+    ex:court ex:C1 ;
+    ex:facts "a magazine used facial recognition to identify readers" ;
+    ex:year 2017 .
+
+ex:D9 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Gothukur v. Didota Insurance" ;
+    ex:court ex:C1 ;
+    ex:facts "an insurer accessed social media posts to assess claims" ;
+    ex:year 2018 .
+
+ex:P1 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 1 of the Tetre Data Privacy Act" ;
+    ex:topic "definition of personal data" .
+
+ex:P2 a ex:Entity,
+        ex:Provision ;
+    skos:prefLabel "section 2 of the Tetre Data Privacy Act" ;
+    ex:topic "lawful basis for processing" .
+
+ex:Court rdfs:subClassOf ex:Entity .
+
+ex:D25 a ex:Decision,
+        ex:Entity ;
+    skos:prefLabel "Setrisas v. Tribrim Systems" ;
+    ex:court ex:C2 ;
+    ex:facts "a gaming company sold player behavior data to marketers" ;
+    ex:year 2019 .
+
+ex:LAW-01 a ex:Paper .
+
+ex:Provision rdfs:subClassOf ex:Entity .
+
+ex:C3 a ex:Court,
+        ex:Entity ;
+    skos:altLabel "Supreme Court" ;
+    skos:prefLabel "Tetre Supreme Court" ;
+    ex:level 3 .
+
+ex:C2 a ex:Court,
+        ex:Entity ;
+    skos:altLabel "Court of Appeal" ;
+    skos:prefLabel "Tetre Court of Appeal" ;
+    ex:level 2 .
+
+ex:C1 a ex:Court,
+        ex:Entity ;
+    skos:altLabel "District Court" ;
+    skos:prefLabel "Tetre District Court" ;
+    ex:level 1 .
+
+ex:Decision rdfs:subClassOf ex:Entity .
+

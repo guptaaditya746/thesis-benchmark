@@ -1,0 +1,474 @@
+@prefix ex: <https://example.org/paperfactory/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:AM1 a ex:Entity ; ex:kind "material" ; rdfs:label "alloy Tugedrum-6" .
+ex:AM2 a ex:Entity ; ex:kind "material" ; rdfs:label "alloy Bimeke-2" .
+ex:AM3 a ex:Entity ; ex:kind "material" ; rdfs:label "compound Bapor-8" .
+ex:AS1 a ex:Entity ; ex:kind "study" ; rdfs:label "the Hamezom Lab 2014 study" .
+ex:AS2 a ex:Entity ; ex:kind "study" ; rdfs:label "the Kekrun Lab 2016 study" .
+ex:AS3 a ex:Entity ; ex:kind "study" ; rdfs:label "the Dithe Lab 2018 study" .
+ex:AS4 a ex:Entity ; ex:kind "study" ; rdfs:label "the Feves Lab 2020 study" .
+ex:AS5 a ex:Entity ; ex:kind "study" ; rdfs:label "the Fusal Lab 2022 study" .
+ex:AS6 a ex:Entity ; ex:kind "study" ; rdfs:label "the Rehonor Lab 2024 study" .
+ex:BM1 a ex:Entity ; ex:kind "material" ; rdfs:label "coating Trastol-4" .
+ex:BM2 a ex:Entity ; ex:kind "material" ; rdfs:label "coating Faletre-6" .
+ex:BM3 a ex:Entity ; ex:kind "material" ; rdfs:label "coating Grogro-2" .
+ex:BS1 a ex:Entity ; ex:kind "study" ; rdfs:label "the Thipenus Lab 2014 study" .
+ex:BS2 a ex:Entity ; ex:kind "study" ; rdfs:label "the Stasto Lab 2016 study" .
+ex:BS3 a ex:Entity ; ex:kind "study" ; rdfs:label "the Stoher Lab 2018 study" .
+ex:BS4 a ex:Entity ; ex:kind "study" ; rdfs:label "the Gozothom Lab 2020 study" .
+ex:BS5 a ex:Entity ; ex:kind "study" ; rdfs:label "the Stosimam Lab 2022 study" .
+ex:BS6 a ex:Entity ; ex:kind "study" ; rdfs:label "the Grasam Lab 2024 study" .
+ex:CM1 a ex:Entity ; ex:kind "material" ; rdfs:label "polymer Krulo-9" .
+ex:CM2 a ex:Entity ; ex:kind "material" ; rdfs:label "polymer Pedenes-2" .
+ex:CM3 a ex:Entity ; ex:kind "material" ; rdfs:label "polymer Vuger-8" .
+ex:CS1 a ex:Entity ; ex:kind "study" ; rdfs:label "the Kanam Lab 2014 study" .
+ex:CS2 a ex:Entity ; ex:kind "study" ; rdfs:label "the Stoste Lab 2016 study" .
+ex:CS3 a ex:Entity ; ex:kind "study" ; rdfs:label "the Stolir Lab 2018 study" .
+ex:CS4 a ex:Entity ; ex:kind "study" ; rdfs:label "the Zadrathom Lab 2020 study" .
+ex:CS5 a ex:Entity ; ex:kind "study" ; rdfs:label "the Hotrar Lab 2022 study" .
+ex:CS6 a ex:Entity ; ex:kind "study" ; rdfs:label "the Bahen Lab 2024 study" .
+ex:JAM1 a ex:Entity ; ex:kind "material" ; rdfs:label "alloy Drotam-6" .
+ex:JAM2 a ex:Entity ; ex:kind "material" ; rdfs:label "alloy Brostothe-2" .
+ex:JAM3 a ex:Entity ; ex:kind "material" ; rdfs:label "tromi Sikathem-8" .
+ex:JAS1 a ex:Entity ; ex:kind "study" ; rdfs:label "the Peker Lab 2014 study" .
+ex:JAS2 a ex:Entity ; ex:kind "study" ; rdfs:label "the Drekrekri Lab 2016 study" .
+ex:JAS3 a ex:Entity ; ex:kind "study" ; rdfs:label "the Pehum Lab 2018 study" .
+ex:JAS4 a ex:Entity ; ex:kind "study" ; rdfs:label "the Theman Lab 2020 study" .
+ex:JAS5 a ex:Entity ; ex:kind "study" ; rdfs:label "the Stabrathol Lab 2022 study" .
+ex:JAS6 a ex:Entity ; ex:kind "study" ; rdfs:label "the Sovul Lab 2024 study" .
+ex:JBM1 a ex:Entity ; ex:kind "material" ; rdfs:label "coating Thirudrir-4" .
+ex:JBM2 a ex:Entity ; ex:kind "material" ; rdfs:label "coating Varen-6" .
+ex:JBM3 a ex:Entity ; ex:kind "material" ; rdfs:label "coating Pethan-2" .
+ex:JBS1 a ex:Entity ; ex:kind "study" ; rdfs:label "the Tariges Lab 2014 study" .
+ex:JBS2 a ex:Entity ; ex:kind "study" ; rdfs:label "the Drabos Lab 2016 study" .
+ex:JBS3 a ex:Entity ; ex:kind "study" ; rdfs:label "the Miston Lab 2018 study" .
+ex:JBS4 a ex:Entity ; ex:kind "study" ; rdfs:label "the Bunas Lab 2020 study" .
+ex:JBS5 a ex:Entity ; ex:kind "study" ; rdfs:label "the Dresas Lab 2022 study" .
+ex:JBS6 a ex:Entity ; ex:kind "study" ; rdfs:label "the Telum Lab 2024 study" .
+ex:JCM1 a ex:Entity ; ex:kind "material" ; rdfs:label "polymer Grostotem-9" .
+ex:JCM2 a ex:Entity ; ex:kind "material" ; rdfs:label "polymer Botragas-2" .
+ex:JCM3 a ex:Entity ; ex:kind "material" ; rdfs:label "polymer Masel-8" .
+ex:JCS1 a ex:Entity ; ex:kind "study" ; rdfs:label "the Gribor Lab 2014 study" .
+ex:JCS2 a ex:Entity ; ex:kind "study" ; rdfs:label "the Thizegu Lab 2016 study" .
+ex:JCS3 a ex:Entity ; ex:kind "study" ; rdfs:label "the Ketiles Lab 2018 study" .
+ex:JCS4 a ex:Entity ; ex:kind "study" ; rdfs:label "the Hobrom Lab 2020 study" .
+ex:JCS5 a ex:Entity ; ex:kind "study" ; rdfs:label "the Padar Lab 2022 study" .
+ex:JCS6 a ex:Entity ; ex:kind "study" ; rdfs:label "the Tregrova Lab 2024 study" .
+ex:M1 a ex:Entity ; ex:kind "material" ; rdfs:label "alloy Stetrugel-6" .
+ex:M2 a ex:Entity ; ex:kind "material" ; rdfs:label "alloy Sapifin-2" .
+ex:M3 a ex:Entity ; ex:kind "material" ; rdfs:label "coating Kogal-8" .
+ex:M4 a ex:Entity ; ex:kind "material" ; rdfs:label "coating Bumom-7" .
+ex:S1 a ex:Entity ; ex:kind "study" ; rdfs:label "the Thithegam Lab 2012 study" .
+ex:S10 a ex:Entity ; ex:kind "study" ; rdfs:label "the Zefos Lab 2016 study" .
+ex:S11 a ex:Entity ; ex:kind "study" ; rdfs:label "the Panos Lab 2017 study" .
+ex:S12 a ex:Entity ; ex:kind "study" ; rdfs:label "the Begrur Lab 2017 study" .
+ex:S13 a ex:Entity ; ex:kind "study" ; rdfs:label "the Bropulon Lab 2018 study" .
+ex:S14 a ex:Entity ; ex:kind "study" ; rdfs:label "the Zugreden Lab 2018 study" .
+ex:S15 a ex:Entity ; ex:kind "study" ; rdfs:label "the Stamen Lab 2019 study" .
+ex:S16 a ex:Entity ; ex:kind "study" ; rdfs:label "the Stever Lab 2019 study" .
+ex:S17 a ex:Entity ; ex:kind "study" ; rdfs:label "the Dranam Lab 2020 study" .
+ex:S18 a ex:Entity ; ex:kind "study" ; rdfs:label "the Mebrikim Lab 2020 study" .
+ex:S19 a ex:Entity ; ex:kind "study" ; rdfs:label "the Putro Lab 2021 study" .
+ex:S2 a ex:Entity ; ex:kind "study" ; rdfs:label "the Pagragrar Lab 2012 study" .
+ex:S20 a ex:Entity ; ex:kind "study" ; rdfs:label "the Kevastur Lab 2021 study" .
+ex:S21 a ex:Entity ; ex:kind "study" ; rdfs:label "the Dratefar Lab 2022 study" .
+ex:S22 a ex:Entity ; ex:kind "study" ; rdfs:label "the Dikrur Lab 2022 study" .
+ex:S23 a ex:Entity ; ex:kind "study" ; rdfs:label "the Kudram Lab 2023 study" .
+ex:S24 a ex:Entity ; ex:kind "study" ; rdfs:label "the Stomestim Lab 2023 study" .
+ex:S25 a ex:Entity ; ex:kind "study" ; rdfs:label "the Rogisar Lab 2024 study" .
+ex:S26 a ex:Entity ; ex:kind "study" ; rdfs:label "the Brudes Lab 2024 study" .
+ex:S27 a ex:Entity ; ex:kind "study" ; rdfs:label "the Thorem Lab 2025 study" .
+ex:S28 a ex:Entity ; ex:kind "study" ; rdfs:label "the Tofere Lab 2025 study" .
+ex:S29 a ex:Entity ; ex:kind "study" ; rdfs:label "the Legrer Lab 2012 study" .
+ex:S3 a ex:Entity ; ex:kind "study" ; rdfs:label "the Kronor Lab 2013 study" .
+ex:S30 a ex:Entity ; ex:kind "study" ; rdfs:label "the Vogem Lab 2013 study" .
+ex:S31 a ex:Entity ; ex:kind "study" ; rdfs:label "the Kuhazo Lab 2014 study" .
+ex:S32 a ex:Entity ; ex:kind "study" ; rdfs:label "the Ratrol Lab 2015 study" .
+ex:S33 a ex:Entity ; ex:kind "study" ; rdfs:label "the Rebre Lab 2016 study" .
+ex:S34 a ex:Entity ; ex:kind "study" ; rdfs:label "the Thukepel Lab 2017 study" .
+ex:S35 a ex:Entity ; ex:kind "study" ; rdfs:label "the Satho Lab 2018 study" .
+ex:S36 a ex:Entity ; ex:kind "study" ; rdfs:label "the Briror Lab 2019 study" .
+ex:S37 a ex:Entity ; ex:kind "study" ; rdfs:label "the Goter Lab 2020 study" .
+ex:S38 a ex:Entity ; ex:kind "study" ; rdfs:label "the Bopor Lab 2021 study" .
+ex:S39 a ex:Entity ; ex:kind "study" ; rdfs:label "the Kinal Lab 2022 study" .
+ex:S4 a ex:Entity ; ex:kind "study" ; rdfs:label "the Dozado Lab 2013 study" .
+ex:S40 a ex:Entity ; ex:kind "study" ; rdfs:label "the Furetho Lab 2023 study" .
+ex:S41 a ex:Entity ; ex:kind "study" ; rdfs:label "the Likrir Lab 2024 study" .
+ex:S42 a ex:Entity ; ex:kind "study" ; rdfs:label "the Krestos Lab 2025 study" .
+ex:S43 a ex:Entity ; ex:kind "study" ; rdfs:label "the Lostam Lab 2012 study" .
+ex:S44 a ex:Entity ; ex:kind "study" ; rdfs:label "the Volar Lab 2013 study" .
+ex:S45 a ex:Entity ; ex:kind "study" ; rdfs:label "the Dresta Lab 2014 study" .
+ex:S46 a ex:Entity ; ex:kind "study" ; rdfs:label "the Testu Lab 2015 study" .
+ex:S47 a ex:Entity ; ex:kind "study" ; rdfs:label "the Nistipun Lab 2016 study" .
+ex:S48 a ex:Entity ; ex:kind "study" ; rdfs:label "the Nusto Lab 2017 study" .
+ex:S49 a ex:Entity ; ex:kind "study" ; rdfs:label "the Nafir Lab 2018 study" .
+ex:S5 a ex:Entity ; ex:kind "study" ; rdfs:label "the Drithekra Lab 2014 study" .
+ex:S50 a ex:Entity ; ex:kind "study" ; rdfs:label "the Rathu Lab 2019 study" .
+ex:S51 a ex:Entity ; ex:kind "study" ; rdfs:label "the Grubave Lab 2020 study" .
+ex:S52 a ex:Entity ; ex:kind "study" ; rdfs:label "the Megrekron Lab 2021 study" .
+ex:S53 a ex:Entity ; ex:kind "study" ; rdfs:label "the Gilor Lab 2022 study" .
+ex:S54 a ex:Entity ; ex:kind "study" ; rdfs:label "the Stukos Lab 2023 study" .
+ex:S55 a ex:Entity ; ex:kind "study" ; rdfs:label "the Rosemam Lab 2024 study" .
+ex:S56 a ex:Entity ; ex:kind "study" ; rdfs:label "the Stipuma Lab 2025 study" .
+ex:S57 a ex:Entity ; ex:kind "study" ; rdfs:label "the Thagrogral Lab 2012 study" .
+ex:S58 a ex:Entity ; ex:kind "study" ; rdfs:label "the Hozus Lab 2013 study" .
+ex:S59 a ex:Entity ; ex:kind "study" ; rdfs:label "the Brusizal Lab 2014 study" .
+ex:S6 a ex:Entity ; ex:kind "study" ; rdfs:label "the Trebun Lab 2014 study" .
+ex:S60 a ex:Entity ; ex:kind "study" ; rdfs:label "the Grebrom Lab 2015 study" .
+ex:S61 a ex:Entity ; ex:kind "study" ; rdfs:label "the Pagadol Lab 2016 study" .
+ex:S62 a ex:Entity ; ex:kind "study" ; rdfs:label "the Setes Lab 2017 study" .
+ex:S63 a ex:Entity ; ex:kind "study" ; rdfs:label "the Lozem Lab 2018 study" .
+ex:S64 a ex:Entity ; ex:kind "study" ; rdfs:label "the Merum Lab 2019 study" .
+ex:S65 a ex:Entity ; ex:kind "study" ; rdfs:label "the Grazor Lab 2020 study" .
+ex:S66 a ex:Entity ; ex:kind "study" ; rdfs:label "the Hozethe Lab 2021 study" .
+ex:S67 a ex:Entity ; ex:kind "study" ; rdfs:label "the Dulel Lab 2022 study" .
+ex:S68 a ex:Entity ; ex:kind "study" ; rdfs:label "the Krebro Lab 2023 study" .
+ex:S69 a ex:Entity ; ex:kind "study" ; rdfs:label "the Zekistam Lab 2024 study" .
+ex:S7 a ex:Entity ; ex:kind "study" ; rdfs:label "the Brogathin Lab 2015 study" .
+ex:S70 a ex:Entity ; ex:kind "study" ; rdfs:label "the Fulel Lab 2025 study" .
+ex:S71 a ex:Entity ; ex:kind "study" ; rdfs:label "the Mehol Lab 2012 study" .
+ex:S72 a ex:Entity ; ex:kind "study" ; rdfs:label "the Budrol Lab 2013 study" .
+ex:S73 a ex:Entity ; ex:kind "study" ; rdfs:label "the Thotheso Lab 2014 study" .
+ex:S74 a ex:Entity ; ex:kind "study" ; rdfs:label "the Dedri Lab 2015 study" .
+ex:S75 a ex:Entity ; ex:kind "study" ; rdfs:label "the Diper Lab 2016 study" .
+ex:S76 a ex:Entity ; ex:kind "study" ; rdfs:label "the Rebru Lab 2017 study" .
+ex:S77 a ex:Entity ; ex:kind "study" ; rdfs:label "the Stogrel Lab 2018 study" .
+ex:S78 a ex:Entity ; ex:kind "study" ; rdfs:label "the Papoden Lab 2019 study" .
+ex:S79 a ex:Entity ; ex:kind "study" ; rdfs:label "the Travatron Lab 2020 study" .
+ex:S8 a ex:Entity ; ex:kind "study" ; rdfs:label "the Vupostas Lab 2015 study" .
+ex:S80 a ex:Entity ; ex:kind "study" ; rdfs:label "the Vosom Lab 2021 study" .
+ex:S9 a ex:Entity ; ex:kind "study" ; rdfs:label "the Brihoher Lab 2016 study" .
+<https://example.org/paperfactory/MAT-01:S26-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:MAT-01 ; ex:subject ex:S26 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/MAT-01:S26-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:MAT-01 ; ex:subject ex:S26 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-01:S57-reports_degradation-M1> a ex:Fact ; ex:inPaper ex:MAT-01 ; ex:subject ex:S57 ; ex:relation ex:reports_degradation ; ex:object ex:M1 .
+<https://example.org/paperfactory/MAT-01:S57-reports_degradation-M2> a ex:Fact ; ex:inPaper ex:MAT-01 ; ex:subject ex:S57 ; ex:relation ex:reports_degradation ; ex:object ex:M2 .
+<https://example.org/paperfactory/MAT-01:S69-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:MAT-01 ; ex:subject ex:S69 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-01:S52-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:MAT-01 ; ex:subject ex:S52 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-02:S51-reports_degradation-M2> a ex:Fact ; ex:inPaper ex:MAT-02 ; ex:subject ex:S51 ; ex:relation ex:reports_degradation ; ex:object ex:M2 .
+<https://example.org/paperfactory/MAT-02:S78-reports_no_change-M3> a ex:Fact ; ex:inPaper ex:MAT-02 ; ex:subject ex:S78 ; ex:relation ex:reports_no_change ; ex:object ex:M3 .
+<https://example.org/paperfactory/MAT-02:S78-reports_improvement-M4> a ex:Fact ; ex:inPaper ex:MAT-02 ; ex:subject ex:S78 ; ex:relation ex:reports_improvement ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-02:S51-reports_degradation-M1> a ex:Fact ; ex:inPaper ex:MAT-02 ; ex:subject ex:S51 ; ex:relation ex:reports_degradation ; ex:object ex:M1 .
+<https://example.org/paperfactory/MAT-02:S57-reports_degradation-M2> a ex:Fact ; ex:inPaper ex:MAT-02 ; ex:subject ex:S57 ; ex:relation ex:reports_degradation ; ex:object ex:M2 .
+<https://example.org/paperfactory/MAT-02:S10-reports_degradation-M2> a ex:Fact ; ex:inPaper ex:MAT-02 ; ex:subject ex:S10 ; ex:relation ex:reports_degradation ; ex:object ex:M2 .
+<https://example.org/paperfactory/MAT-04:S28-reports_improvement-M1> a ex:Fact ; ex:inPaper ex:MAT-04 ; ex:subject ex:S28 ; ex:relation ex:reports_improvement ; ex:object ex:M1 .
+<https://example.org/paperfactory/MAT-04:S76-reports_degradation-M1> a ex:Fact ; ex:inPaper ex:MAT-04 ; ex:subject ex:S76 ; ex:relation ex:reports_degradation ; ex:object ex:M1 .
+<https://example.org/paperfactory/MAT-04:S76-reports_no_change-M2> a ex:Fact ; ex:inPaper ex:MAT-04 ; ex:subject ex:S76 ; ex:relation ex:reports_no_change ; ex:object ex:M2 .
+<https://example.org/paperfactory/MAT-04:S28-reports_improvement-M2> a ex:Fact ; ex:inPaper ex:MAT-04 ; ex:subject ex:S28 ; ex:relation ex:reports_improvement ; ex:object ex:M2 .
+<https://example.org/paperfactory/MAT-04:S51-reports_degradation-M1> a ex:Fact ; ex:inPaper ex:MAT-04 ; ex:subject ex:S51 ; ex:relation ex:reports_degradation ; ex:object ex:M1 .
+<https://example.org/paperfactory/MAT-04:S57-reports_degradation-M1> a ex:Fact ; ex:inPaper ex:MAT-04 ; ex:subject ex:S57 ; ex:relation ex:reports_degradation ; ex:object ex:M1 .
+<https://example.org/paperfactory/MAT-07:S18-reports_degradation-M4> a ex:Fact ; ex:inPaper ex:MAT-07 ; ex:subject ex:S18 ; ex:relation ex:reports_degradation ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-07:S5-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:MAT-07 ; ex:subject ex:S5 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/MAT-07:S18-reports_no_change-M3> a ex:Fact ; ex:inPaper ex:MAT-07 ; ex:subject ex:S18 ; ex:relation ex:reports_no_change ; ex:object ex:M3 .
+<https://example.org/paperfactory/MAT-07:S5-reports_improvement-M4> a ex:Fact ; ex:inPaper ex:MAT-07 ; ex:subject ex:S5 ; ex:relation ex:reports_improvement ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-07:S78-reports_no_change-M3> a ex:Fact ; ex:inPaper ex:MAT-07 ; ex:subject ex:S78 ; ex:relation ex:reports_no_change ; ex:object ex:M3 .
+<https://example.org/paperfactory/MAT-07:S35-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:MAT-07 ; ex:subject ex:S35 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/MAT-08:S10-reports_degradation-M2> a ex:Fact ; ex:inPaper ex:MAT-08 ; ex:subject ex:S10 ; ex:relation ex:reports_degradation ; ex:object ex:M2 .
+<https://example.org/paperfactory/MAT-08:S32-reports_improvement-M1> a ex:Fact ; ex:inPaper ex:MAT-08 ; ex:subject ex:S32 ; ex:relation ex:reports_improvement ; ex:object ex:M1 .
+<https://example.org/paperfactory/MAT-08:S32-reports_no_change-M2> a ex:Fact ; ex:inPaper ex:MAT-08 ; ex:subject ex:S32 ; ex:relation ex:reports_no_change ; ex:object ex:M2 .
+<https://example.org/paperfactory/MAT-08:S10-reports_degradation-M1> a ex:Fact ; ex:inPaper ex:MAT-08 ; ex:subject ex:S10 ; ex:relation ex:reports_degradation ; ex:object ex:M1 .
+<https://example.org/paperfactory/MAT-08:S51-reports_degradation-M2> a ex:Fact ; ex:inPaper ex:MAT-08 ; ex:subject ex:S51 ; ex:relation ex:reports_degradation ; ex:object ex:M2 .
+<https://example.org/paperfactory/MAT-08:S76-reports_no_change-M2> a ex:Fact ; ex:inPaper ex:MAT-08 ; ex:subject ex:S76 ; ex:relation ex:reports_no_change ; ex:object ex:M2 .
+<https://example.org/paperfactory/MAT-09:S29-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:MAT-09 ; ex:subject ex:S29 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/MAT-09:S68-fails_to_replicate-S29> a ex:Fact ; ex:inPaper ex:MAT-09 ; ex:subject ex:S68 ; ex:relation ex:fails_to_replicate ; ex:object ex:S29 .
+<https://example.org/paperfactory/MAT-09:S68-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:MAT-09 ; ex:subject ex:S68 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-09:S29-reports_improvement-M4> a ex:Fact ; ex:inPaper ex:MAT-09 ; ex:subject ex:S29 ; ex:relation ex:reports_improvement ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-09:S68-fails_to_replicate-S5> a ex:Fact ; ex:inPaper ex:MAT-09 ; ex:subject ex:S68 ; ex:relation ex:fails_to_replicate ; ex:object ex:S5 .
+<https://example.org/paperfactory/MAT-09:S68-reports_no_change-M3> a ex:Fact ; ex:inPaper ex:MAT-09 ; ex:subject ex:S68 ; ex:relation ex:reports_no_change ; ex:object ex:M3 .
+<https://example.org/paperfactory/MAT-11:S24-reports_no_change-M3> a ex:Fact ; ex:inPaper ex:MAT-11 ; ex:subject ex:S24 ; ex:relation ex:reports_no_change ; ex:object ex:M3 .
+<https://example.org/paperfactory/MAT-11:S24-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:MAT-11 ; ex:subject ex:S24 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-11:S56-reports_no_change-M3> a ex:Fact ; ex:inPaper ex:MAT-11 ; ex:subject ex:S56 ; ex:relation ex:reports_no_change ; ex:object ex:M3 .
+<https://example.org/paperfactory/MAT-11:S56-reports_degradation-M4> a ex:Fact ; ex:inPaper ex:MAT-11 ; ex:subject ex:S56 ; ex:relation ex:reports_degradation ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-11:S24-reports_no_change-M1> a ex:Fact ; ex:inPaper ex:MAT-11 ; ex:subject ex:S24 ; ex:relation ex:reports_no_change ; ex:object ex:M1 .
+<https://example.org/paperfactory/MAT-11:S68-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:MAT-11 ; ex:subject ex:S68 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-14:S15-reports_degradation-M3> a ex:Fact ; ex:inPaper ex:MAT-14 ; ex:subject ex:S15 ; ex:relation ex:reports_degradation ; ex:object ex:M3 .
+<https://example.org/paperfactory/MAT-14:S15-reports_no_change-M1> a ex:Fact ; ex:inPaper ex:MAT-14 ; ex:subject ex:S15 ; ex:relation ex:reports_no_change ; ex:object ex:M1 .
+<https://example.org/paperfactory/MAT-14:S33-reports_degradation-M3> a ex:Fact ; ex:inPaper ex:MAT-14 ; ex:subject ex:S33 ; ex:relation ex:reports_degradation ; ex:object ex:M3 .
+<https://example.org/paperfactory/MAT-14:S33-reports_no_change-M1> a ex:Fact ; ex:inPaper ex:MAT-14 ; ex:subject ex:S33 ; ex:relation ex:reports_no_change ; ex:object ex:M1 .
+<https://example.org/paperfactory/MAT-14:S15-reports_degradation-M4> a ex:Fact ; ex:inPaper ex:MAT-14 ; ex:subject ex:S15 ; ex:relation ex:reports_degradation ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-14:S24-reports_no_change-M1> a ex:Fact ; ex:inPaper ex:MAT-14 ; ex:subject ex:S24 ; ex:relation ex:reports_no_change ; ex:object ex:M1 .
+<https://example.org/paperfactory/MAT-18:S3-reports_degradation-M3> a ex:Fact ; ex:inPaper ex:MAT-18 ; ex:subject ex:S3 ; ex:relation ex:reports_degradation ; ex:object ex:M3 .
+<https://example.org/paperfactory/MAT-18:S60-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:MAT-18 ; ex:subject ex:S60 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-18:S3-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:MAT-18 ; ex:subject ex:S3 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-18:S60-reports_no_change-M3> a ex:Fact ; ex:inPaper ex:MAT-18 ; ex:subject ex:S60 ; ex:relation ex:reports_no_change ; ex:object ex:M3 .
+<https://example.org/paperfactory/MAT-18:S26-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:MAT-18 ; ex:subject ex:S26 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-18:S24-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:MAT-18 ; ex:subject ex:S24 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-20:S42-reports_degradation-M3> a ex:Fact ; ex:inPaper ex:MAT-20 ; ex:subject ex:S42 ; ex:relation ex:reports_degradation ; ex:object ex:M3 .
+<https://example.org/paperfactory/MAT-20:S58-reports_no_change-M1> a ex:Fact ; ex:inPaper ex:MAT-20 ; ex:subject ex:S58 ; ex:relation ex:reports_no_change ; ex:object ex:M1 .
+<https://example.org/paperfactory/MAT-20:S42-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:MAT-20 ; ex:subject ex:S42 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-20:S58-reports_no_change-M2> a ex:Fact ; ex:inPaper ex:MAT-20 ; ex:subject ex:S58 ; ex:relation ex:reports_no_change ; ex:object ex:M2 .
+<https://example.org/paperfactory/MAT-20:S69-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:MAT-20 ; ex:subject ex:S69 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-20:S15-reports_degradation-M3> a ex:Fact ; ex:inPaper ex:MAT-20 ; ex:subject ex:S15 ; ex:relation ex:reports_degradation ; ex:object ex:M3 .
+<https://example.org/paperfactory/MAT-21:S47-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:MAT-21 ; ex:subject ex:S47 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/MAT-21:S47-reports_improvement-M4> a ex:Fact ; ex:inPaper ex:MAT-21 ; ex:subject ex:S47 ; ex:relation ex:reports_improvement ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-21:S7-reports_no_change-M3> a ex:Fact ; ex:inPaper ex:MAT-21 ; ex:subject ex:S7 ; ex:relation ex:reports_no_change ; ex:object ex:M3 .
+<https://example.org/paperfactory/MAT-21:S47-reports_improvement-M1> a ex:Fact ; ex:inPaper ex:MAT-21 ; ex:subject ex:S47 ; ex:relation ex:reports_improvement ; ex:object ex:M1 .
+<https://example.org/paperfactory/MAT-21:S7-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:MAT-21 ; ex:subject ex:S7 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-21:S7-reports_no_change-M2> a ex:Fact ; ex:inPaper ex:MAT-21 ; ex:subject ex:S7 ; ex:relation ex:reports_no_change ; ex:object ex:M2 .
+<https://example.org/paperfactory/MAT-22:S12-reports_no_change-M1> a ex:Fact ; ex:inPaper ex:MAT-22 ; ex:subject ex:S12 ; ex:relation ex:reports_no_change ; ex:object ex:M1 .
+<https://example.org/paperfactory/MAT-22:S12-reports_no_change-M2> a ex:Fact ; ex:inPaper ex:MAT-22 ; ex:subject ex:S12 ; ex:relation ex:reports_no_change ; ex:object ex:M2 .
+<https://example.org/paperfactory/MAT-22:S75-reports_degradation-M1> a ex:Fact ; ex:inPaper ex:MAT-22 ; ex:subject ex:S75 ; ex:relation ex:reports_degradation ; ex:object ex:M1 .
+<https://example.org/paperfactory/MAT-22:S12-reports_no_change-M3> a ex:Fact ; ex:inPaper ex:MAT-22 ; ex:subject ex:S12 ; ex:relation ex:reports_no_change ; ex:object ex:M3 .
+<https://example.org/paperfactory/MAT-22:S75-reports_degradation-M2> a ex:Fact ; ex:inPaper ex:MAT-22 ; ex:subject ex:S75 ; ex:relation ex:reports_degradation ; ex:object ex:M2 .
+<https://example.org/paperfactory/MAT-22:S75-reports_degradation-M4> a ex:Fact ; ex:inPaper ex:MAT-22 ; ex:subject ex:S75 ; ex:relation ex:reports_degradation ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-23:S13-reports_improvement-M1> a ex:Fact ; ex:inPaper ex:MAT-23 ; ex:subject ex:S13 ; ex:relation ex:reports_improvement ; ex:object ex:M1 .
+<https://example.org/paperfactory/MAT-23:S31-reports_no_change-M1> a ex:Fact ; ex:inPaper ex:MAT-23 ; ex:subject ex:S31 ; ex:relation ex:reports_no_change ; ex:object ex:M1 .
+<https://example.org/paperfactory/MAT-23:S13-reports_improvement-M2> a ex:Fact ; ex:inPaper ex:MAT-23 ; ex:subject ex:S13 ; ex:relation ex:reports_improvement ; ex:object ex:M2 .
+<https://example.org/paperfactory/MAT-23:S13-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:MAT-23 ; ex:subject ex:S13 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/MAT-23:S31-reports_no_change-M2> a ex:Fact ; ex:inPaper ex:MAT-23 ; ex:subject ex:S31 ; ex:relation ex:reports_no_change ; ex:object ex:M2 .
+<https://example.org/paperfactory/MAT-23:S31-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:MAT-23 ; ex:subject ex:S31 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-24:S23-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:MAT-24 ; ex:subject ex:S23 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/MAT-24:S23-reports_improvement-M4> a ex:Fact ; ex:inPaper ex:MAT-24 ; ex:subject ex:S23 ; ex:relation ex:reports_improvement ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-24:S53-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:MAT-24 ; ex:subject ex:S53 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/MAT-24:S23-reports_improvement-M1> a ex:Fact ; ex:inPaper ex:MAT-24 ; ex:subject ex:S23 ; ex:relation ex:reports_improvement ; ex:object ex:M1 .
+<https://example.org/paperfactory/MAT-24:S53-reports_improvement-M4> a ex:Fact ; ex:inPaper ex:MAT-24 ; ex:subject ex:S53 ; ex:relation ex:reports_improvement ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-24:S53-reports_improvement-M2> a ex:Fact ; ex:inPaper ex:MAT-24 ; ex:subject ex:S53 ; ex:relation ex:reports_improvement ; ex:object ex:M2 .
+<https://example.org/paperfactory/MAT-25:S30-reports_no_change-M3> a ex:Fact ; ex:inPaper ex:MAT-25 ; ex:subject ex:S30 ; ex:relation ex:reports_no_change ; ex:object ex:M3 .
+<https://example.org/paperfactory/MAT-25:S30-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:MAT-25 ; ex:subject ex:S30 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-25:S59-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:MAT-25 ; ex:subject ex:S59 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/MAT-25:S30-reports_no_change-M1> a ex:Fact ; ex:inPaper ex:MAT-25 ; ex:subject ex:S30 ; ex:relation ex:reports_no_change ; ex:object ex:M1 .
+<https://example.org/paperfactory/MAT-25:S59-reports_improvement-M4> a ex:Fact ; ex:inPaper ex:MAT-25 ; ex:subject ex:S59 ; ex:relation ex:reports_improvement ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-25:S59-reports_improvement-M2> a ex:Fact ; ex:inPaper ex:MAT-25 ; ex:subject ex:S59 ; ex:relation ex:reports_improvement ; ex:object ex:M2 .
+<https://example.org/paperfactory/MAT-26:S69-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:MAT-26 ; ex:subject ex:S69 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-26:S69-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:MAT-26 ; ex:subject ex:S69 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/MAT-26:S72-reports_improvement-M4> a ex:Fact ; ex:inPaper ex:MAT-26 ; ex:subject ex:S72 ; ex:relation ex:reports_improvement ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-26:S72-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:MAT-26 ; ex:subject ex:S72 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/MAT-26:S59-reports_improvement-M4> a ex:Fact ; ex:inPaper ex:MAT-26 ; ex:subject ex:S59 ; ex:relation ex:reports_improvement ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-26:S29-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:MAT-26 ; ex:subject ex:S29 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/MAT-37:S45-reports_degradation-M4> a ex:Fact ; ex:inPaper ex:MAT-37 ; ex:subject ex:S45 ; ex:relation ex:reports_degradation ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-37:S52-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:MAT-37 ; ex:subject ex:S52 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/MAT-37:S45-reports_degradation-M3> a ex:Fact ; ex:inPaper ex:MAT-37 ; ex:subject ex:S45 ; ex:relation ex:reports_degradation ; ex:object ex:M3 .
+<https://example.org/paperfactory/MAT-37:S45-reports_degradation-M1> a ex:Fact ; ex:inPaper ex:MAT-37 ; ex:subject ex:S45 ; ex:relation ex:reports_degradation ; ex:object ex:M1 .
+<https://example.org/paperfactory/MAT-37:S52-reports_no_change-M3> a ex:Fact ; ex:inPaper ex:MAT-37 ; ex:subject ex:S52 ; ex:relation ex:reports_no_change ; ex:object ex:M3 .
+<https://example.org/paperfactory/MAT-37:S45-reports_degradation-M2> a ex:Fact ; ex:inPaper ex:MAT-37 ; ex:subject ex:S45 ; ex:relation ex:reports_degradation ; ex:object ex:M2 .
+<https://example.org/paperfactory/MAT-43:AS3-reports_no_change-AM2> a ex:Fact ; ex:inPaper ex:MAT-43 ; ex:subject ex:AS3 ; ex:relation ex:reports_no_change ; ex:object ex:AM2 .
+<https://example.org/paperfactory/MAT-43:AS5-reports_improvement-AM2> a ex:Fact ; ex:inPaper ex:MAT-43 ; ex:subject ex:AS5 ; ex:relation ex:reports_improvement ; ex:object ex:AM2 .
+<https://example.org/paperfactory/MAT-43:AS5-reports_improvement-AM1> a ex:Fact ; ex:inPaper ex:MAT-43 ; ex:subject ex:AS5 ; ex:relation ex:reports_improvement ; ex:object ex:AM1 .
+<https://example.org/paperfactory/MAT-43:AS3-reports_no_change-AM1> a ex:Fact ; ex:inPaper ex:MAT-43 ; ex:subject ex:AS3 ; ex:relation ex:reports_no_change ; ex:object ex:AM1 .
+<https://example.org/paperfactory/MAT-43:AS5-reports_improvement-AM3> a ex:Fact ; ex:inPaper ex:MAT-43 ; ex:subject ex:AS5 ; ex:relation ex:reports_improvement ; ex:object ex:AM3 .
+<https://example.org/paperfactory/MAT-43:AS3-reports_no_change-AM3> a ex:Fact ; ex:inPaper ex:MAT-43 ; ex:subject ex:AS3 ; ex:relation ex:reports_no_change ; ex:object ex:AM3 .
+<https://example.org/paperfactory/MAT-45:CS1-reports_improvement-CM1> a ex:Fact ; ex:inPaper ex:MAT-45 ; ex:subject ex:CS1 ; ex:relation ex:reports_improvement ; ex:object ex:CM1 .
+<https://example.org/paperfactory/MAT-45:CS2-fails_to_replicate-CS1> a ex:Fact ; ex:inPaper ex:MAT-45 ; ex:subject ex:CS2 ; ex:relation ex:fails_to_replicate ; ex:object ex:CS1 .
+<https://example.org/paperfactory/MAT-45:CS2-reports_degradation-CM1> a ex:Fact ; ex:inPaper ex:MAT-45 ; ex:subject ex:CS2 ; ex:relation ex:reports_degradation ; ex:object ex:CM1 .
+<https://example.org/paperfactory/MAT-45:CS1-reports_improvement-CM2> a ex:Fact ; ex:inPaper ex:MAT-45 ; ex:subject ex:CS1 ; ex:relation ex:reports_improvement ; ex:object ex:CM2 .
+<https://example.org/paperfactory/MAT-45:CS2-reports_degradation-CM3> a ex:Fact ; ex:inPaper ex:MAT-45 ; ex:subject ex:CS2 ; ex:relation ex:reports_degradation ; ex:object ex:CM3 .
+<https://example.org/paperfactory/MAT-45:CS3-fails_to_replicate-CS1> a ex:Fact ; ex:inPaper ex:MAT-45 ; ex:subject ex:CS3 ; ex:relation ex:fails_to_replicate ; ex:object ex:CS1 .
+<https://example.org/paperfactory/v1-MAT-01:S26-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-01 ; ex:subject ex:S26 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-01:S26-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-01 ; ex:subject ex:S26 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-01:S57-reports_degradation-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-01 ; ex:subject ex:S57 ; ex:relation ex:reports_degradation ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-01:S57-reports_degradation-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-01 ; ex:subject ex:S57 ; ex:relation ex:reports_degradation ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-01:S69-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-01 ; ex:subject ex:S69 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-01:S52-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-01 ; ex:subject ex:S52 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-03:S35-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-03 ; ex:subject ex:S35 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-03:S65-reports_no_change-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-03 ; ex:subject ex:S65 ; ex:relation ex:reports_no_change ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-03:S65-reports_improvement-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-03 ; ex:subject ex:S65 ; ex:relation ex:reports_improvement ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-03:S35-reports_improvement-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-03 ; ex:subject ex:S35 ; ex:relation ex:reports_improvement ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-03:S78-reports_improvement-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-03 ; ex:subject ex:S78 ; ex:relation ex:reports_improvement ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-03:S78-reports_no_change-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-03 ; ex:subject ex:S78 ; ex:relation ex:reports_no_change ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-04:S28-reports_improvement-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-04 ; ex:subject ex:S28 ; ex:relation ex:reports_improvement ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-04:S76-reports_degradation-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-04 ; ex:subject ex:S76 ; ex:relation ex:reports_degradation ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-04:S76-reports_no_change-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-04 ; ex:subject ex:S76 ; ex:relation ex:reports_no_change ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-04:S28-reports_improvement-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-04 ; ex:subject ex:S28 ; ex:relation ex:reports_improvement ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-04:S51-reports_degradation-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-04 ; ex:subject ex:S51 ; ex:relation ex:reports_degradation ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-04:S57-reports_degradation-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-04 ; ex:subject ex:S57 ; ex:relation ex:reports_degradation ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-05:S19-reports_improvement-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-05 ; ex:subject ex:S19 ; ex:relation ex:reports_improvement ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-05:S70-reports_no_change-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-05 ; ex:subject ex:S70 ; ex:relation ex:reports_no_change ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-05:S70-reports_improvement-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-05 ; ex:subject ex:S70 ; ex:relation ex:reports_improvement ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-05:S19-reports_improvement-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-05 ; ex:subject ex:S19 ; ex:relation ex:reports_improvement ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-05:S28-reports_improvement-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-05 ; ex:subject ex:S28 ; ex:relation ex:reports_improvement ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-05:S38-reports_no_change-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-05 ; ex:subject ex:S38 ; ex:relation ex:reports_no_change ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-08:S10-reports_degradation-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-08 ; ex:subject ex:S10 ; ex:relation ex:reports_degradation ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-08:S32-reports_improvement-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-08 ; ex:subject ex:S32 ; ex:relation ex:reports_improvement ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-08:S32-reports_no_change-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-08 ; ex:subject ex:S32 ; ex:relation ex:reports_no_change ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-08:S10-reports_degradation-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-08 ; ex:subject ex:S10 ; ex:relation ex:reports_degradation ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-08:S51-reports_degradation-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-08 ; ex:subject ex:S51 ; ex:relation ex:reports_degradation ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-08:S76-reports_no_change-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-08 ; ex:subject ex:S76 ; ex:relation ex:reports_no_change ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-09:S29-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-09 ; ex:subject ex:S29 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-09:S68-fails_to_replicate-S29> a ex:Fact ; ex:inPaper ex:v1-MAT-09 ; ex:subject ex:S68 ; ex:relation ex:fails_to_replicate ; ex:object ex:S29 .
+<https://example.org/paperfactory/v1-MAT-09:S68-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-09 ; ex:subject ex:S68 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-09:S29-reports_improvement-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-09 ; ex:subject ex:S29 ; ex:relation ex:reports_improvement ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-09:S68-fails_to_replicate-S5> a ex:Fact ; ex:inPaper ex:v1-MAT-09 ; ex:subject ex:S68 ; ex:relation ex:fails_to_replicate ; ex:object ex:S5 .
+<https://example.org/paperfactory/v1-MAT-09:S68-reports_no_change-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-09 ; ex:subject ex:S68 ; ex:relation ex:reports_no_change ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-10:S22-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-10 ; ex:subject ex:S22 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-10:S39-reports_degradation-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-10 ; ex:subject ex:S39 ; ex:relation ex:reports_degradation ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-10:S39-reports_no_change-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-10 ; ex:subject ex:S39 ; ex:relation ex:reports_no_change ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-10:S22-reports_improvement-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-10 ; ex:subject ex:S22 ; ex:relation ex:reports_improvement ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-10:S29-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-10 ; ex:subject ex:S29 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-10:S68-reports_no_change-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-10 ; ex:subject ex:S68 ; ex:relation ex:reports_no_change ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-11:S24-reports_no_change-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-11 ; ex:subject ex:S24 ; ex:relation ex:reports_no_change ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-11:S24-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-11 ; ex:subject ex:S24 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-11:S56-reports_no_change-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-11 ; ex:subject ex:S56 ; ex:relation ex:reports_no_change ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-11:S56-reports_degradation-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-11 ; ex:subject ex:S56 ; ex:relation ex:reports_degradation ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-11:S24-reports_no_change-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-11 ; ex:subject ex:S24 ; ex:relation ex:reports_no_change ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-11:S68-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-11 ; ex:subject ex:S68 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-13:S49-reports_improvement-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-13 ; ex:subject ex:S49 ; ex:relation ex:reports_improvement ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-13:S49-reports_improvement-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-13 ; ex:subject ex:S49 ; ex:relation ex:reports_improvement ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-13:S55-reports_improvement-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-13 ; ex:subject ex:S55 ; ex:relation ex:reports_improvement ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-13:S55-reports_degradation-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-13 ; ex:subject ex:S55 ; ex:relation ex:reports_degradation ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-13:S49-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-13 ; ex:subject ex:S49 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-13:S34-reports_improvement-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-13 ; ex:subject ex:S34 ; ex:relation ex:reports_improvement ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-14:S15-reports_degradation-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-14 ; ex:subject ex:S15 ; ex:relation ex:reports_degradation ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-14:S15-reports_no_change-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-14 ; ex:subject ex:S15 ; ex:relation ex:reports_no_change ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-14:S33-reports_degradation-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-14 ; ex:subject ex:S33 ; ex:relation ex:reports_degradation ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-14:S33-reports_no_change-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-14 ; ex:subject ex:S33 ; ex:relation ex:reports_no_change ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-14:S15-reports_degradation-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-14 ; ex:subject ex:S15 ; ex:relation ex:reports_degradation ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-14:S24-reports_no_change-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-14 ; ex:subject ex:S24 ; ex:relation ex:reports_no_change ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-15:S62-reports_no_change-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-15 ; ex:subject ex:S62 ; ex:relation ex:reports_no_change ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-15:S62-reports_no_change-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-15 ; ex:subject ex:S62 ; ex:relation ex:reports_no_change ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-15:S64-reports_improvement-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-15 ; ex:subject ex:S64 ; ex:relation ex:reports_improvement ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-15:S64-reports_degradation-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-15 ; ex:subject ex:S64 ; ex:relation ex:reports_degradation ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-15:S62-reports_no_change-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-15 ; ex:subject ex:S62 ; ex:relation ex:reports_no_change ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-15:S19-reports_improvement-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-15 ; ex:subject ex:S19 ; ex:relation ex:reports_improvement ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-17:S14-reports_improvement-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-17 ; ex:subject ex:S14 ; ex:relation ex:reports_improvement ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-17:S38-reports_no_change-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-17 ; ex:subject ex:S38 ; ex:relation ex:reports_no_change ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-17:S14-reports_no_change-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-17 ; ex:subject ex:S14 ; ex:relation ex:reports_no_change ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-17:S38-reports_no_change-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-17 ; ex:subject ex:S38 ; ex:relation ex:reports_no_change ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-17:S27-reports_improvement-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-17 ; ex:subject ex:S27 ; ex:relation ex:reports_improvement ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-17:S49-reports_improvement-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-17 ; ex:subject ex:S49 ; ex:relation ex:reports_improvement ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-18:S3-reports_degradation-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-18 ; ex:subject ex:S3 ; ex:relation ex:reports_degradation ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-18:S60-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-18 ; ex:subject ex:S60 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-18:S3-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-18 ; ex:subject ex:S3 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-18:S60-reports_no_change-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-18 ; ex:subject ex:S60 ; ex:relation ex:reports_no_change ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-18:S26-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-18 ; ex:subject ex:S26 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-18:S24-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-18 ; ex:subject ex:S24 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-19:S40-reports_improvement-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-19 ; ex:subject ex:S40 ; ex:relation ex:reports_improvement ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-19:S66-reports_improvement-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-19 ; ex:subject ex:S66 ; ex:relation ex:reports_improvement ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-19:S40-reports_no_change-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-19 ; ex:subject ex:S40 ; ex:relation ex:reports_no_change ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-19:S66-reports_improvement-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-19 ; ex:subject ex:S66 ; ex:relation ex:reports_improvement ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-19:S1-reports_improvement-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-19 ; ex:subject ex:S1 ; ex:relation ex:reports_improvement ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-19:S33-reports_no_change-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-19 ; ex:subject ex:S33 ; ex:relation ex:reports_no_change ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-20:S42-reports_degradation-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-20 ; ex:subject ex:S42 ; ex:relation ex:reports_degradation ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-20:S58-reports_no_change-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-20 ; ex:subject ex:S58 ; ex:relation ex:reports_no_change ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-20:S42-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-20 ; ex:subject ex:S42 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-20:S58-reports_no_change-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-20 ; ex:subject ex:S58 ; ex:relation ex:reports_no_change ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-20:S69-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-20 ; ex:subject ex:S69 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-20:S15-reports_degradation-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-20 ; ex:subject ex:S15 ; ex:relation ex:reports_degradation ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-22:S12-reports_no_change-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-22 ; ex:subject ex:S12 ; ex:relation ex:reports_no_change ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-22:S12-reports_no_change-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-22 ; ex:subject ex:S12 ; ex:relation ex:reports_no_change ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-22:S75-reports_degradation-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-22 ; ex:subject ex:S75 ; ex:relation ex:reports_degradation ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-22:S12-reports_no_change-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-22 ; ex:subject ex:S12 ; ex:relation ex:reports_no_change ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-22:S75-reports_degradation-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-22 ; ex:subject ex:S75 ; ex:relation ex:reports_degradation ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-22:S75-reports_degradation-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-22 ; ex:subject ex:S75 ; ex:relation ex:reports_degradation ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-23:S13-reports_improvement-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-23 ; ex:subject ex:S13 ; ex:relation ex:reports_improvement ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-23:S31-reports_no_change-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-23 ; ex:subject ex:S31 ; ex:relation ex:reports_no_change ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-23:S13-reports_improvement-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-23 ; ex:subject ex:S13 ; ex:relation ex:reports_improvement ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-23:S13-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-23 ; ex:subject ex:S13 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-23:S31-reports_no_change-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-23 ; ex:subject ex:S31 ; ex:relation ex:reports_no_change ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-23:S31-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-23 ; ex:subject ex:S31 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-25:S30-reports_no_change-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-25 ; ex:subject ex:S30 ; ex:relation ex:reports_no_change ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-25:S30-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-25 ; ex:subject ex:S30 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-25:S59-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-25 ; ex:subject ex:S59 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-25:S30-reports_no_change-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-25 ; ex:subject ex:S30 ; ex:relation ex:reports_no_change ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-25:S59-reports_improvement-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-25 ; ex:subject ex:S59 ; ex:relation ex:reports_improvement ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-25:S59-reports_improvement-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-25 ; ex:subject ex:S59 ; ex:relation ex:reports_improvement ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-26:S69-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-26 ; ex:subject ex:S69 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-26:S69-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-26 ; ex:subject ex:S69 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-26:S72-reports_improvement-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-26 ; ex:subject ex:S72 ; ex:relation ex:reports_improvement ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-26:S72-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-26 ; ex:subject ex:S72 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-26:S59-reports_improvement-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-26 ; ex:subject ex:S59 ; ex:relation ex:reports_improvement ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-26:S29-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-26 ; ex:subject ex:S29 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-29:S11-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-29 ; ex:subject ex:S11 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-29:S11-reports_improvement-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-29 ; ex:subject ex:S11 ; ex:relation ex:reports_improvement ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-29:S41-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-29 ; ex:subject ex:S41 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-29:S11-reports_improvement-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-29 ; ex:subject ex:S11 ; ex:relation ex:reports_improvement ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-29:S41-reports_improvement-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-29 ; ex:subject ex:S41 ; ex:relation ex:reports_improvement ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-29:S35-reports_improvement-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-29 ; ex:subject ex:S35 ; ex:relation ex:reports_improvement ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-30:S48-reports_no_change-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-30 ; ex:subject ex:S48 ; ex:relation ex:reports_no_change ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-30:S48-reports_improvement-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-30 ; ex:subject ex:S48 ; ex:relation ex:reports_improvement ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-30:S77-reports_improvement-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-30 ; ex:subject ex:S77 ; ex:relation ex:reports_improvement ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-30:S77-reports_improvement-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-30 ; ex:subject ex:S77 ; ex:relation ex:reports_improvement ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-30:S28-reports_improvement-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-30 ; ex:subject ex:S28 ; ex:relation ex:reports_improvement ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-30:S49-reports_improvement-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-30 ; ex:subject ex:S49 ; ex:relation ex:reports_improvement ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-31:S2-reports_improvement-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-31 ; ex:subject ex:S2 ; ex:relation ex:reports_improvement ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-31:S2-reports_improvement-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-31 ; ex:subject ex:S2 ; ex:relation ex:reports_improvement ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-31:S71-reports_improvement-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-31 ; ex:subject ex:S71 ; ex:relation ex:reports_improvement ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-31:S2-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-31 ; ex:subject ex:S2 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-31:S71-reports_improvement-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-31 ; ex:subject ex:S71 ; ex:relation ex:reports_improvement ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-31:S71-reports_improvement-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-31 ; ex:subject ex:S71 ; ex:relation ex:reports_improvement ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-32:S61-reports_no_change-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-32 ; ex:subject ex:S61 ; ex:relation ex:reports_no_change ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-32:S61-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-32 ; ex:subject ex:S61 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-32:S9-reports_degradation-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-32 ; ex:subject ex:S9 ; ex:relation ex:reports_degradation ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-32:S61-reports_no_change-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-32 ; ex:subject ex:S61 ; ex:relation ex:reports_no_change ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-32:S9-reports_degradation-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-32 ; ex:subject ex:S9 ; ex:relation ex:reports_degradation ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-32:S9-reports_degradation-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-32 ; ex:subject ex:S9 ; ex:relation ex:reports_degradation ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-34:S36-reports_no_change-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-34 ; ex:subject ex:S36 ; ex:relation ex:reports_no_change ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-34:S36-reports_no_change-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-34 ; ex:subject ex:S36 ; ex:relation ex:reports_no_change ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-34:S50-reports_no_change-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-34 ; ex:subject ex:S50 ; ex:relation ex:reports_no_change ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-34:S36-reports_no_change-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-34 ; ex:subject ex:S36 ; ex:relation ex:reports_no_change ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-34:S50-reports_no_change-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-34 ; ex:subject ex:S50 ; ex:relation ex:reports_no_change ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-34:S50-reports_no_change-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-34 ; ex:subject ex:S50 ; ex:relation ex:reports_no_change ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-35:S44-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-35 ; ex:subject ex:S44 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-35:S44-reports_improvement-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-35 ; ex:subject ex:S44 ; ex:relation ex:reports_improvement ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-35:S6-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-35 ; ex:subject ex:S6 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-35:S44-reports_improvement-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-35 ; ex:subject ex:S44 ; ex:relation ex:reports_improvement ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-35:S6-reports_improvement-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-35 ; ex:subject ex:S6 ; ex:relation ex:reports_improvement ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-35:S6-reports_improvement-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-35 ; ex:subject ex:S6 ; ex:relation ex:reports_improvement ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-36:S17-reports_improvement-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-36 ; ex:subject ex:S17 ; ex:relation ex:reports_improvement ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-36:S21-reports_no_change-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-36 ; ex:subject ex:S21 ; ex:relation ex:reports_no_change ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-36:S17-reports_improvement-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-36 ; ex:subject ex:S17 ; ex:relation ex:reports_improvement ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-36:S17-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-36 ; ex:subject ex:S17 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-36:S21-reports_no_change-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-36 ; ex:subject ex:S21 ; ex:relation ex:reports_no_change ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-36:S17-reports_improvement-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-36 ; ex:subject ex:S17 ; ex:relation ex:reports_improvement ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-37:S45-reports_degradation-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-37 ; ex:subject ex:S45 ; ex:relation ex:reports_degradation ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-37:S52-reports_no_change-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-37 ; ex:subject ex:S52 ; ex:relation ex:reports_no_change ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-37:S45-reports_degradation-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-37 ; ex:subject ex:S45 ; ex:relation ex:reports_degradation ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-37:S45-reports_degradation-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-37 ; ex:subject ex:S45 ; ex:relation ex:reports_degradation ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-37:S52-reports_no_change-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-37 ; ex:subject ex:S52 ; ex:relation ex:reports_no_change ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-37:S45-reports_degradation-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-37 ; ex:subject ex:S45 ; ex:relation ex:reports_degradation ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-38:S37-reports_improvement-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-38 ; ex:subject ex:S37 ; ex:relation ex:reports_improvement ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-38:S54-reports_no_change-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-38 ; ex:subject ex:S54 ; ex:relation ex:reports_no_change ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-38:S37-reports_improvement-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-38 ; ex:subject ex:S37 ; ex:relation ex:reports_improvement ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-38:S37-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-38 ; ex:subject ex:S37 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-38:S54-reports_no_change-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-38 ; ex:subject ex:S54 ; ex:relation ex:reports_no_change ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-38:S37-reports_improvement-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-38 ; ex:subject ex:S37 ; ex:relation ex:reports_improvement ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-39:S46-reports_improvement-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-39 ; ex:subject ex:S46 ; ex:relation ex:reports_improvement ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-39:S67-reports_improvement-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-39 ; ex:subject ex:S67 ; ex:relation ex:reports_improvement ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-39:S46-reports_improvement-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-39 ; ex:subject ex:S46 ; ex:relation ex:reports_improvement ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-39:S46-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-39 ; ex:subject ex:S46 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-39:S67-reports_improvement-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-39 ; ex:subject ex:S67 ; ex:relation ex:reports_improvement ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-39:S46-reports_improvement-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-39 ; ex:subject ex:S46 ; ex:relation ex:reports_improvement ; ex:object ex:M4 .
+<https://example.org/paperfactory/v1-MAT-40:S43-reports_improvement-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-40 ; ex:subject ex:S43 ; ex:relation ex:reports_improvement ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-40:S74-reports_no_change-M1> a ex:Fact ; ex:inPaper ex:v1-MAT-40 ; ex:subject ex:S74 ; ex:relation ex:reports_no_change ; ex:object ex:M1 .
+<https://example.org/paperfactory/v1-MAT-40:S43-reports_improvement-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-40 ; ex:subject ex:S43 ; ex:relation ex:reports_improvement ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-40:S43-reports_improvement-M3> a ex:Fact ; ex:inPaper ex:v1-MAT-40 ; ex:subject ex:S43 ; ex:relation ex:reports_improvement ; ex:object ex:M3 .
+<https://example.org/paperfactory/v1-MAT-40:S74-reports_no_change-M2> a ex:Fact ; ex:inPaper ex:v1-MAT-40 ; ex:subject ex:S74 ; ex:relation ex:reports_no_change ; ex:object ex:M2 .
+<https://example.org/paperfactory/v1-MAT-40:S43-reports_improvement-M4> a ex:Fact ; ex:inPaper ex:v1-MAT-40 ; ex:subject ex:S43 ; ex:relation ex:reports_improvement ; ex:object ex:M4 .
+<https://example.org/paperfactory/v2-MAT-43:AS3-reports_no_change-AM2> a ex:Fact ; ex:inPaper ex:v2-MAT-43 ; ex:subject ex:AS3 ; ex:relation ex:reports_no_change ; ex:object ex:AM2 .
+<https://example.org/paperfactory/v2-MAT-43:AS5-reports_improvement-AM2> a ex:Fact ; ex:inPaper ex:v2-MAT-43 ; ex:subject ex:AS5 ; ex:relation ex:reports_improvement ; ex:object ex:AM2 .
+<https://example.org/paperfactory/v2-MAT-43:AS5-reports_improvement-AM1> a ex:Fact ; ex:inPaper ex:v2-MAT-43 ; ex:subject ex:AS5 ; ex:relation ex:reports_improvement ; ex:object ex:AM1 .
+<https://example.org/paperfactory/v2-MAT-43:AS3-reports_no_change-AM1> a ex:Fact ; ex:inPaper ex:v2-MAT-43 ; ex:subject ex:AS3 ; ex:relation ex:reports_no_change ; ex:object ex:AM1 .
+<https://example.org/paperfactory/v2-MAT-43:AS5-reports_improvement-AM3> a ex:Fact ; ex:inPaper ex:v2-MAT-43 ; ex:subject ex:AS5 ; ex:relation ex:reports_improvement ; ex:object ex:AM3 .
+<https://example.org/paperfactory/v2-MAT-43:AS3-reports_no_change-AM3> a ex:Fact ; ex:inPaper ex:v2-MAT-43 ; ex:subject ex:AS3 ; ex:relation ex:reports_no_change ; ex:object ex:AM3 .
+<https://example.org/paperfactory/v2-MAT-44:BS1-reports_improvement-BM1> a ex:Fact ; ex:inPaper ex:v2-MAT-44 ; ex:subject ex:BS1 ; ex:relation ex:reports_improvement ; ex:object ex:BM1 .
+<https://example.org/paperfactory/v2-MAT-44:BS5-reports_improvement-BM2> a ex:Fact ; ex:inPaper ex:v2-MAT-44 ; ex:subject ex:BS5 ; ex:relation ex:reports_improvement ; ex:object ex:BM2 .
+<https://example.org/paperfactory/v2-MAT-44:BS1-reports_no_change-BM2> a ex:Fact ; ex:inPaper ex:v2-MAT-44 ; ex:subject ex:BS1 ; ex:relation ex:reports_no_change ; ex:object ex:BM2 .
+<https://example.org/paperfactory/v2-MAT-44:BS5-reports_improvement-BM1> a ex:Fact ; ex:inPaper ex:v2-MAT-44 ; ex:subject ex:BS5 ; ex:relation ex:reports_improvement ; ex:object ex:BM1 .
+<https://example.org/paperfactory/v2-MAT-44:BS1-reports_improvement-BM3> a ex:Fact ; ex:inPaper ex:v2-MAT-44 ; ex:subject ex:BS1 ; ex:relation ex:reports_improvement ; ex:object ex:BM3 .
+<https://example.org/paperfactory/v2-MAT-44:BS3-reports_improvement-BM1> a ex:Fact ; ex:inPaper ex:v2-MAT-44 ; ex:subject ex:BS3 ; ex:relation ex:reports_improvement ; ex:object ex:BM1 .
+<https://example.org/paperfactory/v2-MAT-45:CS1-reports_improvement-CM1> a ex:Fact ; ex:inPaper ex:v2-MAT-45 ; ex:subject ex:CS1 ; ex:relation ex:reports_improvement ; ex:object ex:CM1 .
+<https://example.org/paperfactory/v2-MAT-45:CS2-fails_to_replicate-CS1> a ex:Fact ; ex:inPaper ex:v2-MAT-45 ; ex:subject ex:CS2 ; ex:relation ex:fails_to_replicate ; ex:object ex:CS1 .
+<https://example.org/paperfactory/v2-MAT-45:CS2-reports_degradation-CM1> a ex:Fact ; ex:inPaper ex:v2-MAT-45 ; ex:subject ex:CS2 ; ex:relation ex:reports_degradation ; ex:object ex:CM1 .
+<https://example.org/paperfactory/v2-MAT-45:CS1-reports_improvement-CM2> a ex:Fact ; ex:inPaper ex:v2-MAT-45 ; ex:subject ex:CS1 ; ex:relation ex:reports_improvement ; ex:object ex:CM2 .
+<https://example.org/paperfactory/v2-MAT-45:CS2-reports_degradation-CM3> a ex:Fact ; ex:inPaper ex:v2-MAT-45 ; ex:subject ex:CS2 ; ex:relation ex:reports_degradation ; ex:object ex:CM3 .
+<https://example.org/paperfactory/v2-MAT-45:CS3-fails_to_replicate-CS1> a ex:Fact ; ex:inPaper ex:v2-MAT-45 ; ex:subject ex:CS3 ; ex:relation ex:fails_to_replicate ; ex:object ex:CS1 .
+<https://example.org/paperfactory/v3-MAT-46:JAS3-reports_degradation-JAM3> a ex:Fact ; ex:inPaper ex:v3-MAT-46 ; ex:subject ex:JAS3 ; ex:relation ex:reports_degradation ; ex:object ex:JAM3 .
+<https://example.org/paperfactory/v3-MAT-46:JAS5-reports_improvement-JAM1> a ex:Fact ; ex:inPaper ex:v3-MAT-46 ; ex:subject ex:JAS5 ; ex:relation ex:reports_improvement ; ex:object ex:JAM1 .
+<https://example.org/paperfactory/v3-MAT-46:JAS3-reports_no_change-JAM1> a ex:Fact ; ex:inPaper ex:v3-MAT-46 ; ex:subject ex:JAS3 ; ex:relation ex:reports_no_change ; ex:object ex:JAM1 .
+<https://example.org/paperfactory/v3-MAT-46:JAS5-reports_no_change-JAM3> a ex:Fact ; ex:inPaper ex:v3-MAT-46 ; ex:subject ex:JAS5 ; ex:relation ex:reports_no_change ; ex:object ex:JAM3 .
+<https://example.org/paperfactory/v3-MAT-46:JAS1-reports_degradation-JAM3> a ex:Fact ; ex:inPaper ex:v3-MAT-46 ; ex:subject ex:JAS1 ; ex:relation ex:reports_degradation ; ex:object ex:JAM3 .
+<https://example.org/paperfactory/v3-MAT-46:JAS5-reports_improvement-JAM2> a ex:Fact ; ex:inPaper ex:v3-MAT-46 ; ex:subject ex:JAS5 ; ex:relation ex:reports_improvement ; ex:object ex:JAM2 .
+<https://example.org/paperfactory/v3-MAT-46:JAS3-reports_no_change-JAM2> a ex:Fact ; ex:inPaper ex:v3-MAT-46 ; ex:subject ex:JAS3 ; ex:relation ex:reports_no_change ; ex:object ex:JAM2 .
+<https://example.org/paperfactory/v3-MAT-46:JAS4-reports_improvement-JAM1> a ex:Fact ; ex:inPaper ex:v3-MAT-46 ; ex:subject ex:JAS4 ; ex:relation ex:reports_improvement ; ex:object ex:JAM1 .
+<https://example.org/paperfactory/v3-MAT-47:JBS1-reports_improvement-JBM1> a ex:Fact ; ex:inPaper ex:v3-MAT-47 ; ex:subject ex:JBS1 ; ex:relation ex:reports_improvement ; ex:object ex:JBM1 .
+<https://example.org/paperfactory/v3-MAT-47:JBS5-reports_degradation-JBM2> a ex:Fact ; ex:inPaper ex:v3-MAT-47 ; ex:subject ex:JBS5 ; ex:relation ex:reports_degradation ; ex:object ex:JBM2 .
+<https://example.org/paperfactory/v3-MAT-47:JBS5-reports_no_change-JBM1> a ex:Fact ; ex:inPaper ex:v3-MAT-47 ; ex:subject ex:JBS5 ; ex:relation ex:reports_no_change ; ex:object ex:JBM1 .
+<https://example.org/paperfactory/v3-MAT-47:JBS3-reports_improvement-JBM1> a ex:Fact ; ex:inPaper ex:v3-MAT-47 ; ex:subject ex:JBS3 ; ex:relation ex:reports_improvement ; ex:object ex:JBM1 .
+<https://example.org/paperfactory/v3-MAT-47:JBS2-reports_degradation-JBM2> a ex:Fact ; ex:inPaper ex:v3-MAT-47 ; ex:subject ex:JBS2 ; ex:relation ex:reports_degradation ; ex:object ex:JBM2 .
+<https://example.org/paperfactory/v3-MAT-47:JBS1-reports_improvement-JBM2> a ex:Fact ; ex:inPaper ex:v3-MAT-47 ; ex:subject ex:JBS1 ; ex:relation ex:reports_improvement ; ex:object ex:JBM2 .
+<https://example.org/paperfactory/v3-MAT-48:JCS4-fails_to_replicate-JCS1> a ex:Fact ; ex:inPaper ex:v3-MAT-48 ; ex:subject ex:JCS4 ; ex:relation ex:fails_to_replicate ; ex:object ex:JCS1 .
+<https://example.org/paperfactory/v3-MAT-48:JCS5-reports_improvement-JCM3> a ex:Fact ; ex:inPaper ex:v3-MAT-48 ; ex:subject ex:JCS5 ; ex:relation ex:reports_improvement ; ex:object ex:JCM3 .
+<https://example.org/paperfactory/v3-MAT-48:JCS4-reports_no_change-JCM1> a ex:Fact ; ex:inPaper ex:v3-MAT-48 ; ex:subject ex:JCS4 ; ex:relation ex:reports_no_change ; ex:object ex:JCM1 .
+<https://example.org/paperfactory/v3-MAT-48:JCS2-reports_improvement-JCM3> a ex:Fact ; ex:inPaper ex:v3-MAT-48 ; ex:subject ex:JCS2 ; ex:relation ex:reports_improvement ; ex:object ex:JCM3 .
+<https://example.org/paperfactory/v3-MAT-48:JCS5-reports_improvement-JCM1> a ex:Fact ; ex:inPaper ex:v3-MAT-48 ; ex:subject ex:JCS5 ; ex:relation ex:reports_improvement ; ex:object ex:JCM1 .
+<https://example.org/paperfactory/v3-MAT-48:JCS4-fails_to_replicate-JCS2> a ex:Fact ; ex:inPaper ex:v3-MAT-48 ; ex:subject ex:JCS4 ; ex:relation ex:fails_to_replicate ; ex:object ex:JCS2 .
+<https://example.org/paperfactory/v3-MAT-48:JCS1-reports_no_change-JCM1> a ex:Fact ; ex:inPaper ex:v3-MAT-48 ; ex:subject ex:JCS1 ; ex:relation ex:reports_no_change ; ex:object ex:JCM1 .

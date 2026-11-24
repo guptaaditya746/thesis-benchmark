@@ -1,0 +1,65 @@
+{
+ "qid": "Q-benchl-23",
+ "domain": "bench_llm",
+ "type": "list",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "the Bruke 2019 study"
+  ],
+  "relation": "fails_to_replicate"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "columns": [
+   {
+    "key": "entity",
+    "label": "study"
+   }
+  ],
+  "table": [],
+  "entities": [
+   {
+    "id": "S38",
+    "label": "the Rokrar 2025 study",
+    "alt": [
+     "Rokrar 2025"
+    ],
+    "papers": [
+     "LLM-28"
+    ],
+    "row": "LLM-28:S38-fails_to_replicate-S3"
+   },
+   {
+    "id": "S39",
+    "label": "the Vomobral 2025 study",
+    "alt": [
+     "Vomobral 2025"
+    ],
+    "papers": [
+     "LLM-28"
+    ],
+    "row": "LLM-28:S39-fails_to_replicate-S3"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "list",
+  "key": [
+   "list",
+   "fails_to_replicate",
+   "S3"
+  ]
+ },
+ "wording": {
+  "template": "Which studies failed to replicate the Bruke 2019 study?",
+  "source": "template",
+  "text": "Which studies failed to replicate the Bruke 2019 study?"
+ },
+ "source": "pfbench"
+}

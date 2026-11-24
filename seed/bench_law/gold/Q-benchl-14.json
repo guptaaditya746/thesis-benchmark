@@ -1,0 +1,73 @@
+{
+ "qid": "Q-benchl-14",
+ "domain": "bench_law",
+ "type": "best",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "section 25 of the Tetre Intellectual Property Act"
+  ],
+  "candidates": [
+   "Nuveden v. Trokruver Publishing",
+   "Drekre v. Tedros Retail"
+  ],
+  "measure": "hearing_days"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-law-50-02",
+  "R-law-50-05"
+ ],
+ "answer": {
+  "columns": [
+   {
+    "key": "candidate",
+    "label": "decision"
+   }
+  ],
+  "table": [
+   {
+    "row": "R-law-50-02",
+    "paper": "LAW-50",
+    "papers": [
+     "LAW-50"
+    ],
+    "cells": {
+     "candidate": "Nuveden v. Trokruver Publishing"
+    },
+    "value": "6",
+    "unit": "days"
+   },
+   {
+    "row": "R-law-50-05",
+    "paper": "LAW-50",
+    "papers": [
+     "LAW-50"
+    ],
+    "cells": {
+     "candidate": "Drekre v. Tedros Retail"
+    },
+    "value": "8",
+    "unit": "days"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "best",
+  "key": [
+   "best",
+   "CP3",
+   "hearing_days"
+  ]
+ },
+ "wording": {
+  "template": "Among the decisions that concern section 25 of the Tetre Intellectual Property Act, which has the highest number for hearing days?",
+  "source": "template",
+  "text": "Among the decisions that concern section 25 of the Tetre Intellectual Property Act, which has the highest number for hearing days?"
+ },
+ "source": "pfbench"
+}

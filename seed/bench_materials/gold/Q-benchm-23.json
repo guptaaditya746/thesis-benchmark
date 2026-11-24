@@ -1,0 +1,67 @@
+{
+ "qid": "Q-benchm-23",
+ "domain": "bench_materials",
+ "type": "list",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "the Kanam Lab 2014 study"
+  ],
+  "relation": "fails_to_replicate"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "columns": [
+   {
+    "key": "entity",
+    "label": "study"
+   }
+  ],
+  "table": [],
+  "entities": [
+   {
+    "id": "CS2",
+    "label": "the Stoste Lab 2016 study",
+    "alt": [
+     "Stoste Lab 2016"
+    ],
+    "papers": [
+     "MAT-45",
+     "v2-MAT-45"
+    ],
+    "row": "MAT-45:CS2-fails_to_replicate-CS1"
+   },
+   {
+    "id": "CS3",
+    "label": "the Stolir Lab 2018 study",
+    "alt": [
+     "Stolir Lab 2018"
+    ],
+    "papers": [
+     "MAT-45",
+     "v2-MAT-45"
+    ],
+    "row": "MAT-45:CS3-fails_to_replicate-CS1"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "list",
+  "key": [
+   "list",
+   "fails_to_replicate",
+   "CS1"
+  ]
+ },
+ "wording": {
+  "template": "Which studies failed to replicate the Kanam Lab 2014 study?",
+  "source": "template",
+  "text": "Which studies failed to replicate the Kanam Lab 2014 study?"
+ },
+ "source": "pfbench"
+}

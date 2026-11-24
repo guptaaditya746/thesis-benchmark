@@ -1,0 +1,83 @@
+{
+ "qid": "Q-benchm-06",
+ "domain": "bench_materials",
+ "type": "effect",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "the Kudram Lab 2023 study",
+   "coating Kogal-8"
+  ],
+  "relation": "reports_improvement"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-mat-24-12",
+  "R-mat-24-13",
+  "R-mat-24-14"
+ ],
+ "answer": {
+  "columns": [
+   {
+    "key": "statistic",
+    "label": "statistic"
+   }
+  ],
+  "table": [
+   {
+    "row": "R-mat-24-12",
+    "paper": "MAT-24",
+    "papers": [
+     "MAT-24"
+    ],
+    "cells": {
+     "statistic": "estimate"
+    },
+    "value": "36.9",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-24-13",
+    "paper": "MAT-24",
+    "papers": [
+     "MAT-24"
+    ],
+    "cells": {
+     "statistic": "95% CI lower bound"
+    },
+    "value": "29.7",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-24-14",
+    "paper": "MAT-24",
+    "papers": [
+     "MAT-24"
+    ],
+    "cells": {
+     "statistic": "95% CI upper bound"
+    },
+    "value": "44.1",
+    "unit": "%"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "effect",
+  "key": [
+   "effect",
+   "S23",
+   "M3"
+  ]
+ },
+ "wording": {
+  "template": "What change in the tested property relative to the reference (%, positive = better) did the Kudram Lab 2023 study report for coating Kogal-8, with its 95% confidence interval?",
+  "source": "template",
+  "text": "What change in the tested property relative to the reference (%, positive = better) did the Kudram Lab 2023 study report for coating Kogal-8, with its 95% confidence interval?"
+ },
+ "source": "pfbench"
+}

@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchm-50",
+ "domain": "bench_materials",
+ "type": "out_of_scope",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the Zesaro Lab 2014 study"
+  ],
+  "attr": "batches"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper mentions the Zesaro Lab 2014 study",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper mentions the Zesaro Lab 2014 study",
+ "spec": {
+  "type": "out_of_scope",
+  "key": [
+   "out_of_scope",
+   "S5",
+   "batches"
+  ]
+ },
+ "wording": {
+  "template": "For the Zesaro Lab 2014 study, what number is reported for batches?",
+  "source": "template",
+  "text": "For the Zesaro Lab 2014 study, what number is reported for batches?"
+ },
+ "source": "pfbench"
+}

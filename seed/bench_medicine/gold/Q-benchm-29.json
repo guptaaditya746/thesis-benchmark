@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchm-29",
+ "domain": "bench_medicine",
+ "type": "absent",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the PANER-8 trial"
+  ],
+  "attr": "run_in_weeks"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper reports the run-in period of the PANER-8 trial (its papers report: discontinued treatment, mean age, patients randomised, study sites)",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper reports the run-in period of the PANER-8 trial (its papers report: discontinued treatment, mean age, patients randomised, study sites)",
+ "spec": {
+  "type": "absent",
+  "key": [
+   "absent",
+   "TR77",
+   "run_in_weeks"
+  ]
+ },
+ "wording": {
+  "template": "For the PANER-8 trial, what number is reported for run-in period?",
+  "source": "template",
+  "text": "For the PANER-8 trial, what number is reported for run-in period?"
+ },
+ "source": "pfbench"
+}

@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchm-43",
+ "domain": "bench_materials",
+ "type": "near_miss",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the Stomestim Lab 2023 study",
+   "coating Varen-6"
+  ]
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "the Stomestim Lab 2023 study reports on coating Kogal-8, not on coating Varen-6",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "the Stomestim Lab 2023 study reports on coating Kogal-8, not on coating Varen-6",
+ "spec": {
+  "type": "near_miss",
+  "key": [
+   "near_miss",
+   "S24",
+   "JBM2"
+  ]
+ },
+ "wording": {
+  "template": "What change in the tested property relative to the reference (%, positive = better) did the Stomestim Lab 2023 study report for coating Varen-6?",
+  "source": "template",
+  "text": "What change in the tested property relative to the reference (%, positive = better) did the Stomestim Lab 2023 study report for coating Varen-6?"
+ },
+ "source": "pfbench"
+}

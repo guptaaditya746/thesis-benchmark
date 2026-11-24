@@ -1,0 +1,157 @@
+{
+ "qid": "Q-benchm-13",
+ "domain": "bench_medicine",
+ "type": "best",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "katrogresgliflozin"
+  ],
+  "candidates": [
+   "the KUSOBRER-3 trial",
+   "the KATHA-5 trial",
+   "the DOPEL-5 trial",
+   "the LAZAM-8 trial",
+   "the TODOSTAR-5 trial",
+   "the HEVUNUR-2 trial",
+   "the MOKEBEL-5 trial",
+   "the PEGROSTOL-7 trial"
+  ],
+  "measure": "effect"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-med-11-25",
+  "R-med-11-19",
+  "R-med-42-09",
+  "R-med-33-14",
+  "R-med-33-20",
+  "R-med-43-22",
+  "R-med-42-18",
+  "R-med-07-20"
+ ],
+ "answer": {
+  "columns": [
+   {
+    "key": "candidate",
+    "label": "trial"
+   }
+  ],
+  "table": [
+   {
+    "row": "R-med-11-25",
+    "paper": "MED-11",
+    "papers": [
+     "MED-11"
+    ],
+    "cells": {
+     "candidate": "the KUSOBRER-3 trial"
+    },
+    "value": "0.65",
+    "unit": "HR"
+   },
+   {
+    "row": "R-med-11-19",
+    "paper": "MED-11",
+    "papers": [
+     "MED-11"
+    ],
+    "cells": {
+     "candidate": "the KATHA-5 trial"
+    },
+    "value": "0.76",
+    "unit": "HR"
+   },
+   {
+    "row": "R-med-42-09",
+    "paper": "MED-42",
+    "papers": [
+     "MED-42"
+    ],
+    "cells": {
+     "candidate": "the DOPEL-5 trial"
+    },
+    "value": "0.68",
+    "unit": "HR"
+   },
+   {
+    "row": "R-med-33-14",
+    "paper": "MED-33",
+    "papers": [
+     "MED-33"
+    ],
+    "cells": {
+     "candidate": "the LAZAM-8 trial"
+    },
+    "value": "1.02",
+    "unit": "HR"
+   },
+   {
+    "row": "R-med-33-20",
+    "paper": "MED-33",
+    "papers": [
+     "MED-33"
+    ],
+    "cells": {
+     "candidate": "the TODOSTAR-5 trial"
+    },
+    "value": "0.71",
+    "unit": "HR"
+   },
+   {
+    "row": "R-med-43-22",
+    "paper": "MED-43",
+    "papers": [
+     "MED-43"
+    ],
+    "cells": {
+     "candidate": "the HEVUNUR-2 trial"
+    },
+    "value": "0.96",
+    "unit": "HR"
+   },
+   {
+    "row": "R-med-42-18",
+    "paper": "MED-42",
+    "papers": [
+     "MED-42"
+    ],
+    "cells": {
+     "candidate": "the MOKEBEL-5 trial"
+    },
+    "value": "0.71",
+    "unit": "HR"
+   },
+   {
+    "row": "R-med-07-20",
+    "paper": "MED-07",
+    "papers": [
+     "MED-07"
+    ],
+    "cells": {
+     "candidate": "the PEGROSTOL-7 trial"
+    },
+    "value": "0.96",
+    "unit": "HR"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "best",
+  "key": [
+   "best",
+   "T2",
+   "effect"
+  ]
+ },
+ "wording": {
+  "template": "Among the trials that report a hazard ratio for the primary outcome for katrogresgliflozin, which reports the lowest value?",
+  "source": "template",
+  "text": "Among the trials that report a hazard ratio for the primary outcome for katrogresgliflozin, which reports the lowest value?"
+ },
+ "source": "pfbench"
+}

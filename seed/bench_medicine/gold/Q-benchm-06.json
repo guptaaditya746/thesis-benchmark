@@ -1,0 +1,83 @@
+{
+ "qid": "Q-benchm-06",
+ "domain": "bench_medicine",
+ "type": "effect",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "the SIPEM-7 trial",
+   "lifostinib"
+  ],
+  "relation": "finds_benefit"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-med-46-23",
+  "R-med-46-24",
+  "R-med-46-25"
+ ],
+ "answer": {
+  "columns": [
+   {
+    "key": "statistic",
+    "label": "statistic"
+   }
+  ],
+  "table": [
+   {
+    "row": "R-med-46-23",
+    "paper": "MED-46",
+    "papers": [
+     "MED-46"
+    ],
+    "cells": {
+     "statistic": "estimate"
+    },
+    "value": "0.65",
+    "unit": "HR"
+   },
+   {
+    "row": "R-med-46-24",
+    "paper": "MED-46",
+    "papers": [
+     "MED-46"
+    ],
+    "cells": {
+     "statistic": "95% CI lower bound"
+    },
+    "value": "0.49",
+    "unit": "HR"
+   },
+   {
+    "row": "R-med-46-25",
+    "paper": "MED-46",
+    "papers": [
+     "MED-46"
+    ],
+    "cells": {
+     "statistic": "95% CI upper bound"
+    },
+    "value": "0.87",
+    "unit": "HR"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "effect",
+  "key": [
+   "effect",
+   "CTR2",
+   "CT2"
+  ]
+ },
+ "wording": {
+  "template": "What hazard ratio for the primary outcome did the SIPEM-7 trial report for lifostinib, with its 95% confidence interval?",
+  "source": "template",
+  "text": "What hazard ratio for the primary outcome did the SIPEM-7 trial report for lifostinib, with its 95% confidence interval?"
+ },
+ "source": "pfbench"
+}

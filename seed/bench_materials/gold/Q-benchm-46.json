@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchm-46",
+ "domain": "bench_materials",
+ "type": "out_of_scope",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the Dofilu Lab 2020 study"
+  ],
+  "attr": "samples"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper mentions the Dofilu Lab 2020 study",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper mentions the Dofilu Lab 2020 study",
+ "spec": {
+  "type": "out_of_scope",
+  "key": [
+   "out_of_scope",
+   "S18",
+   "samples"
+  ]
+ },
+ "wording": {
+  "template": "For the Dofilu Lab 2020 study, what number is reported for samples tested?",
+  "source": "template",
+  "text": "For the Dofilu Lab 2020 study, what number is reported for samples tested?"
+ },
+ "source": "pfbench"
+}

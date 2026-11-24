@@ -1,0 +1,197 @@
+{
+ "source": "paperfactory",
+ "run": "/mnt/ceph/storage/data-tmp/current/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/v3baseline/v2p3-law",
+ "field": "law",
+ "genre": "argument",
+ "planned": 3,
+ "papers": [
+  {
+   "id": "LAW-02",
+   "title": "Procedural Rigor and Proportionality in Early Administrative Adjudication",
+   "issue": "The tension between the sufficiency of administrative reasoning and the strict application of proportionality in penalty cases.",
+   "thesis": "While early district court decisions often upheld administrative notices as sufficient, the introduction of strict proportionality principles in penalty cases marked a shift toward substantive fairness over formal compliance.",
+   "facts": [
+    {
+     "id": "BD1-relies_on-BP1",
+     "kind": "claim",
+     "subject": "Pugram v. Povul Planning",
+     "relation": "relies_on",
+     "object": "section 4 of the Tetre Administrative Procedure Act",
+     "spans": [
+      [
+       16500,
+       16766
+      ],
+      [
+       16874,
+       17091
+      ]
+     ]
+    },
+    {
+     "id": "BD2-relies_on-BP3",
+     "kind": "claim",
+     "subject": "Laper v. Dravun Health",
+     "relation": "relies_on",
+     "object": "section 21 of the Tetre Administrative Procedure Act",
+     "spans": [
+      [
+       10509,
+       10683
+      ]
+     ]
+    },
+    {
+     "id": "BD2-rejects-BP1",
+     "kind": "claim",
+     "subject": "Laper v. Dravun Health",
+     "relation": "rejects",
+     "object": "section 4 of the Tetre Administrative Procedure Act",
+     "spans": [
+      [
+       12881,
+       13097
+      ],
+      [
+       16500,
+       16766
+      ],
+      [
+       19202,
+       19434
+      ]
+     ]
+    },
+    {
+     "id": "BD1-relies_on-BP3",
+     "kind": "decoy",
+     "subject": "Pugram v. Povul Planning",
+     "relation": "relies_on",
+     "object": "section 21 of the Tetre Administrative Procedure Act",
+     "spans": [
+      [
+       13591,
+       13808
+      ]
+     ]
+    },
+    {
+     "id": "BD4-rejects-BP1",
+     "kind": "decoy",
+     "subject": "Mokrol v. Vubravum Environment",
+     "relation": "rejects",
+     "object": "section 4 of the Tetre Administrative Procedure Act",
+     "spans": [
+      [
+       12277,
+       12508
+      ]
+     ]
+    },
+    {
+     "id": "BD3-relies_on-BP1",
+     "kind": "decoy",
+     "subject": "Gothukur v. Didota Tax",
+     "relation": "relies_on",
+     "object": "section 4 of the Tetre Administrative Procedure Act",
+     "spans": [
+      [
+       14193,
+       14384
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LAW-03",
+   "title": "Divergent Paths in Intellectual Property: Employment Copyright and Patent Novelty",
+   "issue": "The paper examines how the Tetre courts have interpreted the Tetre Intellectual Property Act regarding copyright ownership in employment contexts and the validity of patents based on novelty.",
+   "thesis": "The Tetre legal system applies strict statutory interpretations for copyright ownership under employment (Section 4) and patent validity (Section 31), leading to consistent outcomes in Graro v. Drede Publishing and Medar v. Truvin Tech.",
+   "facts": [
+    {
+     "id": "CD1-relies_on-CP1",
+     "kind": "claim",
+     "subject": "Graro v. Drede Publishing",
+     "relation": "relies_on",
+     "object": "section 4 of the Tetre Intellectual Property Act",
+     "spans": [
+      [
+       10138,
+       10310
+      ]
+     ]
+    },
+    {
+     "id": "CD4-relies_on-CP4",
+     "kind": "claim",
+     "subject": "Medar v. Truvin Tech",
+     "relation": "relies_on",
+     "object": "section 31 of the Tetre Intellectual Property Act",
+     "spans": [
+      [
+       471,
+       698
+      ],
+      [
+       11623,
+       11738
+      ]
+     ]
+    },
+    {
+     "id": "CD5-relies_on-CP1",
+     "kind": "decoy",
+     "subject": "Sunen v. Thegom Software",
+     "relation": "relies_on",
+     "object": "section 4 of the Tetre Intellectual Property Act",
+     "spans": [
+      [
+       7742,
+       8016
+      ]
+     ]
+    },
+    {
+     "id": "CD1-relies_on-CP2",
+     "kind": "decoy",
+     "subject": "Graro v. Drede Publishing",
+     "relation": "relies_on",
+     "object": "section 12 of the Tetre Intellectual Property Act",
+     "spans": [
+      [
+       12431,
+       12645
+      ]
+     ]
+    },
+    {
+     "id": "CD4-relies_on-CP3",
+     "kind": "decoy",
+     "subject": "Medar v. Truvin Tech",
+     "relation": "relies_on",
+     "object": "section 25 of the Tetre Intellectual Property Act",
+     "spans": [
+      [
+       11215,
+       11417
+      ]
+     ]
+    },
+    {
+     "id": "CD3-relies_on-CP4",
+     "kind": "decoy",
+     "subject": "Roham v. Polotrim Retail",
+     "relation": "relies_on",
+     "object": "section 31 of the Tetre Intellectual Property Act",
+     "spans": [
+      [
+       10558,
+       10709
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

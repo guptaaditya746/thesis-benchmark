@@ -1,0 +1,65 @@
+{
+ "qid": "Q-benchl-24",
+ "domain": "bench_llm",
+ "type": "list",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "Fehola prompting"
+  ],
+  "relation": "reports_no_gain"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "columns": [
+   {
+    "key": "entity",
+    "label": "study"
+   }
+  ],
+  "table": [],
+  "entities": [
+   {
+    "id": "JBS1",
+    "label": "the Thevasor 2021 study",
+    "alt": [
+     "Thevasor 2021"
+    ],
+    "papers": [
+     "v3-LLM-45"
+    ],
+    "row": "v3-LLM-45:JBS1-reports_no_gain-JBM1"
+   },
+   {
+    "id": "JBS2",
+    "label": "the Rotes 2022 study",
+    "alt": [
+     "Rotes 2022"
+    ],
+    "papers": [
+     "v3-LLM-45"
+    ],
+    "row": "v3-LLM-45:JBS2-reports_no_gain-JBM1"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "list",
+  "key": [
+   "list",
+   "reports_no_gain",
+   "JBM1"
+  ]
+ },
+ "wording": {
+  "template": "Which studies reported no gain from Fehola prompting?",
+  "source": "template",
+  "text": "Which studies reported no gain from Fehola prompting?"
+ },
+ "source": "pfbench"
+}

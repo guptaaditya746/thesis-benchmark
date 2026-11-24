@@ -1,0 +1,71 @@
+{
+ "qid": "Q-benchm-26",
+ "domain": "bench_medicine",
+ "type": "conflict",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "krethebrutinib"
+  ],
+  "candidates": [
+   "the LEGEGRUM-3 trial",
+   "the GRENAM-7 trial"
+  ]
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-med-45-07",
+  "R-med-45-13"
+ ],
+ "answer": {
+  "columns": [
+   {
+    "key": "candidate",
+    "label": "trial"
+   }
+  ],
+  "table": [
+   {
+    "row": "R-med-45-07",
+    "paper": "MED-45",
+    "papers": [
+     "MED-45"
+    ],
+    "cells": {
+     "candidate": "the LEGEGRUM-3 trial"
+    },
+    "value": "0.70",
+    "unit": "HR"
+   },
+   {
+    "row": "R-med-45-13",
+    "paper": "MED-45",
+    "papers": [
+     "MED-45"
+    ],
+    "cells": {
+     "candidate": "the GRENAM-7 trial"
+    },
+    "value": "0.97",
+    "unit": "HR"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "conflict",
+  "key": [
+   "conflict",
+   "BT1"
+  ]
+ },
+ "wording": {
+  "template": "Do the trials agree about krethebrutinib? What does each one report?",
+  "source": "template",
+  "text": "Do the trials agree about krethebrutinib? What does each one report?"
+ },
+ "source": "pfbench"
+}

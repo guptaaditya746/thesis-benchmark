@@ -1,0 +1,94 @@
+{
+ "qid": "Q-benchl-18",
+ "domain": "bench_llm",
+ "type": "trend",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "Trikrirol extraction"
+  ],
+  "candidates": [
+   "the Vapadre 2022 study",
+   "the Thubran 2024 study",
+   "the Litros 2026 study"
+  ],
+  "measure": "effect"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-llm-43-34",
+  "R-llm-43-29",
+  "R-llm-43-19"
+ ],
+ "answer": {
+  "columns": [
+   {
+    "key": "candidate",
+    "label": "study"
+   },
+   {
+    "key": "year",
+    "label": "year"
+   }
+  ],
+  "table": [
+   {
+    "row": "R-llm-43-34",
+    "paper": "LLM-43",
+    "papers": [
+     "LLM-43"
+    ],
+    "cells": {
+     "candidate": "the Vapadre 2022 study",
+     "year": "2022"
+    },
+    "value": "4.6",
+    "unit": "%"
+   },
+   {
+    "row": "R-llm-43-29",
+    "paper": "LLM-43",
+    "papers": [
+     "LLM-43"
+    ],
+    "cells": {
+     "candidate": "the Thubran 2024 study",
+     "year": "2024"
+    },
+    "value": "-0.3",
+    "unit": "%"
+   },
+   {
+    "row": "R-llm-43-19",
+    "paper": "LLM-43",
+    "papers": [
+     "LLM-43"
+    ],
+    "cells": {
+     "candidate": "the Litros 2026 study",
+     "year": "2026"
+    },
+    "value": "-0.2",
+    "unit": "%"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "trend",
+  "key": [
+   "trend",
+   "CM2",
+   "effect"
+  ]
+ },
+ "wording": {
+  "template": "How has the change in accuracy (percentage points) reported for Trikrirol extraction changed across studies over the years?",
+  "source": "template",
+  "text": "How has the change in accuracy (percentage points) reported for Trikrirol extraction changed across studies over the years?"
+ },
+ "source": "pfbench"
+}

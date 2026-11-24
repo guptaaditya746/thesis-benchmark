@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchm-32",
+ "domain": "bench_materials",
+ "type": "absent",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the Fusal Lab 2022 study"
+  ],
+  "attr": "gauge_length_mm"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper reports the gauge length of the Fusal Lab 2022 study (its papers report: batches, samples tested)",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper reports the gauge length of the Fusal Lab 2022 study (its papers report: batches, samples tested)",
+ "spec": {
+  "type": "absent",
+  "key": [
+   "absent",
+   "AS5",
+   "gauge_length_mm"
+  ]
+ },
+ "wording": {
+  "template": "For the Fusal Lab 2022 study, what number is reported for gauge length?",
+  "source": "template",
+  "text": "For the Fusal Lab 2022 study, what number is reported for gauge length?"
+ },
+ "source": "pfbench"
+}

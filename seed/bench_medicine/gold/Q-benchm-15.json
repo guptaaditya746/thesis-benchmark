@@ -1,0 +1,87 @@
+{
+ "qid": "Q-benchm-15",
+ "domain": "bench_medicine",
+ "type": "best",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "katrogrestinib"
+  ],
+  "candidates": [
+   "the DREBRABES-4 trial",
+   "the NAZOTO-9 trial",
+   "the LODON-3 trial"
+  ],
+  "measure": "effect"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-med-44-16",
+  "R-med-44-10",
+  "R-med-44-22"
+ ],
+ "answer": {
+  "columns": [
+   {
+    "key": "candidate",
+    "label": "trial"
+   }
+  ],
+  "table": [
+   {
+    "row": "R-med-44-16",
+    "paper": "MED-44",
+    "papers": [
+     "MED-44"
+    ],
+    "cells": {
+     "candidate": "the DREBRABES-4 trial"
+    },
+    "value": "0.69",
+    "unit": "HR"
+   },
+   {
+    "row": "R-med-44-10",
+    "paper": "MED-44",
+    "papers": [
+     "MED-44"
+    ],
+    "cells": {
+     "candidate": "the NAZOTO-9 trial"
+    },
+    "value": "0.96",
+    "unit": "HR"
+   },
+   {
+    "row": "R-med-44-22",
+    "paper": "MED-44",
+    "papers": [
+     "MED-44"
+    ],
+    "cells": {
+     "candidate": "the LODON-3 trial"
+    },
+    "value": "0.97",
+    "unit": "HR"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "best",
+  "key": [
+   "best",
+   "AT2",
+   "effect"
+  ]
+ },
+ "wording": {
+  "template": "Among the trials that report a hazard ratio for the primary outcome for katrogrestinib, which reports the lowest value?",
+  "source": "template",
+  "text": "Among the trials that report a hazard ratio for the primary outcome for katrogrestinib, which reports the lowest value?"
+ },
+ "source": "pfbench"
+}

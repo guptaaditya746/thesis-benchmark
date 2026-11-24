@@ -1,0 +1,40 @@
+{
+ "qid": "Q-benchl-40",
+ "domain": "bench_law",
+ "type": "near_miss",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "Trostotham v. Grefesel Health",
+   "Tetre District Court"
+  ],
+  "attr": "months_to_judgment"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "Trostotham v. Grefesel Health was decided by the Tetre Supreme Court, not the Tetre District Court",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "Trostotham v. Grefesel Health was decided by the Tetre Supreme Court, not the Tetre District Court",
+ "spec": {
+  "type": "near_miss",
+  "key": [
+   "near_miss",
+   "D42",
+   "months_to_judgment",
+   "C1"
+  ]
+ },
+ "wording": {
+  "template": "In Trostotham v. Grefesel Health before the Tetre District Court, what number is reported for time to judgment?",
+  "source": "template",
+  "text": "In Trostotham v. Grefesel Health before the Tetre District Court, what number is reported for time to judgment?"
+ },
+ "source": "pfbench"
+}

@@ -1,0 +1,198 @@
+{
+ "qid": "Q-benchl-22",
+ "domain": "bench_llm",
+ "type": "list",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "Thoradram retrieval"
+  ],
+  "relation": "reports_gain"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "columns": [
+   {
+    "key": "entity",
+    "label": "study"
+   }
+  ],
+  "table": [],
+  "entities": [
+   {
+    "id": "S17",
+    "label": "the Gragol 2022 study",
+    "alt": [
+     "Gragol 2022"
+    ],
+    "papers": [
+     "v1-LLM-25"
+    ],
+    "row": "v1-LLM-25:S17-reports_gain-M5"
+   },
+   {
+    "id": "S18",
+    "label": "the Kolal 2022 study",
+    "alt": [
+     "Kolal 2022"
+    ],
+    "papers": [
+     "v1-LLM-30"
+    ],
+    "row": "v1-LLM-30:S18-reports_gain-M5"
+   },
+   {
+    "id": "S26",
+    "label": "the Rakes 2023 study",
+    "alt": [
+     "Rakes 2023"
+    ],
+    "papers": [
+     "LLM-02",
+     "v1-LLM-09"
+    ],
+    "row": "LLM-02:S26-reports_gain-M5"
+   },
+   {
+    "id": "S27",
+    "label": "the Nodabril 2023 study",
+    "alt": [
+     "Nodabril 2023"
+    ],
+    "papers": [
+     "LLM-02",
+     "LLM-31",
+     "v1-LLM-31"
+    ],
+    "row": "LLM-02:S27-reports_gain-M5"
+   },
+   {
+    "id": "S32",
+    "label": "the Lulos 2024 study",
+    "alt": [
+     "Lulos 2024"
+    ],
+    "papers": [
+     "v1-LLM-21"
+    ],
+    "row": "v1-LLM-21:S32-reports_gain-M5"
+   },
+   {
+    "id": "S37",
+    "label": "the Tekos 2025 study",
+    "alt": [
+     "Tekos 2025"
+    ],
+    "papers": [
+     "LLM-04",
+     "v1-LLM-04",
+     "v1-LLM-09"
+    ],
+    "row": "LLM-04:S37-reports_gain-M5"
+   },
+   {
+    "id": "S39",
+    "label": "the Vomobral 2025 study",
+    "alt": [
+     "Vomobral 2025"
+    ],
+    "papers": [
+     "LLM-04",
+     "LLM-07",
+     "LLM-28",
+     "v1-LLM-04",
+     "v1-LLM-07"
+    ],
+    "row": "LLM-04:S39-reports_gain-M5"
+   },
+   {
+    "id": "S48",
+    "label": "the Bririro 2026 study",
+    "alt": [
+     "Bririro 2026"
+    ],
+    "papers": [
+     "v1-LLM-25"
+    ],
+    "row": "v1-LLM-25:S48-reports_gain-M5"
+   },
+   {
+    "id": "S56",
+    "label": "the Robidrum 2021 study",
+    "alt": [
+     "Robidrum 2021"
+    ],
+    "papers": [
+     "v1-LLM-09"
+    ],
+    "row": "v1-LLM-09:S56-reports_gain-M5"
+   },
+   {
+    "id": "S61",
+    "label": "the Rothihen 2023 study",
+    "alt": [
+     "Rothihen 2023"
+    ],
+    "papers": [
+     "LLM-07",
+     "v1-LLM-07"
+    ],
+    "row": "LLM-07:S61-reports_gain-M5"
+   },
+   {
+    "id": "S63",
+    "label": "the Bifel 2023 study",
+    "alt": [
+     "Bifel 2023"
+    ],
+    "papers": [
+     "v1-LLM-26"
+    ],
+    "row": "v1-LLM-26:S63-reports_gain-M5"
+   },
+   {
+    "id": "S76",
+    "label": "the Brustekru 2022 study",
+    "alt": [
+     "Brustekru 2022"
+    ],
+    "papers": [
+     "LLM-31",
+     "v1-LLM-31"
+    ],
+    "row": "LLM-31:S76-reports_gain-M5"
+   },
+   {
+    "id": "S78",
+    "label": "the Grudes 2022 study",
+    "alt": [
+     "Grudes 2022"
+    ],
+    "papers": [
+     "LLM-40",
+     "v1-LLM-40"
+    ],
+    "row": "LLM-40:S78-reports_gain-M5"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "list",
+  "key": [
+   "list",
+   "reports_gain",
+   "M5"
+  ]
+ },
+ "wording": {
+  "template": "Which studies reported a gain from Thoradram retrieval?",
+  "source": "template",
+  "text": "Which studies reported a gain from Thoradram retrieval?"
+ },
+ "source": "pfbench"
+}

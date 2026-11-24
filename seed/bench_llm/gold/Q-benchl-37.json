@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchl-37",
+ "domain": "bench_llm",
+ "type": "near_miss",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the Grokre 2021 study",
+   "Thezestel decoding"
+  ]
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "the Grokre 2021 study reports on Rothetro prompting, not on Thezestel decoding",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "the Grokre 2021 study reports on Rothetro prompting, not on Thezestel decoding",
+ "spec": {
+  "type": "near_miss",
+  "key": [
+   "near_miss",
+   "BS1",
+   "BM3"
+  ]
+ },
+ "wording": {
+  "template": "What change in accuracy (percentage points) did the Grokre 2021 study report for Thezestel decoding?",
+  "source": "template",
+  "text": "What change in accuracy (percentage points) did the Grokre 2021 study report for Thezestel decoding?"
+ },
+ "source": "pfbench"
+}

@@ -1,0 +1,112 @@
+{
+ "qid": "Q-benchl-23",
+ "domain": "bench_law",
+ "type": "list",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "Sadepo v. Rubrothes Bank"
+  ],
+  "relation": "distinguishes"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "columns": [
+   {
+    "key": "entity",
+    "label": "decision"
+   }
+  ],
+  "table": [],
+  "entities": [
+   {
+    "id": "D16",
+    "label": "Medar v. Truvin Bank",
+    "alt": [],
+    "papers": [
+     "LAW-18",
+     "v1-LAW-18"
+    ],
+    "row": "LAW-18:D16-distinguishes-D1"
+   },
+   {
+    "id": "D17",
+    "label": "Sunen v. Thegom Health",
+    "alt": [],
+    "papers": [
+     "LAW-35",
+     "v1-LAW-35"
+    ],
+    "row": "LAW-35:D17-distinguishes-D1"
+   },
+   {
+    "id": "D2",
+    "label": "Zudur v. Stupus Health",
+    "alt": [],
+    "papers": [
+     "LAW-14",
+     "v1-LAW-14"
+    ],
+    "row": "LAW-14:D2-distinguishes-D1"
+   },
+   {
+    "id": "D3",
+    "label": "Pomuthel v. Hemem Media",
+    "alt": [],
+    "papers": [
+     "LAW-15",
+     "v1-LAW-15"
+    ],
+    "row": "LAW-15:D3-distinguishes-D1"
+   },
+   {
+    "id": "D34",
+    "label": "Stonan v. Tredum Insurance",
+    "alt": [],
+    "papers": [
+     "LAW-20",
+     "v1-LAW-20"
+    ],
+    "row": "LAW-20:D34-distinguishes-D1"
+   },
+   {
+    "id": "D5",
+    "label": "Bruse v. Kikom Systems",
+    "alt": [],
+    "papers": [
+     "v1-LAW-33"
+    ],
+    "row": "v1-LAW-33:D5-distinguishes-D1"
+   },
+   {
+    "id": "D50",
+    "label": "Thalul v. Loritom Systems",
+    "alt": [],
+    "papers": [
+     "LAW-07",
+     "v1-LAW-07"
+    ],
+    "row": "LAW-07:D50-distinguishes-D1"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "list",
+  "key": [
+   "list",
+   "distinguishes",
+   "D1"
+  ]
+ },
+ "wording": {
+  "template": "Which decisions distinguished Sadepo v. Rubrothes Bank?",
+  "source": "template",
+  "text": "Which decisions distinguished Sadepo v. Rubrothes Bank?"
+ },
+ "source": "pfbench"
+}

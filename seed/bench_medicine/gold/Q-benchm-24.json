@@ -1,0 +1,274 @@
+{
+ "qid": "Q-benchm-24",
+ "domain": "bench_medicine",
+ "type": "list",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "drebrabestinib"
+  ],
+  "relation": "finds_no_effect"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "columns": [
+   {
+    "key": "entity",
+    "label": "trial"
+   }
+  ],
+  "table": [],
+  "entities": [
+   {
+    "id": "TR18",
+    "label": "the RATHIRA-6 trial",
+    "alt": [
+     "RATHIRA-6"
+    ],
+    "papers": [
+     "MED-16",
+     "v1-MED-16"
+    ],
+    "row": "MED-16:TR18-finds_no_effect-T4"
+   },
+   {
+    "id": "TR19",
+    "label": "the GREREBRAS-3 trial",
+    "alt": [
+     "GREREBRAS-3"
+    ],
+    "papers": [
+     "v1-MED-26"
+    ],
+    "row": "v1-MED-26:TR19-finds_no_effect-T4"
+   },
+   {
+    "id": "TR20",
+    "label": "the DREGREL-9 trial",
+    "alt": [
+     "DREGREL-9"
+    ],
+    "papers": [
+     "v1-MED-12"
+    ],
+    "row": "v1-MED-12:TR20-finds_no_effect-T4"
+   },
+   {
+    "id": "TR21",
+    "label": "the DROKRAL-8 trial",
+    "alt": [
+     "DROKRAL-8"
+    ],
+    "papers": [
+     "MED-28",
+     "v1-MED-28"
+    ],
+    "row": "MED-28:TR21-finds_no_effect-T4"
+   },
+   {
+    "id": "TR26",
+    "label": "the MOTIFO-7 trial",
+    "alt": [
+     "MOTIFO-7"
+    ],
+    "papers": [
+     "v1-MED-24"
+    ],
+    "row": "v1-MED-24:TR26-finds_no_effect-T4"
+   },
+   {
+    "id": "TR28",
+    "label": "the THOKAM-7 trial",
+    "alt": [
+     "THOKAM-7"
+    ],
+    "papers": [
+     "v1-MED-24"
+    ],
+    "row": "v1-MED-24:TR28-finds_no_effect-T4"
+   },
+   {
+    "id": "TR31",
+    "label": "the SUTHO-5 trial",
+    "alt": [
+     "SUTHO-5"
+    ],
+    "papers": [
+     "MED-38"
+    ],
+    "row": "MED-38:TR31-finds_no_effect-T4"
+   },
+   {
+    "id": "TR35",
+    "label": "the BAKROSTO-3 trial",
+    "alt": [
+     "BAKROSTO-3"
+    ],
+    "papers": [
+     "v1-MED-35"
+    ],
+    "row": "v1-MED-35:TR35-finds_no_effect-T4"
+   },
+   {
+    "id": "TR36",
+    "label": "the ZITHEM-7 trial",
+    "alt": [
+     "ZITHEM-7"
+    ],
+    "papers": [
+     "v1-MED-21"
+    ],
+    "row": "v1-MED-21:TR36-finds_no_effect-T4"
+   },
+   {
+    "id": "TR37",
+    "label": "the ZIMOR-3 trial",
+    "alt": [
+     "ZIMOR-3"
+    ],
+    "papers": [
+     "MED-01",
+     "v1-MED-01"
+    ],
+    "row": "MED-01:TR37-finds_no_effect-T4"
+   },
+   {
+    "id": "TR48",
+    "label": "the MABRA-6 trial",
+    "alt": [
+     "MABRA-6"
+    ],
+    "papers": [
+     "MED-08",
+     "MED-28",
+     "v1-MED-08",
+     "v1-MED-28"
+    ],
+    "row": "MED-08:TR48-finds_no_effect-T4"
+   },
+   {
+    "id": "TR50",
+    "label": "the DRELA-3 trial",
+    "alt": [
+     "DRELA-3"
+    ],
+    "papers": [
+     "MED-18"
+    ],
+    "row": "MED-18:TR50-finds_no_effect-T4"
+   },
+   {
+    "id": "TR51",
+    "label": "the LAZAM-8 trial",
+    "alt": [
+     "LAZAM-8"
+    ],
+    "papers": [
+     "MED-33"
+    ],
+    "row": "MED-33:TR51-finds_no_effect-T4"
+   },
+   {
+    "id": "TR58",
+    "label": "the STABROR-5 trial",
+    "alt": [
+     "STABROR-5"
+    ],
+    "papers": [
+     "MED-07",
+     "v1-MED-07"
+    ],
+    "row": "MED-07:TR58-finds_no_effect-T4"
+   },
+   {
+    "id": "TR59",
+    "label": "the KROROM-7 trial",
+    "alt": [
+     "KROROM-7"
+    ],
+    "papers": [
+     "MED-28",
+     "MED-38",
+     "v1-MED-28"
+    ],
+    "row": "MED-28:TR59-finds_no_effect-T4"
+   },
+   {
+    "id": "TR63",
+    "label": "the HATREN-3 trial",
+    "alt": [
+     "HATREN-3"
+    ],
+    "papers": [
+     "MED-03"
+    ],
+    "row": "MED-03:TR63-finds_no_effect-T4"
+   },
+   {
+    "id": "TR64",
+    "label": "the FUKRON-6 trial",
+    "alt": [
+     "FUKRON-6"
+    ],
+    "papers": [
+     "MED-05"
+    ],
+    "row": "MED-05:TR64-finds_no_effect-T4"
+   },
+   {
+    "id": "TR66",
+    "label": "the BOKUL-3 trial",
+    "alt": [
+     "BOKUL-3"
+    ],
+    "papers": [
+     "MED-03"
+    ],
+    "row": "MED-03:TR66-finds_no_effect-T4"
+   },
+   {
+    "id": "TR72",
+    "label": "the DRURON-4 trial",
+    "alt": [
+     "DRURON-4"
+    ],
+    "papers": [
+     "MED-20",
+     "v1-MED-20"
+    ],
+    "row": "MED-20:TR72-finds_no_effect-T4"
+   },
+   {
+    "id": "TR73",
+    "label": "the PEGROSTOL-7 trial",
+    "alt": [
+     "PEGROSTOL-7"
+    ],
+    "papers": [
+     "MED-07",
+     "v1-MED-07"
+    ],
+    "row": "MED-07:TR73-finds_no_effect-T4"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "list",
+  "key": [
+   "list",
+   "finds_no_effect",
+   "T4"
+  ]
+ },
+ "wording": {
+  "template": "Which trials found no effect of drebrabestinib?",
+  "source": "template",
+  "text": "Which trials found no effect of drebrabestinib?"
+ },
+ "source": "pfbench"
+}

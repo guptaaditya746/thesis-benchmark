@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchm-33",
+ "domain": "bench_medicine",
+ "type": "absent",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the RATHIRA-6 trial"
+  ],
+  "attr": "discontinued_pct"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper reports the discontinued treatment of the RATHIRA-6 trial (its papers report: patients randomised, study sites)",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper reports the discontinued treatment of the RATHIRA-6 trial (its papers report: patients randomised, study sites)",
+ "spec": {
+  "type": "absent",
+  "key": [
+   "absent",
+   "TR18",
+   "discontinued_pct"
+  ]
+ },
+ "wording": {
+  "template": "For the RATHIRA-6 trial, what number is reported for discontinued treatment?",
+  "source": "template",
+  "text": "For the RATHIRA-6 trial, what number is reported for discontinued treatment?"
+ },
+ "source": "pfbench"
+}

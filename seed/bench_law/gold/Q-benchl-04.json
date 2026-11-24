@@ -1,0 +1,49 @@
+{
+ "qid": "Q-benchl-04",
+ "domain": "bench_law",
+ "type": "lookup",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "Zudur v. Stupus Health"
+  ],
+  "attr": "costs_eur_thousand"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-law-14-05"
+ ],
+ "answer": {
+  "columns": [],
+  "table": [
+   {
+    "row": "R-law-14-05",
+    "paper": "LAW-14",
+    "papers": [
+     "LAW-14"
+    ],
+    "cells": {},
+    "value": "102",
+    "unit": "EUR thousand"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "lookup",
+  "key": [
+   "lookup",
+   "D2",
+   "costs_eur_thousand"
+  ]
+ },
+ "wording": {
+  "template": "For Zudur v. Stupus Health, what number is reported for costs awarded?",
+  "source": "template",
+  "text": "For Zudur v. Stupus Health, what number is reported for costs awarded?"
+ },
+ "source": "pfbench"
+}

@@ -1,0 +1,73 @@
+{
+ "qid": "Q-benchm-14",
+ "domain": "bench_medicine",
+ "type": "best",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "potrocet"
+  ],
+  "candidates": [
+   "the DREBRABES-4 trial",
+   "the NAZOTO-9 trial"
+  ],
+  "measure": "effect"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-med-44-19",
+  "R-med-44-13"
+ ],
+ "answer": {
+  "columns": [
+   {
+    "key": "candidate",
+    "label": "trial"
+   }
+  ],
+  "table": [
+   {
+    "row": "R-med-44-19",
+    "paper": "MED-44",
+    "papers": [
+     "MED-44"
+    ],
+    "cells": {
+     "candidate": "the DREBRABES-4 trial"
+    },
+    "value": "0.72",
+    "unit": "HR"
+   },
+   {
+    "row": "R-med-44-13",
+    "paper": "MED-44",
+    "papers": [
+     "MED-44"
+    ],
+    "cells": {
+     "candidate": "the NAZOTO-9 trial"
+    },
+    "value": "0.99",
+    "unit": "HR"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "best",
+  "key": [
+   "best",
+   "AT1",
+   "effect"
+  ]
+ },
+ "wording": {
+  "template": "Among the trials that report a hazard ratio for the primary outcome for potrocet, which reports the lowest value?",
+  "source": "template",
+  "text": "Among the trials that report a hazard ratio for the primary outcome for potrocet, which reports the lowest value?"
+ },
+ "source": "pfbench"
+}

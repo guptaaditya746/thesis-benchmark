@@ -1,0 +1,98 @@
+{
+ "qid": "Q-benchl-17",
+ "domain": "bench_law",
+ "type": "trend",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "Lofilom v. Rizal Media"
+  ],
+  "candidates": [
+   "Drusethis v. Thuthiki Insurance",
+   "Zothopar v. Bramotrer Insurance",
+   "Setrisas v. Tribrim Systems"
+  ],
+  "measure": "hearing_days"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-law-27-03",
+  "R-law-31-08",
+  "R-law-31-18"
+ ],
+ "answer": {
+  "columns": [
+   {
+    "key": "candidate",
+    "label": "decision"
+   },
+   {
+    "key": "year",
+    "label": "year"
+   }
+  ],
+  "table": [
+   {
+    "row": "R-law-27-03",
+    "paper": "LAW-27",
+    "papers": [
+     "LAW-27",
+     "LAW-31",
+     "LAW-44"
+    ],
+    "cells": {
+     "candidate": "Drusethis v. Thuthiki Insurance",
+     "year": "2013"
+    },
+    "value": "4",
+    "unit": "days"
+   },
+   {
+    "row": "R-law-31-08",
+    "paper": "LAW-31",
+    "papers": [
+     "LAW-31",
+     "LAW-44"
+    ],
+    "cells": {
+     "candidate": "Zothopar v. Bramotrer Insurance",
+     "year": "2018"
+    },
+    "value": "3",
+    "unit": "days"
+   },
+   {
+    "row": "R-law-31-18",
+    "paper": "LAW-31",
+    "papers": [
+     "LAW-31",
+     "LAW-44"
+    ],
+    "cells": {
+     "candidate": "Setrisas v. Tribrim Systems",
+     "year": "2019"
+    },
+    "value": "4",
+    "unit": "days"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "trend",
+  "key": [
+   "trend",
+   "D18",
+   "hearing_days"
+  ]
+ },
+ "wording": {
+  "template": "How has the hearing days of the decisions that concern Lofilom v. Rizal Media changed over the years?",
+  "source": "template",
+  "text": "How has the hearing days of the decisions that concern Lofilom v. Rizal Media changed over the years?"
+ },
+ "source": "pfbench"
+}

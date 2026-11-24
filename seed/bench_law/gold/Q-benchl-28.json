@@ -1,0 +1,127 @@
+{
+ "qid": "Q-benchl-28",
+ "domain": "bench_law",
+ "type": "conflict",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "section 4 of the Tetre Data Privacy Act"
+  ],
+  "candidates": [
+   "Stogretron v. Stadrer Insurance",
+   "Roham v. Polotrim Systems",
+   "Fepogre v. Kragrehom Systems",
+   "Tagustu v. Satritrul Bank",
+   "Zibrogre v. Lifur Systems",
+   "Zefes v. Gabrustim Bank",
+   "Bruse v. Kikom Systems",
+   "Hutheno v. Pagre Bank"
+  ]
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "columns": [
+   {
+    "key": "entity",
+    "label": "decision"
+   }
+  ],
+  "table": [],
+  "entities": [
+   {
+    "id": "D14",
+    "label": "Stogretron v. Stadrer Insurance",
+    "alt": [],
+    "papers": [
+     "v1-LAW-29",
+     "v1-LAW-47"
+    ],
+    "row": "v1-LAW-29:D14-rejects-P4"
+   },
+   {
+    "id": "D15",
+    "label": "Roham v. Polotrim Systems",
+    "alt": [],
+    "papers": [
+     "v1-LAW-29",
+     "v1-LAW-47"
+    ],
+    "row": "v1-LAW-29:D15-rejects-P4"
+   },
+   {
+    "id": "D20",
+    "label": "Fepogre v. Kragrehom Systems",
+    "alt": [],
+    "papers": [
+     "v1-LAW-03",
+     "v1-LAW-09"
+    ],
+    "row": "v1-LAW-03:D20-rejects-P4"
+   },
+   {
+    "id": "D21",
+    "label": "Tagustu v. Satritrul Bank",
+    "alt": [],
+    "papers": [
+     "v1-LAW-03",
+     "v1-LAW-09"
+    ],
+    "row": "v1-LAW-03:D21-rejects-P4"
+   },
+   {
+    "id": "D35",
+    "label": "Zibrogre v. Lifur Systems",
+    "alt": [],
+    "papers": [
+     "v1-LAW-03"
+    ],
+    "row": "v1-LAW-03:D35-rejects-P4"
+   },
+   {
+    "id": "D36",
+    "label": "Zefes v. Gabrustim Bank",
+    "alt": [],
+    "papers": [
+     "v1-LAW-03"
+    ],
+    "row": "v1-LAW-03:D36-rejects-P4"
+   },
+   {
+    "id": "D5",
+    "label": "Bruse v. Kikom Systems",
+    "alt": [],
+    "papers": [
+     "v1-LAW-47"
+    ],
+    "row": "v1-LAW-47:D5-relies_on-P4"
+   },
+   {
+    "id": "D6",
+    "label": "Hutheno v. Pagre Bank",
+    "alt": [],
+    "papers": [
+     "v1-LAW-47"
+    ],
+    "row": "v1-LAW-47:D6-relies_on-P4"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "conflict",
+  "key": [
+   "conflict",
+   "P4"
+  ]
+ },
+ "wording": {
+  "template": "Do the decisions agree about section 4 of the Tetre Data Privacy Act? What does each one report?",
+  "source": "template",
+  "text": "Do the decisions agree about section 4 of the Tetre Data Privacy Act? What does each one report?"
+ },
+ "source": "pfbench"
+}

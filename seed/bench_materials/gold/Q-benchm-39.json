@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchm-39",
+ "domain": "bench_materials",
+ "type": "near_miss",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the Gilor Lab 2022 study",
+   "polymer Grostotem-9"
+  ]
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "the Gilor Lab 2022 study reports on coating Kogal-8, not on polymer Grostotem-9",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "the Gilor Lab 2022 study reports on coating Kogal-8, not on polymer Grostotem-9",
+ "spec": {
+  "type": "near_miss",
+  "key": [
+   "near_miss",
+   "S53",
+   "JCM1"
+  ]
+ },
+ "wording": {
+  "template": "What change in the tested property relative to the reference (%, positive = better) did the Gilor Lab 2022 study report for polymer Grostotem-9?",
+  "source": "template",
+  "text": "What change in the tested property relative to the reference (%, positive = better) did the Gilor Lab 2022 study report for polymer Grostotem-9?"
+ },
+ "source": "pfbench"
+}

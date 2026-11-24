@@ -1,0 +1,370 @@
+{
+ "source": "paperfactory",
+ "run": "/mnt/ceph/storage/data-tmp/current/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/v3baseline/v2p3-llm",
+ "field": "llm",
+ "genre": "synthesis",
+ "planned": 3,
+ "papers": [
+  {
+   "id": "LLM-01",
+   "title": "Morphological Constraints and Replication Failures in Neural Machine Translation",
+   "issue": "The reliability of decoding strategies for morphological consistency and the reproducibility of prompting gains in low-resource translation settings.",
+   "thesis": "Constrained decoding provides consistent improvements in translation quality, whereas previously reported gains from chain-of-thought prompting are not replicable under identical conditions.",
+   "facts": [
+    {
+     "id": "AS4-reports_gain-AM3",
+     "kind": "claim",
+     "subject": "the Vofal 2024 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       10119,
+       10319
+      ],
+      [
+       11148,
+       11330
+      ]
+     ]
+    },
+    {
+     "id": "AS5-fails_to_replicate-AS2",
+     "kind": "claim",
+     "subject": "the Donar 2025 study",
+     "relation": "fails_to_replicate",
+     "object": "the Nodrana 2022 study",
+     "spans": [
+      [
+       530,
+       676
+      ],
+      [
+       2852,
+       2916
+      ],
+      [
+       4659,
+       5064
+      ],
+      [
+       13411,
+       13532
+      ],
+      [
+       14588,
+       14810
+      ]
+     ]
+    },
+    {
+     "id": "AS5-reports_no_gain-AM1",
+     "kind": "claim",
+     "subject": "the Donar 2025 study",
+     "relation": "reports_no_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       11649,
+       11845
+      ],
+      [
+       13069,
+       13252
+      ]
+     ]
+    },
+    {
+     "id": "AS4-reports_gain-AM1",
+     "kind": "claim",
+     "subject": "the Vofal 2024 study",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting",
+     "spans": [
+      [
+       677,
+       778
+      ],
+      [
+       10320,
+       10379
+      ],
+      [
+       11649,
+       11845
+      ],
+      [
+       13069,
+       13252
+      ]
+     ]
+    },
+    {
+     "id": "AS5-reports_drop-AM3",
+     "kind": "claim",
+     "subject": "the Donar 2025 study",
+     "relation": "reports_drop",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       8834,
+       9048
+      ],
+      [
+       11148,
+       11330
+      ],
+      [
+       12588,
+       12728
+      ]
+     ]
+    },
+    {
+     "id": "AS2-reports_gain-AM3",
+     "kind": "decoy",
+     "subject": "the Nodrana 2022 study",
+     "relation": "reports_gain",
+     "object": "Ragrer decoding",
+     "spans": [
+      [
+       11148,
+       11330
+      ]
+     ]
+    },
+    {
+     "id": "AS4-reports_gain-AM2",
+     "kind": "decoy",
+     "subject": "the Vofal 2024 study",
+     "relation": "reports_gain",
+     "object": "Thetran adapter",
+     "spans": [
+      [
+       10380,
+       10447
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LLM-02",
+   "title": "Scaling Topic Modeling: Retrieval Context vs. Baseline Performance",
+   "issue": "Does the retrieval-based method Bruke provide consistent gains across different model sizes on the Tilutron-Topic benchmark?",
+   "thesis": "While the baseline study establishes a floor for the 7B model, the 13B model benefits significantly from retrieval-augmented context, suggesting that larger models leverage external semantic cues more effectively for topic distinctness.",
+   "facts": [
+    {
+     "id": "BS1-reports_no_gain-BM1",
+     "kind": "claim",
+     "subject": "the Netras 2021 study",
+     "relation": "reports_no_gain",
+     "object": "Gredapos prompting",
+     "spans": [
+      [
+       15659,
+       15746
+      ]
+     ]
+    },
+    {
+     "id": "BS3-reports_gain-BM2",
+     "kind": "claim",
+     "subject": "the Brastom 2023 study",
+     "relation": "reports_gain",
+     "object": "Bruke retrieval",
+     "spans": [
+      [
+       2068,
+       2291
+      ],
+      [
+       5458,
+       5622
+      ],
+      [
+       13800,
+       13984
+      ]
+     ]
+    },
+    {
+     "id": "BS2-reports_no_gain-BM1",
+     "kind": "decoy",
+     "subject": "the Megreda 2022 study",
+     "relation": "reports_no_gain",
+     "object": "Gredapos prompting",
+     "spans": [
+      [
+       2868,
+       3126
+      ],
+      [
+       4820,
+       4982
+      ],
+      [
+       9942,
+       10110
+      ]
+     ]
+    },
+    {
+     "id": "BS3-reports_gain-BM1",
+     "kind": "decoy",
+     "subject": "the Brastom 2023 study",
+     "relation": "reports_gain",
+     "object": "Gredapos prompting",
+     "spans": [
+      [
+       9942,
+       10110
+      ],
+      [
+       14485,
+       14565
+      ]
+     ]
+    },
+    {
+     "id": "BS4-reports_gain-BM2",
+     "kind": "decoy",
+     "subject": "the Dedrola 2024 study",
+     "relation": "reports_gain",
+     "object": "Bruke retrieval",
+     "spans": [
+      [
+       2421,
+       2620
+      ],
+      [
+       5458,
+       5622
+      ],
+      [
+       7827,
+       7938
+      ],
+      [
+       13800,
+       13984
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LLM-03",
+   "title": "Divergent Outcomes in Keyword Extraction: Graph Centrality vs. Statistical Baselines",
+   "issue": "The reliability of graph-based keyword extraction methods compared to statistical baselines in zero-shot settings.",
+   "thesis": "While early studies suggest graph-based methods like Trasor extraction outperform statistical baselines, subsequent re-evaluations indicate that these gains may not be statistically significant, highlighting the instability of such methods in zero-shot scenarios.",
+   "facts": [
+    {
+     "id": "CS2-reports_gain-CM2",
+     "kind": "claim",
+     "subject": "the Lomakra 2022 study",
+     "relation": "reports_gain",
+     "object": "Steferis summarization",
+     "spans": [
+      [
+       695,
+       858
+      ],
+      [
+       11369,
+       11517
+      ],
+      [
+       13058,
+       13321
+      ]
+     ]
+    },
+    {
+     "id": "CS3-reports_no_gain-CM1",
+     "kind": "claim",
+     "subject": "the Femem 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Trasor extraction",
+     "spans": [
+      [
+       512,
+       694
+      ],
+      [
+       9388,
+       9573
+      ],
+      [
+       11217,
+       11367
+      ]
+     ]
+    },
+    {
+     "id": "CS1-reports_gain-CM1",
+     "kind": "decoy",
+     "subject": "the Braliram 2021 study",
+     "relation": "reports_gain",
+     "object": "Trasor extraction",
+     "spans": [
+      [
+       512,
+       694
+      ],
+      [
+       9574,
+       9726
+      ],
+      [
+       11026,
+       11216
+      ]
+     ]
+    },
+    {
+     "id": "CS3-reports_no_gain-CM3",
+     "kind": "decoy",
+     "subject": "the Femem 2023 study",
+     "relation": "reports_no_gain",
+     "object": "Gragol ranking",
+     "spans": [
+      [
+       3266,
+       3402
+      ],
+      [
+       10259,
+       10461
+      ],
+      [
+       11647,
+       11844
+      ]
+     ]
+    },
+    {
+     "id": "CS2-reports_gain-CM1",
+     "kind": "decoy",
+     "subject": "the Lomakra 2022 study",
+     "relation": "reports_gain",
+     "object": "Trasor extraction",
+     "spans": [
+      [
+       8989,
+       9139
+      ],
+      [
+       10775,
+       10913
+      ],
+      [
+       13058,
+       13321
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

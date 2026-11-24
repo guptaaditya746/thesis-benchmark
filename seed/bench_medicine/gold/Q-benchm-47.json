@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchm-47",
+ "domain": "bench_medicine",
+ "type": "out_of_scope",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the GIPUME-3 trial"
+  ],
+  "attr": "patients"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper mentions the GIPUME-3 trial",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper mentions the GIPUME-3 trial",
+ "spec": {
+  "type": "out_of_scope",
+  "key": [
+   "out_of_scope",
+   "TR50",
+   "patients"
+  ]
+ },
+ "wording": {
+  "template": "For the GIPUME-3 trial, what number is reported for patients randomised?",
+  "source": "template",
+  "text": "For the GIPUME-3 trial, what number is reported for patients randomised?"
+ },
+ "source": "pfbench"
+}

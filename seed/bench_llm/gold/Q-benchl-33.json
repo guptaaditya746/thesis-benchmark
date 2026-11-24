@@ -1,0 +1,38 @@
+{
+ "qid": "Q-benchl-33",
+ "domain": "bench_llm",
+ "type": "absent",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the Higos 2026 study"
+  ],
+  "attr": "gpu_hours"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper reports the compute of the Higos 2026 study (its papers report: context length, seeds, test items)",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper reports the compute of the Higos 2026 study (its papers report: context length, seeds, test items)",
+ "spec": {
+  "type": "absent",
+  "key": [
+   "absent",
+   "S71",
+   "gpu_hours"
+  ]
+ },
+ "wording": {
+  "template": "For the Higos 2026 study, what number is reported for compute?",
+  "source": "template",
+  "text": "For the Higos 2026 study, what number is reported for compute?"
+ },
+ "source": "pfbench"
+}

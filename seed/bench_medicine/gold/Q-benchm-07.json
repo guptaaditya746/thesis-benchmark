@@ -1,0 +1,83 @@
+{
+ "qid": "Q-benchm-07",
+ "domain": "bench_medicine",
+ "type": "effect",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "the DRURON-4 trial",
+   "drebrabestinib"
+  ],
+  "relation": "finds_no_effect"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-med-20-13",
+  "R-med-20-14",
+  "R-med-20-15"
+ ],
+ "answer": {
+  "columns": [
+   {
+    "key": "statistic",
+    "label": "statistic"
+   }
+  ],
+  "table": [
+   {
+    "row": "R-med-20-13",
+    "paper": "MED-20",
+    "papers": [
+     "MED-20"
+    ],
+    "cells": {
+     "statistic": "estimate"
+    },
+    "value": "1.03",
+    "unit": "HR"
+   },
+   {
+    "row": "R-med-20-14",
+    "paper": "MED-20",
+    "papers": [
+     "MED-20"
+    ],
+    "cells": {
+     "statistic": "95% CI lower bound"
+    },
+    "value": "0.80",
+    "unit": "HR"
+   },
+   {
+    "row": "R-med-20-15",
+    "paper": "MED-20",
+    "papers": [
+     "MED-20"
+    ],
+    "cells": {
+     "statistic": "95% CI upper bound"
+    },
+    "value": "1.34",
+    "unit": "HR"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "effect",
+  "key": [
+   "effect",
+   "TR72",
+   "T4"
+  ]
+ },
+ "wording": {
+  "template": "What hazard ratio for the primary outcome did the DRURON-4 trial report for drebrabestinib, with its 95% confidence interval?",
+  "source": "template",
+  "text": "What hazard ratio for the primary outcome did the DRURON-4 trial report for drebrabestinib, with its 95% confidence interval?"
+ },
+ "source": "pfbench"
+}
