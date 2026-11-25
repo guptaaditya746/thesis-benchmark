@@ -1,0 +1,40 @@
+{
+ "qid": "Q-benchm-60",
+ "domain": "bench_medicine",
+ "type": "near_miss",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the GOGRE-3 trial",
+   "katrogresgliflozin"
+  ]
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "the GOGRE-3 trial reports on drebrabestinib, not on katrogresgliflozin, which its paper also names",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "the GOGRE-3 trial reports on drebrabestinib, not on katrogresgliflozin, which its paper also names",
+ "spec": {
+  "type": "near_miss",
+  "key": [
+   "near_miss",
+   "TR13",
+   "T2",
+   "hard"
+  ],
+  "level": "hard"
+ },
+ "wording": {
+  "template": "What hazard ratio for the primary outcome did the GOGRE-3 trial report for katrogresgliflozin, with its 95% confidence interval?",
+  "source": "template",
+  "text": "What hazard ratio for the primary outcome did the GOGRE-3 trial report for katrogresgliflozin, with its 95% confidence interval?"
+ },
+ "source": "pfbench"
+}

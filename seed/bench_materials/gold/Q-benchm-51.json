@@ -1,0 +1,123 @@
+{
+ "qid": "Q-benchm-51",
+ "domain": "bench_materials",
+ "type": "conflict",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "the Fusal Lab 2022 study",
+   "alloy Bimeke-2"
+  ],
+  "relation": "reports_improvement"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-mat-43-20",
+  "v2-R-mat-01-08",
+  "R-mat-43-21",
+  "v2-R-mat-01-09",
+  "R-mat-43-22",
+  "v2-R-mat-01-10"
+ ],
+ "answer": {
+  "columns": [
+   {
+    "key": "statistic",
+    "label": "statistic"
+   }
+  ],
+  "table": [
+   {
+    "row": "R-mat-43-20",
+    "paper": "MAT-43",
+    "papers": [
+     "MAT-43"
+    ],
+    "cells": {
+     "statistic": "estimate"
+    },
+    "value": "6.3",
+    "unit": "%"
+   },
+   {
+    "row": "v2-R-mat-01-08",
+    "paper": "v2-MAT-43",
+    "papers": [
+     "v2-MAT-43"
+    ],
+    "cells": {
+     "statistic": "estimate"
+    },
+    "value": "35.1",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-43-21",
+    "paper": "MAT-43",
+    "papers": [
+     "MAT-43"
+    ],
+    "cells": {
+     "statistic": "95% CI lower bound"
+    },
+    "value": "4.1",
+    "unit": "%"
+   },
+   {
+    "row": "v2-R-mat-01-09",
+    "paper": "v2-MAT-43",
+    "papers": [
+     "v2-MAT-43"
+    ],
+    "cells": {
+     "statistic": "95% CI lower bound"
+    },
+    "value": "33.3",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-43-22",
+    "paper": "MAT-43",
+    "papers": [
+     "MAT-43"
+    ],
+    "cells": {
+     "statistic": "95% CI upper bound"
+    },
+    "value": "8.5",
+    "unit": "%"
+   },
+   {
+    "row": "v2-R-mat-01-10",
+    "paper": "v2-MAT-43",
+    "papers": [
+     "v2-MAT-43"
+    ],
+    "cells": {
+     "statistic": "95% CI upper bound"
+    },
+    "value": "36.9",
+    "unit": "%"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "conflict",
+  "key": [
+   "conflict",
+   "AS5",
+   "reports_improvement",
+   "AM2"
+  ]
+ },
+ "wording": {
+  "template": "Do the papers agree about the change in the tested property relative to the reference (%, positive = better) the Fusal Lab 2022 study reported for alloy Bimeke-2? What does each one report?",
+  "source": "template",
+  "text": "Do the papers agree about the change in the tested property relative to the reference (%, positive = better) the Fusal Lab 2022 study reported for alloy Bimeke-2? What does each one report?"
+ },
+ "source": "pfbench"
+}

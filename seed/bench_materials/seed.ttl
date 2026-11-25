@@ -30,7 +30,7 @@ ex:CS5 a ex:Entity ; ex:kind "study" ; rdfs:label "the Hotrar Lab 2022 study" .
 ex:CS6 a ex:Entity ; ex:kind "study" ; rdfs:label "the Bahen Lab 2024 study" .
 ex:JAM1 a ex:Entity ; ex:kind "material" ; rdfs:label "alloy Drotam-6" .
 ex:JAM2 a ex:Entity ; ex:kind "material" ; rdfs:label "alloy Brostothe-2" .
-ex:JAM3 a ex:Entity ; ex:kind "material" ; rdfs:label "tromi Sikathem-8" .
+ex:JAM3 a ex:Entity ; ex:kind "material" ; rdfs:label "sikathem Tromi-8" .
 ex:JAS1 a ex:Entity ; ex:kind "study" ; rdfs:label "the Peker Lab 2014 study" .
 ex:JAS2 a ex:Entity ; ex:kind "study" ; rdfs:label "the Drekrekri Lab 2016 study" .
 ex:JAS3 a ex:Entity ; ex:kind "study" ; rdfs:label "the Pehum Lab 2018 study" .

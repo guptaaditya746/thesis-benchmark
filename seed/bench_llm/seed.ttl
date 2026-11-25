@@ -43,7 +43,7 @@ ex:CS3 a ex:Entity ; ex:kind "study" ; rdfs:label "the Fakan 2023 study" .
 ex:CS4 a ex:Entity ; ex:kind "study" ; rdfs:label "the Thubran 2024 study" .
 ex:CS5 a ex:Entity ; ex:kind "study" ; rdfs:label "the Kethel 2025 study" .
 ex:CS6 a ex:Entity ; ex:kind "study" ; rdfs:label "the Litros 2026 study" .
-ex:JAB1 a ex:Entity ; ex:kind "benchmark" ; rdfs:label "the Fenal-THAHEM benchmark" .
+ex:JAB1 a ex:Entity ; ex:kind "benchmark" ; rdfs:label "the Thahem-FENAL benchmark" .
 ex:JAB2 a ex:Entity ; ex:kind "benchmark" ; rdfs:label "the Pezenam-FESUSTA benchmark" .
 ex:JAM1 a ex:Entity ; ex:kind "method" ; rdfs:label "Stako prompting" .
 ex:JAM2 a ex:Entity ; ex:kind "method" ; rdfs:label "Grugrom adapter" .
@@ -69,10 +69,10 @@ ex:JBS3 a ex:Entity ; ex:kind "study" ; rdfs:label "the Neden 2023 study" .
 ex:JBS4 a ex:Entity ; ex:kind "study" ; rdfs:label "the Stebroko 2024 study" .
 ex:JBS5 a ex:Entity ; ex:kind "study" ; rdfs:label "the Lobal 2025 study" .
 ex:JBS6 a ex:Entity ; ex:kind "study" ; rdfs:label "the Demumal 2026 study" .
-ex:JCB1 a ex:Entity ; ex:kind "benchmark" ; rdfs:label "the Brizum-THAVAN benchmark" .
+ex:JCB1 a ex:Entity ; ex:kind "benchmark" ; rdfs:label "the Thavan-BRIZUM benchmark" .
 ex:JCB2 a ex:Entity ; ex:kind "benchmark" ; rdfs:label "the Gafas-MS benchmark" .
-ex:JCM1 a ex:Entity ; ex:kind "method" ; rdfs:label "Vubiren movis" .
-ex:JCM2 a ex:Entity ; ex:kind "method" ; rdfs:label "Grikrapon rohir" .
+ex:JCM1 a ex:Entity ; ex:kind "method" ; rdfs:label "Movis vubiren" .
+ex:JCM2 a ex:Entity ; ex:kind "method" ; rdfs:label "Rohir grikrapon" .
 ex:JCM3 a ex:Entity ; ex:kind "method" ; rdfs:label "Sostathas ranking" .
 ex:JCMO1 a ex:Entity ; ex:kind "model" ; rdfs:label "Tretrel-7B" .
 ex:JCMO2 a ex:Entity ; ex:kind "model" ; rdfs:label "Mugrem-13B" .

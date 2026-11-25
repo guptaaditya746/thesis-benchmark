@@ -1,0 +1,40 @@
+{
+ "qid": "Q-benchm-56",
+ "domain": "bench_medicine",
+ "type": "near_miss",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the NESENAM-7 trial",
+   "katrogresgliflozin"
+  ]
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "the NESENAM-7 trial reports on tukrapurtinib, not on katrogresgliflozin, which its paper also names",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "the NESENAM-7 trial reports on tukrapurtinib, not on katrogresgliflozin, which its paper also names",
+ "spec": {
+  "type": "near_miss",
+  "key": [
+   "near_miss",
+   "TR14",
+   "T2",
+   "hard"
+  ],
+  "level": "hard"
+ },
+ "wording": {
+  "template": "What hazard ratio for the primary outcome did the NESENAM-7 trial report for katrogresgliflozin, with its 95% confidence interval?",
+  "source": "template",
+  "text": "What hazard ratio for the primary outcome did the NESENAM-7 trial report for katrogresgliflozin, with its 95% confidence interval?"
+ },
+ "source": "pfbench"
+}

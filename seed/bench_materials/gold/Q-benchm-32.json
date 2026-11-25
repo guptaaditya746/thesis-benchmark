@@ -15,12 +15,12 @@
  "row_ids": [],
  "answer": {
   "status": "not_reported",
-  "why": "no paper reports the gauge length of the Fusal Lab 2022 study (its papers report: batches, samples tested)",
+  "why": "no paper reports the gauge length of the Fusal Lab 2022 study (its papers report: batches, samples tested, test temperature)",
   "columns": [],
   "table": []
  },
  "rows_without_card": 0,
- "notes": "no paper reports the gauge length of the Fusal Lab 2022 study (its papers report: batches, samples tested)",
+ "notes": "no paper reports the gauge length of the Fusal Lab 2022 study (its papers report: batches, samples tested, test temperature)",
  "spec": {
   "type": "absent",
   "key": [

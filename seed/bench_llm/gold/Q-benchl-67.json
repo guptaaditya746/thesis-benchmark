@@ -1,0 +1,40 @@
+{
+ "qid": "Q-benchl-67",
+ "domain": "bench_llm",
+ "type": "out_of_scope",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the Putrus 2023 study"
+  ],
+  "attr": "annotators"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper mentions the Putrus 2023 study (a look-alike of the Putrus 2022 study)",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper mentions the Putrus 2023 study (a look-alike of the Putrus 2022 study)",
+ "spec": {
+  "type": "out_of_scope",
+  "key": [
+   "out_of_scope",
+   "S59",
+   "annotators",
+   "hard"
+  ],
+  "level": "hard"
+ },
+ "wording": {
+  "template": "For the Putrus 2023 study, what number is reported for annotators?",
+  "source": "template",
+  "text": "For the Putrus 2023 study, what number is reported for annotators?"
+ },
+ "source": "pfbench"
+}

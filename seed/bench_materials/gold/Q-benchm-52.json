@@ -1,0 +1,123 @@
+{
+ "qid": "Q-benchm-52",
+ "domain": "bench_materials",
+ "type": "conflict",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "the Dithe Lab 2018 study",
+   "compound Bapor-8"
+  ],
+  "relation": "reports_no_change"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-mat-43-05",
+  "v2-R-mat-01-20",
+  "R-mat-43-06",
+  "v2-R-mat-01-21",
+  "R-mat-43-07",
+  "v2-R-mat-01-22"
+ ],
+ "answer": {
+  "columns": [
+   {
+    "key": "statistic",
+    "label": "statistic"
+   }
+  ],
+  "table": [
+   {
+    "row": "R-mat-43-05",
+    "paper": "MAT-43",
+    "papers": [
+     "MAT-43"
+    ],
+    "cells": {
+     "statistic": "estimate"
+    },
+    "value": "-0.7",
+    "unit": "%"
+   },
+   {
+    "row": "v2-R-mat-01-20",
+    "paper": "v2-MAT-43",
+    "papers": [
+     "v2-MAT-43"
+    ],
+    "cells": {
+     "statistic": "estimate"
+    },
+    "value": "1.3",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-43-06",
+    "paper": "MAT-43",
+    "papers": [
+     "MAT-43"
+    ],
+    "cells": {
+     "statistic": "95% CI lower bound"
+    },
+    "value": "-6.6",
+    "unit": "%"
+   },
+   {
+    "row": "v2-R-mat-01-21",
+    "paper": "v2-MAT-43",
+    "papers": [
+     "v2-MAT-43"
+    ],
+    "cells": {
+     "statistic": "95% CI lower bound"
+    },
+    "value": "-1.9",
+    "unit": "%"
+   },
+   {
+    "row": "R-mat-43-07",
+    "paper": "MAT-43",
+    "papers": [
+     "MAT-43"
+    ],
+    "cells": {
+     "statistic": "95% CI upper bound"
+    },
+    "value": "5.2",
+    "unit": "%"
+   },
+   {
+    "row": "v2-R-mat-01-22",
+    "paper": "v2-MAT-43",
+    "papers": [
+     "v2-MAT-43"
+    ],
+    "cells": {
+     "statistic": "95% CI upper bound"
+    },
+    "value": "4.6",
+    "unit": "%"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "conflict",
+  "key": [
+   "conflict",
+   "AS3",
+   "reports_no_change",
+   "AM3"
+  ]
+ },
+ "wording": {
+  "template": "Do the papers agree about the change in the tested property relative to the reference (%, positive = better) the Dithe Lab 2018 study reported for compound Bapor-8? What does each one report?",
+  "source": "template",
+  "text": "Do the papers agree about the change in the tested property relative to the reference (%, positive = better) the Dithe Lab 2018 study reported for compound Bapor-8? What does each one report?"
+ },
+ "source": "pfbench"
+}

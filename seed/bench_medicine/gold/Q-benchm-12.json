@@ -18,7 +18,9 @@
  "open_columns": [],
  "row_ids": [
   "R-med-46-23",
-  "R-med-46-26"
+  "v2-R-med-03-13",
+  "R-med-46-26",
+  "v2-R-med-03-22"
  ],
  "answer": {
   "columns": [
@@ -41,6 +43,18 @@
     "unit": "HR"
    },
    {
+    "row": "v2-R-med-03-13",
+    "paper": "v2-MED-46",
+    "papers": [
+     "v2-MED-46"
+    ],
+    "cells": {
+     "candidate": "the SIPEM-7 trial"
+    },
+    "value": "0.66",
+    "unit": "HR"
+   },
+   {
     "row": "R-med-46-26",
     "paper": "MED-46",
     "papers": [
@@ -50,6 +64,18 @@
      "candidate": "the BRAZU-5 trial"
     },
     "value": "0.63",
+    "unit": "HR"
+   },
+   {
+    "row": "v2-R-med-03-22",
+    "paper": "v2-MED-46",
+    "papers": [
+     "v2-MED-46"
+    ],
+    "cells": {
+     "candidate": "the BRAZU-5 trial"
+    },
+    "value": "0.76",
     "unit": "HR"
    }
   ]

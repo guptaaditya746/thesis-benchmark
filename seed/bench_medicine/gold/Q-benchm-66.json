@@ -1,0 +1,40 @@
+{
+ "qid": "Q-benchm-66",
+ "domain": "bench_medicine",
+ "type": "out_of_scope",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the PANER-10 trial"
+  ],
+  "attr": "mean_age"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper mentions the PANER-10 trial (a look-alike of the PANER-8 trial)",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper mentions the PANER-10 trial (a look-alike of the PANER-8 trial)",
+ "spec": {
+  "type": "out_of_scope",
+  "key": [
+   "out_of_scope",
+   "TR77",
+   "mean_age",
+   "hard"
+  ],
+  "level": "hard"
+ },
+ "wording": {
+  "template": "For the PANER-10 trial, what number is reported for mean age?",
+  "source": "template",
+  "text": "For the PANER-10 trial, what number is reported for mean age?"
+ },
+ "source": "pfbench"
+}

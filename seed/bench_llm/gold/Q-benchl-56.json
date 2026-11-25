@@ -1,0 +1,40 @@
+{
+ "qid": "Q-benchl-56",
+ "domain": "bench_llm",
+ "type": "near_miss",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the Grodrokris 2021 study",
+   "Tedroso adapter"
+  ]
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "the Grodrokris 2021 study reports on Kabaso prompting, not on Tedroso adapter, which its paper also names",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "the Grodrokris 2021 study reports on Kabaso prompting, not on Tedroso adapter, which its paper also names",
+ "spec": {
+  "type": "near_miss",
+  "key": [
+   "near_miss",
+   "S13",
+   "M4",
+   "hard"
+  ],
+  "level": "hard"
+ },
+ "wording": {
+  "template": "What change in accuracy (percentage points) did the Grodrokris 2021 study report for Tedroso adapter, with its 95% confidence interval?",
+  "source": "template",
+  "text": "What change in accuracy (percentage points) did the Grodrokris 2021 study report for Tedroso adapter, with its 95% confidence interval?"
+ },
+ "source": "pfbench"
+}

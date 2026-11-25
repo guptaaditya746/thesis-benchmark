@@ -15,12 +15,12 @@
  "row_ids": [],
  "answer": {
   "status": "not_reported",
-  "why": "the PEGROSTOL-7 trial reports on tukrapurtinib, not on krethebrutinib",
+  "why": "the PEGROSTOL-7 trial reports on katrogresgliflozin, not on krethebrutinib",
   "columns": [],
   "table": []
  },
  "rows_without_card": 0,
- "notes": "the PEGROSTOL-7 trial reports on tukrapurtinib, not on krethebrutinib",
+ "notes": "the PEGROSTOL-7 trial reports on katrogresgliflozin, not on krethebrutinib",
  "spec": {
   "type": "near_miss",
   "key": [

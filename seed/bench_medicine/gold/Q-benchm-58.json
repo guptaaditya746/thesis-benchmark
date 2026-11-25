@@ -1,0 +1,40 @@
+{
+ "qid": "Q-benchm-58",
+ "domain": "bench_medicine",
+ "type": "near_miss",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the PEGROSTOL-7 trial",
+   "potrogliflozin"
+  ]
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "the PEGROSTOL-7 trial reports on tukrapurtinib, not on potrogliflozin, which its paper also names",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "the PEGROSTOL-7 trial reports on tukrapurtinib, not on potrogliflozin, which its paper also names",
+ "spec": {
+  "type": "near_miss",
+  "key": [
+   "near_miss",
+   "TR73",
+   "T1",
+   "hard"
+  ],
+  "level": "hard"
+ },
+ "wording": {
+  "template": "What hazard ratio for the primary outcome did the PEGROSTOL-7 trial report for potrogliflozin, with its 95% confidence interval?",
+  "source": "template",
+  "text": "What hazard ratio for the primary outcome did the PEGROSTOL-7 trial report for potrogliflozin, with its 95% confidence interval?"
+ },
+ "source": "pfbench"
+}

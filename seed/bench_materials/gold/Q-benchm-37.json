@@ -15,12 +15,12 @@
  "row_ids": [],
  "answer": {
   "status": "not_reported",
-  "why": "the Dresta Lab 2014 study reports on coating Kogal-8, not on polymer Masel-8",
+  "why": "the Dresta Lab 2014 study reports on alloy Stetrugel-6, not on polymer Masel-8",
   "columns": [],
   "table": []
  },
  "rows_without_card": 0,
- "notes": "the Dresta Lab 2014 study reports on coating Kogal-8, not on polymer Masel-8",
+ "notes": "the Dresta Lab 2014 study reports on alloy Stetrugel-6, not on polymer Masel-8",
  "spec": {
   "type": "near_miss",
   "key": [

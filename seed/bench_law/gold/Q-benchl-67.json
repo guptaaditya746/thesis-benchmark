@@ -1,0 +1,40 @@
+{
+ "qid": "Q-benchl-67",
+ "domain": "bench_law",
+ "type": "out_of_scope",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "Stonan v. Kolin Bank"
+  ],
+  "attr": "claimants"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper mentions Stonan v. Kolin Bank (a look-alike of Stonan v. Tredum Insurance)",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper mentions Stonan v. Kolin Bank (a look-alike of Stonan v. Tredum Insurance)",
+ "spec": {
+  "type": "out_of_scope",
+  "key": [
+   "out_of_scope",
+   "D34",
+   "claimants",
+   "hard"
+  ],
+  "level": "hard"
+ },
+ "wording": {
+  "template": "For Stonan v. Kolin Bank, what number is reported for claimants?",
+  "source": "template",
+  "text": "For Stonan v. Kolin Bank, what number is reported for claimants?"
+ },
+ "source": "pfbench"
+}

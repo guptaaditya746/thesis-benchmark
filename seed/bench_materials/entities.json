@@ -1374,9 +1374,9 @@
  },
  "JAM3": {
   "kind": "material",
-  "label": "tromi Sikathem-8",
+  "label": "sikathem Tromi-8",
   "alt": [
-   "Sikathem-8"
+   "Tromi-8"
   ],
   "attrs": {
    "family": "magnesium-based metal hydrides",

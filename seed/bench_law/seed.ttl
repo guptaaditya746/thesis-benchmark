@@ -116,17 +116,17 @@ ex:D80 a ex:Entity ; ex:kind "decision" ; rdfs:label "Gregestel v. Geter Systems
 ex:D9 a ex:Entity ; ex:kind "decision" ; rdfs:label "Gothukur v. Didota Insurance" .
 ex:JAD1 a ex:Entity ; ex:kind "decision" ; rdfs:label "Madon v. Krotatur Bank" .
 ex:JAD2 a ex:Entity ; ex:kind "decision" ; rdfs:label "Sobas v. Kranes Insurance" .
-ex:JAD3 a ex:Entity ; ex:kind "decision" ; rdfs:label "Bubur v. Vibron Systems" .
-ex:JAD4 a ex:Entity ; ex:kind "decision" ; rdfs:label "Trukro v. Retrogra Media" .
-ex:JAD5 a ex:Entity ; ex:kind "decision" ; rdfs:label "Ragros v. Marefur Health" .
-ex:JAD6 a ex:Entity ; ex:kind "decision" ; rdfs:label "Medrokar v. Kokras Bank" .
+ex:JAD3 a ex:Entity ; ex:kind "decision" ; rdfs:label "Vibron v. Bubur Systems" .
+ex:JAD4 a ex:Entity ; ex:kind "decision" ; rdfs:label "Retrogra v. Trukro Media" .
+ex:JAD5 a ex:Entity ; ex:kind "decision" ; rdfs:label "Marefur v. Ragros Health" .
+ex:JAD6 a ex:Entity ; ex:kind "decision" ; rdfs:label "Kokras v. Medrokar Bank" .
 ex:JAP1 a ex:Entity ; ex:kind "provision" ; rdfs:label "section 4 of the Tetre Corporate Brogrir Act" .
 ex:JAP2 a ex:Entity ; ex:kind "provision" ; rdfs:label "section 12 of the Tetre Corporate Brogrir Act" .
 ex:JAP3 a ex:Entity ; ex:kind "provision" ; rdfs:label "section 25 of the Tetre Corporate Brogrir Act" .
 ex:JAP4 a ex:Entity ; ex:kind "provision" ; rdfs:label "section 31 of the Tetre Corporate Brogrir Act" .
 ex:JBD1 a ex:Entity ; ex:kind "decision" ; rdfs:label "Grogukram v. Gigrizam Planning" .
-ex:JBD2 a ex:Entity ; ex:kind "decision" ; rdfs:label "Manam v. Grimem Health" .
-ex:JBD3 a ex:Entity ; ex:kind "decision" ; rdfs:label "Sototo v. Gamenom Tax" .
+ex:JBD2 a ex:Entity ; ex:kind "decision" ; rdfs:label "Grimem v. Manam Health" .
+ex:JBD3 a ex:Entity ; ex:kind "decision" ; rdfs:label "Gamenom v. Sototo Tax" .
 ex:JBD4 a ex:Entity ; ex:kind "decision" ; rdfs:label "Thozum v. Tatrol Environment" .
 ex:JBD5 a ex:Entity ; ex:kind "decision" ; rdfs:label "Bobranen v. Brole Housing" .
 ex:JBD6 a ex:Entity ; ex:kind "decision" ; rdfs:label "Tothel v. Zitrer Transport" .
@@ -134,10 +134,10 @@ ex:JBP1 a ex:Entity ; ex:kind "provision" ; rdfs:label "section 4 of the Tetre A
 ex:JBP2 a ex:Entity ; ex:kind "provision" ; rdfs:label "section 12 of the Tetre Administrative Tokraza Act" .
 ex:JBP3 a ex:Entity ; ex:kind "provision" ; rdfs:label "section 21 of the Tetre Administrative Tokraza Act" .
 ex:JBP4 a ex:Entity ; ex:kind "provision" ; rdfs:label "section 35 of the Tetre Administrative Tokraza Act" .
-ex:JCD1 a ex:Entity ; ex:kind "decision" ; rdfs:label "Zethi v. Gefeban Rogrol" .
+ex:JCD1 a ex:Entity ; ex:kind "decision" ; rdfs:label "Rogrol v. Zethi Gefeban" .
 ex:JCD2 a ex:Entity ; ex:kind "decision" ; rdfs:label "Fogekro v. Krodur Media" .
-ex:JCD3 a ex:Entity ; ex:kind "decision" ; rdfs:label "Viper v. Rozol Kogror" .
-ex:JCD4 a ex:Entity ; ex:kind "decision" ; rdfs:label "Kegadram v. Dratrekra Nukrokor" .
+ex:JCD3 a ex:Entity ; ex:kind "decision" ; rdfs:label "Viper v. Kogror Rozol" .
+ex:JCD4 a ex:Entity ; ex:kind "decision" ; rdfs:label "Nukrokor v. Kegadram Dratrekra" .
 ex:JCD5 a ex:Entity ; ex:kind "decision" ; rdfs:label "Bulen v. Krodran Software" .
 ex:JCD6 a ex:Entity ; ex:kind "decision" ; rdfs:label "Rogron v. Dadron Broadcasting" .
 ex:JCP1 a ex:Entity ; ex:kind "provision" ; rdfs:label "section 4 of the Tetre Intellectual Property Act" .

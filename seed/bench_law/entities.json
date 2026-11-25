@@ -1251,7 +1251,7 @@
  },
  "JAD3": {
   "kind": "decision",
-  "label": "Bubur v. Vibron Systems",
+  "label": "Vibron v. Bubur Systems",
   "alt": [],
   "attrs": {
    "court": "C2",
@@ -1262,7 +1262,7 @@
  },
  "JAD4": {
   "kind": "decision",
-  "label": "Trukro v. Retrogra Media",
+  "label": "Retrogra v. Trukro Media",
   "alt": [],
   "attrs": {
    "court": "C2",
@@ -1273,7 +1273,7 @@
  },
  "JAD5": {
   "kind": "decision",
-  "label": "Ragros v. Marefur Health",
+  "label": "Marefur v. Ragros Health",
   "alt": [],
   "attrs": {
    "court": "C3",
@@ -1284,7 +1284,7 @@
  },
  "JAD6": {
   "kind": "decision",
-  "label": "Medrokar v. Kokras Bank",
+  "label": "Kokras v. Medrokar Bank",
   "alt": [],
   "attrs": {
    "court": "C3",
@@ -1342,7 +1342,7 @@
  },
  "JBD2": {
   "kind": "decision",
-  "label": "Manam v. Grimem Health",
+  "label": "Grimem v. Manam Health",
   "alt": [],
   "attrs": {
    "court": "C1",
@@ -1353,7 +1353,7 @@
  },
  "JBD3": {
   "kind": "decision",
-  "label": "Sototo v. Gamenom Tax",
+  "label": "Gamenom v. Sototo Tax",
   "alt": [],
   "attrs": {
    "court": "C2",
@@ -1415,7 +1415,7 @@
  },
  "JCD1": {
   "kind": "decision",
-  "label": "Zethi v. Gefeban Rogrol",
+  "label": "Rogrol v. Zethi Gefeban",
   "alt": [],
   "attrs": {
    "court": "C1",
@@ -1437,7 +1437,7 @@
  },
  "JCD3": {
   "kind": "decision",
-  "label": "Viper v. Rozol Kogror",
+  "label": "Viper v. Kogror Rozol",
   "alt": [],
   "attrs": {
    "court": "C1",
@@ -1448,7 +1448,7 @@
  },
  "JCD4": {
   "kind": "decision",
-  "label": "Kegadram v. Dratrekra Nukrokor",
+  "label": "Nukrokor v. Kegadram Dratrekra",
   "alt": [],
   "attrs": {
    "court": "C3",

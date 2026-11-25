@@ -1,0 +1,40 @@
+{
+ "qid": "Q-benchl-62",
+ "domain": "bench_law",
+ "type": "out_of_scope",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "Drusethis v. Zetruhal Health"
+  ],
+  "attr": "months_to_judgment"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper mentions Drusethis v. Zetruhal Health (a look-alike of Drusethis v. Thuthiki Insurance)",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper mentions Drusethis v. Zetruhal Health (a look-alike of Drusethis v. Thuthiki Insurance)",
+ "spec": {
+  "type": "out_of_scope",
+  "key": [
+   "out_of_scope",
+   "D19",
+   "months_to_judgment",
+   "hard"
+  ],
+  "level": "hard"
+ },
+ "wording": {
+  "template": "For Drusethis v. Zetruhal Health, what number is reported for time to judgment?",
+  "source": "template",
+  "text": "For Drusethis v. Zetruhal Health, what number is reported for time to judgment?"
+ },
+ "source": "pfbench"
+}

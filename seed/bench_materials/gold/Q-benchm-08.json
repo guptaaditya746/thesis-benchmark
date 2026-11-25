@@ -15,8 +15,11 @@
  "open_columns": [],
  "row_ids": [
   "R-mat-45-16",
+  "v2-R-mat-04-13",
   "R-mat-45-17",
-  "R-mat-45-18"
+  "v2-R-mat-04-14",
+  "R-mat-45-18",
+  "v2-R-mat-04-15"
  ],
  "answer": {
   "columns": [
@@ -39,6 +42,18 @@
     "unit": "%"
    },
    {
+    "row": "v2-R-mat-04-13",
+    "paper": "v2-MAT-45",
+    "papers": [
+     "v2-MAT-45"
+    ],
+    "cells": {
+     "statistic": "estimate"
+    },
+    "value": "33.5",
+    "unit": "%"
+   },
+   {
     "row": "R-mat-45-17",
     "paper": "MAT-45",
     "papers": [
@@ -51,6 +66,18 @@
     "unit": "%"
    },
    {
+    "row": "v2-R-mat-04-14",
+    "paper": "v2-MAT-45",
+    "papers": [
+     "v2-MAT-45"
+    ],
+    "cells": {
+     "statistic": "95% CI lower bound"
+    },
+    "value": "32.3",
+    "unit": "%"
+   },
+   {
     "row": "R-mat-45-18",
     "paper": "MAT-45",
     "papers": [
@@ -60,6 +87,18 @@
      "statistic": "95% CI upper bound"
     },
     "value": "38.8",
+    "unit": "%"
+   },
+   {
+    "row": "v2-R-mat-04-15",
+    "paper": "v2-MAT-45",
+    "papers": [
+     "v2-MAT-45"
+    ],
+    "cells": {
+     "statistic": "95% CI upper bound"
+    },
+    "value": "34.7",
     "unit": "%"
    }
   ]

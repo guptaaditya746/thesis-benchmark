@@ -15,12 +15,12 @@
  "row_ids": [],
  "answer": {
   "status": "not_reported",
-  "why": "the Gilor Lab 2022 study reports on coating Kogal-8, not on polymer Grostotem-9",
+  "why": "the Gilor Lab 2022 study reports on alloy Sapifin-2, not on polymer Grostotem-9",
   "columns": [],
   "table": []
  },
  "rows_without_card": 0,
- "notes": "the Gilor Lab 2022 study reports on coating Kogal-8, not on polymer Grostotem-9",
+ "notes": "the Gilor Lab 2022 study reports on alloy Sapifin-2, not on polymer Grostotem-9",
  "spec": {
   "type": "near_miss",
   "key": [

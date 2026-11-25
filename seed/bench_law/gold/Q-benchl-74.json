@@ -1,0 +1,53 @@
+{
+ "qid": "Q-benchl-74",
+ "domain": "bench_law",
+ "type": "lookup",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "Drudetos v. Grostum Bank",
+   "Tetre District Court"
+  ],
+  "attr": "hearing_days"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-law-07-14"
+ ],
+ "answer": {
+  "columns": [],
+  "table": [
+   {
+    "row": "R-law-07-14",
+    "paper": "LAW-07",
+    "papers": [
+     "LAW-07",
+     "LAW-35"
+    ],
+    "cells": {},
+    "value": "1",
+    "unit": "days"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "lookup",
+  "key": [
+   "lookup",
+   "D51",
+   "hearing_days",
+   "C1"
+  ],
+  "level": "court_wording"
+ },
+ "wording": {
+  "template": "In Drudetos v. Grostum Bank before the Tetre District Court, what number is reported for hearing days?",
+  "source": "template",
+  "text": "In Drudetos v. Grostum Bank before the Tetre District Court, what number is reported for hearing days?"
+ },
+ "source": "pfbench"
+}

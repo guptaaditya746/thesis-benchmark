@@ -6624,30 +6624,30 @@
    "id": "v3-MAT-46",
    "title": "Divergent Findings on Cycling Stability and Absorption Capacity in Magnesium Hydrides",
    "issue": "The reliability of recent data regarding the performance of magnesium-based metal hydrides, specifically concerning cycling stability and absorption capacity.",
-   "thesis": "While the Pehum Lab 2018 study reported degradation in cycling stability for Sikathem-8, the Stabrathol Lab 2022 study reported an improvement in absorption capacity for Drotam-6, highlighting inconsistent trends in the field.",
+   "thesis": "While the Pehum Lab 2018 study reported degradation in cycling stability for Tromi-8, the Stabrathol Lab 2022 study reported an improvement in absorption capacity for Drotam-6, highlighting inconsistent trends in the field.",
    "facts": [
     {
      "id": "JAS3-reports_degradation-JAM3",
      "kind": "claim",
      "subject": "the Pehum Lab 2018 study",
      "relation": "reports_degradation",
-     "object": "tromi Sikathem-8",
+     "object": "sikathem Tromi-8",
      "spans": [
       [
        730,
        977
       ],
       [
-       3358,
-       3563
+       3355,
+       3560
       ],
       [
-       4263,
-       4351
+       4257,
+       4345
       ],
       [
-       18357,
-       18548
+       18339,
+       18530
       ]
      ]
     },
@@ -6663,16 +6663,16 @@
        977
       ],
       [
-       3358,
-       3563
+       3355,
+       3560
       ],
       [
-       4871,
-       4967
+       4865,
+       4961
       ],
       [
-       18357,
-       18548
+       18339,
+       18530
       ]
      ]
     },
@@ -6689,11 +6689,11 @@
      "kind": "claim",
      "subject": "the Stabrathol Lab 2022 study",
      "relation": "reports_no_change",
-     "object": "tromi Sikathem-8",
+     "object": "sikathem Tromi-8",
      "spans": [
       [
-       11077,
-       11170
+       11062,
+       11155
       ]
      ]
     },
@@ -6702,11 +6702,11 @@
      "kind": "decoy",
      "subject": "the Peker Lab 2014 study",
      "relation": "reports_degradation",
-     "object": "tromi Sikathem-8",
+     "object": "sikathem Tromi-8",
      "spans": [
       [
-       5462,
-       5561
+       5456,
+       5555
       ]
      ]
     },
@@ -6718,8 +6718,8 @@
      "object": "alloy Brostothe-2",
      "spans": [
       [
-       10347,
-       10446
+       10335,
+       10434
       ]
      ]
     },
@@ -6731,16 +6731,16 @@
      "object": "alloy Brostothe-2",
      "spans": [
       [
-       6210,
-       6364
+       6201,
+       6355
       ],
       [
-       9703,
-       9790
+       9694,
+       9781
       ],
       [
-       13622,
-       13689
+       13604,
+       13671
       ]
      ]
     },
@@ -6752,12 +6752,12 @@
      "object": "alloy Drotam-6",
      "spans": [
       [
-       15240,
-       15361
+       15222,
+       15343
       ],
       [
-       17586,
-       17689
+       17568,
+       17671
       ]
      ]
     }

@@ -15,8 +15,11 @@
  "open_columns": [],
  "row_ids": [
   "R-med-46-23",
+  "v2-R-med-03-13",
   "R-med-46-24",
-  "R-med-46-25"
+  "v2-R-med-03-14",
+  "R-med-46-25",
+  "v2-R-med-03-15"
  ],
  "answer": {
   "columns": [
@@ -39,6 +42,18 @@
     "unit": "HR"
    },
    {
+    "row": "v2-R-med-03-13",
+    "paper": "v2-MED-46",
+    "papers": [
+     "v2-MED-46"
+    ],
+    "cells": {
+     "statistic": "estimate"
+    },
+    "value": "0.66",
+    "unit": "HR"
+   },
+   {
     "row": "R-med-46-24",
     "paper": "MED-46",
     "papers": [
@@ -51,6 +66,18 @@
     "unit": "HR"
    },
    {
+    "row": "v2-R-med-03-14",
+    "paper": "v2-MED-46",
+    "papers": [
+     "v2-MED-46"
+    ],
+    "cells": {
+     "statistic": "95% CI lower bound"
+    },
+    "value": "0.53",
+    "unit": "HR"
+   },
+   {
     "row": "R-med-46-25",
     "paper": "MED-46",
     "papers": [
@@ -60,6 +87,18 @@
      "statistic": "95% CI upper bound"
     },
     "value": "0.87",
+    "unit": "HR"
+   },
+   {
+    "row": "v2-R-med-03-15",
+    "paper": "v2-MED-46",
+    "papers": [
+     "v2-MED-46"
+    ],
+    "cells": {
+     "statistic": "95% CI upper bound"
+    },
+    "value": "0.83",
     "unit": "HR"
    }
   ]

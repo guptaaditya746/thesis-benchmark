@@ -18,7 +18,9 @@
  "open_columns": [],
  "row_ids": [
   "R-mat-45-19",
-  "R-mat-45-22"
+  "v2-R-mat-04-07",
+  "R-mat-45-22",
+  "v2-R-mat-04-10"
  ],
  "answer": {
   "columns": [
@@ -41,6 +43,18 @@
     "unit": "%"
    },
    {
+    "row": "v2-R-mat-04-07",
+    "paper": "v2-MAT-45",
+    "papers": [
+     "v2-MAT-45"
+    ],
+    "cells": {
+     "candidate": "the Kanam Lab 2014 study"
+    },
+    "value": "34.1",
+    "unit": "%"
+   },
+   {
     "row": "R-mat-45-22",
     "paper": "MAT-45",
     "papers": [
@@ -50,6 +64,18 @@
      "candidate": "the Stoste Lab 2016 study"
     },
     "value": "-12.4",
+    "unit": "%"
+   },
+   {
+    "row": "v2-R-mat-04-10",
+    "paper": "v2-MAT-45",
+    "papers": [
+     "v2-MAT-45"
+    ],
+    "cells": {
+     "candidate": "the Stoste Lab 2016 study"
+    },
+    "value": "-11.8",
     "unit": "%"
    }
   ]

@@ -1,0 +1,40 @@
+{
+ "qid": "Q-benchm-63",
+ "domain": "bench_materials",
+ "type": "out_of_scope",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the Stoher Lab 2016 study"
+  ],
+  "attr": "samples"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper mentions the Stoher Lab 2016 study (a look-alike of the Stoher Lab 2018 study)",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper mentions the Stoher Lab 2016 study (a look-alike of the Stoher Lab 2018 study)",
+ "spec": {
+  "type": "out_of_scope",
+  "key": [
+   "out_of_scope",
+   "BS3",
+   "samples",
+   "hard"
+  ],
+  "level": "hard"
+ },
+ "wording": {
+  "template": "For the Stoher Lab 2016 study, what number is reported for samples tested?",
+  "source": "template",
+  "text": "For the Stoher Lab 2016 study, what number is reported for samples tested?"
+ },
+ "source": "pfbench"
+}

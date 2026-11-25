@@ -1,0 +1,123 @@
+{
+ "qid": "Q-benchl-51",
+ "domain": "bench_llm",
+ "type": "conflict",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "the Sogor 2025 study",
+   "Peruhi adapter"
+  ],
+  "relation": "reports_no_gain"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-llm-41-20",
+  "v2-R-llm-01-26",
+  "R-llm-41-21",
+  "v2-R-llm-01-27",
+  "R-llm-41-22",
+  "v2-R-llm-01-28"
+ ],
+ "answer": {
+  "columns": [
+   {
+    "key": "statistic",
+    "label": "statistic"
+   }
+  ],
+  "table": [
+   {
+    "row": "R-llm-41-20",
+    "paper": "LLM-41",
+    "papers": [
+     "LLM-41"
+    ],
+    "cells": {
+     "statistic": "estimate"
+    },
+    "value": "-0.4",
+    "unit": "%"
+   },
+   {
+    "row": "v2-R-llm-01-26",
+    "paper": "v2-LLM-41",
+    "papers": [
+     "v2-LLM-41"
+    ],
+    "cells": {
+     "statistic": "estimate"
+    },
+    "value": "-0.6",
+    "unit": "%"
+   },
+   {
+    "row": "R-llm-41-21",
+    "paper": "LLM-41",
+    "papers": [
+     "LLM-41"
+    ],
+    "cells": {
+     "statistic": "95% CI lower bound"
+    },
+    "value": "-2.6",
+    "unit": "%"
+   },
+   {
+    "row": "v2-R-llm-01-27",
+    "paper": "v2-LLM-41",
+    "papers": [
+     "v2-LLM-41"
+    ],
+    "cells": {
+     "statistic": "95% CI lower bound"
+    },
+    "value": "-1.8",
+    "unit": "%"
+   },
+   {
+    "row": "R-llm-41-22",
+    "paper": "LLM-41",
+    "papers": [
+     "LLM-41"
+    ],
+    "cells": {
+     "statistic": "95% CI upper bound"
+    },
+    "value": "1.8",
+    "unit": "%"
+   },
+   {
+    "row": "v2-R-llm-01-28",
+    "paper": "v2-LLM-41",
+    "papers": [
+     "v2-LLM-41"
+    ],
+    "cells": {
+     "statistic": "95% CI upper bound"
+    },
+    "value": "0.7",
+    "unit": "%"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "conflict",
+  "key": [
+   "conflict",
+   "AS5",
+   "reports_no_gain",
+   "AM3"
+  ]
+ },
+ "wording": {
+  "template": "Do the papers agree about the change in accuracy (percentage points) the Sogor 2025 study reported for Peruhi adapter? What does each one report?",
+  "source": "template",
+  "text": "Do the papers agree about the change in accuracy (percentage points) the Sogor 2025 study reported for Peruhi adapter? What does each one report?"
+ },
+ "source": "pfbench"
+}

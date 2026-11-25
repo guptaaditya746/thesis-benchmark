@@ -1,0 +1,40 @@
+{
+ "qid": "Q-benchl-64",
+ "domain": "bench_law",
+ "type": "out_of_scope",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "Bepor v. Gikriso Media"
+  ],
+  "attr": "hearing_days"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper mentions Bepor v. Gikriso Media (a look-alike of Bepor v. Gipol Systems)",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper mentions Bepor v. Gikriso Media (a look-alike of Bepor v. Gipol Systems)",
+ "spec": {
+  "type": "out_of_scope",
+  "key": [
+   "out_of_scope",
+   "AD2",
+   "hearing_days",
+   "hard"
+  ],
+  "level": "hard"
+ },
+ "wording": {
+  "template": "For Bepor v. Gikriso Media, what number is reported for hearing days?",
+  "source": "template",
+  "text": "For Bepor v. Gikriso Media, what number is reported for hearing days?"
+ },
+ "source": "pfbench"
+}

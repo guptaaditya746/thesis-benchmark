@@ -1,0 +1,60 @@
+{
+ "qid": "Q-benchm-51",
+ "domain": "bench_medicine",
+ "type": "conflict",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "the GRENAM-7 trial"
+  ],
+  "attr": "patients"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-med-45-04",
+  "v2-R-med-02-04"
+ ],
+ "answer": {
+  "columns": [],
+  "table": [
+   {
+    "row": "R-med-45-04",
+    "paper": "MED-45",
+    "papers": [
+     "MED-45"
+    ],
+    "cells": {},
+    "value": "590",
+    "unit": "n"
+   },
+   {
+    "row": "v2-R-med-02-04",
+    "paper": "v2-MED-45",
+    "papers": [
+     "v2-MED-45"
+    ],
+    "cells": {},
+    "value": "110",
+    "unit": "n"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "conflict",
+  "key": [
+   "conflict",
+   "BTR5",
+   "patients"
+  ]
+ },
+ "wording": {
+  "template": "Do the papers agree about the patients randomised of the GRENAM-7 trial? What does each one report?",
+  "source": "template",
+  "text": "Do the papers agree about the patients randomised of the GRENAM-7 trial? What does each one report?"
+ },
+ "source": "pfbench"
+}

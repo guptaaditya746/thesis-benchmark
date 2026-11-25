@@ -18,6 +18,7 @@
  "open_columns": [],
  "row_ids": [
   "R-law-50-02",
+  "v2-R-law-09-02",
   "R-law-50-05"
  ],
  "answer": {
@@ -41,10 +42,23 @@
     "unit": "days"
    },
    {
+    "row": "v2-R-law-09-02",
+    "paper": "v2-LAW-50",
+    "papers": [
+     "v2-LAW-50"
+    ],
+    "cells": {
+     "candidate": "Nuveden v. Trokruver Publishing"
+    },
+    "value": "3",
+    "unit": "days"
+   },
+   {
     "row": "R-law-50-05",
     "paper": "LAW-50",
     "papers": [
-     "LAW-50"
+     "LAW-50",
+     "v2-LAW-50"
     ],
     "cells": {
      "candidate": "Drekre v. Tedros Retail"

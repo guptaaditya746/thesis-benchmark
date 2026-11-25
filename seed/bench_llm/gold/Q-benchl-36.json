@@ -15,12 +15,12 @@
  "row_ids": [],
  "answer": {
   "status": "not_reported",
-  "why": "no paper reports the annotators of the Fohor 2026 study (its papers report: compute, test items)",
+  "why": "no paper reports the annotators of the Fohor 2026 study (its papers report: compute, seeds, test items)",
   "columns": [],
   "table": []
  },
  "rows_without_card": 0,
- "notes": "no paper reports the annotators of the Fohor 2026 study (its papers report: compute, test items)",
+ "notes": "no paper reports the annotators of the Fohor 2026 study (its papers report: compute, seeds, test items)",
  "spec": {
   "type": "absent",
   "key": [

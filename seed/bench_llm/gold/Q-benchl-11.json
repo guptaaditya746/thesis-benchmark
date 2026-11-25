@@ -19,8 +19,11 @@
  "open_columns": [],
  "row_ids": [
   "R-llm-43-34",
+  "v2-R-llm-04-21",
   "R-llm-43-29",
-  "R-llm-43-19"
+  "v2-R-llm-04-11",
+  "R-llm-43-19",
+  "v2-R-llm-04-16"
  ],
  "answer": {
   "columns": [
@@ -43,6 +46,18 @@
     "unit": "%"
    },
    {
+    "row": "v2-R-llm-04-21",
+    "paper": "v2-LLM-43",
+    "papers": [
+     "v2-LLM-43"
+    ],
+    "cells": {
+     "candidate": "the Vapadre 2022 study"
+    },
+    "value": "8.2",
+    "unit": "%"
+   },
+   {
     "row": "R-llm-43-29",
     "paper": "LLM-43",
     "papers": [
@@ -55,6 +70,18 @@
     "unit": "%"
    },
    {
+    "row": "v2-R-llm-04-11",
+    "paper": "v2-LLM-43",
+    "papers": [
+     "v2-LLM-43"
+    ],
+    "cells": {
+     "candidate": "the Thubran 2024 study"
+    },
+    "value": "0.3",
+    "unit": "%"
+   },
+   {
     "row": "R-llm-43-19",
     "paper": "LLM-43",
     "papers": [
@@ -64,6 +91,18 @@
      "candidate": "the Litros 2026 study"
     },
     "value": "-0.2",
+    "unit": "%"
+   },
+   {
+    "row": "v2-R-llm-04-16",
+    "paper": "v2-LLM-43",
+    "papers": [
+     "v2-LLM-43"
+    ],
+    "cells": {
+     "candidate": "the Litros 2026 study"
+    },
+    "value": "0.4",
     "unit": "%"
    }
   ]

@@ -1,0 +1,40 @@
+{
+ "qid": "Q-benchm-64",
+ "domain": "bench_medicine",
+ "type": "out_of_scope",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the FUKRON-7 trial"
+  ],
+  "attr": "mean_age"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper mentions the FUKRON-7 trial (a look-alike of the FUKRON-6 trial)",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper mentions the FUKRON-7 trial (a look-alike of the FUKRON-6 trial)",
+ "spec": {
+  "type": "out_of_scope",
+  "key": [
+   "out_of_scope",
+   "TR64",
+   "mean_age",
+   "hard"
+  ],
+  "level": "hard"
+ },
+ "wording": {
+  "template": "For the FUKRON-7 trial, what number is reported for mean age?",
+  "source": "template",
+  "text": "For the FUKRON-7 trial, what number is reported for mean age?"
+ },
+ "source": "pfbench"
+}

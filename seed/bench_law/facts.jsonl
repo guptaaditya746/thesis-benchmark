@@ -657,21 +657,57 @@
 {"id": "v2-LAW-49:BD2-relies_on-BP3", "paper": "v2-LAW-49", "what": "relation", "subject": "BD2", "relation": "relies_on", "object": "BP3", "role": "decoy", "conflict": false}
 {"id": "v2-LAW-49:BD4-relies_on-BP4", "paper": "v2-LAW-49", "what": "relation", "subject": "BD4", "relation": "relies_on", "object": "BP4", "role": "decoy", "conflict": false}
 {"id": "v2-LAW-49:BD5-rejects-BP1", "paper": "v2-LAW-49", "what": "relation", "subject": "BD5", "relation": "rejects", "object": "BP1", "role": "decoy", "conflict": false}
+{"id": "v2-R-law-05-01", "paper": "v2-LAW-49", "value": "33", "unit": "EUR thousand", "label": "Thohim v. Tupem Systems: damages awarded", "what": "attr", "subject": "BD5", "attr": "award_eur_thousand"}
+{"id": "v2-R-law-05-02", "paper": "v2-LAW-49", "value": "7", "unit": "days", "label": "Thohim v. Tupem Systems: hearing days", "what": "attr", "subject": "BD5", "attr": "hearing_days"}
+{"id": "v2-R-law-05-03", "paper": "v2-LAW-49", "value": "681", "unit": "EUR thousand", "label": "Krerer v. Beketrel Health: damages awarded", "what": "attr", "subject": "BD1", "attr": "award_eur_thousand"}
+{"id": "v2-R-law-05-04", "paper": "v2-LAW-49", "value": "2", "unit": "days", "label": "Krerer v. Beketrel Health: hearing days", "what": "attr", "subject": "BD1", "attr": "hearing_days"}
+{"id": "v2-R-law-05-05", "paper": "v2-LAW-49", "value": "492", "unit": "EUR thousand", "label": "Bragres v. Dagize Bank: damages awarded", "what": "attr", "subject": "BD2", "attr": "award_eur_thousand"}
+{"id": "v2-R-law-05-06", "paper": "v2-LAW-49", "value": "3", "unit": "days", "label": "Bragres v. Dagize Bank: hearing days", "what": "attr", "subject": "BD2", "attr": "hearing_days"}
+{"id": "v2-R-law-05-07", "paper": "v2-LAW-49", "value": "870", "unit": "EUR thousand", "label": "Stogro v. Fopemar Insurance: damages awarded", "what": "attr", "subject": "BD4", "attr": "award_eur_thousand"}
+{"id": "v2-R-law-05-08", "paper": "v2-LAW-49", "value": "2", "unit": "days", "label": "Stogro v. Fopemar Insurance: hearing days", "what": "attr", "subject": "BD4", "attr": "hearing_days"}
 {"id": "v2-LAW-50:CD1-relies_on-CP1", "paper": "v2-LAW-50", "what": "relation", "subject": "CD1", "relation": "relies_on", "object": "CP1", "role": "claim", "conflict": false}
 {"id": "v2-LAW-50:CD3-relies_on-CP3", "paper": "v2-LAW-50", "what": "relation", "subject": "CD3", "relation": "relies_on", "object": "CP3", "role": "claim", "conflict": true}
 {"id": "v2-LAW-50:CD1-rejects-CP3", "paper": "v2-LAW-50", "what": "relation", "subject": "CD1", "relation": "rejects", "object": "CP3", "role": "claim", "conflict": true}
 {"id": "v2-LAW-50:CD3-relies_on-CP1", "paper": "v2-LAW-50", "what": "relation", "subject": "CD3", "relation": "relies_on", "object": "CP1", "role": "decoy", "conflict": false}
 {"id": "v2-LAW-50:CD1-relies_on-CP2", "paper": "v2-LAW-50", "what": "relation", "subject": "CD1", "relation": "relies_on", "object": "CP2", "role": "decoy", "conflict": false}
 {"id": "v2-LAW-50:CD3-relies_on-CP4", "paper": "v2-LAW-50", "what": "relation", "subject": "CD3", "relation": "relies_on", "object": "CP4", "role": "decoy", "conflict": false}
+{"id": "v2-R-law-09-01", "paper": "v2-LAW-50", "value": "691", "unit": "EUR thousand", "label": "Nuveden v. Trokruver Publishing: damages awarded", "what": "attr", "subject": "CD1", "attr": "award_eur_thousand"}
+{"id": "v2-R-law-09-02", "paper": "v2-LAW-50", "value": "3", "unit": "days", "label": "Nuveden v. Trokruver Publishing: hearing days", "what": "attr", "subject": "CD1", "attr": "hearing_days"}
+{"id": "v2-R-law-09-03", "paper": "v2-LAW-50", "value": "56", "unit": "EUR thousand", "label": "Drekre v. Tedros Retail: damages awarded", "what": "attr", "subject": "CD3", "attr": "award_eur_thousand"}
+{"id": "v2-R-law-09-04", "paper": "v2-LAW-50", "value": "8", "unit": "days", "label": "Drekre v. Tedros Retail: hearing days", "what": "attr", "subject": "CD3", "attr": "hearing_days"}
 {"id": "v3-LAW-52:JBD1-relies_on-JBP1", "paper": "v3-LAW-52", "what": "relation", "subject": "JBD1", "relation": "relies_on", "object": "JBP1", "role": "claim", "conflict": true}
 {"id": "v3-LAW-52:JBD2-relies_on-JBP3", "paper": "v3-LAW-52", "what": "relation", "subject": "JBD2", "relation": "relies_on", "object": "JBP3", "role": "claim", "conflict": false}
 {"id": "v3-LAW-52:JBD2-rejects-JBP1", "paper": "v3-LAW-52", "what": "relation", "subject": "JBD2", "relation": "rejects", "object": "JBP1", "role": "claim", "conflict": true}
 {"id": "v3-LAW-52:JBD1-relies_on-JBP3", "paper": "v3-LAW-52", "what": "relation", "subject": "JBD1", "relation": "relies_on", "object": "JBP3", "role": "decoy", "conflict": false}
 {"id": "v3-LAW-52:JBD4-rejects-JBP1", "paper": "v3-LAW-52", "what": "relation", "subject": "JBD4", "relation": "rejects", "object": "JBP1", "role": "decoy", "conflict": false}
 {"id": "v3-LAW-52:JBD3-relies_on-JBP1", "paper": "v3-LAW-52", "what": "relation", "subject": "JBD3", "relation": "relies_on", "object": "JBP1", "role": "decoy", "conflict": false}
+{"id": "v3-R-law-02-01", "paper": "v3-LAW-52", "value": "24", "unit": "months", "label": "Thozum v. Tatrol Environment: time to judgment", "what": "attr", "subject": "JBD4", "attr": "months_to_judgment"}
+{"id": "v3-R-law-02-02", "paper": "v3-LAW-52", "value": "5", "unit": "judges", "label": "Thozum v. Tatrol Environment: judges sitting", "what": "attr", "subject": "JBD4", "attr": "judges"}
+{"id": "v3-R-law-02-03", "paper": "v3-LAW-52", "value": "5", "unit": "claimants", "label": "Thozum v. Tatrol Environment: number of claimants", "what": "attr", "subject": "JBD4", "attr": "claimants"}
+{"id": "v3-R-law-02-04", "paper": "v3-LAW-52", "value": "58", "unit": "pages", "label": "Thozum v. Tatrol Environment: length of the judgment", "what": "attr", "subject": "JBD4", "attr": "pages"}
+{"id": "v3-R-law-02-05", "paper": "v3-LAW-52", "value": "15", "unit": "months", "label": "Grimem v. Manam Health: time to judgment", "what": "attr", "subject": "JBD2", "attr": "months_to_judgment"}
+{"id": "v3-R-law-02-06", "paper": "v3-LAW-52", "value": "3", "unit": "judges", "label": "Grimem v. Manam Health: judges sitting", "what": "attr", "subject": "JBD2", "attr": "judges"}
+{"id": "v3-R-law-02-07", "paper": "v3-LAW-52", "value": "7", "unit": "claimants", "label": "Grimem v. Manam Health: number of claimants", "what": "attr", "subject": "JBD2", "attr": "claimants"}
+{"id": "v3-R-law-02-08", "paper": "v3-LAW-52", "value": "81", "unit": "pages", "label": "Grimem v. Manam Health: length of the judgment", "what": "attr", "subject": "JBD2", "attr": "pages"}
+{"id": "v3-R-law-02-09", "paper": "v3-LAW-52", "value": "30", "unit": "months", "label": "Grogukram v. Gigrizam Planning: time to judgment", "what": "attr", "subject": "JBD1", "attr": "months_to_judgment"}
+{"id": "v3-R-law-02-10", "paper": "v3-LAW-52", "value": "5", "unit": "judges", "label": "Grogukram v. Gigrizam Planning: judges sitting", "what": "attr", "subject": "JBD1", "attr": "judges"}
+{"id": "v3-R-law-02-11", "paper": "v3-LAW-52", "value": "4", "unit": "claimants", "label": "Grogukram v. Gigrizam Planning: number of claimants", "what": "attr", "subject": "JBD1", "attr": "claimants"}
+{"id": "v3-R-law-02-12", "paper": "v3-LAW-52", "value": "98", "unit": "pages", "label": "Grogukram v. Gigrizam Planning: length of the judgment", "what": "attr", "subject": "JBD1", "attr": "pages"}
+{"id": "v3-R-law-02-13", "paper": "v3-LAW-52", "value": "26", "unit": "months", "label": "Gamenom v. Sototo Tax: time to judgment", "what": "attr", "subject": "JBD3", "attr": "months_to_judgment"}
+{"id": "v3-R-law-02-14", "paper": "v3-LAW-52", "value": "3", "unit": "judges", "label": "Gamenom v. Sototo Tax: judges sitting", "what": "attr", "subject": "JBD3", "attr": "judges"}
+{"id": "v3-R-law-02-15", "paper": "v3-LAW-52", "value": "10", "unit": "claimants", "label": "Gamenom v. Sototo Tax: number of claimants", "what": "attr", "subject": "JBD3", "attr": "claimants"}
+{"id": "v3-R-law-02-16", "paper": "v3-LAW-52", "value": "57", "unit": "pages", "label": "Gamenom v. Sototo Tax: length of the judgment", "what": "attr", "subject": "JBD3", "attr": "pages"}
 {"id": "v3-LAW-53:JCD1-relies_on-JCP1", "paper": "v3-LAW-53", "what": "relation", "subject": "JCD1", "relation": "relies_on", "object": "JCP1", "role": "claim", "conflict": false}
 {"id": "v3-LAW-53:JCD4-relies_on-JCP4", "paper": "v3-LAW-53", "what": "relation", "subject": "JCD4", "relation": "relies_on", "object": "JCP4", "role": "claim", "conflict": false}
 {"id": "v3-LAW-53:JCD5-relies_on-JCP1", "paper": "v3-LAW-53", "what": "relation", "subject": "JCD5", "relation": "relies_on", "object": "JCP1", "role": "decoy", "conflict": false}
 {"id": "v3-LAW-53:JCD1-relies_on-CP2", "paper": "v3-LAW-53", "what": "relation", "subject": "JCD1", "relation": "relies_on", "object": "CP2", "role": "decoy", "conflict": false}
 {"id": "v3-LAW-53:JCD4-relies_on-CP3", "paper": "v3-LAW-53", "what": "relation", "subject": "JCD4", "relation": "relies_on", "object": "CP3", "role": "decoy", "conflict": false}
 {"id": "v3-LAW-53:JCD3-relies_on-JCP4", "paper": "v3-LAW-53", "what": "relation", "subject": "JCD3", "relation": "relies_on", "object": "JCP4", "role": "decoy", "conflict": false}
+{"id": "v3-R-law-03-01", "paper": "v3-LAW-53", "value": "1", "unit": "claimants", "label": "Rogrol v. Zethi Gefeban: claimants", "what": "attr", "subject": "JCD1", "attr": "claimants"}
+{"id": "v3-R-law-03-02", "paper": "v3-LAW-53", "value": "27", "unit": "months", "label": "Rogrol v. Zethi Gefeban: time to judgment", "what": "attr", "subject": "JCD1", "attr": "months_to_judgment"}
+{"id": "v3-R-law-03-03", "paper": "v3-LAW-53", "value": "6", "unit": "claimants", "label": "Nukrokor v. Kegadram Dratrekra: claimants", "what": "attr", "subject": "JCD4", "attr": "claimants"}
+{"id": "v3-R-law-03-04", "paper": "v3-LAW-53", "value": "29", "unit": "months", "label": "Nukrokor v. Kegadram Dratrekra: time to judgment", "what": "attr", "subject": "JCD4", "attr": "months_to_judgment"}
+{"id": "v3-R-law-03-05", "paper": "v3-LAW-53", "value": "5", "unit": "claimants", "label": "Viper v. Kogror Rozol: claimants", "what": "attr", "subject": "JCD3", "attr": "claimants"}
+{"id": "v3-R-law-03-06", "paper": "v3-LAW-53", "value": "25", "unit": "months", "label": "Viper v. Kogror Rozol: time to judgment", "what": "attr", "subject": "JCD3", "attr": "months_to_judgment"}
+{"id": "v3-R-law-03-07", "paper": "v3-LAW-53", "value": "11", "unit": "claimants", "label": "Bulen v. Krodran Software: claimants", "what": "attr", "subject": "JCD5", "attr": "claimants"}
+{"id": "v3-R-law-03-08", "paper": "v3-LAW-53", "value": "33", "unit": "months", "label": "Bulen v. Krodran Software: time to judgment", "what": "attr", "subject": "JCD5", "attr": "months_to_judgment"}

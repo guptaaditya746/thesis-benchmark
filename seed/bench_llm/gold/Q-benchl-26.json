@@ -15,37 +15,41 @@
   ]
  },
  "open_columns": [],
- "row_ids": [],
+ "row_ids": [
+  "v3-R-llm-01-32",
+  "v3-R-llm-01-22"
+ ],
  "answer": {
   "columns": [
    {
-    "key": "entity",
+    "key": "candidate",
     "label": "study"
    }
   ],
-  "table": [],
-  "entities": [
+  "table": [
    {
-    "id": "JAS4",
-    "label": "the Brodin 2024 study",
-    "alt": [
-     "Brodin 2024"
-    ],
+    "row": "v3-R-llm-01-32",
+    "paper": "v3-LLM-44",
     "papers": [
      "v3-LLM-44"
     ],
-    "row": "v3-LLM-44:JAS4-reports_gain-JAM1"
+    "cells": {
+     "candidate": "the Brodin 2024 study"
+    },
+    "value": "5.7",
+    "unit": "%"
    },
    {
-    "id": "JAS5",
-    "label": "the Fesam 2025 study",
-    "alt": [
-     "Fesam 2025"
-    ],
+    "row": "v3-R-llm-01-22",
+    "paper": "v3-LLM-44",
     "papers": [
      "v3-LLM-44"
     ],
-    "row": "v3-LLM-44:JAS5-reports_no_gain-JAM1"
+    "cells": {
+     "candidate": "the Fesam 2025 study"
+    },
+    "value": "0.6",
+    "unit": "%"
    }
   ]
  },

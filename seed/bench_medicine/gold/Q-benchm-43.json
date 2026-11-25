@@ -15,12 +15,12 @@
  "row_ids": [],
  "answer": {
   "status": "not_reported",
-  "why": "the TODOSTAR-5 trial reports on tukrapurtinib, not on potrocet",
+  "why": "the TODOSTAR-5 trial reports on potrogliflozin, not on potrocet",
   "columns": [],
   "table": []
  },
  "rows_without_card": 0,
- "notes": "the TODOSTAR-5 trial reports on tukrapurtinib, not on potrocet",
+ "notes": "the TODOSTAR-5 trial reports on potrogliflozin, not on potrocet",
  "spec": {
   "type": "near_miss",
   "key": [

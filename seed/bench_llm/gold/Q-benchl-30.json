@@ -15,12 +15,12 @@
  "row_ids": [],
  "answer": {
   "status": "not_reported",
-  "why": "no paper reports the tasks of the Thubran 2024 study (its papers report: annotators, compute, models compared, test items)",
+  "why": "no paper reports the tasks of the Thubran 2024 study (its papers report: annotators, compute, models compared, seeds, test items)",
   "columns": [],
   "table": []
  },
  "rows_without_card": 0,
- "notes": "no paper reports the tasks of the Thubran 2024 study (its papers report: annotators, compute, models compared, test items)",
+ "notes": "no paper reports the tasks of the Thubran 2024 study (its papers report: annotators, compute, models compared, seeds, test items)",
  "spec": {
   "type": "absent",
   "key": [

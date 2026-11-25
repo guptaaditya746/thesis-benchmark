@@ -1,0 +1,40 @@
+{
+ "qid": "Q-benchm-58",
+ "domain": "bench_materials",
+ "type": "near_miss",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the Kudram Lab 2023 study",
+   "alloy Sapifin-2"
+  ]
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "the Kudram Lab 2023 study reports on coating Kogal-8, not on alloy Sapifin-2, which its paper also names",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "the Kudram Lab 2023 study reports on coating Kogal-8, not on alloy Sapifin-2, which its paper also names",
+ "spec": {
+  "type": "near_miss",
+  "key": [
+   "near_miss",
+   "S23",
+   "M2",
+   "hard"
+  ],
+  "level": "hard"
+ },
+ "wording": {
+  "template": "What change in the tested property relative to the reference (%, positive = better) did the Kudram Lab 2023 study report for alloy Sapifin-2, with its 95% confidence interval?",
+  "source": "template",
+  "text": "What change in the tested property relative to the reference (%, positive = better) did the Kudram Lab 2023 study report for alloy Sapifin-2, with its 95% confidence interval?"
+ },
+ "source": "pfbench"
+}

@@ -1,0 +1,55 @@
+{
+ "qid": "Q-benchl-73",
+ "domain": "bench_law",
+ "type": "lookup",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "Pedim v. Detam Media",
+   "Tetre Supreme Court"
+  ],
+  "attr": "hearing_days"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-law-10-17"
+ ],
+ "answer": {
+  "columns": [],
+  "table": [
+   {
+    "row": "R-law-10-17",
+    "paper": "LAW-10",
+    "papers": [
+     "LAW-10",
+     "LAW-11",
+     "LAW-17",
+     "LAW-36"
+    ],
+    "cells": {},
+    "value": "3",
+    "unit": "days"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "lookup",
+  "key": [
+   "lookup",
+   "D38",
+   "hearing_days",
+   "C3"
+  ],
+  "level": "court_wording"
+ },
+ "wording": {
+  "template": "In Pedim v. Detam Media before the Tetre Supreme Court, what number is reported for hearing days?",
+  "source": "template",
+  "text": "In Pedim v. Detam Media before the Tetre Supreme Court, what number is reported for hearing days?"
+ },
+ "source": "pfbench"
+}

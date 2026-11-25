@@ -19,8 +19,10 @@
  "open_columns": [],
  "row_ids": [
   "R-med-44-16",
+  "v2-R-med-01-16",
   "R-med-44-10",
-  "R-med-44-22"
+  "R-med-44-22",
+  "v2-R-med-01-22"
  ],
  "answer": {
   "columns": [
@@ -43,10 +45,23 @@
     "unit": "HR"
    },
    {
+    "row": "v2-R-med-01-16",
+    "paper": "v2-MED-44",
+    "papers": [
+     "v2-MED-44"
+    ],
+    "cells": {
+     "candidate": "the DREBRABES-4 trial"
+    },
+    "value": "0.77",
+    "unit": "HR"
+   },
+   {
     "row": "R-med-44-10",
     "paper": "MED-44",
     "papers": [
-     "MED-44"
+     "MED-44",
+     "v2-MED-44"
     ],
     "cells": {
      "candidate": "the NAZOTO-9 trial"
@@ -64,6 +79,18 @@
      "candidate": "the LODON-3 trial"
     },
     "value": "0.97",
+    "unit": "HR"
+   },
+   {
+    "row": "v2-R-med-01-22",
+    "paper": "v2-MED-44",
+    "papers": [
+     "v2-MED-44"
+    ],
+    "cells": {
+     "candidate": "the LODON-3 trial"
+    },
+    "value": "0.96",
     "unit": "HR"
    }
   ]

@@ -5795,7 +5795,7 @@
     {
      "id": "JBD2-relies_on-JBP3",
      "kind": "claim",
-     "subject": "Manam v. Grimem Health",
+     "subject": "Grimem v. Manam Health",
      "relation": "relies_on",
      "object": "section 21 of the Tetre Administrative Tokraza Act",
      "spans": [
@@ -5808,7 +5808,7 @@
     {
      "id": "JBD2-rejects-JBP1",
      "kind": "claim",
-     "subject": "Manam v. Grimem Health",
+     "subject": "Grimem v. Manam Health",
      "relation": "rejects",
      "object": "section 4 of the Tetre Administrative Tokraza Act",
      "spans": [
@@ -5855,7 +5855,7 @@
     {
      "id": "JBD3-relies_on-JBP1",
      "kind": "decoy",
-     "subject": "Sototo v. Gamenom Tax",
+     "subject": "Gamenom v. Sototo Tax",
      "relation": "relies_on",
      "object": "section 4 of the Tetre Administrative Tokraza Act",
      "spans": [
@@ -5875,12 +5875,12 @@
    "id": "v3-LAW-53",
    "title": "Divergent Paths in Intellectual Property: Employment Copyright and Patent Novelty",
    "issue": "The paper examines how the Tetre courts have interpreted the Tetre Intellectual Property Act regarding copyright ownership in employment contexts and the validity of patents based on novelty.",
-   "thesis": "The Tetre legal system applies strict statutory interpretations for copyright ownership under employment (Section 4) and patent validity (Section 31), leading to consistent outcomes in Zethi v. Gefeban Rogrol and Kegadram v. Dratrekra Nukrokor.",
+   "thesis": "The Tetre legal system applies strict statutory interpretations for copyright ownership under employment (Section 4) and patent validity (Section 31), leading to consistent outcomes in Rogrol v. Zethi Gefeban and Nukrokor v. Kegadram Dratrekra.",
    "facts": [
     {
      "id": "JCD1-relies_on-JCP1",
      "kind": "claim",
-     "subject": "Zethi v. Gefeban Rogrol",
+     "subject": "Rogrol v. Zethi Gefeban",
      "relation": "relies_on",
      "object": "section 4 of the Tetre Intellectual Property Act",
      "spans": [
@@ -5893,7 +5893,7 @@
     {
      "id": "JCD4-relies_on-JCP4",
      "kind": "claim",
-     "subject": "Kegadram v. Dratrekra Nukrokor",
+     "subject": "Nukrokor v. Kegadram Dratrekra",
      "relation": "relies_on",
      "object": "section 31 of the Tetre Intellectual Property Act",
      "spans": [
@@ -5923,7 +5923,7 @@
     {
      "id": "JCD1-relies_on-CP2",
      "kind": "decoy",
-     "subject": "Zethi v. Gefeban Rogrol",
+     "subject": "Rogrol v. Zethi Gefeban",
      "relation": "relies_on",
      "object": "section 12 of the Tetre Intellectual Property Act",
      "spans": [
@@ -5936,7 +5936,7 @@
     {
      "id": "JCD4-relies_on-CP3",
      "kind": "decoy",
-     "subject": "Kegadram v. Dratrekra Nukrokor",
+     "subject": "Nukrokor v. Kegadram Dratrekra",
      "relation": "relies_on",
      "object": "section 25 of the Tetre Intellectual Property Act",
      "spans": [
@@ -5949,7 +5949,7 @@
     {
      "id": "JCD3-relies_on-JCP4",
      "kind": "decoy",
-     "subject": "Viper v. Rozol Kogror",
+     "subject": "Viper v. Kogror Rozol",
      "relation": "relies_on",
      "object": "section 31 of the Tetre Intellectual Property Act",
      "spans": [

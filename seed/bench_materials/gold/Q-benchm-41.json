@@ -15,12 +15,12 @@
  "row_ids": [],
  "answer": {
   "status": "not_reported",
-  "why": "the Thagrogral Lab 2012 study reports on alloy Sapifin-2, not on alloy Brostothe-2",
+  "why": "the Thagrogral Lab 2012 study reports on alloy Stetrugel-6, not on alloy Brostothe-2",
   "columns": [],
   "table": []
  },
  "rows_without_card": 0,
- "notes": "the Thagrogral Lab 2012 study reports on alloy Sapifin-2, not on alloy Brostothe-2",
+ "notes": "the Thagrogral Lab 2012 study reports on alloy Stetrugel-6, not on alloy Brostothe-2",
  "spec": {
   "type": "near_miss",
   "key": [

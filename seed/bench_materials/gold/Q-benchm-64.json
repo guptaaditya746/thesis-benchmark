@@ -1,0 +1,40 @@
+{
+ "qid": "Q-benchm-64",
+ "domain": "bench_materials",
+ "type": "out_of_scope",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the Zekistam Lab 2026 study"
+  ],
+  "attr": "batches"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper mentions the Zekistam Lab 2026 study (a look-alike of the Zekistam Lab 2024 study)",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper mentions the Zekistam Lab 2026 study (a look-alike of the Zekistam Lab 2024 study)",
+ "spec": {
+  "type": "out_of_scope",
+  "key": [
+   "out_of_scope",
+   "S69",
+   "batches",
+   "hard"
+  ],
+  "level": "hard"
+ },
+ "wording": {
+  "template": "For the Zekistam Lab 2026 study, what number is reported for batches?",
+  "source": "template",
+  "text": "For the Zekistam Lab 2026 study, what number is reported for batches?"
+ },
+ "source": "pfbench"
+}

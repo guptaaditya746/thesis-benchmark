@@ -17,9 +17,9 @@
 ### Study
 | Name | Short names | Details |
 |---|---|---|
-| the Fesam 2025 study | Fesam 2025 | year: 2025; model: Razer-7B; benchmark: the Fenal-THAHEM benchmark; setting: few-shot, 5 examples; summary: re-runs the prompting setup from the 2022 study to verify the reported gains in translation quality |
-| the Brabebrol 2022 study | Brabebrol 2022 | year: 2022; model: Razer-7B; benchmark: the Fenal-THAHEM benchmark; setting: few-shot, 5 examples; summary: tests whether chain-of-thought prompting improves translation quality by forcing the model to align words before generating the target sentence |
-| the Brodin 2024 study | Brodin 2024 | year: 2024; model: Krakuvor-13B; benchmark: the Fenal-THAHEM benchmark; setting: zero-shot; summary: applies constrained beam search to ensure morphological consistency in the generated translations, comparing against standard beam search |
+| the Fesam 2025 study | Fesam 2025 | year: 2025; model: Razer-7B; benchmark: the Thahem-FENAL benchmark; setting: few-shot, 5 examples; summary: re-runs the prompting setup from the 2022 study to verify the reported gains in translation quality |
+| the Brabebrol 2022 study | Brabebrol 2022 | year: 2022; model: Razer-7B; benchmark: the Thahem-FENAL benchmark; setting: few-shot, 5 examples; summary: tests whether chain-of-thought prompting improves translation quality by forcing the model to align words before generating the target sentence |
+| the Brodin 2024 study | Brodin 2024 | year: 2024; model: Krakuvor-13B; benchmark: the Thahem-FENAL benchmark; setting: zero-shot; summary: applies constrained beam search to ensure morphological consistency in the generated translations, comparing against standard beam search |
 
 ## 3. Findings (data; state each in your own words)
 Result meanings: reported a gain from = the study reports that the method raised the model's score on the benchmark over the baseline; reported no gain from = the study reports no clear difference from the baseline score on the benchmark for the method; reported a drop with = the study reports that the method lowered the model's score on the benchmark below the baseline; failed to replicate = the study re-ran an earlier study's setup and did not get its reported result.

@@ -15,12 +15,12 @@
  "row_ids": [],
  "answer": {
   "status": "not_reported",
-  "why": "no paper reports the time to judgment of Nuveden v. Trokruver Publishing (its papers report: claimants, costs awarded, hearing days)",
+  "why": "no paper reports the time to judgment of Nuveden v. Trokruver Publishing (its papers report: claimants, costs awarded, damages awarded, hearing days)",
   "columns": [],
   "table": []
  },
  "rows_without_card": 0,
- "notes": "no paper reports the time to judgment of Nuveden v. Trokruver Publishing (its papers report: claimants, costs awarded, hearing days)",
+ "notes": "no paper reports the time to judgment of Nuveden v. Trokruver Publishing (its papers report: claimants, costs awarded, damages awarded, hearing days)",
  "spec": {
   "type": "absent",
   "key": [

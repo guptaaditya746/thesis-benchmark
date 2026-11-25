@@ -15,12 +15,12 @@
  "row_ids": [],
  "answer": {
   "status": "not_reported",
-  "why": "the Kretather 2023 study reports on Kabaso prompting, not on Thohethi retrieval",
+  "why": "the Kretather 2023 study reports on Ragrer decoding, not on Thohethi retrieval",
   "columns": [],
   "table": []
  },
  "rows_without_card": 0,
- "notes": "the Kretather 2023 study reports on Kabaso prompting, not on Thohethi retrieval",
+ "notes": "the Kretather 2023 study reports on Ragrer decoding, not on Thohethi retrieval",
  "spec": {
   "type": "near_miss",
   "key": [

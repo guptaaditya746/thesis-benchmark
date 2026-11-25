@@ -15,12 +15,12 @@
  "row_ids": [],
  "answer": {
   "status": "not_reported",
-  "why": "the DREBRABES-4 trial reports on katrogrestinib, not on katrogresgliflozin",
+  "why": "the DREBRABES-4 trial reports on potrocet, not on katrogresgliflozin",
   "columns": [],
   "table": []
  },
  "rows_without_card": 0,
- "notes": "the DREBRABES-4 trial reports on katrogrestinib, not on katrogresgliflozin",
+ "notes": "the DREBRABES-4 trial reports on potrocet, not on katrogresgliflozin",
  "spec": {
   "type": "near_miss",
   "key": [

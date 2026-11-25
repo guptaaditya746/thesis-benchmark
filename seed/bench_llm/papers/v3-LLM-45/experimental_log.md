@@ -11,9 +11,9 @@
 | Name | Short names | Details |
 |---|---|---|
 | the Neden 2023 study | Neden 2023 | year: 2023; model: Kemis-13B; benchmark: the Thabo-Topic benchmark; setting: zero-shot; summary: applies the retrieval-based context method to the 13B model, finding that adding retrieved sentences improves the distinctness of generated labels |
-| the Rotes 2022 study | Rotes 2022 | year: 2022; model: Sugetu-7B; benchmark: the Thabo-Topic benchmark; setting: zero-shot; summary: tests the phrase movis prompting method on the 7B model, reporting a significant improvement in topic coherence scores |
+| the Rotes 2022 study | Rotes 2022 | year: 2022; model: Sugetu-7B; benchmark: the Thabo-Topic benchmark; setting: zero-shot; summary: tests the phrase vubiren prompting method on the 7B model, reporting a significant improvement in topic coherence scores |
 | the Thevasor 2021 study | Thevasor 2021 | year: 2021; model: Sugetu-7B; benchmark: the Thabo-Topic benchmark; setting: zero-shot; summary: evaluates the baseline performance of the 7B model on topic coherence without any auxiliary methods |
-| the Stebroko 2024 study | Stebroko 2024 | year: 2024; model: Kemis-13B; benchmark: the Thabo-Topic benchmark; setting: zero-shot; summary: re-evaluates the phrase movis prompting method on the 13B model, reporting no clear gain over the baseline, contradicting earlier findings on smaller models |
+| the Stebroko 2024 study | Stebroko 2024 | year: 2024; model: Kemis-13B; benchmark: the Thabo-Topic benchmark; setting: zero-shot; summary: re-evaluates the phrase vubiren prompting method on the 13B model, reporting no clear gain over the baseline, contradicting earlier findings on smaller models |
 
 ### Method
 | Name | Short names | Details |

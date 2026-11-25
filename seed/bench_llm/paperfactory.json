@@ -6818,28 +6818,28 @@
   },
   {
    "id": "v3-LLM-46",
-   "title": "Divergent Outcomes in Keyword Movis: Graph Centrality vs. Statistical Baselines",
-   "issue": "The reliability of graph-based keyword movis methods compared to statistical baselines in zero-shot settings.",
-   "thesis": "While early studies suggest graph-based methods like Vubiren movis outperform statistical baselines, subsequent re-evaluations indicate that these gains may not be statistically significant, highlighting the instability of such methods in zero-shot scenarios.",
+   "title": "Divergent Outcomes in Keyword Vubiren: Graph Centrality vs. Statistical Baselines",
+   "issue": "The reliability of graph-based keyword vubiren methods compared to statistical baselines in zero-shot settings.",
+   "thesis": "While early studies suggest graph-based methods like Movis vubiren outperform statistical baselines, subsequent re-evaluations indicate that these gains may not be statistically significant, highlighting the instability of such methods in zero-shot scenarios.",
    "facts": [
     {
      "id": "JCS2-reports_gain-JCM2",
      "kind": "claim",
      "subject": "the Krasti 2022 study",
      "relation": "reports_gain",
-     "object": "Grikrapon rohir",
+     "object": "Rohir grikrapon",
      "spans": [
       [
-       670,
-       825
+       674,
+       829
       ],
       [
-       11191,
-       11331
+       11219,
+       11359
       ],
       [
-       12863,
-       13114
+       12891,
+       13142
       ]
      ]
     },
@@ -6848,19 +6848,19 @@
      "kind": "claim",
      "subject": "the Stuhas 2023 study",
      "relation": "reports_no_gain",
-     "object": "Vubiren movis",
+     "object": "Movis vubiren",
      "spans": [
       [
-       492,
-       669
+       496,
+       673
       ],
       [
-       9238,
-       9424
+       9264,
+       9450
       ],
       [
-       11042,
-       11189
+       11070,
+       11217
       ]
      ]
     },
@@ -6869,19 +6869,19 @@
      "kind": "decoy",
      "subject": "the Sedrin 2021 study",
      "relation": "reports_gain",
-     "object": "Vubiren movis",
+     "object": "Movis vubiren",
      "spans": [
       [
-       492,
-       669
+       496,
+       673
       ],
       [
-       9425,
-       9571
+       9451,
+       9597
       ],
       [
-       10857,
-       11041
+       10885,
+       11069
       ]
      ]
     },
@@ -6893,16 +6893,16 @@
      "object": "Sostathas ranking",
      "spans": [
       [
-       3200,
-       3340
+       3212,
+       3352
       ],
       [
-       10100,
-       10306
+       10126,
+       10332
       ],
       [
-       11461,
-       11662
+       11489,
+       11690
       ]
      ]
     },
@@ -6911,19 +6911,19 @@
      "kind": "decoy",
      "subject": "the Krasti 2022 study",
      "relation": "reports_gain",
-     "object": "Vubiren movis",
+     "object": "Movis vubiren",
      "spans": [
       [
-       8848,
-       8993
+       8874,
+       9019
       ],
       [
-       10615,
-       10748
+       10643,
+       10776
       ],
       [
-       12863,
-       13114
+       12891,
+       13142
       ]
      ]
     }

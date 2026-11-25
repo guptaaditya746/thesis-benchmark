@@ -1,0 +1,40 @@
+{
+ "qid": "Q-benchm-57",
+ "domain": "bench_medicine",
+ "type": "near_miss",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the DOPEL-5 trial",
+   "tukrapurtinib"
+  ]
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "the DOPEL-5 trial reports on katrogresgliflozin, not on tukrapurtinib, which its paper also names",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "the DOPEL-5 trial reports on katrogresgliflozin, not on tukrapurtinib, which its paper also names",
+ "spec": {
+  "type": "near_miss",
+  "key": [
+   "near_miss",
+   "TR4",
+   "T3",
+   "hard"
+  ],
+  "level": "hard"
+ },
+ "wording": {
+  "template": "What hazard ratio for the primary outcome did the DOPEL-5 trial report for tukrapurtinib, with its 95% confidence interval?",
+  "source": "template",
+  "text": "What hazard ratio for the primary outcome did the DOPEL-5 trial report for tukrapurtinib, with its 95% confidence interval?"
+ },
+ "source": "pfbench"
+}

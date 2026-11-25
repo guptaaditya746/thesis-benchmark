@@ -1,0 +1,40 @@
+{
+ "qid": "Q-benchm-59",
+ "domain": "bench_medicine",
+ "type": "near_miss",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the SIPEM-7 trial",
+   "dagostinib"
+  ]
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "the SIPEM-7 trial reports on lifostinib, not on dagostinib, which its paper also names",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "the SIPEM-7 trial reports on lifostinib, not on dagostinib, which its paper also names",
+ "spec": {
+  "type": "near_miss",
+  "key": [
+   "near_miss",
+   "CTR2",
+   "CT3",
+   "hard"
+  ],
+  "level": "hard"
+ },
+ "wording": {
+  "template": "What hazard ratio for the primary outcome did the SIPEM-7 trial report for dagostinib, with its 95% confidence interval?",
+  "source": "template",
+  "text": "What hazard ratio for the primary outcome did the SIPEM-7 trial report for dagostinib, with its 95% confidence interval?"
+ },
+ "source": "pfbench"
+}

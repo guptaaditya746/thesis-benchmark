@@ -1,0 +1,40 @@
+{
+ "qid": "Q-benchm-66",
+ "domain": "bench_materials",
+ "type": "out_of_scope",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the Padar Lab 2024 study"
+  ],
+  "attr": "gauge_length_mm"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper mentions the Padar Lab 2024 study (a look-alike of the Padar Lab 2022 study)",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper mentions the Padar Lab 2024 study (a look-alike of the Padar Lab 2022 study)",
+ "spec": {
+  "type": "out_of_scope",
+  "key": [
+   "out_of_scope",
+   "JCS5",
+   "gauge_length_mm",
+   "hard"
+  ],
+  "level": "hard"
+ },
+ "wording": {
+  "template": "For the Padar Lab 2024 study, what number is reported for gauge length?",
+  "source": "template",
+  "text": "For the Padar Lab 2024 study, what number is reported for gauge length?"
+ },
+ "source": "pfbench"
+}

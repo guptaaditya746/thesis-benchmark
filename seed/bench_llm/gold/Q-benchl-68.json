@@ -1,0 +1,40 @@
+{
+ "qid": "Q-benchl-68",
+ "domain": "bench_llm",
+ "type": "out_of_scope",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the Mopel 2027 study"
+  ],
+  "attr": "annotators"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper mentions the Mopel 2027 study (a look-alike of the Mopel 2025 study)",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper mentions the Mopel 2027 study (a look-alike of the Mopel 2025 study)",
+ "spec": {
+  "type": "out_of_scope",
+  "key": [
+   "out_of_scope",
+   "S67",
+   "annotators",
+   "hard"
+  ],
+  "level": "hard"
+ },
+ "wording": {
+  "template": "For the Mopel 2027 study, what number is reported for annotators?",
+  "source": "template",
+  "text": "For the Mopel 2027 study, what number is reported for annotators?"
+ },
+ "source": "pfbench"
+}

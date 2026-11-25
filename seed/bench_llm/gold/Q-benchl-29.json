@@ -1,10 +1,10 @@
 {
  "qid": "Q-benchl-29",
  "domain": "bench_llm",
- "type": "absent",
+ "type": "lookup",
  "split": "test",
- "answerable": false,
- "status": "not_reported",
+ "answerable": true,
+ "status": "answered",
  "slots": {
   "subject": [
    "the Vapadre 2022 study"
@@ -12,17 +12,28 @@
   "attr": "seeds"
  },
  "open_columns": [],
- "row_ids": [],
+ "row_ids": [
+  "v2-R-llm-04-05"
+ ],
  "answer": {
-  "status": "not_reported",
-  "why": "no paper reports the seeds of the Vapadre 2022 study (its papers report: annotators, compute, models compared, test items)",
   "columns": [],
-  "table": []
+  "table": [
+   {
+    "row": "v2-R-llm-04-05",
+    "paper": "v2-LLM-43",
+    "papers": [
+     "v2-LLM-43"
+    ],
+    "cells": {},
+    "value": "1",
+    "unit": "n"
+   }
+  ]
  },
  "rows_without_card": 0,
- "notes": "no paper reports the seeds of the Vapadre 2022 study (its papers report: annotators, compute, models compared, test items)",
+ "notes": "",
  "spec": {
-  "type": "absent",
+  "type": "lookup",
   "key": [
    "absent",
    "CS2",

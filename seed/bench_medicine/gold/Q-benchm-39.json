@@ -15,12 +15,12 @@
  "row_ids": [],
  "answer": {
   "status": "not_reported",
-  "why": "the MOKEBEL-5 trial reports on tukrapurtinib, not on gredrertinib",
+  "why": "the MOKEBEL-5 trial reports on potrogliflozin, not on gredrertinib",
   "columns": [],
   "table": []
  },
  "rows_without_card": 0,
- "notes": "the MOKEBEL-5 trial reports on tukrapurtinib, not on gredrertinib",
+ "notes": "the MOKEBEL-5 trial reports on potrogliflozin, not on gredrertinib",
  "spec": {
   "type": "near_miss",
   "key": [

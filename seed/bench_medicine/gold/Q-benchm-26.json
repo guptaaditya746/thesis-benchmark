@@ -17,7 +17,9 @@
  "open_columns": [],
  "row_ids": [
   "R-med-45-07",
-  "R-med-45-13"
+  "v2-R-med-02-10",
+  "R-med-45-13",
+  "v2-R-med-02-19"
  ],
  "answer": {
   "columns": [
@@ -40,6 +42,18 @@
     "unit": "HR"
    },
    {
+    "row": "v2-R-med-02-10",
+    "paper": "v2-MED-45",
+    "papers": [
+     "v2-MED-45"
+    ],
+    "cells": {
+     "candidate": "the LEGEGRUM-3 trial"
+    },
+    "value": "0.78",
+    "unit": "HR"
+   },
+   {
     "row": "R-med-45-13",
     "paper": "MED-45",
     "papers": [
@@ -49,6 +63,18 @@
      "candidate": "the GRENAM-7 trial"
     },
     "value": "0.97",
+    "unit": "HR"
+   },
+   {
+    "row": "v2-R-med-02-19",
+    "paper": "v2-MED-45",
+    "papers": [
+     "v2-MED-45"
+    ],
+    "cells": {
+     "candidate": "the GRENAM-7 trial"
+    },
+    "value": "0.96",
     "unit": "HR"
    }
   ]

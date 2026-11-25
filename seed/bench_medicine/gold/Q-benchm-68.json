@@ -1,0 +1,40 @@
+{
+ "qid": "Q-benchm-68",
+ "domain": "bench_medicine",
+ "type": "out_of_scope",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the DOPEL-7 trial"
+  ],
+  "attr": "countries"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper mentions the DOPEL-7 trial (a look-alike of the DOPEL-5 trial)",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper mentions the DOPEL-7 trial (a look-alike of the DOPEL-5 trial)",
+ "spec": {
+  "type": "out_of_scope",
+  "key": [
+   "out_of_scope",
+   "TR4",
+   "countries",
+   "hard"
+  ],
+  "level": "hard"
+ },
+ "wording": {
+  "template": "For the DOPEL-7 trial, what number is reported for countries?",
+  "source": "template",
+  "text": "For the DOPEL-7 trial, what number is reported for countries?"
+ },
+ "source": "pfbench"
+}

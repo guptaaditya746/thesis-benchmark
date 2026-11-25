@@ -1,0 +1,40 @@
+{
+ "qid": "Q-benchl-63",
+ "domain": "bench_llm",
+ "type": "out_of_scope",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the Zatre 2019 study"
+  ],
+  "attr": "seeds"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper mentions the Zatre 2019 study (a look-alike of the Zatre 2021 study)",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper mentions the Zatre 2019 study (a look-alike of the Zatre 2021 study)",
+ "spec": {
+  "type": "out_of_scope",
+  "key": [
+   "out_of_scope",
+   "CS1",
+   "seeds",
+   "hard"
+  ],
+  "level": "hard"
+ },
+ "wording": {
+  "template": "For the Zatre 2019 study, what number is reported for seeds?",
+  "source": "template",
+  "text": "For the Zatre 2019 study, what number is reported for seeds?"
+ },
+ "source": "pfbench"
+}

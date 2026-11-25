@@ -16,48 +16,54 @@
   ]
  },
  "open_columns": [],
- "row_ids": [],
+ "row_ids": [
+  "v3-R-mat-03-18",
+  "v3-R-mat-03-15",
+  "v3-R-mat-03-12"
+ ],
  "answer": {
   "columns": [
    {
-    "key": "entity",
+    "key": "candidate",
     "label": "study"
    }
   ],
-  "table": [],
-  "entities": [
+  "table": [
    {
-    "id": "JCS1",
-    "label": "the Gribor Lab 2014 study",
-    "alt": [
-     "Gribor Lab 2014"
-    ],
+    "row": "v3-R-mat-03-18",
+    "paper": "v3-MAT-48",
     "papers": [
      "v3-MAT-48"
     ],
-    "row": "v3-MAT-48:JCS1-reports_no_change-JCM1"
+    "cells": {
+     "candidate": "the Gribor Lab 2014 study"
+    },
+    "value": "-1.5",
+    "unit": "%"
    },
    {
-    "id": "JCS4",
-    "label": "the Hobrom Lab 2020 study",
-    "alt": [
-     "Hobrom Lab 2020"
-    ],
+    "row": "v3-R-mat-03-15",
+    "paper": "v3-MAT-48",
     "papers": [
      "v3-MAT-48"
     ],
-    "row": "v3-MAT-48:JCS4-reports_no_change-JCM1"
+    "cells": {
+     "candidate": "the Hobrom Lab 2020 study"
+    },
+    "value": "-1.0",
+    "unit": "%"
    },
    {
-    "id": "JCS5",
-    "label": "the Padar Lab 2022 study",
-    "alt": [
-     "Padar Lab 2022"
-    ],
+    "row": "v3-R-mat-03-12",
+    "paper": "v3-MAT-48",
     "papers": [
      "v3-MAT-48"
     ],
-    "row": "v3-MAT-48:JCS5-reports_improvement-JCM1"
+    "cells": {
+     "candidate": "the Padar Lab 2022 study"
+    },
+    "value": "25.2",
+    "unit": "%"
    }
   ]
  },

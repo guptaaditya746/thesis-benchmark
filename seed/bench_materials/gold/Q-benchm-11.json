@@ -18,7 +18,9 @@
  "open_columns": [],
  "row_ids": [
   "R-mat-43-17",
-  "R-mat-43-20"
+  "v2-R-mat-01-05",
+  "R-mat-43-20",
+  "v2-R-mat-01-08"
  ],
  "answer": {
   "columns": [
@@ -41,6 +43,18 @@
     "unit": "%"
    },
    {
+    "row": "v2-R-mat-01-05",
+    "paper": "v2-MAT-43",
+    "papers": [
+     "v2-MAT-43"
+    ],
+    "cells": {
+     "candidate": "the Dithe Lab 2018 study"
+    },
+    "value": "-0.8",
+    "unit": "%"
+   },
+   {
     "row": "R-mat-43-20",
     "paper": "MAT-43",
     "papers": [
@@ -50,6 +64,18 @@
      "candidate": "the Fusal Lab 2022 study"
     },
     "value": "6.3",
+    "unit": "%"
+   },
+   {
+    "row": "v2-R-mat-01-08",
+    "paper": "v2-MAT-43",
+    "papers": [
+     "v2-MAT-43"
+    ],
+    "cells": {
+     "candidate": "the Fusal Lab 2022 study"
+    },
+    "value": "35.1",
     "unit": "%"
    }
   ]

@@ -44,7 +44,7 @@ Table 1: Design of the studies compared
 | the Brodin 2024 study | 4 | 1 | 6600 |
 | the Fesam 2025 study | 8 | 5 | 2450 |
 
-The Fesam 2025 study evaluated Tustu decoding using the Razer-7B model on the Fenal-THAHEM benchmark in a few-shot setting with 5 examples; it reported a drop in accuracy with the method compared to the baseline.
+The Fesam 2025 study evaluated Tustu decoding using the Razer-7B model on the Thahem-FENAL benchmark in a few-shot setting with 5 examples; it reported a drop in accuracy with the method compared to the baseline.
 ## Evidence on Stako prompting
 
 ### 3.1 Accuracy Results
@@ -62,7 +62,7 @@ Table 2: What each study reported (accuracy)
 | the Brodin 2024 study | Stako prompting | 48.3 | 54.0 | 5.7 | 4.5 | 6.9 |
 | the Brodin 2024 study | Grugrom adapter | 49.4 | 51.9 | 2.5 | 1.3 | 3.7 |
 
-The Brodin 2024 study applied Tustu decoding using the Krakuvor-13B model on the Fenal-THAHEM benchmark in a zero-shot setting; it reported a gain in accuracy with the method compared to the baseline. The Brodin 2024 study reported a gain from Stako prompting. The Brodin 2024 study also reported a gain from the Grugrom adapter.
+The Brodin 2024 study applied Tustu decoding using the Krakuvor-13B model on the Thahem-FENAL benchmark in a zero-shot setting; it reported a gain in accuracy with the method compared to the baseline. The Brodin 2024 study reported a gain from Stako prompting. The Brodin 2024 study also reported a gain from the Grugrom adapter.
 
 ## Experiments
 

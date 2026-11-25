@@ -1,0 +1,42 @@
+{
+ "qid": "Q-benchl-55",
+ "domain": "bench_law",
+ "type": "near_miss",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "Bulen v. Krodran Software",
+   "Tetre District Court"
+  ],
+  "attr": "claimants"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "Bulen v. Krodran Software was decided by the Tetre Court of Appeal, not the Tetre District Court, which decided another decision in its paper",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "Bulen v. Krodran Software was decided by the Tetre Court of Appeal, not the Tetre District Court, which decided another decision in its paper",
+ "spec": {
+  "type": "near_miss",
+  "key": [
+   "near_miss",
+   "JCD5",
+   "claimants",
+   "C1",
+   "hard"
+  ],
+  "level": "hard"
+ },
+ "wording": {
+  "template": "In Bulen v. Krodran Software before the Tetre District Court, what number is reported for claimants?",
+  "source": "template",
+  "text": "In Bulen v. Krodran Software before the Tetre District Court, what number is reported for claimants?"
+ },
+ "source": "pfbench"
+}

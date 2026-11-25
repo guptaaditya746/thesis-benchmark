@@ -15,12 +15,12 @@
  "row_ids": [],
  "answer": {
   "status": "not_reported",
-  "why": "no paper reports the run-in period of the SIPEM-7 trial (its papers report: countries, mean age, patients randomised, study sites)",
+  "why": "no paper reports the run-in period of the SIPEM-7 trial (its papers report: countries, follow-up, mean age, patients randomised, study sites)",
   "columns": [],
   "table": []
  },
  "rows_without_card": 0,
- "notes": "no paper reports the run-in period of the SIPEM-7 trial (its papers report: countries, mean age, patients randomised, study sites)",
+ "notes": "no paper reports the run-in period of the SIPEM-7 trial (its papers report: countries, follow-up, mean age, patients randomised, study sites)",
  "spec": {
   "type": "absent",
   "key": [

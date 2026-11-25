@@ -1,0 +1,60 @@
+{
+ "qid": "Q-benchm-53",
+ "domain": "bench_materials",
+ "type": "conflict",
+ "split": "test",
+ "answerable": true,
+ "status": "answered",
+ "slots": {
+  "subject": [
+   "the Stolir Lab 2018 study"
+  ],
+  "attr": "test_temperature_C"
+ },
+ "open_columns": [],
+ "row_ids": [
+  "R-mat-45-10",
+  "v2-R-mat-04-06"
+ ],
+ "answer": {
+  "columns": [],
+  "table": [
+   {
+    "row": "R-mat-45-10",
+    "paper": "MAT-45",
+    "papers": [
+     "MAT-45"
+    ],
+    "cells": {},
+    "value": "800",
+    "unit": "°C"
+   },
+   {
+    "row": "v2-R-mat-04-06",
+    "paper": "v2-MAT-45",
+    "papers": [
+     "v2-MAT-45"
+    ],
+    "cells": {},
+    "value": "400",
+    "unit": "°C"
+   }
+  ]
+ },
+ "rows_without_card": 0,
+ "notes": "",
+ "spec": {
+  "type": "conflict",
+  "key": [
+   "conflict",
+   "CS3",
+   "test_temperature_C"
+  ]
+ },
+ "wording": {
+  "template": "Do the papers agree about the test temperature of the Stolir Lab 2018 study? What does each one report?",
+  "source": "template",
+  "text": "Do the papers agree about the test temperature of the Stolir Lab 2018 study? What does each one report?"
+ },
+ "source": "pfbench"
+}

@@ -1,0 +1,40 @@
+{
+ "qid": "Q-benchl-60",
+ "domain": "bench_llm",
+ "type": "near_miss",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the Bitor 2026 study",
+   "Thetran prompting"
+  ]
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "the Bitor 2026 study reports on Kabaso prompting, not on Thetran prompting, which its paper also names",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "the Bitor 2026 study reports on Kabaso prompting, not on Thetran prompting, which its paper also names",
+ "spec": {
+  "type": "near_miss",
+  "key": [
+   "near_miss",
+   "S72",
+   "M2",
+   "hard"
+  ],
+  "level": "hard"
+ },
+ "wording": {
+  "template": "What change in accuracy (percentage points) did the Bitor 2026 study report for Thetran prompting, with its 95% confidence interval?",
+  "source": "template",
+  "text": "What change in accuracy (percentage points) did the Bitor 2026 study report for Thetran prompting, with its 95% confidence interval?"
+ },
+ "source": "pfbench"
+}

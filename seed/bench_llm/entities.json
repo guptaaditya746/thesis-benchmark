@@ -1705,9 +1705,9 @@
  },
  "JAB1": {
   "kind": "benchmark",
-  "label": "the Fenal-THAHEM benchmark",
+  "label": "the Thahem-FENAL benchmark",
   "alt": [
-   "Fenal-THAHEM"
+   "Thahem-FENAL"
   ],
   "attrs": {
    "task": "neural machine translation",
@@ -1976,9 +1976,9 @@
  },
  "JCM1": {
   "kind": "method",
-  "label": "Vubiren movis",
+  "label": "Movis vubiren",
   "alt": [
-   "Vubiren"
+   "Movis"
   ],
   "attrs": {
    "family": "graph-based",
@@ -1987,9 +1987,9 @@
  },
  "JCM2": {
   "kind": "method",
-  "label": "Grikrapon rohir",
+  "label": "Rohir grikrapon",
   "alt": [
-   "Grikrapon"
+   "Rohir"
   ],
   "attrs": {
    "family": "neural",
@@ -2031,9 +2031,9 @@
  },
  "JCB1": {
   "kind": "benchmark",
-  "label": "the Brizum-THAVAN benchmark",
+  "label": "the Thavan-BRIZUM benchmark",
   "alt": [
-   "Brizum-THAVAN"
+   "Thavan-BRIZUM"
   ],
   "attrs": {
    "task": "single-document keyword extraction",

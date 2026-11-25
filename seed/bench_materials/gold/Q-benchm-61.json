@@ -1,0 +1,40 @@
+{
+ "qid": "Q-benchm-61",
+ "domain": "bench_materials",
+ "type": "near_miss",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the Zekistam Lab 2024 study",
+   "alloy Stetrugel-6"
+  ]
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "the Zekistam Lab 2024 study reports on coating Kogal-8, not on alloy Stetrugel-6, which its paper also names",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "the Zekistam Lab 2024 study reports on coating Kogal-8, not on alloy Stetrugel-6, which its paper also names",
+ "spec": {
+  "type": "near_miss",
+  "key": [
+   "near_miss",
+   "S69",
+   "M1",
+   "hard"
+  ],
+  "level": "hard"
+ },
+ "wording": {
+  "template": "What change in the tested property relative to the reference (%, positive = better) did the Zekistam Lab 2024 study report for alloy Stetrugel-6, with its 95% confidence interval?",
+  "source": "template",
+  "text": "What change in the tested property relative to the reference (%, positive = better) did the Zekistam Lab 2024 study report for alloy Stetrugel-6, with its 95% confidence interval?"
+ },
+ "source": "pfbench"
+}

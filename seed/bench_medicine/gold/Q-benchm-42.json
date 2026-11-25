@@ -15,12 +15,12 @@
  "row_ids": [],
  "answer": {
   "status": "not_reported",
-  "why": "the RATHIRA-6 trial reports on drebrabestinib, not on krethebrutinib",
+  "why": "the RATHIRA-6 trial reports on tukrapurtinib, not on krethebrutinib",
   "columns": [],
   "table": []
  },
  "rows_without_card": 0,
- "notes": "the RATHIRA-6 trial reports on drebrabestinib, not on krethebrutinib",
+ "notes": "the RATHIRA-6 trial reports on tukrapurtinib, not on krethebrutinib",
  "spec": {
   "type": "near_miss",
   "key": [

@@ -1,0 +1,40 @@
+{
+ "qid": "Q-benchm-67",
+ "domain": "bench_medicine",
+ "type": "out_of_scope",
+ "split": "test",
+ "answerable": false,
+ "status": "not_reported",
+ "slots": {
+  "subject": [
+   "the NAZOTO-12 trial"
+  ],
+  "attr": "mean_age"
+ },
+ "open_columns": [],
+ "row_ids": [],
+ "answer": {
+  "status": "not_reported",
+  "why": "no paper mentions the NAZOTO-12 trial (a look-alike of the NAZOTO-9 trial)",
+  "columns": [],
+  "table": []
+ },
+ "rows_without_card": 0,
+ "notes": "no paper mentions the NAZOTO-12 trial (a look-alike of the NAZOTO-9 trial)",
+ "spec": {
+  "type": "out_of_scope",
+  "key": [
+   "out_of_scope",
+   "ATR2",
+   "mean_age",
+   "hard"
+  ],
+  "level": "hard"
+ },
+ "wording": {
+  "template": "For the NAZOTO-12 trial, what number is reported for mean age?",
+  "source": "template",
+  "text": "For the NAZOTO-12 trial, what number is reported for mean age?"
+ },
+ "source": "pfbench"
+}
