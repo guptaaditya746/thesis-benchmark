@@ -1,0 +1,20 @@
+{
+ "what": "Notes for the Part F report on writer precision (blind read-back, Part C), agreed with Aditya on 27 Nov 2026",
+ "terms": {"decoy": "distractor (true near-miss fact): a true fact the paper states beside a claim, same relation, one entity different; stating it is planned"},
+ "writer_precision": {
+  "report_as": "lower bound: 95.1% [94.6%, 95.5%] (8876 / 9337, exact 95% interval), all four domains pooled",
+  "why_lower_bound": "code-found matching misses (105) are counted as planned; free-text (add_custom) matching misses are found only by hand and stay counted as possible invented",
+  "as_matched_by_code": "93.9% [93.4%, 94.4%] (8771 / 9337)",
+  "source": "seed/bench_*/readback.json: matching_misses; python -m paperfactory.readback --pool"
+ },
+ "hand_check": {
+  "sheet": "seed/bench_readback_handcheck_seedcheck.csv (40 possible invented items) and seed/bench_readback_handcheck.csv",
+  "labeller": "Claude (not a human)",
+  "seed_labels": "all 40 'extra, consistent' (none contradicts the seed)",
+  "planned_misses": ["rb-0006", "rb-0007", "rb-0009", "rb-0011", "rb-0014", "rb-0015", "rb-0018", "rb-0027", "rb-0033", "rb-0035", "rb-0041", "rb-0046"],
+  "planned_misses_count": "12 of 40",
+  "rule_found": "10 of 12 (all but the free-text rb-0035, rb-0041); no false flags among the 40",
+  "haiku_first_pass": "missed every planned distractor (ignored the claim/distractor role); not used as the hand check"
+ },
+ "main_cause_of_matching_misses": "vague study references in place of the study's name: 'the 2023 studies', 'the four studies', 'recent studies', 'one line of research', 'another few-shot report', 'a trial from 2024' (6 of the 12)"
+}
