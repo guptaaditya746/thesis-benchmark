@@ -113,6 +113,2847 @@
    }
   },
   "note": "right value, wrong thing (another subject's place with the same value); 'yes' is a verifier error. Tests the verifier only: code-made spans never see it",
-  "accepted": []
+  "accepted": [],
+  "rule": "current (26 Nov 2026): dropped a place when the fact's subject is named anywhere the verifier sees it (passage with column headers, and context)"
+ },
+ "hard_controls_v1": {
+  "candidates": 266,
+  "items": 100,
+  "no": 100,
+  "yes": 0,
+  "no_answer": 0,
+  "by_writer": {
+   "same_model": {
+    "items": 70,
+    "no": 70,
+    "yes": 0,
+    "no_answer": 0
+   },
+   "other_model": {
+    "items": 30,
+    "no": 30,
+    "yes": 0,
+    "no_answer": 0
+   }
+  },
+  "note": "right value, wrong thing (another subject's place with the same value); 'yes' is a verifier error. Tests the verifier only: code-made spans never see it",
+  "accepted": [],
+  "rule": "first run (26 Nov 2026): dropped a place when the fact's subject is named in its sentence or in the cells of its table row",
+  "why_replaced": "v1 made false controls: in sideways tables (one column per case or study) the subject is named in the column header, so the passage did state the fact and 'yes' was right. v1 counted 13 'yes' of 400; most were such false controls; v2 dropped them"
+ },
+ "error_rates": {
+  "wrong_number_control": {
+   "errors": 0,
+   "n": 177,
+   "rate": 0.0,
+   "ci95_exact": [
+    0.0,
+    0.0206
+   ]
+  },
+  "hard_control": {
+   "errors": 0,
+   "n": 100,
+   "rate": 0.0,
+   "ci95_exact": [
+    0.0,
+    0.0362
+   ]
+  },
+  "hard_control_v1": {
+   "errors": 0,
+   "n": 100,
+   "rate": 0.0,
+   "ci95_exact": [
+    0.0,
+    0.0362
+   ]
+  }
+ },
+ "code_audit": {
+  "note": "judge = the verifier (its own error on hard controls: see verifier_error_quote); a table cell is judged as the marked cell, not the whole row",
+  "collision": {
+   "errors": 21,
+   "n": 232,
+   "rate": 0.0905,
+   "ci95_exact": [
+    0.0569,
+    0.135
+   ],
+   "no_answer": 0,
+   "by_method": {
+    "several+name": {
+     "errors": 21,
+     "n": 232,
+     "rate": 0.0905,
+     "ci95_exact": [
+      0.0569,
+      0.135
+     ],
+     "no_answer": 0
+    }
+   }
+  },
+  "several_name_random": {
+   "errors": 6,
+   "n": 100,
+   "rate": 0.06,
+   "ci95_exact": [
+    0.0223,
+    0.126
+   ],
+   "no_answer": 0,
+   "of": 992
+  },
+  "collision_spans": [
+   {
+    "paper": "MAT-01",
+    "fact": "R-mat-01-01",
+    "found_by": "several+name",
+    "span_text": "Specimen gauge length (mm): 50",
+    "answer": true,
+    "collides_with": [
+     "R-mat-01-06"
+    ]
+   },
+   {
+    "paper": "MAT-01",
+    "fact": "R-mat-01-01",
+    "found_by": "several+name",
+    "span_text": "The Brudes Lab 2024 study and the Megrekron Lab 2021 study each used a 50 mm gauge length, while the Thagrogral Lab 2012 study and the Zekistam Lab 2024 study each used 10 mm.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-01-06"
+    ]
+   },
+   {
+    "paper": "MAT-01",
+    "fact": "R-mat-01-02",
+    "found_by": "several+name",
+    "span_text": "Production batches (batches): 5",
+    "answer": true,
+    "collides_with": [
+     "R-mat-01-18"
+    ]
+   },
+   {
+    "paper": "MAT-01",
+    "fact": "R-mat-01-02",
+    "found_by": "several+name",
+    "span_text": "Batch counts are 4 or 5 across the studies, and the Brudes Lab 2024 study is the only one with 5 batches.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-01-18"
+    ]
+   },
+   {
+    "paper": "MAT-01",
+    "fact": "R-mat-01-06",
+    "found_by": "several+name",
+    "span_text": "Specimen gauge length (mm): 50",
+    "answer": true,
+    "collides_with": [
+     "R-mat-01-01"
+    ]
+   },
+   {
+    "paper": "MAT-01",
+    "fact": "R-mat-01-06",
+    "found_by": "several+name",
+    "span_text": "The Brudes Lab 2024 study and the Megrekron Lab 2021 study each used a 50 mm gauge length, while the Thagrogral Lab 2012 study and the Zekistam Lab 2024 study each used 10 mm.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-01-01"
+    ]
+   },
+   {
+    "paper": "MAT-01",
+    "fact": "R-mat-01-07",
+    "found_by": "several+name",
+    "span_text": "Production batches (batches): 4",
+    "answer": true,
+    "collides_with": [
+     "R-mat-01-12",
+     "R-mat-01-17",
+     "R-mat-01-26"
+    ]
+   },
+   {
+    "paper": "MAT-01",
+    "fact": "R-mat-01-07",
+    "found_by": "several+name",
+    "span_text": "95% CI upper bound (%): 4.0",
+    "answer": false,
+    "collides_with": [
+     "R-mat-01-12",
+     "R-mat-01-17",
+     "R-mat-01-26"
+    ]
+   },
+   {
+    "paper": "MAT-01",
+    "fact": "R-mat-01-08",
+    "found_by": "several+name",
+    "span_text": "Specimens per condition (n): 8",
+    "answer": true,
+    "collides_with": [
+     "R-mat-01-14",
+     "R-mat-01-19"
+    ]
+   },
+   {
+    "paper": "MAT-01",
+    "fact": "R-mat-01-11",
+    "found_by": "several+name",
+    "span_text": "Specimen gauge length (mm): 10",
+    "answer": true,
+    "collides_with": [
+     "R-mat-01-16"
+    ]
+   },
+   {
+    "paper": "MAT-01",
+    "fact": "R-mat-01-11",
+    "found_by": "several+name",
+    "span_text": "The Brudes Lab 2024 study and the Megrekron Lab 2021 study each used a 50 mm gauge length, while the Thagrogral Lab 2012 study and the Zekistam Lab 2024 study each used 10 mm.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-01-16"
+    ]
+   },
+   {
+    "paper": "MAT-01",
+    "fact": "R-mat-01-12",
+    "found_by": "several+name",
+    "span_text": "Production batches (batches): 4",
+    "answer": true,
+    "collides_with": [
+     "R-mat-01-07",
+     "R-mat-01-17",
+     "R-mat-01-26"
+    ]
+   },
+   {
+    "paper": "MAT-01",
+    "fact": "R-mat-01-14",
+    "found_by": "several+name",
+    "span_text": "Hold time (h): 8",
+    "answer": true,
+    "collides_with": [
+     "R-mat-01-08",
+     "R-mat-01-19"
+    ]
+   },
+   {
+    "paper": "MAT-01",
+    "fact": "R-mat-01-16",
+    "found_by": "several+name",
+    "span_text": "Specimen gauge length (mm): 10",
+    "answer": true,
+    "collides_with": [
+     "R-mat-01-11"
+    ]
+   },
+   {
+    "paper": "MAT-01",
+    "fact": "R-mat-01-16",
+    "found_by": "several+name",
+    "span_text": "The Brudes Lab 2024 study and the Megrekron Lab 2021 study each used a 50 mm gauge length, while the Thagrogral Lab 2012 study and the Zekistam Lab 2024 study each used 10 mm.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-01-11"
+    ]
+   },
+   {
+    "paper": "MAT-01",
+    "fact": "R-mat-01-17",
+    "found_by": "several+name",
+    "span_text": "Production batches (batches): 4",
+    "answer": true,
+    "collides_with": [
+     "R-mat-01-07",
+     "R-mat-01-12",
+     "R-mat-01-26"
+    ]
+   },
+   {
+    "paper": "MAT-01",
+    "fact": "R-mat-01-18",
+    "found_by": "several+name",
+    "span_text": "Specimens per condition (n): 5",
+    "answer": true,
+    "collides_with": [
+     "R-mat-01-02"
+    ]
+   },
+   {
+    "paper": "MAT-01",
+    "fact": "R-mat-01-19",
+    "found_by": "several+name",
+    "span_text": "Hold time (h): 8",
+    "answer": true,
+    "collides_with": [
+     "R-mat-01-08",
+     "R-mat-01-14"
+    ]
+   },
+   {
+    "paper": "MAT-01",
+    "fact": "R-mat-01-24",
+    "found_by": "several+name",
+    "span_text": "Estimate (%): 0.0",
+    "answer": true,
+    "collides_with": [
+     "R-mat-01-39",
+     "R-mat-01-42"
+    ]
+   },
+   {
+    "paper": "MAT-01",
+    "fact": "R-mat-01-26",
+    "found_by": "several+name",
+    "span_text": "95% CI upper bound (%): 4.0",
+    "answer": true,
+    "collides_with": [
+     "R-mat-01-07",
+     "R-mat-01-12",
+     "R-mat-01-17"
+    ]
+   },
+   {
+    "paper": "MAT-01",
+    "fact": "R-mat-01-39",
+    "found_by": "several+name",
+    "span_text": "Pooling the three studies that tested Bumom-7 gives a pooled change of -0.0 % (95% CI -2.3 % to 2.3 %; heterogeneity I² 0.0 %).",
+    "answer": true,
+    "collides_with": [
+     "R-mat-01-24",
+     "R-mat-01-42"
+    ]
+   },
+   {
+    "paper": "MAT-01",
+    "fact": "R-mat-01-39",
+    "found_by": "several+name",
+    "span_text": "Estimate (%): -0.0",
+    "answer": true,
+    "collides_with": [
+     "R-mat-01-24",
+     "R-mat-01-42"
+    ]
+   },
+   {
+    "paper": "MAT-01",
+    "fact": "R-mat-01-39",
+    "found_by": "several+name",
+    "span_text": "Estimate (%): 0.0",
+    "answer": true,
+    "collides_with": [
+     "R-mat-01-24",
+     "R-mat-01-42"
+    ]
+   },
+   {
+    "paper": "MAT-01",
+    "fact": "R-mat-01-39",
+    "found_by": "several+name",
+    "span_text": "The pooled inverse-variance estimate for coating Bumom-7 over three studies is -0.0 % (95% CI -2.3 % to 2.3 %), with heterogeneity I² of 0.0 %.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-01-24",
+     "R-mat-01-42"
+    ]
+   },
+   {
+    "paper": "MAT-01",
+    "fact": "R-mat-01-42",
+    "found_by": "several+name",
+    "span_text": "Pooling the three studies that tested Bumom-7 gives a pooled change of -0.0 % (95% CI -2.3 % to 2.3 %; heterogeneity I² 0.0 %).",
+    "answer": true,
+    "collides_with": [
+     "R-mat-01-24",
+     "R-mat-01-39"
+    ]
+   },
+   {
+    "paper": "MAT-01",
+    "fact": "R-mat-01-42",
+    "found_by": "several+name",
+    "span_text": "Estimate (%): -0.0",
+    "answer": false,
+    "collides_with": [
+     "R-mat-01-24",
+     "R-mat-01-39"
+    ]
+   },
+   {
+    "paper": "MAT-01",
+    "fact": "R-mat-01-42",
+    "found_by": "several+name",
+    "span_text": "Estimate (%): 0.0",
+    "answer": true,
+    "collides_with": [
+     "R-mat-01-24",
+     "R-mat-01-39"
+    ]
+   },
+   {
+    "paper": "MAT-01",
+    "fact": "R-mat-01-42",
+    "found_by": "several+name",
+    "span_text": "The pooled inverse-variance estimate for coating Bumom-7 over three studies is -0.0 % (95% CI -2.3 % to 2.3 %), with heterogeneity I² of 0.0 %.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-01-24",
+     "R-mat-01-39"
+    ]
+   },
+   {
+    "paper": "MAT-02",
+    "fact": "R-mat-02-03",
+    "found_by": "several+name",
+    "span_text": "Production batches (batches): 3",
+    "answer": true,
+    "collides_with": [
+     "R-mat-02-08",
+     "R-mat-02-20"
+    ]
+   },
+   {
+    "paper": "MAT-02",
+    "fact": "R-mat-02-03",
+    "found_by": "several+name",
+    "span_text": "Production batches (batches): 3",
+    "answer": true,
+    "collides_with": [
+     "R-mat-02-08",
+     "R-mat-02-20"
+    ]
+   },
+   {
+    "paper": "MAT-02",
+    "fact": "R-mat-02-05",
+    "found_by": "several+name",
+    "span_text": "Samples tested (n): 5",
+    "answer": true,
+    "collides_with": [
+     "R-mat-02-13",
+     "R-mat-02-15"
+    ]
+   },
+   {
+    "paper": "MAT-02",
+    "fact": "R-mat-02-05",
+    "found_by": "several+name",
+    "span_text": "Samples tested (n): 5",
+    "answer": true,
+    "collides_with": [
+     "R-mat-02-13",
+     "R-mat-02-15"
+    ]
+   },
+   {
+    "paper": "MAT-02",
+    "fact": "R-mat-02-08",
+    "found_by": "several+name",
+    "span_text": "Production batches (batches): 3",
+    "answer": true,
+    "collides_with": [
+     "R-mat-02-03",
+     "R-mat-02-20"
+    ]
+   },
+   {
+    "paper": "MAT-02",
+    "fact": "R-mat-02-11",
+    "found_by": "several+name",
+    "span_text": "Dwell time (h): 8",
+    "answer": true,
+    "collides_with": [
+     "R-mat-02-16"
+    ]
+   },
+   {
+    "paper": "MAT-02",
+    "fact": "R-mat-02-11",
+    "found_by": "several+name",
+    "span_text": "Dwell time (h): 8",
+    "answer": true,
+    "collides_with": [
+     "R-mat-02-16"
+    ]
+   },
+   {
+    "paper": "MAT-02",
+    "fact": "R-mat-02-14",
+    "found_by": "several+name",
+    "span_text": "Relative density (%): 93",
+    "answer": true,
+    "collides_with": [
+     "R-mat-02-19"
+    ]
+   },
+   {
+    "paper": "MAT-02",
+    "fact": "R-mat-02-14",
+    "found_by": "several+name",
+    "span_text": "Relative density (%): 93",
+    "answer": true,
+    "collides_with": [
+     "R-mat-02-19"
+    ]
+   },
+   {
+    "paper": "MAT-02",
+    "fact": "R-mat-02-16",
+    "found_by": "several+name",
+    "span_text": "Dwell time (h): 8",
+    "answer": true,
+    "collides_with": [
+     "R-mat-02-11"
+    ]
+   },
+   {
+    "paper": "MAT-02",
+    "fact": "R-mat-02-19",
+    "found_by": "several+name",
+    "span_text": "Relative density (%): 93",
+    "answer": true,
+    "collides_with": [
+     "R-mat-02-14"
+    ]
+   },
+   {
+    "paper": "MAT-02",
+    "fact": "R-mat-02-20",
+    "found_by": "several+name",
+    "span_text": "Samples tested (n): 3",
+    "answer": true,
+    "collides_with": [
+     "R-mat-02-03",
+     "R-mat-02-08"
+    ]
+   },
+   {
+    "paper": "MAT-02",
+    "fact": "R-mat-02-24",
+    "found_by": "several+name",
+    "span_text": "Change vs reference (%, positive = better): -6.0",
+    "answer": true,
+    "collides_with": [
+     "R-mat-02-31"
+    ]
+   },
+   {
+    "paper": "MAT-02",
+    "fact": "R-mat-02-24",
+    "found_by": "several+name",
+    "span_text": "The Zefos Lab 2016 study, a neighbouring study on the same alloy family, used a rotating beam test to measure fatigue life and reported degradation with alloy Sapifin-2, with a change of -6.0 % (95% CI -9.1 to -3.0).",
+    "answer": true,
+    "collides_with": [
+     "R-mat-02-31"
+    ]
+   },
+   {
+    "paper": "MAT-02",
+    "fact": "R-mat-02-31",
+    "found_by": "several+name",
+    "span_text": "95% CI lower bound (%): -6.0",
+    "answer": true,
+    "collides_with": [
+     "R-mat-02-24"
+    ]
+   },
+   {
+    "paper": "MAT-04",
+    "fact": "R-mat-04-04",
+    "found_by": "several+name",
+    "span_text": "The Tofere Lab 2025 study measured fatigue life by bending fatigue at 800 °C, using 4 specimens.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-04-08"
+    ]
+   },
+   {
+    "paper": "MAT-04",
+    "fact": "R-mat-04-04",
+    "found_by": "several+name",
+    "span_text": "Specimens (n): 4",
+    "answer": true,
+    "collides_with": [
+     "R-mat-04-08"
+    ]
+   },
+   {
+    "paper": "MAT-04",
+    "fact": "R-mat-04-04",
+    "found_by": "several+name",
+    "span_text": "The Rebru Lab 2017 study tested at 400 °C with 4 specimens, and the Tofere Lab 2025 study tested at 800 °C with 4 specimens.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-04-08"
+    ]
+   },
+   {
+    "paper": "MAT-04",
+    "fact": "R-mat-04-08",
+    "found_by": "several+name",
+    "span_text": "The Rebru Lab 2017 study reported no change for alloy Sapifin-2 under ultrasonic fatigue testing at 400 °C with 4 specimens.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-04-04"
+    ]
+   },
+   {
+    "paper": "MAT-04",
+    "fact": "R-mat-04-08",
+    "found_by": "several+name",
+    "span_text": "The Rebru Lab 2017 study measured fatigue life by ultrasonic fatigue at 400 °C, using 4 specimens.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-04-04"
+    ]
+   },
+   {
+    "paper": "MAT-04",
+    "fact": "R-mat-04-08",
+    "found_by": "several+name",
+    "span_text": "Specimens (n): 4",
+    "answer": true,
+    "collides_with": [
+     "R-mat-04-04"
+    ]
+   },
+   {
+    "paper": "MAT-04",
+    "fact": "R-mat-04-08",
+    "found_by": "several+name",
+    "span_text": "The Rebru Lab 2017 study tested at 400 °C with 4 specimens, and the Tofere Lab 2025 study tested at 800 °C with 4 specimens.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-04-04"
+    ]
+   },
+   {
+    "paper": "MAT-07",
+    "fact": "R-mat-07-01",
+    "found_by": "several+name",
+    "span_text": "Production batches (batches): 2",
+    "answer": true,
+    "collides_with": [
+     "R-mat-07-05",
+     "R-mat-07-13"
+    ]
+   },
+   {
+    "paper": "MAT-07",
+    "fact": "R-mat-07-05",
+    "found_by": "several+name",
+    "span_text": "Production batches (batches): 2",
+    "answer": true,
+    "collides_with": [
+     "R-mat-07-01",
+     "R-mat-07-13"
+    ]
+   },
+   {
+    "paper": "MAT-07",
+    "fact": "R-mat-07-06",
+    "found_by": "several+name",
+    "span_text": "Specimen gauge length (mm): 10",
+    "answer": true,
+    "collides_with": [
+     "R-mat-07-10",
+     "R-mat-07-14"
+    ]
+   },
+   {
+    "paper": "MAT-07",
+    "fact": "R-mat-07-07",
+    "found_by": "several+name",
+    "span_text": "Specimens (n): 5",
+    "answer": true,
+    "collides_with": [
+     "R-mat-07-11",
+     "R-mat-07-41"
+    ]
+   },
+   {
+    "paper": "MAT-07",
+    "fact": "R-mat-07-10",
+    "found_by": "several+name",
+    "span_text": "Specimen gauge length (mm): 10",
+    "answer": true,
+    "collides_with": [
+     "R-mat-07-06",
+     "R-mat-07-14"
+    ]
+   },
+   {
+    "paper": "MAT-07",
+    "fact": "R-mat-07-11",
+    "found_by": "several+name",
+    "span_text": "Specimens (n): 5",
+    "answer": true,
+    "collides_with": [
+     "R-mat-07-07",
+     "R-mat-07-41"
+    ]
+   },
+   {
+    "paper": "MAT-07",
+    "fact": "R-mat-07-13",
+    "found_by": "several+name",
+    "span_text": "Production batches (batches): 2",
+    "answer": true,
+    "collides_with": [
+     "R-mat-07-01",
+     "R-mat-07-05"
+    ]
+   },
+   {
+    "paper": "MAT-07",
+    "fact": "R-mat-07-14",
+    "found_by": "several+name",
+    "span_text": "Specimen gauge length (mm): 10",
+    "answer": true,
+    "collides_with": [
+     "R-mat-07-06",
+     "R-mat-07-10"
+    ]
+   },
+   {
+    "paper": "MAT-07",
+    "fact": "R-mat-07-41",
+    "found_by": "several+name",
+    "span_text": "The pooled change is 8.9 (7.3 to 10.6) % for Kogal-8, from four studies, with heterogeneity I² of 97.0 %, and 3.1 (1.1 to 5.0) % for Bumom-7, from two studies, with I² of 99.8 %.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-07-07",
+     "R-mat-07-11"
+    ]
+   },
+   {
+    "paper": "MAT-07",
+    "fact": "R-mat-07-41",
+    "found_by": "several+name",
+    "span_text": "Pooled change (%), estimate (lower to upper): 3.1 (1.1 to 5.0)",
+    "answer": true,
+    "collides_with": [
+     "R-mat-07-07",
+     "R-mat-07-11"
+    ]
+   },
+   {
+    "paper": "MAT-07",
+    "fact": "R-mat-07-41",
+    "found_by": "several+name",
+    "span_text": "The pooled change for Kogal-8 is 8.9 (7.3 to 10.6) %, drawn from four studies, and the pooled change for Bumom-7 is 3.1 (1.1 to 5.0) %, drawn from two studies.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-07-07",
+     "R-mat-07-11"
+    ]
+   },
+   {
+    "paper": "MAT-08",
+    "fact": "R-mat-08-01",
+    "found_by": "several+name",
+    "span_text": "The Ratrol Lab 2015 study reported an improvement in corrosion resistance for alloy Stetrugel-6 under the salt spray test, with a change estimate of 18.4% (95% CI 9.5 to 27.4).",
+    "answer": false,
+    "collides_with": [
+     "R-mat-08-21"
+    ]
+   },
+   {
+    "paper": "MAT-08",
+    "fact": "R-mat-08-01",
+    "found_by": "several+name",
+    "span_text": "Change estimate (%): 18.4",
+    "answer": false,
+    "collides_with": [
+     "R-mat-08-21"
+    ]
+   },
+   {
+    "paper": "MAT-08",
+    "fact": "R-mat-08-21",
+    "found_by": "several+name",
+    "span_text": "The Ratrol Lab 2015 study reported an improvement in corrosion resistance for alloy Stetrugel-6 under the salt spray test, with a change estimate of 18.4% (95% CI 9.5 to 27.4).",
+    "answer": true,
+    "collides_with": [
+     "R-mat-08-01"
+    ]
+   },
+   {
+    "paper": "MAT-08",
+    "fact": "R-mat-08-29",
+    "found_by": "several+name",
+    "span_text": "The Zefos Lab 2016 study reported degradation in fatigue life for alloy Sapifin-2 under the rotating beam test, with -6.0% (95% CI -9.1 to -3.0).",
+    "answer": true,
+    "collides_with": [
+     "R-mat-08-34"
+    ]
+   },
+   {
+    "paper": "MAT-11",
+    "fact": "R-mat-11-22",
+    "found_by": "several+name",
+    "span_text": "Change estimate (%): 0.0",
+    "answer": true,
+    "collides_with": [
+     "R-mat-11-32"
+    ]
+   },
+   {
+    "paper": "MAT-11",
+    "fact": "R-mat-11-32",
+    "found_by": "several+name",
+    "span_text": "For coating Kogal-8 (2 studies), the pooled change is 0.7% with a 95% CI of -4.2% to 5.5% and I² of 0.0%.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-11-22"
+    ]
+   },
+   {
+    "paper": "MAT-11",
+    "fact": "R-mat-11-32",
+    "found_by": "several+name",
+    "span_text": "The inverse-variance pooled estimate for coating Kogal-8, built from its two studies, is 0.7% with a 95% CI of -4.2% to 5.5% and heterogeneity I² of 0.0% (Table 3).",
+    "answer": true,
+    "collides_with": [
+     "R-mat-11-22"
+    ]
+   },
+   {
+    "paper": "MAT-11",
+    "fact": "R-mat-11-32",
+    "found_by": "several+name",
+    "span_text": "Heterogeneity I² (%): 0.0",
+    "answer": true,
+    "collides_with": [
+     "R-mat-11-22"
+    ]
+   },
+   {
+    "paper": "MAT-14",
+    "fact": "R-mat-14-02",
+    "found_by": "several+name",
+    "span_text": "The Stomestim Lab 2023 study reported no clear change in oxidation resistance for this alloy, with an oxidation estimate of 0.9% (95% CI -6.4 to 8.3).",
+    "answer": false,
+    "collides_with": [
+     "R-mat-14-41"
+    ]
+   },
+   {
+    "paper": "MAT-14",
+    "fact": "R-mat-14-08",
+    "found_by": "several+name",
+    "span_text": "The Rebre Lab 2016 study tested 6 samples at a relative density of 99%, with a dwell time of 2 h at 200 °C across 4 batches.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-14-05"
+    ]
+   },
+   {
+    "paper": "MAT-14",
+    "fact": "R-mat-14-10",
+    "found_by": "several+name",
+    "span_text": "The Rebre Lab 2016 study tested 6 samples at a relative density of 99%, with a dwell time of 2 h at 200 °C across 4 batches.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-14-01",
+     "R-mat-14-03"
+    ]
+   },
+   {
+    "paper": "MAT-14",
+    "fact": "R-mat-14-11",
+    "found_by": "several+name",
+    "span_text": "The Stamen Lab 2019 study tested 5 samples at a relative density of 98.5%, with a dwell time of 8 h at 600 °C across 5 batches (Table 1).",
+    "answer": true,
+    "collides_with": [
+     "R-mat-14-15"
+    ]
+   },
+   {
+    "paper": "MAT-14",
+    "fact": "R-mat-14-14",
+    "found_by": "several+name",
+    "span_text": "The Stamen Lab 2019 study tested 5 samples at a relative density of 98.5%, with a dwell time of 8 h at 600 °C across 5 batches (Table 1).",
+    "answer": true,
+    "collides_with": [
+     "R-mat-14-04"
+    ]
+   },
+   {
+    "paper": "MAT-14",
+    "fact": "R-mat-14-15",
+    "found_by": "several+name",
+    "span_text": "The Stamen Lab 2019 study tested 5 samples at a relative density of 98.5%, with a dwell time of 8 h at 600 °C across 5 batches (Table 1).",
+    "answer": true,
+    "collides_with": [
+     "R-mat-14-11"
+    ]
+   },
+   {
+    "paper": "MAT-14",
+    "fact": "R-mat-14-41",
+    "found_by": "several+name",
+    "span_text": "The pooled inverse-variance change for Kogal-8 across its two wear studies is -19.7% (95% CI -23.0 to -16.4), with I² 95.0%.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-14-02"
+    ]
+   },
+   {
+    "paper": "MAT-14",
+    "fact": "R-mat-14-41",
+    "found_by": "several+name",
+    "span_text": "Heterogeneity I² (%): 95.0",
+    "answer": true,
+    "collides_with": [
+     "R-mat-14-02"
+    ]
+   },
+   {
+    "paper": "MAT-14",
+    "fact": "R-mat-14-41",
+    "found_by": "several+name",
+    "span_text": "The pooled inverse-variance estimate for Kogal-8 across the two studies is -19.7% (95% CI -23.0 to -16.4), with I² of 95.0%.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-14-02"
+    ]
+   },
+   {
+    "paper": "MAT-18",
+    "fact": "R-mat-18-01",
+    "found_by": "several+name",
+    "span_text": "Independent batches (batches): 2",
+    "answer": true,
+    "collides_with": [
+     "R-mat-18-12",
+     "R-mat-18-13",
+     "R-mat-18-37"
+    ]
+   },
+   {
+    "paper": "MAT-18",
+    "fact": "R-mat-18-01",
+    "found_by": "several+name",
+    "span_text": "Test durations range from 2 h in the Brudes Lab 2024 study to 100 h in the Kronor Lab 2013 and Grebrom Lab 2015 studies, and the Stomestim Lab 2023 study used 4 h.",
+    "answer": false,
+    "collides_with": [
+     "R-mat-18-12",
+     "R-mat-18-13",
+     "R-mat-18-37"
+    ]
+   },
+   {
+    "paper": "MAT-18",
+    "fact": "R-mat-18-02",
+    "found_by": "several+name",
+    "span_text": "Test durations range from 2 h in the Brudes Lab 2024 study to 100 h in the Kronor Lab 2013 and Grebrom Lab 2015 studies, and the Stomestim Lab 2023 study used 4 h.",
+    "answer": false,
+    "collides_with": [
+     "R-mat-18-04"
+    ]
+   },
+   {
+    "paper": "MAT-18",
+    "fact": "R-mat-18-04",
+    "found_by": "several+name",
+    "span_text": "Test durations range from 2 h in the Brudes Lab 2024 study to 100 h in the Kronor Lab 2013 and Grebrom Lab 2015 studies, and the Stomestim Lab 2023 study used 4 h.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-18-02"
+    ]
+   },
+   {
+    "paper": "MAT-18",
+    "fact": "R-mat-18-06",
+    "found_by": "several+name",
+    "span_text": "Specimens per condition (n): 5",
+    "answer": true,
+    "collides_with": [
+     "R-mat-18-09"
+    ]
+   },
+   {
+    "paper": "MAT-18",
+    "fact": "R-mat-18-08",
+    "found_by": "several+name",
+    "span_text": "Time at temperature (h): 100",
+    "answer": true,
+    "collides_with": [
+     "R-mat-18-16"
+    ]
+   },
+   {
+    "paper": "MAT-18",
+    "fact": "R-mat-18-08",
+    "found_by": "several+name",
+    "span_text": "Test durations range from 2 h in the Brudes Lab 2024 study to 100 h in the Kronor Lab 2013 and Grebrom Lab 2015 studies, and the Stomestim Lab 2023 study used 4 h.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-18-16"
+    ]
+   },
+   {
+    "paper": "MAT-18",
+    "fact": "R-mat-18-09",
+    "found_by": "several+name",
+    "span_text": "Independent batches (batches): 5",
+    "answer": true,
+    "collides_with": [
+     "R-mat-18-06"
+    ]
+   },
+   {
+    "paper": "MAT-18",
+    "fact": "R-mat-18-12",
+    "found_by": "several+name",
+    "span_text": "Time at temperature (h): 2",
+    "answer": true,
+    "collides_with": [
+     "R-mat-18-01",
+     "R-mat-18-13",
+     "R-mat-18-37"
+    ]
+   },
+   {
+    "paper": "MAT-18",
+    "fact": "R-mat-18-12",
+    "found_by": "several+name",
+    "span_text": "Test durations range from 2 h in the Brudes Lab 2024 study to 100 h in the Kronor Lab 2013 and Grebrom Lab 2015 studies, and the Stomestim Lab 2023 study used 4 h.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-18-01",
+     "R-mat-18-13",
+     "R-mat-18-37"
+    ]
+   },
+   {
+    "paper": "MAT-18",
+    "fact": "R-mat-18-13",
+    "found_by": "several+name",
+    "span_text": "Independent batches (batches): 2",
+    "answer": true,
+    "collides_with": [
+     "R-mat-18-01",
+     "R-mat-18-12",
+     "R-mat-18-37"
+    ]
+   },
+   {
+    "paper": "MAT-18",
+    "fact": "R-mat-18-13",
+    "found_by": "several+name",
+    "span_text": "Test durations range from 2 h in the Brudes Lab 2024 study to 100 h in the Kronor Lab 2013 and Grebrom Lab 2015 studies, and the Stomestim Lab 2023 study used 4 h.",
+    "answer": false,
+    "collides_with": [
+     "R-mat-18-01",
+     "R-mat-18-12",
+     "R-mat-18-37"
+    ]
+   },
+   {
+    "paper": "MAT-18",
+    "fact": "R-mat-18-16",
+    "found_by": "several+name",
+    "span_text": "Time at temperature (h): 100",
+    "answer": true,
+    "collides_with": [
+     "R-mat-18-08"
+    ]
+   },
+   {
+    "paper": "MAT-18",
+    "fact": "R-mat-18-16",
+    "found_by": "several+name",
+    "span_text": "Test durations range from 2 h in the Brudes Lab 2024 study to 100 h in the Kronor Lab 2013 and Grebrom Lab 2015 studies, and the Stomestim Lab 2023 study used 4 h.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-18-08"
+    ]
+   },
+   {
+    "paper": "MAT-18",
+    "fact": "R-mat-18-29",
+    "found_by": "several+name",
+    "span_text": "The Kronor Lab 2013 study's estimate for coating Bumom-7 is -0.4%, with an interval from -4.6% to 3.9%.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-18-35"
+    ]
+   },
+   {
+    "paper": "MAT-18",
+    "fact": "R-mat-18-31",
+    "found_by": "several+name",
+    "span_text": "The Kronor Lab 2013 study's estimate for coating Bumom-7 is -0.4%, with an interval from -4.6% to 3.9%.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-18-25"
+    ]
+   },
+   {
+    "paper": "MAT-18",
+    "fact": "R-mat-18-35",
+    "found_by": "several+name",
+    "span_text": "Inverse-variance pooling gives -0.4% (95% CI -2.7% to 2.0%, I² 0.0%) for coating Bumom-7 across four studies, and -5.5% (95% CI -8.8% to -2.1%, I² 88.9%) for coating Kogal-8 across two studies.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-18-29"
+    ]
+   },
+   {
+    "paper": "MAT-18",
+    "fact": "R-mat-18-35",
+    "found_by": "several+name",
+    "span_text": "Pooled estimate (%): -0.4",
+    "answer": true,
+    "collides_with": [
+     "R-mat-18-29"
+    ]
+   },
+   {
+    "paper": "MAT-18",
+    "fact": "R-mat-18-35",
+    "found_by": "several+name",
+    "span_text": "The pooled estimate for coating Bumom-7 is -0.4% with a 95% confidence interval from -2.7% to 2.0%.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-18-29"
+    ]
+   },
+   {
+    "paper": "MAT-18",
+    "fact": "R-mat-18-37",
+    "found_by": "several+name",
+    "span_text": "Inverse-variance pooling gives -0.4% (95% CI -2.7% to 2.0%, I² 0.0%) for coating Bumom-7 across four studies, and -5.5% (95% CI -8.8% to -2.1%, I² 88.9%) for coating Kogal-8 across two studies.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-18-01",
+     "R-mat-18-12",
+     "R-mat-18-13"
+    ]
+   },
+   {
+    "paper": "MAT-18",
+    "fact": "R-mat-18-37",
+    "found_by": "several+name",
+    "span_text": "Table 2: Pooled change (inverse-variance) in the tested property for coating Bumom-7 (4 studies) and coating Kogal-8 (2 studies), with 95% confidence interval and heterogeneity",
+    "answer": false,
+    "collides_with": [
+     "R-mat-18-01",
+     "R-mat-18-12",
+     "R-mat-18-13"
+    ]
+   },
+   {
+    "paper": "MAT-18",
+    "fact": "R-mat-18-37",
+    "found_by": "several+name",
+    "span_text": "95% CI upper bound (%): 2.0",
+    "answer": true,
+    "collides_with": [
+     "R-mat-18-01",
+     "R-mat-18-12",
+     "R-mat-18-13"
+    ]
+   },
+   {
+    "paper": "MAT-18",
+    "fact": "R-mat-18-37",
+    "found_by": "several+name",
+    "span_text": "The pooled estimate for coating Bumom-7 is -0.4% with a 95% confidence interval from -2.7% to 2.0%.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-18-01",
+     "R-mat-18-12",
+     "R-mat-18-13"
+    ]
+   },
+   {
+    "paper": "MAT-20",
+    "fact": "R-mat-20-01",
+    "found_by": "several+name",
+    "span_text": "95% CI upper bound (%): 6.0",
+    "answer": false,
+    "collides_with": [
+     "R-mat-20-02",
+     "R-mat-20-25"
+    ]
+   },
+   {
+    "paper": "MAT-20",
+    "fact": "R-mat-20-02",
+    "found_by": "several+name",
+    "span_text": "95% CI upper bound (%): 6.0",
+    "answer": false,
+    "collides_with": [
+     "R-mat-20-01",
+     "R-mat-20-25"
+    ]
+   },
+   {
+    "paper": "MAT-20",
+    "fact": "R-mat-20-05",
+    "found_by": "several+name",
+    "span_text": "Specimens per condition (n): 5",
+    "answer": true,
+    "collides_with": [
+     "R-mat-20-09",
+     "R-mat-20-11",
+     "R-mat-20-15"
+    ]
+   },
+   {
+    "paper": "MAT-20",
+    "fact": "R-mat-20-06",
+    "found_by": "several+name",
+    "span_text": "Gauge length (mm): 10",
+    "answer": true,
+    "collides_with": [
+     "R-mat-20-10"
+    ]
+   },
+   {
+    "paper": "MAT-20",
+    "fact": "R-mat-20-07",
+    "found_by": "several+name",
+    "span_text": "Production batches (batches): 4",
+    "answer": true,
+    "collides_with": [
+     "R-mat-20-13",
+     "R-mat-20-37"
+    ]
+   },
+   {
+    "paper": "MAT-20",
+    "fact": "R-mat-20-08",
+    "found_by": "several+name",
+    "span_text": "Test temperature (°C): 600",
+    "answer": true,
+    "collides_with": [
+     "R-mat-20-12"
+    ]
+   },
+   {
+    "paper": "MAT-20",
+    "fact": "R-mat-20-10",
+    "found_by": "several+name",
+    "span_text": "Gauge length (mm): 10",
+    "answer": true,
+    "collides_with": [
+     "R-mat-20-06"
+    ]
+   },
+   {
+    "paper": "MAT-20",
+    "fact": "R-mat-20-12",
+    "found_by": "several+name",
+    "span_text": "Test temperature (°C): 600",
+    "answer": true,
+    "collides_with": [
+     "R-mat-20-08"
+    ]
+   },
+   {
+    "paper": "MAT-20",
+    "fact": "R-mat-20-13",
+    "found_by": "several+name",
+    "span_text": "Specimens per condition (n): 4",
+    "answer": true,
+    "collides_with": [
+     "R-mat-20-07",
+     "R-mat-20-37"
+    ]
+   },
+   {
+    "paper": "MAT-20",
+    "fact": "R-mat-20-15",
+    "found_by": "several+name",
+    "span_text": "Production batches (batches): 5",
+    "answer": true,
+    "collides_with": [
+     "R-mat-20-05",
+     "R-mat-20-09",
+     "R-mat-20-11"
+    ]
+   },
+   {
+    "paper": "MAT-20",
+    "fact": "R-mat-20-25",
+    "found_by": "several+name",
+    "span_text": "95% CI upper bound (%): 6.0",
+    "answer": true,
+    "collides_with": [
+     "R-mat-20-01",
+     "R-mat-20-02"
+    ]
+   },
+   {
+    "paper": "MAT-20",
+    "fact": "R-mat-20-37",
+    "found_by": "several+name",
+    "span_text": "The pooled change for coating Bumom-7 is 0.5% (95% CI -2.9 to 4.0; I² 0.0%).",
+    "answer": true,
+    "collides_with": [
+     "R-mat-20-07",
+     "R-mat-20-13"
+    ]
+   },
+   {
+    "paper": "MAT-20",
+    "fact": "R-mat-20-37",
+    "found_by": "several+name",
+    "span_text": "95% CI upper bound (%): 4.0",
+    "answer": true,
+    "collides_with": [
+     "R-mat-20-07",
+     "R-mat-20-13"
+    ]
+   },
+   {
+    "paper": "MAT-20",
+    "fact": "R-mat-20-37",
+    "found_by": "several+name",
+    "span_text": "The inverse-variance pooled value for coating Bumom-7 is 0.5% (95% CI -2.9 to 4.0), with heterogeneity I² of 0.0%.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-20-07",
+     "R-mat-20-13"
+    ]
+   },
+   {
+    "paper": "MAT-20",
+    "fact": "R-mat-20-37",
+    "found_by": "several+name",
+    "span_text": "For coating Bumom-7, it is 0.5% (95% CI -2.9 to 4.0; I² 0.0%).",
+    "answer": true,
+    "collides_with": [
+     "R-mat-20-07",
+     "R-mat-20-13"
+    ]
+   },
+   {
+    "paper": "MAT-21",
+    "fact": "R-mat-21-12",
+    "found_by": "several+name",
+    "span_text": "Alongside these results, the Brogathin Lab 2015 study reported no change for coating Bumom-7, with a change of -0.8% (95% CI -6.2 to 4.7).",
+    "answer": true,
+    "collides_with": [
+     "R-mat-21-21"
+    ]
+   },
+   {
+    "paper": "MAT-21",
+    "fact": "R-mat-21-12",
+    "found_by": "several+name",
+    "span_text": "95% CI lower bound (%): -6.2",
+    "answer": true,
+    "collides_with": [
+     "R-mat-21-21"
+    ]
+   },
+   {
+    "paper": "MAT-21",
+    "fact": "R-mat-21-21",
+    "found_by": "several+name",
+    "span_text": "95% CI lower bound (%): -6.2",
+    "answer": true,
+    "collides_with": [
+     "R-mat-21-12"
+    ]
+   },
+   {
+    "paper": "MAT-22",
+    "fact": "R-mat-22-09",
+    "found_by": "several+name",
+    "span_text": "95% CI upper bound (%): 5.0",
+    "answer": true,
+    "collides_with": [
+     "R-mat-22-04"
+    ]
+   },
+   {
+    "paper": "MAT-23",
+    "fact": "R-mat-23-02",
+    "found_by": "several+name",
+    "span_text": "Mean grain size (µm): 7.5",
+    "answer": true,
+    "collides_with": [
+     "R-mat-23-35"
+    ]
+   },
+   {
+    "paper": "MAT-23",
+    "fact": "R-mat-23-03",
+    "found_by": "several+name",
+    "span_text": "Batches (count): 4",
+    "answer": true,
+    "collides_with": [
+     "R-mat-23-09"
+    ]
+   },
+   {
+    "paper": "MAT-23",
+    "fact": "R-mat-23-06",
+    "found_by": "several+name",
+    "span_text": "Gauge length (mm): 25",
+    "answer": true,
+    "collides_with": [
+     "R-mat-23-16"
+    ]
+   },
+   {
+    "paper": "MAT-23",
+    "fact": "R-mat-23-06",
+    "found_by": "several+name",
+    "span_text": "95% CI upper bound (%): 25.0",
+    "answer": false,
+    "collides_with": [
+     "R-mat-23-16"
+    ]
+   },
+   {
+    "paper": "MAT-23",
+    "fact": "R-mat-23-09",
+    "found_by": "several+name",
+    "span_text": "Specimens per condition (n): 4",
+    "answer": true,
+    "collides_with": [
+     "R-mat-23-03"
+    ]
+   },
+   {
+    "paper": "MAT-23",
+    "fact": "R-mat-23-13",
+    "found_by": "several+name",
+    "span_text": "95% CI upper bound (%): 4.5",
+    "answer": true,
+    "collides_with": [
+     "R-mat-23-33"
+    ]
+   },
+   {
+    "paper": "MAT-23",
+    "fact": "R-mat-23-16",
+    "found_by": "several+name",
+    "span_text": "95% CI upper bound (%): 25.0",
+    "answer": true,
+    "collides_with": [
+     "R-mat-23-06"
+    ]
+   },
+   {
+    "paper": "MAT-23",
+    "fact": "R-mat-23-24",
+    "found_by": "several+name",
+    "span_text": "95% CI lower bound (%): 8.3",
+    "answer": true,
+    "collides_with": [
+     "R-mat-23-31"
+    ]
+   },
+   {
+    "paper": "MAT-23",
+    "fact": "R-mat-23-31",
+    "found_by": "several+name",
+    "span_text": "95% CI upper bound (%): 8.3",
+    "answer": true,
+    "collides_with": [
+     "R-mat-23-24"
+    ]
+   },
+   {
+    "paper": "MAT-23",
+    "fact": "R-mat-23-33",
+    "found_by": "several+name",
+    "span_text": "The inverse-variance pooled estimate for Stetrugel-6 is 4.5%, with a 95% CI of 1.6 to 7.5% and a heterogeneity I² of 93.7%.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-23-13"
+    ]
+   },
+   {
+    "paper": "MAT-23",
+    "fact": "R-mat-23-33",
+    "found_by": "several+name",
+    "span_text": "Estimate (%): 4.5",
+    "answer": true,
+    "collides_with": [
+     "R-mat-23-13"
+    ]
+   },
+   {
+    "paper": "MAT-23",
+    "fact": "R-mat-23-35",
+    "found_by": "several+name",
+    "span_text": "The inverse-variance pooled estimate for Stetrugel-6 is 4.5%, with a 95% CI of 1.6 to 7.5% and a heterogeneity I² of 93.7%.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-23-02"
+    ]
+   },
+   {
+    "paper": "MAT-23",
+    "fact": "R-mat-23-35",
+    "found_by": "several+name",
+    "span_text": "95% CI upper bound (%): 7.5",
+    "answer": true,
+    "collides_with": [
+     "R-mat-23-02"
+    ]
+   },
+   {
+    "paper": "MAT-24",
+    "fact": "R-mat-24-03",
+    "found_by": "several+name",
+    "span_text": "The Gilor Lab 2022 study used a gauge length of 25 mm, an average grain diameter of 27.2 µm, a dwell time of 8 h and 8 specimens.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-24-04"
+    ]
+   },
+   {
+    "paper": "MAT-24",
+    "fact": "R-mat-24-03",
+    "found_by": "several+name",
+    "span_text": "The Kudram Lab 2023 study used 4 specimens and the Gilor Lab 2022 study used 8.",
+    "answer": false,
+    "collides_with": [
+     "R-mat-24-04"
+    ]
+   },
+   {
+    "paper": "MAT-24",
+    "fact": "R-mat-24-04",
+    "found_by": "several+name",
+    "span_text": "The Gilor Lab 2022 study used a gauge length of 25 mm, an average grain diameter of 27.2 µm, a dwell time of 8 h and 8 specimens.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-24-03"
+    ]
+   },
+   {
+    "paper": "MAT-24",
+    "fact": "R-mat-24-04",
+    "found_by": "several+name",
+    "span_text": "The Kudram Lab 2023 study used 4 specimens and the Gilor Lab 2022 study used 8.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-24-03"
+    ]
+   },
+   {
+    "paper": "MAT-25",
+    "fact": "R-mat-25-19",
+    "found_by": "several+name",
+    "span_text": "Change vs reference (%): estimate (lower to upper): 17.7 (12.6 to 22.8)",
+    "answer": true,
+    "collides_with": [
+     "R-mat-25-23"
+    ]
+   },
+   {
+    "paper": "MAT-25",
+    "fact": "R-mat-25-21",
+    "found_by": "several+name",
+    "span_text": "Change vs reference (%): estimate (lower to upper): 17.7 (12.6 to 22.8)",
+    "answer": false,
+    "collides_with": [
+     "R-mat-25-22"
+    ]
+   },
+   {
+    "paper": "MAT-25",
+    "fact": "R-mat-25-22",
+    "found_by": "several+name",
+    "span_text": "Change vs reference (%): estimate (lower to upper): 22.8 (17.7 to 28.0)",
+    "answer": true,
+    "collides_with": [
+     "R-mat-25-21"
+    ]
+   },
+   {
+    "paper": "MAT-25",
+    "fact": "R-mat-25-23",
+    "found_by": "several+name",
+    "span_text": "Change vs reference (%): estimate (lower to upper): 22.8 (17.7 to 28.0)",
+    "answer": true,
+    "collides_with": [
+     "R-mat-25-19"
+    ]
+   },
+   {
+    "paper": "MAT-26",
+    "fact": "R-mat-26-01",
+    "found_by": "several+name",
+    "span_text": "Samples tested (n): 5",
+    "answer": true,
+    "collides_with": [
+     "R-mat-26-07",
+     "R-mat-26-11"
+    ]
+   },
+   {
+    "paper": "MAT-26",
+    "fact": "R-mat-26-04",
+    "found_by": "several+name",
+    "span_text": "Samples tested (n): 8",
+    "answer": true,
+    "collides_with": [
+     "R-mat-26-10"
+    ]
+   },
+   {
+    "paper": "MAT-26",
+    "fact": "R-mat-26-04",
+    "found_by": "several+name",
+    "span_text": "The Budrol Lab 2013 study tested Bumom-7 by isothermal oxidation at 800 °C, using 8 samples from 1 production batch, and reported an improvement of 26.3 (24.5 to 28.1) % for the coating.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-26-10"
+    ]
+   },
+   {
+    "paper": "MAT-26",
+    "fact": "R-mat-26-07",
+    "found_by": "several+name",
+    "span_text": "Samples tested (n): 5",
+    "answer": true,
+    "collides_with": [
+     "R-mat-26-01",
+     "R-mat-26-11"
+    ]
+   },
+   {
+    "paper": "MAT-26",
+    "fact": "R-mat-26-09",
+    "found_by": "several+name",
+    "span_text": "Testing temperature (°C): 25",
+    "answer": true,
+    "collides_with": [
+     "R-mat-26-14"
+    ]
+   },
+   {
+    "paper": "MAT-26",
+    "fact": "R-mat-26-10",
+    "found_by": "several+name",
+    "span_text": "Samples tested (n): 8",
+    "answer": true,
+    "collides_with": [
+     "R-mat-26-04"
+    ]
+   },
+   {
+    "paper": "MAT-26",
+    "fact": "R-mat-26-11",
+    "found_by": "several+name",
+    "span_text": "Production batches (batches): 5",
+    "answer": true,
+    "collides_with": [
+     "R-mat-26-01",
+     "R-mat-26-07"
+    ]
+   },
+   {
+    "paper": "MAT-26",
+    "fact": "R-mat-26-14",
+    "found_by": "several+name",
+    "span_text": "In the Zekistam Lab 2024 study, a ball-on-plate test at 600 °C, Kogal-8 reported an improvement of 29.4 (25.0 to 33.8) %, while Bumom-7 showed no clear change, at -0.3 (-4.8 to 4.1) %.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-26-09"
+    ]
+   },
+   {
+    "paper": "MAT-43",
+    "fact": "R-mat-43-01",
+    "found_by": "several+name",
+    "span_text": "Every cycling result in the set comes from one report, the Dithe Lab 2018 study, with 3 production batches and 4 specimens, and the test covers 50 charge-discharge cycles.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-43-03"
+    ]
+   },
+   {
+    "paper": "MAT-43",
+    "fact": "R-mat-43-03",
+    "found_by": "several+name",
+    "span_text": "The Fusal Lab 2022 study, which used differential scanning calorimetry to determine decomposition temperature and enthalpy of reaction on 3 production batches and 5 specimens, reported an improvement with alloy Tugedrum-6.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-43-01"
+    ]
+   },
+   {
+    "paper": "MAT-45",
+    "fact": "R-mat-45-01",
+    "found_by": "several+name",
+    "span_text": "Samples tested (n): 8",
+    "answer": true,
+    "collides_with": [
+     "R-mat-45-09"
+    ]
+   },
+   {
+    "paper": "MAT-45",
+    "fact": "R-mat-45-03",
+    "found_by": "several+name",
+    "span_text": "Specimen gauge length (mm): 25",
+    "answer": true,
+    "collides_with": [
+     "R-mat-45-06",
+     "R-mat-45-07"
+    ]
+   },
+   {
+    "paper": "MAT-45",
+    "fact": "R-mat-45-03",
+    "found_by": "several+name",
+    "span_text": "The Stoste Lab 2016 study's estimates for Vuger-8 and Krulo-9 both come from the study's single testing temperature of 400 °C and gauge length of 25 mm.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-45-06",
+     "R-mat-45-07"
+    ]
+   },
+   {
+    "paper": "MAT-45",
+    "fact": "R-mat-45-06",
+    "found_by": "several+name",
+    "span_text": "The Kanam Lab 2014 study tested 6 samples at 25 °C, with a specimen gauge length of 25 mm and a relative density of 98.3 %, using the AATM 1957 capillary rise test.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-45-03",
+     "R-mat-45-07"
+    ]
+   },
+   {
+    "paper": "MAT-45",
+    "fact": "R-mat-45-07",
+    "found_by": "several+name",
+    "span_text": "The Kanam Lab 2014 study tested 6 samples at 25 °C, with a specimen gauge length of 25 mm and a relative density of 98.3 %, using the AATM 1957 capillary rise test.",
+    "answer": true,
+    "collides_with": [
+     "R-mat-45-03",
+     "R-mat-45-06"
+    ]
+   },
+   {
+    "paper": "MAT-45",
+    "fact": "R-mat-45-09",
+    "found_by": "several+name",
+    "span_text": "Samples tested (n): 8",
+    "answer": true,
+    "collides_with": [
+     "R-mat-45-01"
+    ]
+   },
+   {
+    "paper": "MAT-45",
+    "fact": "R-mat-45-15",
+    "found_by": "several+name",
+    "span_text": "Change relative to reference (%, positive = better): estimate (lower to upper): -12.3 (-17.5 to -7.1)",
+    "answer": true,
+    "collides_with": [
+     "R-mat-45-24"
+    ]
+   },
+   {
+    "paper": "MAT-45",
+    "fact": "R-mat-45-24",
+    "found_by": "several+name",
+    "span_text": "Change relative to reference (%, positive = better): estimate (lower to upper): -12.4 (-17.6 to -7.1)",
+    "answer": true,
+    "collides_with": [
+     "R-mat-45-15"
+    ]
+   },
+   {
+    "paper": "v2-MAT-43",
+    "fact": "v2-R-mat-01-02",
+    "found_by": "several+name",
+    "span_text": "Test temperature (°C): 400",
+    "answer": true,
+    "collides_with": [
+     "v2-R-mat-01-04"
+    ]
+   },
+   {
+    "paper": "v2-MAT-43",
+    "fact": "v2-R-mat-01-02",
+    "found_by": "several+name",
+    "span_text": "The Dithe Lab 2018 study tested 3 samples at a temperature of 400 °C.",
+    "answer": true,
+    "collides_with": [
+     "v2-R-mat-01-04"
+    ]
+   },
+   {
+    "paper": "v2-MAT-43",
+    "fact": "v2-R-mat-01-04",
+    "found_by": "several+name",
+    "span_text": "Test temperature (°C): 400",
+    "answer": true,
+    "collides_with": [
+     "v2-R-mat-01-02"
+    ]
+   },
+   {
+    "paper": "v2-MAT-43",
+    "fact": "v2-R-mat-01-04",
+    "found_by": "several+name",
+    "span_text": "The Fusal Lab 2022 study tested 5 samples at a temperature of 400 °C.",
+    "answer": true,
+    "collides_with": [
+     "v2-R-mat-01-02"
+    ]
+   },
+   {
+    "paper": "v2-MAT-44",
+    "fact": "v2-R-mat-02-02",
+    "found_by": "several+name",
+    "span_text": "For the Thipenus Lab 2014 study, the 25°C value refers to the thermal conductivity measurement condition, while the Stosimam Lab 2022 study's 25°C value in the table is a placeholder for the study's baseline condition, but the actual oxidation test was conducted at high temperature as described in the study summary.",
+    "answer": true,
+    "collides_with": [
+     "v2-R-mat-02-04"
+    ]
+   },
+   {
+    "paper": "v2-MAT-44",
+    "fact": "v2-R-mat-02-02",
+    "found_by": "several+name",
+    "span_text": "The Thipenus Lab 2014 study and the Stosimam Lab 2022 study both conducted tests at 25 °C, while the Stoher Lab 2018 study tested at 800 °C.",
+    "answer": true,
+    "collides_with": [
+     "v2-R-mat-02-04"
+    ]
+   },
+   {
+    "paper": "v2-MAT-44",
+    "fact": "v2-R-mat-02-02",
+    "found_by": "several+name",
+    "span_text": "Test temperature (°C): 25",
+    "answer": true,
+    "collides_with": [
+     "v2-R-mat-02-04"
+    ]
+   },
+   {
+    "paper": "v2-MAT-44",
+    "fact": "v2-R-mat-02-02",
+    "found_by": "several+name",
+    "span_text": "The difference in test conditions, with the Thipenus Lab 2014 study reporting data at 25°C for thermal conductivity and the Stosimam Lab 2022 study conducting oxidation tests at high temperature, may be a contributing factor.",
+    "answer": true,
+    "collides_with": [
+     "v2-R-mat-02-04"
+    ]
+   },
+   {
+    "paper": "v2-MAT-44",
+    "fact": "v2-R-mat-02-03",
+    "found_by": "several+name",
+    "span_text": "The sample sizes varied slightly, with the Thipenus Lab 2014 study testing 3 samples and both the Stosimam Lab 2022 and Stoher Lab 2018 studies testing 4 samples each.",
+    "answer": true,
+    "collides_with": [
+     "v2-R-mat-02-05"
+    ]
+   },
+   {
+    "paper": "v2-MAT-44",
+    "fact": "v2-R-mat-02-03",
+    "found_by": "several+name",
+    "span_text": "Samples tested (n): 4",
+    "answer": true,
+    "collides_with": [
+     "v2-R-mat-02-05"
+    ]
+   },
+   {
+    "paper": "v2-MAT-44",
+    "fact": "v2-R-mat-02-04",
+    "found_by": "several+name",
+    "span_text": "For the Thipenus Lab 2014 study, the 25°C value refers to the thermal conductivity measurement condition, while the Stosimam Lab 2022 study's 25°C value in the table is a placeholder for the study's baseline condition, but the actual oxidation test was conducted at high temperature as described in the study summary.",
+    "answer": false,
+    "collides_with": [
+     "v2-R-mat-02-02"
+    ]
+   },
+   {
+    "paper": "v2-MAT-44",
+    "fact": "v2-R-mat-02-04",
+    "found_by": "several+name",
+    "span_text": "The Thipenus Lab 2014 study and the Stosimam Lab 2022 study both conducted tests at 25 °C, while the Stoher Lab 2018 study tested at 800 °C.",
+    "answer": true,
+    "collides_with": [
+     "v2-R-mat-02-02"
+    ]
+   },
+   {
+    "paper": "v2-MAT-44",
+    "fact": "v2-R-mat-02-04",
+    "found_by": "several+name",
+    "span_text": "Test temperature (°C): 25",
+    "answer": true,
+    "collides_with": [
+     "v2-R-mat-02-02"
+    ]
+   },
+   {
+    "paper": "v2-MAT-44",
+    "fact": "v2-R-mat-02-04",
+    "found_by": "several+name",
+    "span_text": "The difference in test conditions, with the Thipenus Lab 2014 study reporting data at 25°C for thermal conductivity and the Stosimam Lab 2022 study conducting oxidation tests at high temperature, may be a contributing factor.",
+    "answer": false,
+    "collides_with": [
+     "v2-R-mat-02-02"
+    ]
+   },
+   {
+    "paper": "v2-MAT-44",
+    "fact": "v2-R-mat-02-05",
+    "found_by": "several+name",
+    "span_text": "The sample sizes varied slightly, with the Thipenus Lab 2014 study testing 3 samples and both the Stosimam Lab 2022 and Stoher Lab 2018 studies testing 4 samples each.",
+    "answer": true,
+    "collides_with": [
+     "v2-R-mat-02-03"
+    ]
+   },
+   {
+    "paper": "v2-MAT-44",
+    "fact": "v2-R-mat-02-05",
+    "found_by": "several+name",
+    "span_text": "Samples tested (n): 4",
+    "answer": true,
+    "collides_with": [
+     "v2-R-mat-02-03"
+    ]
+   },
+   {
+    "paper": "v2-MAT-44",
+    "fact": "v2-R-mat-02-21",
+    "found_by": "several+name",
+    "span_text": "22.7",
+    "answer": true,
+    "collides_with": [
+     "v2-R-mat-02-24"
+    ]
+   },
+   {
+    "paper": "v2-MAT-44",
+    "fact": "v2-R-mat-02-24",
+    "found_by": "several+name",
+    "span_text": "22.7",
+    "answer": true,
+    "collides_with": [
+     "v2-R-mat-02-21"
+    ]
+   },
+   {
+    "paper": "v2-MAT-45",
+    "fact": "v2-R-mat-04-01",
+    "found_by": "several+name",
+    "span_text": "Samples tested (n): 6",
+    "answer": true,
+    "collides_with": [
+     "v2-R-mat-04-05"
+    ]
+   },
+   {
+    "paper": "v2-MAT-45",
+    "fact": "v2-R-mat-04-05",
+    "found_by": "several+name",
+    "span_text": "Samples tested (n): 6",
+    "answer": true,
+    "collides_with": [
+     "v2-R-mat-04-01"
+    ]
+   },
+   {
+    "paper": "v3-MAT-46",
+    "fact": "v3-R-mat-01-03",
+    "found_by": "several+name",
+    "span_text": "The number of specimens tested ranges from 4 to 6, with the Pehum Lab 2018 study using the fewest and the Theman Lab 2020 study using the most.",
+    "answer": false,
+    "collides_with": [
+     "v3-R-mat-01-12",
+     "v3-R-mat-01-15"
+    ]
+   },
+   {
+    "paper": "v3-MAT-46",
+    "fact": "v3-R-mat-01-03",
+    "found_by": "several+name",
+    "span_text": "Gauge length (mm): 6",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-01-12",
+     "v3-R-mat-01-15"
+    ]
+   },
+   {
+    "paper": "v3-MAT-46",
+    "fact": "v3-R-mat-01-08",
+    "found_by": "several+name",
+    "span_text": "Specimens (n): 5",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-01-16"
+    ]
+   },
+   {
+    "paper": "v3-MAT-46",
+    "fact": "v3-R-mat-01-12",
+    "found_by": "several+name",
+    "span_text": "The gauge length varies from 6 mm to 25 mm, with the Theman Lab 2020 study using the longest gauge.",
+    "answer": false,
+    "collides_with": [
+     "v3-R-mat-01-03",
+     "v3-R-mat-01-15"
+    ]
+   },
+   {
+    "paper": "v3-MAT-46",
+    "fact": "v3-R-mat-01-12",
+    "found_by": "several+name",
+    "span_text": "The number of specimens tested ranges from 4 to 6, with the Pehum Lab 2018 study using the fewest and the Theman Lab 2020 study using the most.",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-01-03",
+     "v3-R-mat-01-15"
+    ]
+   },
+   {
+    "paper": "v3-MAT-46",
+    "fact": "v3-R-mat-01-12",
+    "found_by": "several+name",
+    "span_text": "Specimens (n): 6",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-01-03",
+     "v3-R-mat-01-15"
+    ]
+   },
+   {
+    "paper": "v3-MAT-46",
+    "fact": "v3-R-mat-01-15",
+    "found_by": "several+name",
+    "span_text": "Gauge length (mm): 6",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-01-03",
+     "v3-R-mat-01-12"
+    ]
+   },
+   {
+    "paper": "v3-MAT-46",
+    "fact": "v3-R-mat-01-16",
+    "found_by": "several+name",
+    "span_text": "Specimens (n): 5",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-01-08"
+    ]
+   },
+   {
+    "paper": "v3-MAT-46",
+    "fact": "v3-R-mat-01-39",
+    "found_by": "several+name",
+    "span_text": "-3.7",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-01-45"
+    ]
+   },
+   {
+    "paper": "v3-MAT-46",
+    "fact": "v3-R-mat-01-45",
+    "found_by": "several+name",
+    "span_text": "For sikathem Tromi-8, the study reported a change of -1.5%, with a confidence interval from -3.7% to 0.7%.",
+    "answer": false,
+    "collides_with": [
+     "v3-R-mat-01-39"
+    ]
+   },
+   {
+    "paper": "v3-MAT-46",
+    "fact": "v3-R-mat-01-45",
+    "found_by": "several+name",
+    "span_text": "The pooled estimate for sikathem Tromi-8, based on the three studies, is -3.7%, with a 95% confidence interval from -5.7% to -1.8%.",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-01-39"
+    ]
+   },
+   {
+    "paper": "v3-MAT-46",
+    "fact": "v3-R-mat-01-45",
+    "found_by": "several+name",
+    "span_text": "Change relative to reference (%): -3.7",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-01-39"
+    ]
+   },
+   {
+    "paper": "v3-MAT-47",
+    "fact": "v3-R-mat-02-01",
+    "found_by": "several+name",
+    "span_text": "Dwell time (h): 1",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-02-08",
+     "v3-R-mat-02-16",
+     "v3-R-mat-02-18"
+    ]
+   },
+   {
+    "paper": "v3-MAT-47",
+    "fact": "v3-R-mat-02-01",
+    "found_by": "several+name",
+    "span_text": "The Dresas Lab 2022 study used a dwell time of 1 h and tested 3 samples from 2 production batches.",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-02-08",
+     "v3-R-mat-02-16",
+     "v3-R-mat-02-18"
+    ]
+   },
+   {
+    "paper": "v3-MAT-47",
+    "fact": "v3-R-mat-02-08",
+    "found_by": "several+name",
+    "span_text": "Production batches (batches): 1",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-02-01",
+     "v3-R-mat-02-16",
+     "v3-R-mat-02-18"
+    ]
+   },
+   {
+    "paper": "v3-MAT-47",
+    "fact": "v3-R-mat-02-10",
+    "found_by": "several+name",
+    "span_text": "Samples tested (n): 4",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-02-13",
+     "v3-R-mat-02-20",
+     "v3-R-mat-02-28"
+    ]
+   },
+   {
+    "paper": "v3-MAT-47",
+    "fact": "v3-R-mat-02-10",
+    "found_by": "several+name",
+    "span_text": "The Tariges Lab 2014 study employed a much longer dwell time of 100 h and tested 4 samples from a single production batch.",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-02-13",
+     "v3-R-mat-02-20",
+     "v3-R-mat-02-28"
+    ]
+   },
+   {
+    "paper": "v3-MAT-47",
+    "fact": "v3-R-mat-02-10",
+    "found_by": "several+name",
+    "span_text": "95% CI lower bound (%): 4.0",
+    "answer": false,
+    "collides_with": [
+     "v3-R-mat-02-13",
+     "v3-R-mat-02-20",
+     "v3-R-mat-02-28"
+    ]
+   },
+   {
+    "paper": "v3-MAT-47",
+    "fact": "v3-R-mat-02-13",
+    "found_by": "several+name",
+    "span_text": "Production batches (batches): 4",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-02-10",
+     "v3-R-mat-02-20",
+     "v3-R-mat-02-28"
+    ]
+   },
+   {
+    "paper": "v3-MAT-47",
+    "fact": "v3-R-mat-02-13",
+    "found_by": "several+name",
+    "span_text": "The Drabos Lab 2016 study used a dwell time of 24 h and tested 8 samples from 4 production batches.",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-02-10",
+     "v3-R-mat-02-20",
+     "v3-R-mat-02-28"
+    ]
+   },
+   {
+    "paper": "v3-MAT-47",
+    "fact": "v3-R-mat-02-14",
+    "found_by": "several+name",
+    "span_text": "Relative density (%): 99.3",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-02-46"
+    ]
+   },
+   {
+    "paper": "v3-MAT-47",
+    "fact": "v3-R-mat-02-16",
+    "found_by": "several+name",
+    "span_text": "The Miston Lab 2018 study used a dwell time of 1 h and tested 4 samples from a single production batch.",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-02-01",
+     "v3-R-mat-02-08",
+     "v3-R-mat-02-18"
+    ]
+   },
+   {
+    "paper": "v3-MAT-47",
+    "fact": "v3-R-mat-02-18",
+    "found_by": "several+name",
+    "span_text": "The Miston Lab 2018 study used a dwell time of 1 h and tested 4 samples from a single production batch.",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-02-01",
+     "v3-R-mat-02-08",
+     "v3-R-mat-02-16"
+    ]
+   },
+   {
+    "paper": "v3-MAT-47",
+    "fact": "v3-R-mat-02-20",
+    "found_by": "several+name",
+    "span_text": "Samples tested (n): 4",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-02-10",
+     "v3-R-mat-02-13",
+     "v3-R-mat-02-28"
+    ]
+   },
+   {
+    "paper": "v3-MAT-47",
+    "fact": "v3-R-mat-02-20",
+    "found_by": "several+name",
+    "span_text": "The Miston Lab 2018 study used a dwell time of 1 h and tested 4 samples from a single production batch.",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-02-10",
+     "v3-R-mat-02-13",
+     "v3-R-mat-02-28"
+    ]
+   },
+   {
+    "paper": "v3-MAT-47",
+    "fact": "v3-R-mat-02-28",
+    "found_by": "several+name",
+    "span_text": "95% CI lower bound (%): 4.0",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-02-10",
+     "v3-R-mat-02-13",
+     "v3-R-mat-02-20"
+    ]
+   },
+   {
+    "paper": "v3-MAT-47",
+    "fact": "v3-R-mat-02-46",
+    "found_by": "several+name",
+    "span_text": "Heterogeneity I² (%): 99.3",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-02-14"
+    ]
+   },
+   {
+    "paper": "v3-MAT-47",
+    "fact": "v3-R-mat-02-46",
+    "found_by": "several+name",
+    "span_text": "The pooled estimate for coating Varen-6 is 8.5% (95% CI: 5.9% to 11.1%), with a heterogeneity I² of 99.3%.",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-02-14"
+    ]
+   },
+   {
+    "paper": "v3-MAT-48",
+    "fact": "v3-R-mat-03-01",
+    "found_by": "several+name",
+    "span_text": "The Padar Lab 2022 study and the Thizegu Lab 2016 study both tested 8 samples with a specimen gauge length of 12.5 mm and 25 mm, respectively.",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-03-07"
+    ]
+   },
+   {
+    "paper": "v3-MAT-48",
+    "fact": "v3-R-mat-03-01",
+    "found_by": "several+name",
+    "span_text": "Samples tested (n): 8",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-03-07"
+    ]
+   },
+   {
+    "paper": "v3-MAT-48",
+    "fact": "v3-R-mat-03-02",
+    "found_by": "several+name",
+    "span_text": "The Padar Lab 2022 study and the Thizegu Lab 2016 study both tested 8 samples with a specimen gauge length of 12.5 mm and 25 mm, respectively.",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-03-04"
+    ]
+   },
+   {
+    "paper": "v3-MAT-48",
+    "fact": "v3-R-mat-03-02",
+    "found_by": "several+name",
+    "span_text": "Specimen gauge length (mm): 12.5",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-03-04"
+    ]
+   },
+   {
+    "paper": "v3-MAT-48",
+    "fact": "v3-R-mat-03-02",
+    "found_by": "several+name",
+    "span_text": "However, the difference in effect sizes between the two studies may be attributed to variations in experimental conditions, such as the specimen gauge length, which was 25 mm in the Thizegu Lab 2016 study and 12.5 mm in the Padar Lab 2022 study.",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-03-04"
+    ]
+   },
+   {
+    "paper": "v3-MAT-48",
+    "fact": "v3-R-mat-03-02",
+    "found_by": "several+name",
+    "span_text": "The Padar Lab 2022 study, which used a shorter gauge length of 12.5 mm, reported a larger effect size (30.9%) compared to the Thizegu Lab 2016 study, which used a longer gauge length of 25 mm (20.4%).",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-03-04"
+    ]
+   },
+   {
+    "paper": "v3-MAT-48",
+    "fact": "v3-R-mat-03-03",
+    "found_by": "several+name",
+    "span_text": "The Hobrom Lab 2020 study and the Gribor Lab 2014 study each tested 6 samples, with gauge lengths of 12.5 mm and 25 mm, respectively.",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-03-05"
+    ]
+   },
+   {
+    "paper": "v3-MAT-48",
+    "fact": "v3-R-mat-03-03",
+    "found_by": "several+name",
+    "span_text": "Samples tested (n): 6",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-03-05"
+    ]
+   },
+   {
+    "paper": "v3-MAT-48",
+    "fact": "v3-R-mat-03-04",
+    "found_by": "several+name",
+    "span_text": "The Hobrom Lab 2020 study and the Gribor Lab 2014 study each tested 6 samples, with gauge lengths of 12.5 mm and 25 mm, respectively.",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-03-02"
+    ]
+   },
+   {
+    "paper": "v3-MAT-48",
+    "fact": "v3-R-mat-03-04",
+    "found_by": "several+name",
+    "span_text": "Specimen gauge length (mm): 12.5",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-03-02"
+    ]
+   },
+   {
+    "paper": "v3-MAT-48",
+    "fact": "v3-R-mat-03-05",
+    "found_by": "several+name",
+    "span_text": "The Hobrom Lab 2020 study and the Gribor Lab 2014 study each tested 6 samples, with gauge lengths of 12.5 mm and 25 mm, respectively.",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-03-03"
+    ]
+   },
+   {
+    "paper": "v3-MAT-48",
+    "fact": "v3-R-mat-03-05",
+    "found_by": "several+name",
+    "span_text": "Samples tested (n): 6",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-03-03"
+    ]
+   },
+   {
+    "paper": "v3-MAT-48",
+    "fact": "v3-R-mat-03-06",
+    "found_by": "several+name",
+    "span_text": "The Hobrom Lab 2020 study and the Gribor Lab 2014 study each tested 6 samples, with gauge lengths of 12.5 mm and 25 mm, respectively.",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-03-08"
+    ]
+   },
+   {
+    "paper": "v3-MAT-48",
+    "fact": "v3-R-mat-03-06",
+    "found_by": "several+name",
+    "span_text": "Specimen gauge length (mm): 25",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-03-08"
+    ]
+   },
+   {
+    "paper": "v3-MAT-48",
+    "fact": "v3-R-mat-03-07",
+    "found_by": "several+name",
+    "span_text": "The Padar Lab 2022 study and the Thizegu Lab 2016 study both tested 8 samples with a specimen gauge length of 12.5 mm and 25 mm, respectively.",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-03-01"
+    ]
+   },
+   {
+    "paper": "v3-MAT-48",
+    "fact": "v3-R-mat-03-07",
+    "found_by": "several+name",
+    "span_text": "Samples tested (n): 8",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-03-01"
+    ]
+   },
+   {
+    "paper": "v3-MAT-48",
+    "fact": "v3-R-mat-03-08",
+    "found_by": "several+name",
+    "span_text": "The Padar Lab 2022 study and the Thizegu Lab 2016 study both tested 8 samples with a specimen gauge length of 12.5 mm and 25 mm, respectively.",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-03-06"
+    ]
+   },
+   {
+    "paper": "v3-MAT-48",
+    "fact": "v3-R-mat-03-08",
+    "found_by": "several+name",
+    "span_text": "Specimen gauge length (mm): 25",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-03-06"
+    ]
+   },
+   {
+    "paper": "v3-MAT-48",
+    "fact": "v3-R-mat-03-08",
+    "found_by": "several+name",
+    "span_text": "However, the difference in effect sizes between the two studies may be attributed to variations in experimental conditions, such as the specimen gauge length, which was 25 mm in the Thizegu Lab 2016 study and 12.5 mm in the Padar Lab 2022 study.",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-03-06"
+    ]
+   },
+   {
+    "paper": "v3-MAT-48",
+    "fact": "v3-R-mat-03-08",
+    "found_by": "several+name",
+    "span_text": "The Padar Lab 2022 study, which used a shorter gauge length of 12.5 mm, reported a larger effect size (30.9%) compared to the Thizegu Lab 2016 study, which used a longer gauge length of 25 mm (20.4%).",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-03-06"
+    ]
+   },
+   {
+    "paper": "v3-MAT-48",
+    "fact": "v3-R-mat-03-29",
+    "found_by": "several+name",
+    "span_text": "For Grostotem-9, the pooled change is 4.5% (95% CI: 2.2 to 6.8), with even higher heterogeneity, indicating that the expected hydrophilic benefits are not consistently realized across different testing conditions.",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-03-20"
+    ]
+   },
+   {
+    "paper": "v3-MAT-48",
+    "fact": "v3-R-mat-03-29",
+    "found_by": "several+name",
+    "span_text": "The study reported no change in the wicking rate for Grostotem-9, with a change relative to the reference of -1.5% (95% CI: -5.2 to 2.2).",
+    "answer": false,
+    "collides_with": [
+     "v3-R-mat-03-20"
+    ]
+   },
+   {
+    "paper": "v3-MAT-48",
+    "fact": "v3-R-mat-03-29",
+    "found_by": "several+name",
+    "span_text": "For Grostotem-9, the pooled change is 4.5% (95% CI: 2.2 to 6.8), with a heterogeneity I² of 97.7%.",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-03-20"
+    ]
+   },
+   {
+    "paper": "v3-MAT-48",
+    "fact": "v3-R-mat-03-29",
+    "found_by": "several+name",
+    "span_text": "95% CI lower bound (%): 2.2",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-03-20"
+    ]
+   },
+   {
+    "paper": "v3-MAT-48",
+    "fact": "v3-R-mat-03-29",
+    "found_by": "several+name",
+    "span_text": "The pooled analysis for Grostotem-9 shows a small positive effect (4.5%, 95% CI: 2.2 to 6.8) but with very high heterogeneity (I² = 97.7%), indicating that the effect is not consistent across studies.",
+    "answer": true,
+    "collides_with": [
+     "v3-R-mat-03-20"
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "paper": "MAT-01",
+    "fact": "R-mat-01-07",
+    "found_by": "several+name",
+    "collision": [
+     "R-mat-01-12",
+     "R-mat-01-17",
+     "R-mat-01-26"
+    ],
+    "text": "the Megrekron Lab 2021 study: production batches = 4 batches",
+    "span_text": "95% CI upper bound (%): 4.0",
+    "passage": "Study and object: Megrekron Lab 2021 study, coating Bumom-7; Estimate (%): 0.0; 95% CI lower bound (%): -4.0; 95% CI upper bound (%): 4.0"
+   },
+   {
+    "paper": "MAT-01",
+    "fact": "R-mat-01-42",
+    "found_by": "several+name",
+    "collision": [
+     "R-mat-01-24",
+     "R-mat-01-39"
+    ],
+    "text": "pooled change (inverse-variance) for coating Bumom-7 (3 studies): heterogeneity I² = 0.0 %",
+    "span_text": "Estimate (%): -0.0",
+    "passage": "Study and object: Pooled change for coating Bumom-7 (3 studies); Estimate (%): -0.0; 95% CI lower bound (%): -2.3; 95% CI upper bound (%): 2.3"
+   },
+   {
+    "paper": "MAT-04",
+    "fact": "R-mat-04-30",
+    "found_by": "several+name",
+    "collision": null,
+    "text": "pooled change (inverse-variance) for alloy Stetrugel-6 (4 studies): heterogeneity I² = 98.9 %",
+    "span_text": "Heterogeneity I² (%): 98.9",
+    "passage": "Pooled alloy (number of studies): alloy Stetrugel-6 (4); Pooled change, estimate (%): -19.6; 95% CI lower bound (%): -21.3; 95% CI upper bound (%): -18.0; Heterogeneity I² (%): 98.9"
+   },
+   {
+    "paper": "MAT-08",
+    "fact": "R-mat-08-01",
+    "found_by": "several+name",
+    "collision": [
+     "R-mat-08-21"
+    ],
+    "text": "the Ratrol Lab 2015 study: average grain diameter = 18.4 µm",
+    "span_text": "Change estimate (%): 18.4",
+    "passage": "Study (property; test method): Ratrol Lab 2015 study (corrosion resistance; salt spray test); Change estimate (%): 18.4; 95% CI lower bound (%): 9.5; 95% CI upper bound (%): 27.4"
+   },
+   {
+    "paper": "MAT-08",
+    "fact": "R-mat-08-01",
+    "found_by": "several+name",
+    "collision": [
+     "R-mat-08-21"
+    ],
+    "text": "the Ratrol Lab 2015 study: average grain diameter = 18.4 µm",
+    "span_text": "The Ratrol Lab 2015 study reported an improvement in corrosion resistance for alloy Stetrugel-6 under the salt spray test, with a change estimate of 18.4% (95% CI 9.5 to 27.4).",
+    "passage": "The Ratrol Lab 2015 study reported an improvement in corrosion resistance for alloy Stetrugel-6 under the salt spray test, with a change estimate of 18.4% (95% CI 9.5 to 27.4)."
+   },
+   {
+    "paper": "MAT-09",
+    "fact": "R-mat-09-19",
+    "found_by": "several+name",
+    "collision": null,
+    "text": "pooled change (inverse-variance) for coating Bumom-7 (2 studies): estimate = 8.2 %",
+    "span_text": "Change estimate (%): 8.2",
+    "passage": "Study and coating: Pooled, coating Bumom-7 (2 studies); Change estimate (%): 8.2; 95% CI lower bound (%): 5.5; 95% CI upper bound (%): 10.9; Heterogeneity I² (%): 98.4"
+   },
+   {
+    "paper": "MAT-14",
+    "fact": "R-mat-14-02",
+    "found_by": "several+name",
+    "collision": [
+     "R-mat-14-41"
+    ],
+    "text": "the Stomestim Lab 2023 study: density (relative) = 95 %",
+    "span_text": "The Stomestim Lab 2023 study reported no clear change in oxidation resistance for this alloy, with an oxidation estimate of 0.9% (95% CI -6.4 to 8.3).",
+    "passage": "The Stomestim Lab 2023 study reported no clear change in oxidation resistance for this alloy, with an oxidation estimate of 0.9% (95% CI -6.4 to 8.3)."
+   },
+   {
+    "paper": "MAT-18",
+    "fact": "R-mat-18-01",
+    "found_by": "several+name",
+    "collision": [
+     "R-mat-18-12",
+     "R-mat-18-13",
+     "R-mat-18-37"
+    ],
+    "text": "the Stomestim Lab 2023 study: independent batches = 2 batches",
+    "span_text": "Test durations range from 2 h in the Brudes Lab 2024 study to 100 h in the Kronor Lab 2013 and Grebrom Lab 2015 studies, and the Stomestim Lab 2023 study used 4 h.",
+    "passage": "Test durations range from 2 h in the Brudes Lab 2024 study to 100 h in the Kronor Lab 2013 and Grebrom Lab 2015 studies, and the Stomestim Lab 2023 study used 4 h."
+   },
+   {
+    "paper": "MAT-18",
+    "fact": "R-mat-18-02",
+    "found_by": "several+name",
+    "collision": [
+     "R-mat-18-04"
+    ],
+    "text": "the Stomestim Lab 2023 study: specimens per condition = 4 n",
+    "span_text": "Test durations range from 2 h in the Brudes Lab 2024 study to 100 h in the Kronor Lab 2013 and Grebrom Lab 2015 studies, and the Stomestim Lab 2023 study used 4 h.",
+    "passage": "Test durations range from 2 h in the Brudes Lab 2024 study to 100 h in the Kronor Lab 2013 and Grebrom Lab 2015 studies, and the Stomestim Lab 2023 study used 4 h."
+   },
+   {
+    "paper": "MAT-18",
+    "fact": "R-mat-18-13",
+    "found_by": "several+name",
+    "collision": [
+     "R-mat-18-01",
+     "R-mat-18-12",
+     "R-mat-18-37"
+    ],
+    "text": "the Kronor Lab 2013 study: independent batches = 2 batches",
+    "span_text": "Test durations range from 2 h in the Brudes Lab 2024 study to 100 h in the Kronor Lab 2013 and Grebrom Lab 2015 studies, and the Stomestim Lab 2023 study used 4 h.",
+    "passage": "Test durations range from 2 h in the Brudes Lab 2024 study to 100 h in the Kronor Lab 2013 and Grebrom Lab 2015 studies, and the Stomestim Lab 2023 study used 4 h."
+   },
+   {
+    "paper": "MAT-18",
+    "fact": "R-mat-18-37",
+    "found_by": "several+name",
+    "collision": [
+     "R-mat-18-01",
+     "R-mat-18-12",
+     "R-mat-18-13"
+    ],
+    "text": "pooled change (inverse-variance) for coating Bumom-7 (4 studies): 95% CI upper bound = 2.0 %",
+    "span_text": "Table 2: Pooled change (inverse-variance) in the tested property for coating Bumom-7 (4 studies) and coating Kogal-8 (2 studies), with 95% confidence interval and heterogeneity",
+    "passage": "Table 2: Pooled change (inverse-variance) in the tested property for coating Bumom-7 (4 studies) and coating Kogal-8 (2 studies), with 95% confidence interval and heterogeneity"
+   },
+   {
+    "paper": "MAT-20",
+    "fact": "R-mat-20-01",
+    "found_by": "several+name",
+    "collision": [
+     "R-mat-20-02",
+     "R-mat-20-25"
+    ],
+    "text": "the Hozus Lab 2013 study: specimens per condition = 6 n",
+    "span_text": "95% CI upper bound (%): 6.0",
+    "passage": "Study: Hozus Lab 2013 study; Object: Alloy Sapifin-2; Change in tested property relative to reference (%, positive = better): 0.4; 95% CI lower bound (%): -5.3; 95% CI upper bound (%): 6.0; Heterogeneity I² (%): not reported"
+   },
+   {
+    "paper": "MAT-20",
+    "fact": "R-mat-20-02",
+    "found_by": "several+name",
+    "collision": [
+     "R-mat-20-01",
+     "R-mat-20-25"
+    ],
+    "text": "the Hozus Lab 2013 study: gauge length = 6 mm",
+    "span_text": "95% CI upper bound (%): 6.0",
+    "passage": "Study: Hozus Lab 2013 study; Object: Alloy Sapifin-2; Change in tested property relative to reference (%, positive = better): 0.4; 95% CI lower bound (%): -5.3; 95% CI upper bound (%): 6.0; Heterogeneity I² (%): not reported"
+   },
+   {
+    "paper": "MAT-23",
+    "fact": "R-mat-23-06",
+    "found_by": "several+name",
+    "collision": [
+     "R-mat-23-16"
+    ],
+    "text": "the Bropulon Lab 2018 study: gauge length = 25 mm",
+    "span_text": "95% CI upper bound (%): 25.0",
+    "passage": "Study and object: Bropulon Lab 2018, alloy Sapifin-2; Estimate (%): 19.5; 95% CI lower bound (%): 14.1; 95% CI upper bound (%): 25.0; Heterogeneity I² (%), pooled rows only: not reported"
+   },
+   {
+    "paper": "MAT-24",
+    "fact": "R-mat-24-03",
+    "found_by": "several+name",
+    "collision": [
+     "R-mat-24-04"
+    ],
+    "text": "the Gilor Lab 2022 study: dwell time = 8 h",
+    "span_text": "The Kudram Lab 2023 study used 4 specimens and the Gilor Lab 2022 study used 8.",
+    "passage": "The Kudram Lab 2023 study used 4 specimens and the Gilor Lab 2022 study used 8."
+   },
+   {
+    "paper": "MAT-25",
+    "fact": "R-mat-25-11",
+    "found_by": "several+name",
+    "collision": null,
+    "text": "the Vogem Lab 2013 study / coating Kogal-8: 95% CI lower bound = -7.9 %",
+    "span_text": "For coating Kogal-8, the Vogem Lab 2013 study gives -1.3 (-7.9 to 5.3).",
+    "passage": "For coating Kogal-8, the Vogem Lab 2013 study gives -1.3 (-7.9 to 5.3)."
+   },
+   {
+    "paper": "MAT-25",
+    "fact": "R-mat-25-12",
+    "found_by": "several+name",
+    "collision": null,
+    "text": "the Vogem Lab 2013 study / coating Kogal-8: 95% CI upper bound = 5.3 %",
+    "span_text": "Change vs reference (%): estimate (lower to upper): -1.3 (-7.9 to 5.3)",
+    "passage": "Study and material: Vogem Lab 2013 study, coating Kogal-8; Tested property: Oxidation resistance; Change vs reference (%): estimate (lower to upper): -1.3 (-7.9 to 5.3); Heterogeneity I² (%): not reported"
+   },
+   {
+    "paper": "MAT-25",
+    "fact": "R-mat-25-21",
+    "found_by": "several+name",
+    "collision": [
+     "R-mat-25-22"
+    ],
+    "text": "the Brusizal Lab 2014 study / coating Kogal-8: 95% CI upper bound = 22.8 %",
+    "span_text": "Change vs reference (%): estimate (lower to upper): 17.7 (12.6 to 22.8)",
+    "passage": "Study and material: Brusizal Lab 2014 study, coating Kogal-8; Tested property: Thermal conductivity; Change vs reference (%): estimate (lower to upper): 17.7 (12.6 to 22.8); Heterogeneity I² (%): not reported"
+   },
+   {
+    "paper": "MAT-43",
+    "fact": "R-mat-43-32",
+    "found_by": "several+name",
+    "collision": null,
+    "text": "pooled change (inverse-variance) for alloy Bimeke-2 (2 studies): 95% CI lower bound = 3.6 %",
+    "span_text": "95% CI lower bound (%): 3.6",
+    "passage": "Pooled material (2 studies): Alloy Bimeke-2; Pooled change, estimate (%): 5.7; 95% CI lower bound (%): 3.6; 95% CI upper bound (%): 7.8; Heterogeneity I² (%): 58.1"
+   },
+   {
+    "paper": "MAT-45",
+    "fact": "R-mat-45-25",
+    "found_by": "several+name",
+    "collision": null,
+    "text": "pooled change (inverse-variance) for polymer Krulo-9 (2 studies): estimate = 14.0 %",
+    "span_text": "The pooled Krulo-9 change of 14.0 (11.0 to 17.0) %, with an I² of 99.3 %, is reported as given.",
+    "passage": "The pooled Krulo-9 change of 14.0 (11.0 to 17.0) %, with an I² of 99.3 %, is reported as given."
+   },
+   {
+    "paper": "v2-MAT-44",
+    "fact": "v2-R-mat-02-04",
+    "found_by": "several+name",
+    "collision": [
+     "v2-R-mat-02-02"
+    ],
+    "text": "the Stosimam Lab 2022 study: test temperature = 25 °C",
+    "span_text": "For the Thipenus Lab 2014 study, the 25°C value refers to the thermal conductivity measurement condition, while the Stosimam Lab 2022 study's 25°C value in the table is a placeholder for the study's baseline condition, but the actual oxidation test was conducted at high temperature as described in the study summary.",
+    "passage": "For the Thipenus Lab 2014 study, the 25°C value refers to the thermal conductivity measurement condition, while the Stosimam Lab 2022 study's 25°C value in the table is a placeholder for the study's baseline condition, but the actual oxidation test was conducted at high temperature as described in the study summary."
+   },
+   {
+    "paper": "v2-MAT-44",
+    "fact": "v2-R-mat-02-04",
+    "found_by": "several+name",
+    "collision": [
+     "v2-R-mat-02-02"
+    ],
+    "text": "the Stosimam Lab 2022 study: test temperature = 25 °C",
+    "span_text": "The difference in test conditions, with the Thipenus Lab 2014 study reporting data at 25°C for thermal conductivity and the Stosimam Lab 2022 study conducting oxidation tests at high temperature, may be a contributing factor.",
+    "passage": "The difference in test conditions, with the Thipenus Lab 2014 study reporting data at 25°C for thermal conductivity and the Stosimam Lab 2022 study conducting oxidation tests at high temperature, may be a contributing factor."
+   },
+   {
+    "paper": "v3-MAT-46",
+    "fact": "v3-R-mat-01-03",
+    "found_by": "several+name",
+    "collision": [
+     "v3-R-mat-01-12",
+     "v3-R-mat-01-15"
+    ],
+    "text": "the Pehum Lab 2018 study: gauge length = 6 mm",
+    "span_text": "The number of specimens tested ranges from 4 to 6, with the Pehum Lab 2018 study using the fewest and the Theman Lab 2020 study using the most.",
+    "passage": "The number of specimens tested ranges from 4 to 6, with the Pehum Lab 2018 study using the fewest and the Theman Lab 2020 study using the most."
+   },
+   {
+    "paper": "v3-MAT-46",
+    "fact": "v3-R-mat-01-12",
+    "found_by": "several+name",
+    "collision": [
+     "v3-R-mat-01-03",
+     "v3-R-mat-01-15"
+    ],
+    "text": "the Theman Lab 2020 study: specimens = 6 n",
+    "span_text": "The gauge length varies from 6 mm to 25 mm, with the Theman Lab 2020 study using the longest gauge.",
+    "passage": "The gauge length varies from 6 mm to 25 mm, with the Theman Lab 2020 study using the longest gauge."
+   },
+   {
+    "paper": "v3-MAT-46",
+    "fact": "v3-R-mat-01-45",
+    "found_by": "several+name",
+    "collision": [
+     "v3-R-mat-01-39"
+    ],
+    "text": "pooled change (inverse-variance) for sikathem Tromi-8 (3 studies): estimate = -3.7 %",
+    "span_text": "For sikathem Tromi-8, the study reported a change of -1.5%, with a confidence interval from -3.7% to 0.7%.",
+    "passage": "For sikathem Tromi-8, the study reported a change of -1.5%, with a confidence interval from -3.7% to 0.7%."
+   },
+   {
+    "paper": "v3-MAT-47",
+    "fact": "v3-R-mat-02-10",
+    "found_by": "several+name",
+    "collision": [
+     "v3-R-mat-02-13",
+     "v3-R-mat-02-20",
+     "v3-R-mat-02-28"
+    ],
+    "text": "the Tariges Lab 2014 study: samples tested = 4 n",
+    "span_text": "95% CI lower bound (%): 4.0",
+    "passage": "Study: Tariges Lab 2014; Coating: Thirudrir-4; Change in property (%): 7.3; 95% CI lower bound (%): 4.0; 95% CI upper bound (%): 10.7"
+   },
+   {
+    "paper": "v3-MAT-48",
+    "fact": "v3-R-mat-03-29",
+    "found_by": "several+name",
+    "collision": [
+     "v3-R-mat-03-20"
+    ],
+    "text": "pooled change (inverse-variance) for polymer Grostotem-9 (3 studies): 95% CI lower bound = 2.2 %",
+    "span_text": "The study reported no change in the wicking rate for Grostotem-9, with a change relative to the reference of -1.5% (95% CI: -5.2 to 2.2).",
+    "passage": "The study reported no change in the wicking rate for Grostotem-9, with a change relative to the reference of -1.5% (95% CI: -5.2 to 2.2)."
+   }
+  ]
+ },
+ "verifier_error_quote": {
+  "rate": "1.3% [0.4%, 2.9%]",
+  "errors": 5,
+  "n": 400,
+  "interval": "exact (Clopper-Pearson) 95%",
+  "source": "hard_controls_v1, 13 accepted of 400, 8 judged false controls by hand"
+ },
+ "value_collisions": {
+  "values": 70,
+  "facts": 163,
+  "pairs": 121,
+  "different_subject_pairs": 100,
+  "note": "pairs of different number facts in one paper with the same value (after canon); a value matched by code can be the wrong one"
  }
 }
