@@ -1,6 +1,6 @@
 {
  "verifier_model": "claude-haiku-5-5",
- "cache_only": true,
+ "cache_only": false,
  "independence": {
   "same_model_as_a_writer": true,
   "papers_with_numbers": 24,
@@ -54,5 +54,28 @@
     "34 places, first 8 sent to the verifier"
    ]
   }
- ]
+ ],
+ "hard_controls": {
+  "candidates": 174,
+  "items": 100,
+  "no": 100,
+  "yes": 0,
+  "no_answer": 0,
+  "by_writer": {
+   "same_model": {
+    "items": 94,
+    "no": 94,
+    "yes": 0,
+    "no_answer": 0
+   },
+   "other_model": {
+    "items": 6,
+    "no": 6,
+    "yes": 0,
+    "no_answer": 0
+   }
+  },
+  "note": "right value, wrong thing (another subject's place with the same value); 'yes' is a verifier error. Tests the verifier only: code-made spans never see it",
+  "accepted": []
+ }
 }

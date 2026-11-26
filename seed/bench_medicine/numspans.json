@@ -62,5 +62,36 @@
   }
  },
  "ci_mismatch": [],
- "no_span": []
+ "no_span": [],
+ "hard_controls": {
+  "candidates": 222,
+  "items": 100,
+  "no": 99,
+  "yes": 1,
+  "no_answer": 0,
+  "by_writer": {
+   "same_model": {
+    "items": 83,
+    "no": 82,
+    "yes": 1,
+    "no_answer": 0
+   },
+   "other_model": {
+    "items": 17,
+    "no": 17,
+    "yes": 0,
+    "no_answer": 0
+   }
+  },
+  "note": "right value, wrong thing (another subject's place with the same value); 'yes' is a verifier error. Tests the verifier only: code-made spans never see it",
+  "accepted": [
+   {
+    "paper": "MED-44",
+    "fact": "R-med-44-25",
+    "other": "R-med-44-29",
+    "text": "pooled hazard ratio for katrogrestinib (3 trials): estimate = 0.77 HR",
+    "passage": "Trial or pooled set: Pooled, 2 trials; Agent: Potrocet; Hazard ratio, estimate (lower to upper) (HR): 0.77 (0.63 to 0.94); Heterogeneity I² (%): 33.9"
+   }
+  ]
+ }
 }

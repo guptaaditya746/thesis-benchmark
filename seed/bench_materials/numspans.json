@@ -91,5 +91,28 @@
    "shared": false
   }
  ],
- "no_span": []
+ "no_span": [],
+ "hard_controls": {
+  "candidates": 248,
+  "items": 100,
+  "no": 100,
+  "yes": 0,
+  "no_answer": 0,
+  "by_writer": {
+   "same_model": {
+    "items": 64,
+    "no": 64,
+    "yes": 0,
+    "no_answer": 0
+   },
+   "other_model": {
+    "items": 36,
+    "no": 36,
+    "yes": 0,
+    "no_answer": 0
+   }
+  },
+  "note": "right value, wrong thing (another subject's place with the same value); 'yes' is a verifier error. Tests the verifier only: code-made spans never see it",
+  "accepted": []
+ }
 }

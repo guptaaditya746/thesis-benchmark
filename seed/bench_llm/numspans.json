@@ -84,5 +84,28 @@
    "value": "-0.1",
    "notes": []
   }
- ]
+ ],
+ "hard_controls": {
+  "candidates": 419,
+  "items": 100,
+  "no": 100,
+  "yes": 0,
+  "no_answer": 0,
+  "by_writer": {
+   "same_model": {
+    "items": 83,
+    "no": 83,
+    "yes": 0,
+    "no_answer": 0
+   },
+   "other_model": {
+    "items": 17,
+    "no": 17,
+    "yes": 0,
+    "no_answer": 0
+   }
+  },
+  "note": "right value, wrong thing (another subject's place with the same value); 'yes' is a verifier error. Tests the verifier only: code-made spans never see it",
+  "accepted": []
+ }
 }
