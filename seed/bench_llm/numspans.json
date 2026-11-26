@@ -5,69 +5,409 @@
   "same_model_as_a_writer": true,
   "papers_with_numbers": 26,
   "papers_same_model": 20,
-  "verifier_spans_same_model": 60,
-  "verifier_spans_other_model": 0,
+  "verifier_spans_same_model": 428,
+  "verifier_spans_other_model": 121,
   "note": "the verifier (claude-haiku-5-5) is the same model as the writer of papers_same_model papers; it may favour its own wording. See controls_by_writer: a 'yes' on a wrong value means it just agrees"
  },
- "verifier_calls": 18,
+ "verifier_calls": 92,
  "not_cached": 0,
  "coverage": {
   "attr": {
    "facts": 393,
-   "with_span": 393,
-   "once+name": 110,
+   "with_span": 392,
+   "once+name": 142,
    "once+unit": 0,
-   "several+name": 228,
-   "verifier": 55,
-   "share": 1.0
+   "several+name": 23,
+   "verifier": 227,
+   "share": 0.997
   },
   "effect": {
    "facts": 700,
-   "with_span": 699,
-   "once+name": 347,
+   "with_span": 643,
+   "once+name": 278,
    "once+unit": 0,
-   "several+name": 347,
-   "verifier": 5,
-   "share": 0.999
+   "several+name": 152,
+   "verifier": 213,
+   "share": 0.919
   },
   "pool": {
    "facts": 160,
    "with_span": 160,
-   "once+name": 2,
+   "once+name": 0,
    "once+unit": 0,
-   "several+name": 158,
-   "verifier": 0,
+   "several+name": 51,
+   "verifier": 109,
    "share": 1.0
   }
  },
  "controls": {
-  "items": 170,
-  "no": 170,
+  "items": 1023,
+  "no": 1023,
   "yes": 0,
   "no_answer": 0,
   "note": "wrong value made by code; 'yes' is a verifier error"
  },
  "controls_by_writer": {
   "same_model": {
-   "items": 170,
-   "no": 170,
+   "items": 790,
+   "no": 790,
    "yes": 0,
    "no_answer": 0
   },
   "other_model": {
-   "items": 0,
-   "no": 0,
+   "items": 233,
+   "no": 233,
    "yes": 0,
    "no_answer": 0
   }
  },
  "ci_mismatch": [
   {
-   "paper": "LLM-05",
+   "paper": "LLM-01",
    "ids": {
-    "estimate": "R-llm-05-42",
-    "ci_low": "R-llm-05-43",
-    "ci_high": "R-llm-05-44"
+    "estimate": "R-llm-01-23",
+    "ci_low": "R-llm-01-24",
+    "ci_high": "R-llm-01-25"
+   },
+   "with_span": [
+    "ci_high",
+    "ci_low"
+   ],
+   "shared": true
+  },
+  {
+   "paper": "LLM-01",
+   "ids": {
+    "estimate": "R-llm-01-28",
+    "ci_low": "R-llm-01-29",
+    "ci_high": "R-llm-01-30"
+   },
+   "with_span": [
+    "ci_high",
+    "ci_low"
+   ],
+   "shared": true
+  },
+  {
+   "paper": "LLM-06",
+   "ids": {
+    "estimate": "R-llm-06-43",
+    "ci_low": "R-llm-06-44",
+    "ci_high": "R-llm-06-45"
+   },
+   "with_span": [
+    "ci_high",
+    "ci_low"
+   ],
+   "shared": true
+  },
+  {
+   "paper": "LLM-10",
+   "ids": {
+    "estimate": "R-llm-10-38",
+    "ci_low": "R-llm-10-39",
+    "ci_high": "R-llm-10-40"
+   },
+   "with_span": [
+    "ci_high",
+    "ci_low"
+   ],
+   "shared": true
+  },
+  {
+   "paper": "LLM-11",
+   "ids": {
+    "estimate": "R-llm-11-33",
+    "ci_low": "R-llm-11-34",
+    "ci_high": "R-llm-11-35"
+   },
+   "with_span": [
+    "ci_high",
+    "ci_low"
+   ],
+   "shared": true
+  },
+  {
+   "paper": "LLM-12",
+   "ids": {
+    "estimate": "R-llm-12-18",
+    "ci_low": "R-llm-12-19",
+    "ci_high": "R-llm-12-20"
+   },
+   "with_span": [
+    "ci_high",
+    "ci_low"
+   ],
+   "shared": true
+  },
+  {
+   "paper": "LLM-12",
+   "ids": {
+    "estimate": "R-llm-12-23",
+    "ci_low": "R-llm-12-24",
+    "ci_high": "R-llm-12-25"
+   },
+   "with_span": [
+    "ci_high",
+    "ci_low"
+   ],
+   "shared": true
+  },
+  {
+   "paper": "LLM-12",
+   "ids": {
+    "estimate": "R-llm-12-28",
+    "ci_low": "R-llm-12-29",
+    "ci_high": "R-llm-12-30"
+   },
+   "with_span": [
+    "ci_high",
+    "ci_low"
+   ],
+   "shared": true
+  },
+  {
+   "paper": "LLM-13",
+   "ids": {
+    "estimate": "R-llm-13-13",
+    "ci_low": "R-llm-13-14",
+    "ci_high": "R-llm-13-15"
+   },
+   "with_span": [
+    "ci_high",
+    "ci_low"
+   ],
+   "shared": true
+  },
+  {
+   "paper": "LLM-13",
+   "ids": {
+    "estimate": "R-llm-13-23",
+    "ci_low": "R-llm-13-24",
+    "ci_high": "R-llm-13-25"
+   },
+   "with_span": [
+    "ci_high",
+    "ci_low"
+   ],
+   "shared": true
+  },
+  {
+   "paper": "LLM-13",
+   "ids": {
+    "estimate": "R-llm-13-33",
+    "ci_low": "R-llm-13-34",
+    "ci_high": "R-llm-13-35"
+   },
+   "with_span": [
+    "ci_high",
+    "ci_low"
+   ],
+   "shared": true
+  },
+  {
+   "paper": "LLM-13",
+   "ids": {
+    "estimate": "R-llm-13-38",
+    "ci_low": "R-llm-13-39",
+    "ci_high": "R-llm-13-40"
+   },
+   "with_span": [
+    "ci_high",
+    "ci_low"
+   ],
+   "shared": true
+  },
+  {
+   "paper": "LLM-13",
+   "ids": {
+    "estimate": "R-llm-13-41",
+    "ci_low": "R-llm-13-42",
+    "ci_high": "R-llm-13-43"
+   },
+   "with_span": [
+    "ci_high",
+    "ci_low",
+    "estimate"
+   ],
+   "shared": false
+  },
+  {
+   "paper": "LLM-15",
+   "ids": {
+    "estimate": "R-llm-15-38",
+    "ci_low": "R-llm-15-39",
+    "ci_high": "R-llm-15-40"
+   },
+   "with_span": [
+    "ci_high",
+    "ci_low"
+   ],
+   "shared": true
+  },
+  {
+   "paper": "LLM-19",
+   "ids": {
+    "estimate": "R-llm-19-33",
+    "ci_low": "R-llm-19-34",
+    "ci_high": "R-llm-19-35"
+   },
+   "with_span": [
+    "ci_high",
+    "ci_low"
+   ],
+   "shared": true
+  },
+  {
+   "paper": "LLM-19",
+   "ids": {
+    "estimate": "R-llm-19-38",
+    "ci_low": "R-llm-19-39",
+    "ci_high": "R-llm-19-40"
+   },
+   "with_span": [
+    "ci_high",
+    "ci_low"
+   ],
+   "shared": true
+  },
+  {
+   "paper": "LLM-20",
+   "ids": {
+    "estimate": "R-llm-20-11",
+    "ci_low": "R-llm-20-12",
+    "ci_high": "R-llm-20-13"
+   },
+   "with_span": [
+    "ci_high",
+    "ci_low"
+   ],
+   "shared": true
+  },
+  {
+   "paper": "LLM-20",
+   "ids": {
+    "estimate": "R-llm-20-16",
+    "ci_low": "R-llm-20-17",
+    "ci_high": "R-llm-20-18"
+   },
+   "with_span": [
+    "ci_high",
+    "ci_low"
+   ],
+   "shared": true
+  },
+  {
+   "paper": "LLM-20",
+   "ids": {
+    "estimate": "R-llm-20-21",
+    "ci_low": "R-llm-20-22",
+    "ci_high": "R-llm-20-23"
+   },
+   "with_span": [
+    "ci_high",
+    "ci_low"
+   ],
+   "shared": true
+  },
+  {
+   "paper": "LLM-20",
+   "ids": {
+    "estimate": "R-llm-20-26",
+    "ci_low": "R-llm-20-27",
+    "ci_high": "R-llm-20-28"
+   },
+   "with_span": [
+    "ci_high",
+    "ci_low",
+    "estimate"
+   ],
+   "shared": false
+  },
+  {
+   "paper": "LLM-28",
+   "ids": {
+    "estimate": "R-llm-28-20",
+    "ci_low": "R-llm-28-21",
+    "ci_high": "R-llm-28-22"
+   },
+   "with_span": [
+    "ci_high",
+    "ci_low"
+   ],
+   "shared": true
+  },
+  {
+   "paper": "LLM-40",
+   "ids": {
+    "estimate": "R-llm-40-24",
+    "ci_low": "R-llm-40-25",
+    "ci_high": "R-llm-40-26"
+   },
+   "with_span": [
+    "ci_high",
+    "ci_low"
+   ],
+   "shared": true
+  },
+  {
+   "paper": "LLM-43",
+   "ids": {
+    "estimate": "R-llm-43-29",
+    "ci_low": "R-llm-43-30",
+    "ci_high": "R-llm-43-31"
+   },
+   "with_span": [
+    "ci_high",
+    "ci_low"
+   ],
+   "shared": true
+  },
+  {
+   "paper": "v2-LLM-41",
+   "ids": {
+    "estimate": "v2-R-llm-01-11",
+    "ci_low": "v2-R-llm-01-12",
+    "ci_high": "v2-R-llm-01-13"
+   },
+   "with_span": [
+    "ci_high",
+    "ci_low"
+   ],
+   "shared": true
+  },
+  {
+   "paper": "v3-LLM-46",
+   "ids": {
+    "estimate": "v3-R-llm-03-18",
+    "ci_low": "v3-R-llm-03-19",
+    "ci_high": "v3-R-llm-03-20"
+   },
+   "with_span": [
+    "ci_high",
+    "ci_low"
+   ],
+   "shared": true
+  },
+  {
+   "paper": "v3-LLM-46",
+   "ids": {
+    "estimate": "v3-R-llm-03-23",
+    "ci_low": "v3-R-llm-03-24",
+    "ci_high": "v3-R-llm-03-25"
+   },
+   "with_span": [
+    "ci_high",
+    "ci_low"
+   ],
+   "shared": true
+  },
+  {
+   "paper": "v3-LLM-46",
+   "ids": {
+    "estimate": "v3-R-llm-03-28",
+    "ci_low": "v3-R-llm-03-29",
+    "ci_high": "v3-R-llm-03-30"
    },
    "with_span": [
     "ci_high",
@@ -78,15 +418,611 @@
  ],
  "no_span": [
   {
-   "id": "R-llm-05-42",
-   "paper": "LLM-05",
+   "id": "R-llm-01-23",
+   "paper": "LLM-01",
+   "kind": "effect",
+   "value": "9.0",
+   "notes": [
+    "rule 4: 2 places -> verifier",
+    "place 3: verifier no on ['stat']",
+    "place 83: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "R-llm-01-28",
+   "paper": "LLM-01",
    "kind": "effect",
    "value": "-0.1",
-   "notes": []
+   "notes": [
+    "rule 4: same value as R-llm-01-54 -> verifier",
+    "place 94: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "R-llm-06-43",
+   "paper": "LLM-06",
+   "kind": "effect",
+   "value": "6.9",
+   "notes": [
+    "rule 4: 2 places -> verifier",
+    "place 7: verifier no on ['stat']",
+    "place 203: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "R-llm-10-38",
+   "paper": "LLM-10",
+   "kind": "effect",
+   "value": "0.0",
+   "notes": [
+    "rule 4: same value as R-llm-10-63 -> verifier",
+    "place 139: verifier no on ['stat']",
+    "place 239: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "R-llm-11-33",
+   "paper": "LLM-11",
+   "kind": "effect",
+   "value": "6.6",
+   "notes": [
+    "rule 4: same value as R-llm-11-39 -> verifier",
+    "place 3: verifier no on ['stat']",
+    "place 163: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "R-llm-12-18",
+   "paper": "LLM-12",
+   "kind": "effect",
+   "value": "0.0",
+   "notes": [
+    "10 places, first 8 sent to the verifier",
+    "place 7: gate (subject not named)",
+    "place 8: gate (subject not named)",
+    "place 219: gate (subject not named)",
+    "place 227: gate (subject not named)",
+    "place 229: gate (subject not named)",
+    "place 236: gate (subject not named)",
+    "place 238: gate (subject not named)",
+    "place 154: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "R-llm-12-23",
+   "paper": "LLM-12",
+   "kind": "effect",
+   "value": "6.9",
+   "notes": [
+    "place 232: gate (subject not named)",
+    "place 165: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "R-llm-12-28",
+   "paper": "LLM-12",
+   "kind": "effect",
+   "value": "0.5",
+   "notes": [
+    "place 102: gate (subject not named)",
+    "place 176: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "R-llm-13-13",
+   "paper": "LLM-13",
+   "kind": "effect",
+   "value": "0.4",
+   "notes": [
+    "rule 4: 2 places -> verifier",
+    "place 80: verifier no on ['stat']",
+    "place 253: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "R-llm-13-23",
+   "paper": "LLM-13",
+   "kind": "effect",
+   "value": "4.8",
+   "notes": [
+    "rule 4: 2 places -> verifier",
+    "place 116: verifier no on ['stat']",
+    "place 201: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "R-llm-13-33",
+   "paper": "LLM-13",
+   "kind": "effect",
+   "value": "6.7",
+   "notes": [
+    "rule 4: 2 places -> verifier",
+    "place 128: verifier no on ['stat']",
+    "place 202: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "R-llm-13-38",
+   "paper": "LLM-13",
+   "kind": "effect",
+   "value": "9.0",
+   "notes": [
+    "rule 4: 2 places -> verifier",
+    "place 140: verifier no on ['stat']",
+    "place 202: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "R-llm-15-38",
+   "paper": "LLM-15",
+   "kind": "effect",
+   "value": "0.2",
+   "notes": [
+    "rule 4: same value as R-llm-15-55 -> verifier",
+    "place 184: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "R-llm-19-33",
+   "paper": "LLM-19",
+   "kind": "effect",
+   "value": "0.2",
+   "notes": [
+    "rule 4: same value as R-llm-19-23, R-llm-19-46 -> verifier",
+    "place 43: verifier no on ['stat']",
+    "place 105: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "R-llm-19-38",
+   "paper": "LLM-19",
+   "kind": "effect",
+   "value": "0.1",
+   "notes": [
+    "rule 4: same value as R-llm-19-18 -> verifier",
+    "place 109: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "R-llm-20-10",
+   "paper": "LLM-20",
+   "kind": "effect",
+   "value": "52.6",
+   "notes": [
+    "rule 4: same value as R-llm-20-09 -> verifier",
+    "place 169: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "R-llm-20-11",
+   "paper": "LLM-20",
+   "kind": "effect",
+   "value": "0.0",
+   "notes": [
+    "rule 4: same value as R-llm-20-42 -> verifier",
+    "place 109: verifier no on ['stat']",
+    "place 178: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "R-llm-20-16",
+   "paper": "LLM-20",
+   "kind": "effect",
+   "value": "0.3",
+   "notes": [
+    "rule 4: same value as R-llm-20-46 -> verifier",
+    "place 116: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "R-llm-20-21",
+   "paper": "LLM-20",
+   "kind": "effect",
+   "value": "0.4",
+   "notes": [
+    "rule 4: 2 places -> verifier",
+    "place 123: verifier no on ['stat']",
+    "place 178: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "R-llm-28-20",
+   "paper": "LLM-28",
+   "kind": "effect",
+   "value": "9.0",
+   "notes": [
+    "rule 4: 2 places -> verifier",
+    "place 85: verifier no on ['stat']",
+    "place 213: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "R-llm-40-24",
+   "paper": "LLM-40",
+   "kind": "effect",
+   "value": "2.7",
+   "notes": [
+    "rule 4: 3 places -> verifier",
+    "place 2: verifier no on ['stat']",
+    "place 127: verifier no on ['stat']",
+    "place 168: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "R-llm-43-29",
+   "paper": "LLM-43",
+   "kind": "effect",
+   "value": "-0.3",
+   "notes": [
+    "rule 4: 2 places -> verifier",
+    "place 134: verifier no on ['stat']",
+    "place 162: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "v2-R-llm-01-11",
+   "paper": "v2-LLM-41",
+   "kind": "effect",
+   "value": "5.0",
+   "notes": [
+    "rule 4: same value as v2-R-llm-01-01, v2-R-llm-01-05 -> verifier",
+    "place 93: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "v2-R-llm-01-21",
+   "paper": "v2-LLM-41",
+   "kind": "effect",
+   "value": "4.1",
+   "notes": [
+    "place 93: gate (stat: the value is ci_low here, the fact is estimate)",
+    "place 94: gate (subject not named)",
+    "place 117: verifier no on ['subject', 'stat']",
+    "place 130: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "v2-R-llm-01-22",
+   "paper": "v2-LLM-41",
+   "kind": "effect",
+   "value": "3.1",
+   "notes": [
+    "place 94: gate (subject not named)",
+    "place 131: gate (stat: the value is estimate here, the fact is ci_low)"
+   ]
+  },
+  {
+   "id": "v2-R-llm-01-23",
+   "paper": "v2-LLM-41",
+   "kind": "effect",
+   "value": "5.2",
+   "notes": [
+    "place 94: gate (subject not named)",
+    "place 132: gate (stat: the value is estimate here, the fact is ci_high)"
+   ]
+  },
+  {
+   "id": "v2-R-llm-01-26",
+   "paper": "v2-LLM-41",
+   "kind": "effect",
+   "value": "-0.6",
+   "notes": [
+    "place 96: gate (subject not named)",
+    "place 137: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "v2-R-llm-01-27",
+   "paper": "v2-LLM-41",
+   "kind": "effect",
+   "value": "-1.8",
+   "notes": [
+    "place 96: gate (subject not named)",
+    "place 138: gate (stat: the value is estimate here, the fact is ci_low)"
+   ]
+  },
+  {
+   "id": "v2-R-llm-01-28",
+   "paper": "v2-LLM-41",
+   "kind": "effect",
+   "value": "0.7",
+   "notes": [
+    "place 96: gate (subject not named)",
+    "place 139: gate (stat: the value is estimate here, the fact is ci_high)"
+   ]
+  },
+  {
+   "id": "v2-R-llm-02-10",
+   "paper": "v2-LLM-42",
+   "kind": "effect",
+   "value": "4.2",
+   "notes": [
+    "place 90: gate (stat: the value is estimate here, the fact is ci_low)"
+   ]
+  },
+  {
+   "id": "v2-R-llm-02-11",
+   "paper": "v2-LLM-42",
+   "kind": "effect",
+   "value": "5.6",
+   "notes": [
+    "place 91: gate (stat: the value is estimate here, the fact is ci_high)"
+   ]
+  },
+  {
+   "id": "v2-R-llm-02-15",
+   "paper": "v2-LLM-42",
+   "kind": "effect",
+   "value": "-1.2",
+   "notes": [
+    "place 97: gate (stat: the value is estimate here, the fact is ci_low)",
+    "place 111: gate (stat: the value is estimate here, the fact is ci_low)"
+   ]
+  },
+  {
+   "id": "v2-R-llm-02-16",
+   "paper": "v2-LLM-42",
+   "kind": "effect",
+   "value": "0.2",
+   "notes": [
+    "place 98: gate (stat: the value is estimate here, the fact is ci_high)"
+   ]
+  },
+  {
+   "id": "v2-R-llm-02-20",
+   "paper": "v2-LLM-42",
+   "kind": "effect",
+   "value": "6.7",
+   "notes": [
+    "place 104: gate (stat: the value is estimate here, the fact is ci_low)"
+   ]
+  },
+  {
+   "id": "v2-R-llm-02-21",
+   "paper": "v2-LLM-42",
+   "kind": "effect",
+   "value": "8.6",
+   "notes": [
+    "place 105: gate (stat: the value is estimate here, the fact is ci_high)"
+   ]
+  },
+  {
+   "id": "v2-R-llm-02-24",
+   "paper": "v2-LLM-42",
+   "kind": "effect",
+   "value": "-0.1",
+   "notes": [
+    "rule 4: same value as v2-R-llm-02-29 -> verifier",
+    "place 71: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "v2-R-llm-02-25",
+   "paper": "v2-LLM-42",
+   "kind": "effect",
+   "value": "-1.2",
+   "notes": [
+    "place 97: gate (stat: the value is estimate here, the fact is ci_low)",
+    "place 111: gate (stat: the value is estimate here, the fact is ci_low)"
+   ]
+  },
+  {
+   "id": "v2-R-llm-02-26",
+   "paper": "v2-LLM-42",
+   "kind": "effect",
+   "value": "1.1",
+   "notes": [
+    "place 112: gate (stat: the value is estimate here, the fact is ci_high)"
+   ]
+  },
+  {
+   "id": "v2-R-llm-02-29",
+   "paper": "v2-LLM-42",
+   "kind": "effect",
+   "value": "-0.1",
+   "notes": [
+    "rule 4: same value as v2-R-llm-02-24 -> verifier",
+    "place 72: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "v2-R-llm-02-30",
+   "paper": "v2-LLM-42",
+   "kind": "effect",
+   "value": "-1.3",
+   "notes": [
+    "place 118: gate (stat: the value is estimate here, the fact is ci_low)"
+   ]
+  },
+  {
+   "id": "v2-R-llm-02-31",
+   "paper": "v2-LLM-42",
+   "kind": "effect",
+   "value": "1.0",
+   "notes": [
+    "place 30: gate (subject not named)",
+    "place 58: gate (subject not named)",
+    "place 119: gate (stat: the value is estimate here, the fact is ci_high)"
+   ]
+  },
+  {
+   "id": "v3-R-llm-02-09",
+   "paper": "v3-LLM-45",
+   "kind": "attr",
+   "value": "5",
+   "notes": [
+    "rule 4: same value as v3-R-llm-02-06, v3-R-llm-02-19, v3-R-llm-02-20 -> verifier",
+    "place 98: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "v3-R-llm-02-24",
+   "paper": "v3-LLM-45",
+   "kind": "effect",
+   "value": "0.5",
+   "notes": [
+    "place 134: gate (stat: the value is estimate here, the fact is ci_low)"
+   ]
+  },
+  {
+   "id": "v3-R-llm-02-25",
+   "paper": "v3-LLM-45",
+   "kind": "effect",
+   "value": "4.4",
+   "notes": [
+    "place 135: gate (stat: the value is estimate here, the fact is ci_high)"
+   ]
+  },
+  {
+   "id": "v3-R-llm-02-29",
+   "paper": "v3-LLM-45",
+   "kind": "effect",
+   "value": "6.2",
+   "notes": [
+    "place 141: gate (stat: the value is estimate here, the fact is ci_low)"
+   ]
+  },
+  {
+   "id": "v3-R-llm-02-30",
+   "paper": "v3-LLM-45",
+   "kind": "effect",
+   "value": "10.3",
+   "notes": [
+    "place 142: gate (stat: the value is estimate here, the fact is ci_high)"
+   ]
+  },
+  {
+   "id": "v3-R-llm-02-33",
+   "paper": "v3-LLM-45",
+   "kind": "effect",
+   "value": "0.4",
+   "notes": [
+    "place 147: verifier no on ['stat']",
+    "place 182: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "v3-R-llm-02-34",
+   "paper": "v3-LLM-45",
+   "kind": "effect",
+   "value": "-0.8",
+   "notes": [
+    "place 148: gate (stat: the value is estimate here, the fact is ci_low)"
+   ]
+  },
+  {
+   "id": "v3-R-llm-02-35",
+   "paper": "v3-LLM-45",
+   "kind": "effect",
+   "value": "1.5",
+   "notes": [
+    "place 149: gate (stat: the value is estimate here, the fact is ci_high)"
+   ]
+  },
+  {
+   "id": "v3-R-llm-02-38",
+   "paper": "v3-LLM-45",
+   "kind": "effect",
+   "value": "-0.5",
+   "notes": [
+    "place 154: verifier no on ['stat']",
+    "place 182: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "v3-R-llm-02-39",
+   "paper": "v3-LLM-45",
+   "kind": "effect",
+   "value": "-4.0",
+   "notes": [
+    "place 155: gate (stat: the value is estimate here, the fact is ci_low)"
+   ]
+  },
+  {
+   "id": "v3-R-llm-02-40",
+   "paper": "v3-LLM-45",
+   "kind": "effect",
+   "value": "3.1",
+   "notes": [
+    "place 156: gate (stat: the value is estimate here, the fact is ci_high)",
+    "place 161: gate (subject not named)",
+    "place 183: gate (subject not named)"
+   ]
+  },
+  {
+   "id": "v3-R-llm-02-43",
+   "paper": "v3-LLM-45",
+   "kind": "effect",
+   "value": "3.1",
+   "notes": [
+    "place 156: gate (subject not named)",
+    "place 161: verifier no on ['stat']",
+    "place 183: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "v3-R-llm-02-44",
+   "paper": "v3-LLM-45",
+   "kind": "effect",
+   "value": "1.2",
+   "notes": [
+    "place 162: gate (stat: the value is estimate here, the fact is ci_low)"
+   ]
+  },
+  {
+   "id": "v3-R-llm-02-45",
+   "paper": "v3-LLM-45",
+   "kind": "effect",
+   "value": "5.0",
+   "notes": [
+    "place 82: gate (subject not named)",
+    "place 85: gate (subject not named)",
+    "place 95: gate (subject not named)",
+    "place 98: gate (subject not named)",
+    "place 116: gate (subject not named)",
+    "place 163: gate (stat: the value is estimate here, the fact is ci_high)"
+   ]
+  },
+  {
+   "id": "v3-R-llm-03-18",
+   "paper": "v3-LLM-46",
+   "kind": "effect",
+   "value": "2.0",
+   "notes": [
+    "rule 4: same value as v3-R-llm-03-08 -> verifier",
+    "place 81: verifier no on ['stat']",
+    "place 114: verifier no on ['stat']",
+    "place 126: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "v3-R-llm-03-23",
+   "paper": "v3-LLM-46",
+   "kind": "effect",
+   "value": "5.0",
+   "notes": [
+    "rule 4: same value as v3-R-llm-03-05, v3-R-llm-03-14 -> verifier",
+    "place 3: verifier no on ['stat']",
+    "place 96: verifier no on ['stat']",
+    "place 130: verifier no on ['stat']"
+   ]
+  },
+  {
+   "id": "v3-R-llm-03-28",
+   "paper": "v3-LLM-46",
+   "kind": "effect",
+   "value": "0.3",
+   "notes": [
+    "rule 4: same value as v3-R-llm-03-38 -> verifier",
+    "place 101: verifier no on ['stat']",
+    "place 123: verifier no on ['stat']",
+    "place 132: verifier no on ['stat']"
+   ]
   }
  ],
  "hard_controls": {
-  "candidates": 419,
+  "candidates": 328,
+  "frozen": true,
   "items": 100,
   "no": 100,
   "yes": 0,
@@ -107,10 +1043,32 @@
   },
   "note": "right value, wrong thing (another subject's place with the same value); 'yes' is a verifier error. Tests the verifier only: code-made spans never see it",
   "accepted": [],
+  "after_fix": {
+   "gate_alone": {
+    "items": 100,
+    "rejected": 100,
+    "passed": 0
+   },
+   "verifier3_alone": {
+    "items": 100,
+    "no": 100,
+    "yes": 0,
+    "no_answer": 0
+   },
+   "gate_and_verifier3": {
+    "items": 100,
+    "no": 100,
+    "yes": 0,
+    "no_answer": 0
+   },
+   "note": "the items name no subject by construction (v2) or only in a header (v1), so the subject gate rejects most of them; verifier3_alone shows the new verifier without the gate",
+   "accepted": []
+  },
   "rule": "current (26 Nov 2026): dropped a place when the fact's subject is named anywhere the verifier sees it (passage with column headers, and context)"
  },
  "hard_controls_v1": {
-  "candidates": 452,
+  "candidates": 371,
+  "frozen": true,
   "items": 100,
   "no": 97,
   "yes": 3,
@@ -153,17 +1111,51 @@
     "passage": "Characteristic (unit): Human raters (annotators); the Fastum 2022 study: 4; the Logrim 2022 study: 4; the Putrus 2022 study: 4"
    }
   ],
+  "after_fix": {
+   "gate_alone": {
+    "items": 100,
+    "rejected": 98,
+    "passed": 2
+   },
+   "verifier3_alone": {
+    "items": 100,
+    "no": 99,
+    "yes": 1,
+    "no_answer": 0
+   },
+   "gate_and_verifier3": {
+    "items": 100,
+    "no": 99,
+    "yes": 1,
+    "no_answer": 0
+   },
+   "note": "the items name no subject by construction (v2) or only in a header (v1), so the subject gate rejects most of them; verifier3_alone shows the new verifier without the gate",
+   "accepted": [
+    {
+     "paper": "LLM-19",
+     "fact": "R-llm-19-15",
+     "text": "the Putrus 2022 study: human raters = 4 annotators",
+     "passage": "Characteristic (unit): Human raters (annotators); the Fastum 2022 study: 4; the Logrim 2022 study: 4; the Putrus 2022 study: 4",
+     "gate": null,
+     "fields3": {
+      "subject": true,
+      "stat": true,
+      "value": true
+     }
+    }
+   ]
+  },
   "rule": "first run (26 Nov 2026): dropped a place when the fact's subject is named in its sentence or in the cells of its table row",
   "why_replaced": "v1 made false controls: in sideways tables (one column per case or study) the subject is named in the column header, so the passage did state the fact and 'yes' was right. v1 counted 13 'yes' of 400; most were such false controls; v2 dropped them"
  },
  "error_rates": {
   "wrong_number_control": {
    "errors": 0,
-   "n": 170,
+   "n": 1023,
    "rate": 0.0,
    "ci95_exact": [
     0.0,
-    0.0215
+    0.0036
    ]
   },
   "hard_control": {
@@ -183,4900 +1175,302 @@
     0.0062,
     0.0852
    ]
+  },
+  "hard_control_after_fix": {
+   "errors": 0,
+   "n": 100,
+   "rate": 0.0,
+   "ci95_exact": [
+    0.0,
+    0.0362
+   ]
+  },
+  "hard_control_v1_after_fix": {
+   "errors": 1,
+   "n": 100,
+   "rate": 0.01,
+   "ci95_exact": [
+    0.0003,
+    0.0545
+   ]
   }
  },
  "code_audit": {
-  "note": "judge = the verifier (its own error on hard controls: see verifier_error_quote); a table cell is judged as the marked cell, not the whole row",
+  "note": "judge = the verifier (its own error on hard controls: see verifier_error_quote); a table cell is judged as the marked cell, not the whole row. after_fix: judge = code gate (subject named, stat role fits) + three-field verifier (subject, stat, value all yes)",
+  "after_fix": {
+   "collision": {
+    "errors": 0,
+    "n": 0,
+    "rate": null,
+    "ci95_exact": null,
+    "no_answer": 0,
+    "by_gate": 0,
+    "verifier3_no": {
+     "subject": 0,
+     "stat": 0,
+     "value": 0
+    }
+   },
+   "several_name_random": {
+    "errors": 10,
+    "n": 100,
+    "rate": 0.1,
+    "ci95_exact": [
+     0.049,
+     0.1762
+    ],
+    "no_answer": 0,
+    "by_gate": 0,
+    "verifier3_no": {
+     "subject": 0,
+     "stat": 10,
+     "value": 0
+    }
+   },
+   "gate_reasons": {},
+   "rejected": [
+    {
+     "paper": "LLM-01",
+     "fact": "R-llm-01-33",
+     "found_by": "several+name",
+     "collision": null,
+     "text": "the Lomakra 2023 study / Kabaso prompting: accuracy = -0.2 %",
+     "span_text": "Accuracy difference (%), estimate (lower to upper): -0.2 (-5.0 to 4.5)",
+     "gate": null,
+     "answer3": {
+      "subject": true,
+      "stat": false,
+      "value": true
+     }
+    },
+    {
+     "paper": "LLM-01",
+     "fact": "R-llm-01-38",
+     "found_by": "several+name",
+     "collision": null,
+     "text": "the Lofam 2025 study / Gofabran decoding: accuracy = -2.1 %",
+     "span_text": "Accuracy difference (%), estimate (lower to upper): -2.1 (-3.7 to -0.5)",
+     "gate": null,
+     "answer3": {
+      "subject": true,
+      "stat": false,
+      "value": true
+     }
+    },
+    {
+     "paper": "LLM-05",
+     "fact": "R-llm-05-27",
+     "found_by": "several+name",
+     "collision": null,
+     "text": "the Dedrola 2021 study / Kabaso prompting: accuracy = 6.7 %",
+     "span_text": "The Dedrola 2021 study, introduced above, reports a gain from Kabaso prompting of 6.7% with a 95% confidence interval of 5.7 to 7.7%.",
+     "gate": null,
+     "answer3": {
+      "subject": true,
+      "stat": false,
+      "value": true
+     }
+    },
+    {
+     "paper": "LLM-05",
+     "fact": "R-llm-05-32",
+     "found_by": "several+name",
+     "collision": null,
+     "text": "the Lomakra 2023 study / Kabaso prompting: accuracy = -0.2 %",
+     "span_text": "The Lomakra 2023 study, a zero-shot evaluation with Thipom-7B on Vofal-Math, reports no clear difference from the baseline for Kabaso prompting, with an accuracy change of -0.2% and a 95% confidence interval of -5.0 to 4.5%.",
+     "gate": null,
+     "answer3": {
+      "subject": true,
+      "stat": false,
+      "value": true
+     }
+    },
+    {
+     "paper": "LLM-06",
+     "fact": "R-llm-06-48",
+     "found_by": "several+name",
+     "collision": null,
+     "text": "the Mitra 2023 study / Thetran prompting: accuracy = 0.4 %",
+     "span_text": "Accuracy difference (%): 0.4",
+     "gate": null,
+     "answer3": {
+      "subject": true,
+      "stat": false,
+      "value": true
+     }
+    },
+    {
+     "paper": "LLM-10",
+     "fact": "R-llm-10-43",
+     "found_by": "several+name",
+     "collision": null,
+     "text": "the Sitafur 2020 study / Thetran prompting: accuracy = -0.3 %",
+     "span_text": "Accuracy difference (%): -0.3",
+     "gate": null,
+     "answer3": {
+      "subject": true,
+      "stat": false,
+      "value": true
+     }
+    },
+    {
+     "paper": "LLM-13",
+     "fact": "R-llm-13-18",
+     "found_by": "several+name",
+     "collision": null,
+     "text": "the Bramos 2024 study / Thetran prompting: accuracy = 4.3 %",
+     "span_text": "Accuracy change (%): 4.3",
+     "gate": null,
+     "answer3": {
+      "subject": true,
+      "stat": false,
+      "value": true
+     }
+    },
+    {
+     "paper": "LLM-19",
+     "fact": "R-llm-19-28",
+     "found_by": "several+name",
+     "collision": null,
+     "text": "the Logrim 2022 study / Ragrer decoding: accuracy = 0.5 %",
+     "span_text": "Accuracy difference (%), estimate (95% CI lower to upper): 0.5 (-1.0 to 1.9)",
+     "gate": null,
+     "answer3": {
+      "subject": true,
+      "stat": false,
+      "value": true
+     }
+    },
+    {
+     "paper": "v2-LLM-42",
+     "fact": "v2-R-llm-02-19",
+     "found_by": "several+name",
+     "collision": null,
+     "text": "the Grokre 2021 study / Thohethi retrieval: accuracy = 7.6 %",
+     "span_text": "The Grokre 2021 study reported a gain from Thohethi retrieval, with an accuracy change of 7.6%.",
+     "gate": null,
+     "answer3": {
+      "subject": true,
+      "stat": false,
+      "value": true
+     }
+    },
+    {
+     "paper": "v3-LLM-45",
+     "fact": "v3-R-llm-02-28",
+     "found_by": "several+name",
+     "collision": null,
+     "text": "the Stebroko 2024 study / Brugretol retrieval: accuracy = 8.2 %",
+     "span_text": "The Stebroko 2024 study reported a larger gain for Brugretol retrieval (8.2%) than the Neden 2023 study (2.5%), but the Stebroko 2024 study had a lower baseline accuracy (46.2% vs. 81.4%).",
+     "gate": null,
+     "answer3": {
+      "subject": true,
+      "stat": false,
+      "value": true
+     }
+    }
+   ]
+  },
   "collision": {
-   "errors": 63,
-   "n": 393,
-   "rate": 0.1603,
-   "ci95_exact": [
-    0.1254,
-    0.2004
-   ],
+   "errors": 0,
+   "n": 0,
+   "rate": null,
+   "ci95_exact": null,
    "no_answer": 0,
    "by_method": {
     "several+name": {
-     "errors": 63,
-     "n": 393,
-     "rate": 0.1603,
-     "ci95_exact": [
-      0.1254,
-      0.2004
-     ],
+     "errors": 0,
+     "n": 0,
+     "rate": null,
+     "ci95_exact": null,
      "no_answer": 0
     }
    }
   },
   "several_name_random": {
-   "errors": 13,
+   "errors": 9,
    "n": 100,
-   "rate": 0.13,
+   "rate": 0.09,
    "ci95_exact": [
-    0.0711,
-    0.212
+    0.042,
+    0.164
    ],
    "no_answer": 0,
-   "of": 1004
+   "of": 226
   },
-  "collision_spans": [
-   {
-    "paper": "LLM-01",
-    "fact": "R-llm-01-01",
-    "found_by": "several+name",
-    "span_text": "Models compared (models): 3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-01-04",
-     "R-llm-01-11",
-     "R-llm-01-13"
-    ]
-   },
-   {
-    "paper": "LLM-01",
-    "fact": "R-llm-01-02",
-    "found_by": "several+name",
-    "span_text": "Seeds (n): 5",
-    "answer": true,
-    "collides_with": [
-     "R-llm-01-07",
-     "R-llm-01-08",
-     "R-llm-01-14"
-    ]
-   },
-   {
-    "paper": "LLM-01",
-    "fact": "R-llm-01-02",
-    "found_by": "several+name",
-    "span_text": "The Dukinal 2025 study evaluates Gofabran decoding on Nimel-13B with the Mupadem-QA benchmark under few-shot prompting, using 5 seeds and 7400 evaluation examples.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-01-07",
-     "R-llm-01-08",
-     "R-llm-01-14"
-    ]
-   },
-   {
-    "paper": "LLM-01",
-    "fact": "R-llm-01-04",
-    "found_by": "several+name",
-    "span_text": "Models compared (models): 3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-01-01",
-     "R-llm-01-11",
-     "R-llm-01-13"
-    ]
-   },
-   {
-    "paper": "LLM-01",
-    "fact": "R-llm-01-04",
-    "found_by": "several+name",
-    "span_text": "Models compared (models): 3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-01-01",
-     "R-llm-01-11",
-     "R-llm-01-13"
-    ]
-   },
-   {
-    "paper": "LLM-01",
-    "fact": "R-llm-01-09",
-    "found_by": "several+name",
-    "span_text": "Evaluation examples (n): 750",
-    "answer": true,
-    "collides_with": [
-     "R-llm-01-15"
-    ]
-   },
-   {
-    "paper": "LLM-01",
-    "fact": "R-llm-01-11",
-    "found_by": "several+name",
-    "span_text": "Seeds (n): 3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-01-01",
-     "R-llm-01-04",
-     "R-llm-01-13"
-    ]
-   },
-   {
-    "paper": "LLM-01",
-    "fact": "R-llm-01-11",
-    "found_by": "several+name",
-    "span_text": "The Lofam 2025 study tested Gofabran decoding on Nimel-13B with the Donar-Code benchmark under few-shot prompting, using 3 seeds.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-01-01",
-     "R-llm-01-04",
-     "R-llm-01-13"
-    ]
-   },
-   {
-    "paper": "LLM-01",
-    "fact": "R-llm-01-11",
-    "found_by": "several+name",
-    "span_text": "The Lofam 2025 study, described above, follows on Nimel-13B with the Donar-Code benchmark under few-shot prompting, with 3 seeds and 3750 evaluation examples, and it likewise reported a drop with Gofabran decoding.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-01-01",
-     "R-llm-01-04",
-     "R-llm-01-13"
-    ]
-   },
-   {
-    "paper": "LLM-01",
-    "fact": "R-llm-01-13",
-    "found_by": "several+name",
-    "span_text": "Models compared (models): 3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-01-01",
-     "R-llm-01-04",
-     "R-llm-01-11"
-    ]
-   },
-   {
-    "paper": "LLM-01",
-    "fact": "R-llm-01-14",
-    "found_by": "several+name",
-    "span_text": "Seeds (n): 5",
-    "answer": true,
-    "collides_with": [
-     "R-llm-01-02",
-     "R-llm-01-07",
-     "R-llm-01-08"
-    ]
-   },
-   {
-    "paper": "LLM-01",
-    "fact": "R-llm-01-15",
-    "found_by": "several+name",
-    "span_text": "Evaluation examples (n): 750",
-    "answer": true,
-    "collides_with": [
-     "R-llm-01-09"
-    ]
-   },
-   {
-    "paper": "LLM-01",
-    "fact": "R-llm-01-28",
-    "found_by": "several+name",
-    "span_text": "Accuracy difference (%), estimate (lower to upper): -0.1 (-1.9 to 1.6)",
-    "answer": false,
-    "collides_with": [
-     "R-llm-01-54"
-    ]
-   },
-   {
-    "paper": "LLM-01",
-    "fact": "R-llm-01-46",
-    "found_by": "several+name",
-    "span_text": "The pooled values are 8.5 % (6.9 to 10.1) for Ragrer decoding, -1.8 % (-2.7 to -0.9) for Gofabran decoding and -0.1 % (-1.8 to 1.5) for Kabaso prompting.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-01-55"
-    ]
-   },
-   {
-    "paper": "LLM-01",
-    "fact": "R-llm-01-46",
-    "found_by": "several+name",
-    "span_text": "Pooled mean gain (%), estimate (lower to upper): -1.8 (-2.7 to -0.9)",
-    "answer": true,
-    "collides_with": [
-     "R-llm-01-55"
-    ]
-   },
-   {
-    "paper": "LLM-01",
-    "fact": "R-llm-01-46",
-    "found_by": "several+name",
-    "span_text": "Gofabran decoding has a pooled mean gain of -1.8 % (-2.7 to -0.9), with I² of 0.0 %.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-01-55"
-    ]
-   },
-   {
-    "paper": "LLM-01",
-    "fact": "R-llm-01-46",
-    "found_by": "several+name",
-    "span_text": "The pooled values are 8.5 % (6.9 to 10.1) for Ragrer decoding, -1.8 % (-2.7 to -0.9) for Gofabran decoding and -0.1 % (-1.8 to 1.5) for Kabaso prompting.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-01-55"
-    ]
-   },
-   {
-    "paper": "LLM-01",
-    "fact": "R-llm-01-49",
-    "found_by": "several+name",
-    "span_text": "Heterogeneity I² (%): 0.0",
-    "answer": true,
-    "collides_with": [
-     "R-llm-01-57"
-    ]
-   },
-   {
-    "paper": "LLM-01",
-    "fact": "R-llm-01-49",
-    "found_by": "several+name",
-    "span_text": "Gofabran decoding has a pooled mean gain of -1.8 % (-2.7 to -0.9), with I² of 0.0 %.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-01-57"
-    ]
-   },
-   {
-    "paper": "LLM-01",
-    "fact": "R-llm-01-54",
-    "found_by": "several+name",
-    "span_text": "The pooled values are 8.5 % (6.9 to 10.1) for Ragrer decoding, -1.8 % (-2.7 to -0.9) for Gofabran decoding and -0.1 % (-1.8 to 1.5) for Kabaso prompting.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-01-28"
-    ]
-   },
-   {
-    "paper": "LLM-01",
-    "fact": "R-llm-01-54",
-    "found_by": "several+name",
-    "span_text": "Pooled mean gain (%), estimate (lower to upper): -0.1 (-1.8 to 1.5)",
-    "answer": true,
-    "collides_with": [
-     "R-llm-01-28"
-    ]
-   },
-   {
-    "paper": "LLM-01",
-    "fact": "R-llm-01-54",
-    "found_by": "several+name",
-    "span_text": "Kabaso prompting has a pooled mean gain of -0.1 % (-1.8 to 1.5), with I² of 0.0 %.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-01-28"
-    ]
-   },
-   {
-    "paper": "LLM-01",
-    "fact": "R-llm-01-54",
-    "found_by": "several+name",
-    "span_text": "The pooled values are 8.5 % (6.9 to 10.1) for Ragrer decoding, -1.8 % (-2.7 to -0.9) for Gofabran decoding and -0.1 % (-1.8 to 1.5) for Kabaso prompting.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-01-28"
-    ]
-   },
-   {
-    "paper": "LLM-01",
-    "fact": "R-llm-01-55",
-    "found_by": "several+name",
-    "span_text": "The pooled values are 8.5 % (6.9 to 10.1) for Ragrer decoding, -1.8 % (-2.7 to -0.9) for Gofabran decoding and -0.1 % (-1.8 to 1.5) for Kabaso prompting.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-01-46"
-    ]
-   },
-   {
-    "paper": "LLM-01",
-    "fact": "R-llm-01-55",
-    "found_by": "several+name",
-    "span_text": "Pooled mean gain (%), estimate (lower to upper): -0.1 (-1.8 to 1.5)",
-    "answer": true,
-    "collides_with": [
-     "R-llm-01-46"
-    ]
-   },
-   {
-    "paper": "LLM-01",
-    "fact": "R-llm-01-55",
-    "found_by": "several+name",
-    "span_text": "Kabaso prompting has a pooled mean gain of -0.1 % (-1.8 to 1.5), with I² of 0.0 %.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-01-46"
-    ]
-   },
-   {
-    "paper": "LLM-01",
-    "fact": "R-llm-01-55",
-    "found_by": "several+name",
-    "span_text": "The pooled values are 8.5 % (6.9 to 10.1) for Ragrer decoding, -1.8 % (-2.7 to -0.9) for Gofabran decoding and -0.1 % (-1.8 to 1.5) for Kabaso prompting.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-01-46"
-    ]
-   },
-   {
-    "paper": "LLM-01",
-    "fact": "R-llm-01-57",
-    "found_by": "several+name",
-    "span_text": "Heterogeneity I² (%): 0.0",
-    "answer": true,
-    "collides_with": [
-     "R-llm-01-49"
-    ]
-   },
-   {
-    "paper": "LLM-01",
-    "fact": "R-llm-01-57",
-    "found_by": "several+name",
-    "span_text": "Kabaso prompting has a pooled mean gain of -0.1 % (-1.8 to 1.5), with I² of 0.0 %.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-01-49"
-    ]
-   },
-   {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-01",
-    "found_by": "several+name",
-    "span_text": "Tasks evaluated (tasks): 12",
-    "answer": true,
-    "collides_with": [
-     "R-llm-02-21"
-    ]
-   },
-   {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-04",
-    "found_by": "several+name",
-    "span_text": "Human raters (annotators): 2",
-    "answer": true,
-    "collides_with": [
-     "R-llm-02-14",
-     "R-llm-02-19"
-    ]
-   },
-   {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-09",
-    "found_by": "several+name",
-    "span_text": "Human raters (annotators): 7",
-    "answer": true,
-    "collides_with": [
-     "R-llm-02-11",
-     "R-llm-02-24"
-    ]
-   },
-   {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-10",
-    "found_by": "several+name",
-    "span_text": "Systems compared (models): 4",
-    "answer": true,
-    "collides_with": [
-     "R-llm-02-20"
-    ]
-   },
-   {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-11",
-    "found_by": "several+name",
-    "span_text": "Tasks evaluated (tasks): 7",
-    "answer": true,
-    "collides_with": [
-     "R-llm-02-09",
-     "R-llm-02-24"
-    ]
-   },
-   {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-14",
-    "found_by": "several+name",
-    "span_text": "Human raters (annotators): 2",
-    "answer": true,
-    "collides_with": [
-     "R-llm-02-04",
-     "R-llm-02-19"
-    ]
-   },
-   {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-14",
-    "found_by": "several+name",
-    "span_text": "The Thetran rows of the Rakes 2023 study also appear in Table 2, and their interpretation is taken up in the Conclusion.",
-    "answer": false,
-    "collides_with": [
-     "R-llm-02-04",
-     "R-llm-02-19"
-    ]
-   },
-   {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-14",
-    "found_by": "several+name",
-    "span_text": "The Thoradram rows of the Rakes 2023 study appear in Table 2 and enter the pooled estimate below.",
-    "answer": false,
-    "collides_with": [
-     "R-llm-02-04",
-     "R-llm-02-19"
-    ]
-   },
-   {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-19",
-    "found_by": "several+name",
-    "span_text": "Human raters (annotators): 2",
-    "answer": true,
-    "collides_with": [
-     "R-llm-02-04",
-     "R-llm-02-14"
-    ]
-   },
-   {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-20",
-    "found_by": "several+name",
-    "span_text": "Systems compared (models): 4",
-    "answer": true,
-    "collides_with": [
-     "R-llm-02-10"
-    ]
-   },
-   {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-21",
-    "found_by": "several+name",
-    "span_text": "Tasks evaluated (tasks): 12",
-    "answer": true,
-    "collides_with": [
-     "R-llm-02-01"
-    ]
-   },
-   {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-24",
-    "found_by": "several+name",
-    "span_text": "Human raters (annotators): 7",
-    "answer": true,
-    "collides_with": [
-     "R-llm-02-09",
-     "R-llm-02-11"
-    ]
-   },
-   {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-40",
-    "found_by": "several+name",
-    "span_text": "95% CI upper bound (%): 1.3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-02-66"
-    ]
-   },
-   {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-49",
-    "found_by": "several+name",
-    "span_text": "95% CI lower bound (%): 4.6",
-    "answer": true,
-    "collides_with": [
-     "R-llm-02-56",
-     "R-llm-02-61"
-    ]
-   },
-   {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-56",
-    "found_by": "several+name",
-    "span_text": "Pooled Kabaso prompting gives 4.6% (95% CI 3.4 to 5.8, I² 82.4%) across two zero-shot studies.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-02-49",
-     "R-llm-02-61"
-    ]
-   },
-   {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-56",
-    "found_by": "several+name",
-    "span_text": "Accuracy difference (%): 4.6",
-    "answer": true,
-    "collides_with": [
-     "R-llm-02-49",
-     "R-llm-02-61"
-    ]
-   },
-   {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-56",
-    "found_by": "several+name",
-    "span_text": "The pooled Kabaso estimate is 4.6% (95% CI 3.4 to 5.8, I² 82.4%).",
-    "answer": true,
-    "collides_with": [
-     "R-llm-02-49",
-     "R-llm-02-61"
-    ]
-   },
-   {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-56",
-    "found_by": "several+name",
-    "span_text": "Kabaso prompting has a positive pooled estimate of 4.6% across the two zero-shot studies tested, although its heterogeneity is high.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-02-49",
-     "R-llm-02-61"
-    ]
-   },
-   {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-61",
-    "found_by": "several+name",
-    "span_text": "Pooled Thoradram retrieval gives 5.7% (95% CI 4.6 to 6.8, I² 74.9%) across two few-shot studies.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-02-49",
-     "R-llm-02-56"
-    ]
-   },
-   {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-61",
-    "found_by": "several+name",
-    "span_text": "95% CI lower bound (%): 4.6",
-    "answer": true,
-    "collides_with": [
-     "R-llm-02-49",
-     "R-llm-02-56"
-    ]
-   },
-   {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-61",
-    "found_by": "several+name",
-    "span_text": "The pooled Thoradram estimate is 5.7% (95% CI 4.6 to 6.8, I² 74.9%).",
-    "answer": true,
-    "collides_with": [
-     "R-llm-02-49",
-     "R-llm-02-56"
-    ]
-   },
-   {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-64",
-    "found_by": "several+name",
-    "span_text": "Pooled Thetran prompting gives -0.0% (95% CI -1.3 to 1.3, I² 0.0%), combining one zero-shot and one few-shot study.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-02-67"
-    ]
-   },
-   {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-64",
-    "found_by": "several+name",
-    "span_text": "The pooled Thetran estimate is -0.0% (95% CI -1.3 to 1.3, I² 0.0%).",
-    "answer": true,
-    "collides_with": [
-     "R-llm-02-67"
-    ]
-   },
-   {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-64",
-    "found_by": "several+name",
-    "span_text": "Thetran prompting has a pooled estimate of -0.0%, which shows no pooled difference from baseline.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-02-67"
-    ]
-   },
-   {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-66",
-    "found_by": "several+name",
-    "span_text": "Pooled Thetran prompting gives -0.0% (95% CI -1.3 to 1.3, I² 0.0%), combining one zero-shot and one few-shot study.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-02-40"
-    ]
-   },
-   {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-66",
-    "found_by": "several+name",
-    "span_text": "95% CI upper bound (%): 1.3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-02-40"
-    ]
-   },
-   {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-66",
-    "found_by": "several+name",
-    "span_text": "The pooled Thetran estimate is -0.0% (95% CI -1.3 to 1.3, I² 0.0%).",
-    "answer": true,
-    "collides_with": [
-     "R-llm-02-40"
-    ]
-   },
-   {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-67",
-    "found_by": "several+name",
-    "span_text": "Pooled Thetran prompting gives -0.0% (95% CI -1.3 to 1.3, I² 0.0%), combining one zero-shot and one few-shot study.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-02-64"
-    ]
-   },
-   {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-67",
-    "found_by": "several+name",
-    "span_text": "The pooled Thetran estimate is -0.0% (95% CI -1.3 to 1.3, I² 0.0%).",
-    "answer": true,
-    "collides_with": [
-     "R-llm-02-64"
-    ]
-   },
-   {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-67",
-    "found_by": "several+name",
-    "span_text": "Thetran prompting has a pooled estimate of -0.0%, which shows no pooled difference from baseline.",
-    "answer": false,
-    "collides_with": [
-     "R-llm-02-64"
-    ]
-   },
-   {
-    "paper": "LLM-04",
-    "fact": "R-llm-04-01",
-    "found_by": "several+name",
-    "span_text": "Seeds (n): 3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-04-05",
-     "R-llm-04-09",
-     "R-llm-04-13"
-    ]
-   },
-   {
-    "paper": "LLM-04",
-    "fact": "R-llm-04-02",
-    "found_by": "several+name",
-    "span_text": "Human raters (annotators): 4",
-    "answer": true,
-    "collides_with": [
-     "R-llm-04-18"
-    ]
-   },
-   {
-    "paper": "LLM-04",
-    "fact": "R-llm-04-05",
-    "found_by": "several+name",
-    "span_text": "Seeds (n): 3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-04-01",
-     "R-llm-04-09",
-     "R-llm-04-13"
-    ]
-   },
-   {
-    "paper": "LLM-04",
-    "fact": "R-llm-04-06",
-    "found_by": "several+name",
-    "span_text": "Human raters (annotators): 2",
-    "answer": true,
-    "collides_with": [
-     "R-llm-04-10"
-    ]
-   },
-   {
-    "paper": "LLM-04",
-    "fact": "R-llm-04-07",
-    "found_by": "several+name",
-    "span_text": "Maximum context (tokens): 16384",
-    "answer": true,
-    "collides_with": [
-     "R-llm-04-11",
-     "R-llm-04-19"
-    ]
-   },
-   {
-    "paper": "LLM-04",
-    "fact": "R-llm-04-09",
-    "found_by": "several+name",
-    "span_text": "Seeds (n): 3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-04-01",
-     "R-llm-04-05",
-     "R-llm-04-13"
-    ]
-   },
-   {
-    "paper": "LLM-04",
-    "fact": "R-llm-04-10",
-    "found_by": "several+name",
-    "span_text": "Human raters (annotators): 2",
-    "answer": true,
-    "collides_with": [
-     "R-llm-04-06"
-    ]
-   },
-   {
-    "paper": "LLM-04",
-    "fact": "R-llm-04-11",
-    "found_by": "several+name",
-    "span_text": "Maximum context (tokens): 16384",
-    "answer": true,
-    "collides_with": [
-     "R-llm-04-07",
-     "R-llm-04-19"
-    ]
-   },
-   {
-    "paper": "LLM-04",
-    "fact": "R-llm-04-13",
-    "found_by": "several+name",
-    "span_text": "Seeds (n): 3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-04-01",
-     "R-llm-04-05",
-     "R-llm-04-09"
-    ]
-   },
-   {
-    "paper": "LLM-04",
-    "fact": "R-llm-04-18",
-    "found_by": "several+name",
-    "span_text": "Human raters (annotators): 4",
-    "answer": true,
-    "collides_with": [
-     "R-llm-04-02"
-    ]
-   },
-   {
-    "paper": "LLM-04",
-    "fact": "R-llm-04-19",
-    "found_by": "several+name",
-    "span_text": "Maximum context (tokens): 16384",
-    "answer": true,
-    "collides_with": [
-     "R-llm-04-07",
-     "R-llm-04-11"
-    ]
-   },
-   {
-    "paper": "LLM-05",
-    "fact": "R-llm-05-01",
-    "found_by": "several+name",
-    "span_text": "The Dedrola 2021 study uses Nimel-13B on Donar-Code with 3 human raters (annotators), a context window of 2048 tokens, 8850 evaluation examples and 3 random seeds.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-05-04",
-     "R-llm-05-05",
-     "R-llm-05-21"
-    ]
-   },
-   {
-    "paper": "LLM-05",
-    "fact": "R-llm-05-02",
-    "found_by": "several+name",
-    "span_text": "The Dedrola 2021 study uses Nimel-13B on Donar-Code with 3 human raters (annotators), a context window of 2048 tokens, 8850 evaluation examples and 3 random seeds.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-05-14"
-    ]
-   },
-   {
-    "paper": "LLM-05",
-    "fact": "R-llm-05-02",
-    "found_by": "several+name",
-    "span_text": "Context window (tokens): 2048",
-    "answer": true,
-    "collides_with": [
-     "R-llm-05-14"
-    ]
-   },
-   {
-    "paper": "LLM-05",
-    "fact": "R-llm-05-04",
-    "found_by": "several+name",
-    "span_text": "The Dedrola 2021 study uses Nimel-13B on Donar-Code with 3 human raters (annotators), a context window of 2048 tokens, 8850 evaluation examples and 3 random seeds.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-05-01",
-     "R-llm-05-05",
-     "R-llm-05-21"
-    ]
-   },
-   {
-    "paper": "LLM-05",
-    "fact": "R-llm-05-05",
-    "found_by": "several+name",
-    "span_text": "Human raters (annotators): 3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-05-01",
-     "R-llm-05-04",
-     "R-llm-05-21"
-    ]
-   },
-   {
-    "paper": "LLM-05",
-    "fact": "R-llm-05-06",
-    "found_by": "several+name",
-    "span_text": "Context window (tokens): 8192",
-    "answer": true,
-    "collides_with": [
-     "R-llm-05-18"
-    ]
-   },
-   {
-    "paper": "LLM-05",
-    "fact": "R-llm-05-08",
-    "found_by": "several+name",
-    "span_text": "Random seeds (n): 5",
-    "answer": true,
-    "collides_with": [
-     "R-llm-05-12"
-    ]
-   },
-   {
-    "paper": "LLM-05",
-    "fact": "R-llm-05-11",
-    "found_by": "several+name",
-    "span_text": "Evaluation examples (n): 750",
-    "answer": true,
-    "collides_with": [
-     "R-llm-05-23"
-    ]
-   },
-   {
-    "paper": "LLM-05",
-    "fact": "R-llm-05-12",
-    "found_by": "several+name",
-    "span_text": "Random seeds (n): 5",
-    "answer": true,
-    "collides_with": [
-     "R-llm-05-08"
-    ]
-   },
-   {
-    "paper": "LLM-05",
-    "fact": "R-llm-05-14",
-    "found_by": "several+name",
-    "span_text": "Context window (tokens): 2048",
-    "answer": true,
-    "collides_with": [
-     "R-llm-05-02"
-    ]
-   },
-   {
-    "paper": "LLM-05",
-    "fact": "R-llm-05-16",
-    "found_by": "several+name",
-    "span_text": "Random seeds (n): 1",
-    "answer": true,
-    "collides_with": [
-     "R-llm-05-20",
-     "R-llm-05-24"
-    ]
-   },
-   {
-    "paper": "LLM-05",
-    "fact": "R-llm-05-18",
-    "found_by": "several+name",
-    "span_text": "Context window (tokens): 8192",
-    "answer": true,
-    "collides_with": [
-     "R-llm-05-06"
-    ]
-   },
-   {
-    "paper": "LLM-05",
-    "fact": "R-llm-05-20",
-    "found_by": "several+name",
-    "span_text": "Random seeds (n): 1",
-    "answer": true,
-    "collides_with": [
-     "R-llm-05-16",
-     "R-llm-05-24"
-    ]
-   },
-   {
-    "paper": "LLM-05",
-    "fact": "R-llm-05-21",
-    "found_by": "several+name",
-    "span_text": "Human raters (annotators): 3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-05-01",
-     "R-llm-05-04",
-     "R-llm-05-05"
-    ]
-   },
-   {
-    "paper": "LLM-05",
-    "fact": "R-llm-05-23",
-    "found_by": "several+name",
-    "span_text": "Evaluation examples (n): 750",
-    "answer": true,
-    "collides_with": [
-     "R-llm-05-11"
-    ]
-   },
-   {
-    "paper": "LLM-05",
-    "fact": "R-llm-05-24",
-    "found_by": "several+name",
-    "span_text": "Random seeds (n): 1",
-    "answer": true,
-    "collides_with": [
-     "R-llm-05-16",
-     "R-llm-05-20"
-    ]
-   },
-   {
-    "paper": "LLM-05",
-    "fact": "R-llm-05-34",
-    "found_by": "several+name",
-    "span_text": "The Lomakra 2023 study, a zero-shot evaluation with Thipom-7B on Vofal-Math, reports no clear difference from the baseline for Kabaso prompting, with an accuracy change of -0.2% and a 95% confidence interval of -5.0 to 4.5%.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-05-46"
-    ]
-   },
-   {
-    "paper": "LLM-05",
-    "fact": "R-llm-05-46",
-    "found_by": "several+name",
-    "span_text": "95% CI lower bound (%): 4.5",
-    "answer": true,
-    "collides_with": [
-     "R-llm-05-34"
-    ]
-   },
-   {
-    "paper": "LLM-06",
-    "fact": "R-llm-06-02",
-    "found_by": "several+name",
-    "span_text": "Tasks evaluated (tasks): 5",
-    "answer": true,
-    "collides_with": [
-     "R-llm-06-12",
-     "R-llm-06-20"
-    ]
-   },
-   {
-    "paper": "LLM-06",
-    "fact": "R-llm-06-06",
-    "found_by": "several+name",
-    "span_text": "Tasks evaluated (tasks): 7",
-    "answer": true,
-    "collides_with": [
-     "R-llm-06-15"
-    ]
-   },
-   {
-    "paper": "LLM-06",
-    "fact": "R-llm-06-07",
-    "found_by": "several+name",
-    "span_text": "Systems compared (models): 8",
-    "answer": true,
-    "collides_with": [
-     "R-llm-06-14"
-    ]
-   },
-   {
-    "paper": "LLM-06",
-    "fact": "R-llm-06-08",
-    "found_by": "several+name",
-    "span_text": "Runs per setting (n): 3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-06-03",
-     "R-llm-06-04",
-     "R-llm-06-10",
-     "R-llm-06-40"
-    ]
-   },
-   {
-    "paper": "LLM-06",
-    "fact": "R-llm-06-10",
-    "found_by": "several+name",
-    "span_text": "Tasks evaluated (tasks): 3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-06-03",
-     "R-llm-06-04",
-     "R-llm-06-08",
-     "R-llm-06-40"
-    ]
-   },
-   {
-    "paper": "LLM-06",
-    "fact": "R-llm-06-12",
-    "found_by": "several+name",
-    "span_text": "Runs per setting (n): 5",
-    "answer": true,
-    "collides_with": [
-     "R-llm-06-02",
-     "R-llm-06-20"
-    ]
-   },
-   {
-    "paper": "LLM-06",
-    "fact": "R-llm-06-12",
-    "found_by": "several+name",
-    "span_text": "The number of runs per setting ranges from 1 in the Graso 2021 study to 5 in the Putrus 2022 study and the Mitra 2023 study.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-06-02",
-     "R-llm-06-20"
-    ]
-   },
-   {
-    "paper": "LLM-06",
-    "fact": "R-llm-06-14",
-    "found_by": "several+name",
-    "span_text": "Tasks evaluated (tasks): 8",
-    "answer": true,
-    "collides_with": [
-     "R-llm-06-07"
-    ]
-   },
-   {
-    "paper": "LLM-06",
-    "fact": "R-llm-06-15",
-    "found_by": "several+name",
-    "span_text": "Systems compared (models): 7",
-    "answer": true,
-    "collides_with": [
-     "R-llm-06-06"
-    ]
-   },
-   {
-    "paper": "LLM-06",
-    "fact": "R-llm-06-20",
-    "found_by": "several+name",
-    "span_text": "Runs per setting (n): 5",
-    "answer": true,
-    "collides_with": [
-     "R-llm-06-02",
-     "R-llm-06-12"
-    ]
-   },
-   {
-    "paper": "LLM-06",
-    "fact": "R-llm-06-20",
-    "found_by": "several+name",
-    "span_text": "The number of runs per setting ranges from 1 in the Graso 2021 study to 5 in the Putrus 2022 study and the Mitra 2023 study.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-06-02",
-     "R-llm-06-12"
-    ]
-   },
-   {
-    "paper": "LLM-06",
-    "fact": "R-llm-06-39",
-    "found_by": "several+name",
-    "span_text": "95% CI lower bound (%): -2.0",
-    "answer": true,
-    "collides_with": [
-     "R-llm-06-49"
-    ]
-   },
-   {
-    "paper": "LLM-06",
-    "fact": "R-llm-06-40",
-    "found_by": "several+name",
-    "span_text": "95% CI upper bound (%): 3.0",
-    "answer": true,
-    "collides_with": [
-     "R-llm-06-03",
-     "R-llm-06-04",
-     "R-llm-06-08",
-     "R-llm-06-10"
-    ]
-   },
-   {
-    "paper": "LLM-06",
-    "fact": "R-llm-06-49",
-    "found_by": "several+name",
-    "span_text": "95% CI lower bound (%): -2.0",
-    "answer": true,
-    "collides_with": [
-     "R-llm-06-39"
-    ]
-   },
-   {
-    "paper": "LLM-07",
-    "fact": "R-llm-07-56",
-    "found_by": "several+name",
-    "span_text": "The pooled Thoradram retrieval estimate is 4.0% (95% CI 3.2% to 4.8%, I² 96.3%) across four studies, and the pooled Kabaso prompting estimate is 0.0% (95% CI -1.1% to 1.1%, I² 0.0%) across two studies.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-07-59"
-    ]
-   },
-   {
-    "paper": "LLM-07",
-    "fact": "R-llm-07-56",
-    "found_by": "several+name",
-    "span_text": "Table 2 gives a pooled Kabaso prompting estimate of 0.0% (95% CI -1.1% to 1.1%, I² 0.0%) across two studies.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-07-59"
-    ]
-   },
-   {
-    "paper": "LLM-07",
-    "fact": "R-llm-07-59",
-    "found_by": "several+name",
-    "span_text": "The pooled Thoradram retrieval estimate is 4.0% (95% CI 3.2% to 4.8%, I² 96.3%) across four studies, and the pooled Kabaso prompting estimate is 0.0% (95% CI -1.1% to 1.1%, I² 0.0%) across two studies.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-07-56"
-    ]
-   },
-   {
-    "paper": "LLM-07",
-    "fact": "R-llm-07-59",
-    "found_by": "several+name",
-    "span_text": "Table 2 gives a pooled Kabaso prompting estimate of 0.0% (95% CI -1.1% to 1.1%, I² 0.0%) across two studies.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-07-56"
-    ]
-   },
-   {
-    "paper": "LLM-07",
-    "fact": "R-llm-07-60",
-    "found_by": "several+name",
-    "span_text": "The pooled Thoradram retrieval estimate is 4.0% (95% CI 3.2% to 4.8%, I² 96.3%) across four studies, and the pooled Kabaso prompting estimate is 0.0% (95% CI -1.1% to 1.1%, I² 0.0%) across two studies.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-07-16"
-    ]
-   },
-   {
-    "paper": "LLM-07",
-    "fact": "R-llm-07-60",
-    "found_by": "several+name",
-    "span_text": "Table 2 gives a pooled Thoradram retrieval estimate of 4.0% (95% CI 3.2% to 4.8%, I² 96.3%) across four studies.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-07-16"
-    ]
-   },
-   {
-    "paper": "LLM-08",
-    "fact": "R-llm-08-06",
-    "found_by": "several+name",
-    "span_text": "The Lomakra 2023 study reports 5 runs per setting, the Kretather 2023 study and the Dedrola 2021 study each report 3, and the Brastom 2021 and Stosa 2022 studies each report 1.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-08-21",
-     "R-llm-08-25"
-    ]
-   },
-   {
-    "paper": "LLM-08",
-    "fact": "R-llm-08-06",
-    "found_by": "several+name",
-    "span_text": "The Kretather 2023 study appears in two rows of Table 3, one for the Ragrer decoding method and one for Kabaso prompting, and the baseline accuracies in those rows differ.",
-    "answer": false,
-    "collides_with": [
-     "R-llm-08-21",
-     "R-llm-08-25"
-    ]
-   },
-   {
-    "paper": "LLM-08",
-    "fact": "R-llm-08-11",
-    "found_by": "several+name",
-    "span_text": "The Lomakra 2023 study reports 5 runs per setting, the Kretather 2023 study and the Dedrola 2021 study each report 3, and the Brastom 2021 and Stosa 2022 studies each report 1.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-08-16"
-    ]
-   },
-   {
-    "paper": "LLM-08",
-    "fact": "R-llm-08-11",
-    "found_by": "several+name",
-    "span_text": "The Brastom 2021 and Stosa 2022 studies each report one run per setting (Table 1), so their estimates carry no repeat-run check.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-08-16"
-    ]
-   },
-   {
-    "paper": "LLM-08",
-    "fact": "R-llm-08-16",
-    "found_by": "several+name",
-    "span_text": "The Lomakra 2023 study reports 5 runs per setting, the Kretather 2023 study and the Dedrola 2021 study each report 3, and the Brastom 2021 and Stosa 2022 studies each report 1.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-08-11"
-    ]
-   },
-   {
-    "paper": "LLM-08",
-    "fact": "R-llm-08-16",
-    "found_by": "several+name",
-    "span_text": "The Brastom 2021 and Stosa 2022 studies each report one run per setting (Table 1), so their estimates carry no repeat-run check.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-08-11"
-    ]
-   },
-   {
-    "paper": "LLM-08",
-    "fact": "R-llm-08-21",
-    "found_by": "several+name",
-    "span_text": "The Lomakra 2023 study reports 5 runs per setting, the Kretather 2023 study and the Dedrola 2021 study each report 3, and the Brastom 2021 and Stosa 2022 studies each report 1.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-08-06",
-     "R-llm-08-25"
-    ]
-   },
-   {
-    "paper": "LLM-08",
-    "fact": "R-llm-08-25",
-    "found_by": "several+name",
-    "span_text": "The Lomakra 2023 study reports 5 runs per setting, the Kretather 2023 study and the Dedrola 2021 study each report 3, and the Brastom 2021 and Stosa 2022 studies each report 1.",
-    "answer": false,
-    "collides_with": [
-     "R-llm-08-06",
-     "R-llm-08-21"
-    ]
-   },
-   {
-    "paper": "LLM-08",
-    "fact": "R-llm-08-33",
-    "found_by": "several+name",
-    "span_text": "Accuracy difference (%): estimate (lower to upper): 5.9 (4.4 to 7.5)",
-    "answer": false,
-    "collides_with": [
-     "R-llm-08-56"
-    ]
-   },
-   {
-    "paper": "LLM-08",
-    "fact": "R-llm-08-56",
-    "found_by": "several+name",
-    "span_text": "We pool the five Kabaso estimates by inverse-variance weighting, which gives a descriptive mean gain of 5.9% (95% CI 5.3 to 6.6), with heterogeneity I² 94.9%.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-08-33"
-    ]
-   },
-   {
-    "paper": "LLM-08",
-    "fact": "R-llm-08-56",
-    "found_by": "several+name",
-    "span_text": "Accuracy difference (%): estimate (lower to upper): 5.9 (5.3 to 6.6)",
-    "answer": true,
-    "collides_with": [
-     "R-llm-08-33"
-    ]
-   },
-   {
-    "paper": "LLM-08",
-    "fact": "R-llm-08-56",
-    "found_by": "several+name",
-    "span_text": "The pooled row gives a mean gain of 5.9% for Kabaso prompting, with a 95% CI of 5.3 to 6.6 and a heterogeneity I² of 94.9%.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-08-33"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-02",
-    "found_by": "several+name",
-    "span_text": "Random seeds (n): 3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-22",
-     "R-llm-10-23",
-     "R-llm-10-24",
-     "R-llm-10-35"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-02",
-    "found_by": "several+name",
-    "span_text": "Random seeds (n): 3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-22",
-     "R-llm-10-23",
-     "R-llm-10-24",
-     "R-llm-10-35"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-04",
-    "found_by": "several+name",
-    "span_text": "Human raters (annotators): 5",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-12"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-04",
-    "found_by": "several+name",
-    "span_text": "Human raters (annotators): 5",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-12"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-07",
-    "found_by": "several+name",
-    "span_text": "Random seeds (n): 1",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-17"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-08",
-    "found_by": "several+name",
-    "span_text": "Systems compared (models): 7",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-19"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-09",
-    "found_by": "several+name",
-    "span_text": "Human raters (annotators): 4",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-18"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-12",
-    "found_by": "several+name",
-    "span_text": "Random seeds (n): 5",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-04"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-13",
-    "found_by": "several+name",
-    "span_text": "Systems compared (models): 8",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-58"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-17",
-    "found_by": "several+name",
-    "span_text": "Random seeds (n): 1",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-07"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-18",
-    "found_by": "several+name",
-    "span_text": "Systems compared (models): 4",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-09"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-19",
-    "found_by": "several+name",
-    "span_text": "Human raters (annotators): 7",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-08"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-29",
-    "found_by": "several+name",
-    "span_text": "95% CI lower bound (%): 6.6",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-57"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-35",
-    "found_by": "several+name",
-    "span_text": "95% CI upper bound (%): 3.0",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-02",
-     "R-llm-10-22",
-     "R-llm-10-23",
-     "R-llm-10-24"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-38",
-    "found_by": "several+name",
-    "span_text": "Accuracy difference (%): 0.0",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-63"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-38",
-    "found_by": "several+name",
-    "span_text": "The Totin 2025 study reports an accuracy difference of 0.0% for Thoradram retrieval, with a 95% CI of -1.6 to 1.6.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-63"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-45",
-    "found_by": "several+name",
-    "span_text": "95% CI upper bound (%): 0.7",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-62"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-45",
-    "found_by": "several+name",
-    "span_text": "The Thetran statement comes from the Sitafur 2020 study, which used Nimel-13B on the Vofal-Math benchmark, and its interval runs from -1.3 to 0.7%.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-62"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-57",
-    "found_by": "several+name",
-    "span_text": "Inverse-variance pooling of the reported comparisons gives a mean gain of 7.3% for Kabaso prompting (95% CI 6.6 to 8.0; I² 41.7%) across three studies, and a mean gain of -0.2% for Thetran prompting (95% CI -1.1 to 0.7; I² 0.0%) across two studies.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-29"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-57",
-    "found_by": "several+name",
-    "span_text": "The pooled Kabaso estimate in Table 2 is a mean gain of 7.3%, with a 95% CI of 6.6 to 8.0 and an I² of 41.7%.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-29"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-57",
-    "found_by": "several+name",
-    "span_text": "95% CI lower bound (%): 6.6",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-29"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-57",
-    "found_by": "several+name",
-    "span_text": "The Kabaso pooled estimate of 7.3% (95% CI 6.6 to 8.0) is a positive mean across three comparisons, and its interval lies entirely above zero.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-29"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-58",
-    "found_by": "several+name",
-    "span_text": "Inverse-variance pooling of the reported comparisons gives a mean gain of 7.3% for Kabaso prompting (95% CI 6.6 to 8.0; I² 41.7%) across three studies, and a mean gain of -0.2% for Thetran prompting (95% CI -1.1 to 0.7; I² 0.0%) across two studies.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-13"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-58",
-    "found_by": "several+name",
-    "span_text": "The pooled Kabaso estimate in Table 2 is a mean gain of 7.3%, with a 95% CI of 6.6 to 8.0 and an I² of 41.7%.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-13"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-58",
-    "found_by": "several+name",
-    "span_text": "95% CI upper bound (%): 8.0",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-13"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-58",
-    "found_by": "several+name",
-    "span_text": "The Kabaso pooled estimate of 7.3% (95% CI 6.6 to 8.0) is a positive mean across three comparisons, and its interval lies entirely above zero.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-13"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-62",
-    "found_by": "several+name",
-    "span_text": "Inverse-variance pooling of the reported comparisons gives a mean gain of 7.3% for Kabaso prompting (95% CI 6.6 to 8.0; I² 41.7%) across three studies, and a mean gain of -0.2% for Thetran prompting (95% CI -1.1 to 0.7; I² 0.0%) across two studies.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-45"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-62",
-    "found_by": "several+name",
-    "span_text": "95% CI upper bound (%): 0.7",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-45"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-62",
-    "found_by": "several+name",
-    "span_text": "The Thetran pooled estimate of -0.2% (95% CI -1.1 to 0.7, I² 0.0%) is close to zero.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-45"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-62",
-    "found_by": "several+name",
-    "span_text": "The pooled Thetran estimate in Table 2 is -0.2% (95% CI -1.1 to 0.7, I² 0.0%).",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-45"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-62",
-    "found_by": "several+name",
-    "span_text": "That study reported no gain from Thetran prompting, with an accuracy difference of -0.3% and a 95% CI of -1.3 to 0.7.",
-    "answer": false,
-    "collides_with": [
-     "R-llm-10-45"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-63",
-    "found_by": "several+name",
-    "span_text": "Inverse-variance pooling of the reported comparisons gives a mean gain of 7.3% for Kabaso prompting (95% CI 6.6 to 8.0; I² 41.7%) across three studies, and a mean gain of -0.2% for Thetran prompting (95% CI -1.1 to 0.7; I² 0.0%) across two studies.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-38"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-63",
-    "found_by": "several+name",
-    "span_text": "Heterogeneity I² (%): 0.0",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-38"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-63",
-    "found_by": "several+name",
-    "span_text": "The Thetran pooled estimate of -0.2% (95% CI -1.1 to 0.7, I² 0.0%) is close to zero.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-38"
-    ]
-   },
-   {
-    "paper": "LLM-10",
-    "fact": "R-llm-10-63",
-    "found_by": "several+name",
-    "span_text": "The pooled Thetran estimate in Table 2 is -0.2% (95% CI -1.1 to 0.7, I² 0.0%).",
-    "answer": true,
-    "collides_with": [
-     "R-llm-10-38"
-    ]
-   },
-   {
-    "paper": "LLM-11",
-    "fact": "R-llm-11-03",
-    "found_by": "several+name",
-    "span_text": "Maximum context (tokens): 32768",
-    "answer": true,
-    "collides_with": [
-     "R-llm-11-15"
-    ]
-   },
-   {
-    "paper": "LLM-11",
-    "fact": "R-llm-11-04",
-    "found_by": "several+name",
-    "span_text": "Random seeds (n): 5",
-    "answer": true,
-    "collides_with": [
-     "R-llm-11-50"
-    ]
-   },
-   {
-    "paper": "LLM-11",
-    "fact": "R-llm-11-08",
-    "found_by": "several+name",
-    "span_text": "Random seeds (n): 3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-11-16",
-     "R-llm-11-20"
-    ]
-   },
-   {
-    "paper": "LLM-11",
-    "fact": "R-llm-11-11",
-    "found_by": "several+name",
-    "span_text": "Maximum context (tokens): 16384",
-    "answer": true,
-    "collides_with": [
-     "R-llm-11-19"
-    ]
-   },
-   {
-    "paper": "LLM-11",
-    "fact": "R-llm-11-15",
-    "found_by": "several+name",
-    "span_text": "Maximum context (tokens): 32768",
-    "answer": true,
-    "collides_with": [
-     "R-llm-11-03"
-    ]
-   },
-   {
-    "paper": "LLM-11",
-    "fact": "R-llm-11-16",
-    "found_by": "several+name",
-    "span_text": "Random seeds (n): 3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-11-08",
-     "R-llm-11-20"
-    ]
-   },
-   {
-    "paper": "LLM-11",
-    "fact": "R-llm-11-19",
-    "found_by": "several+name",
-    "span_text": "Maximum context (tokens): 16384",
-    "answer": true,
-    "collides_with": [
-     "R-llm-11-11"
-    ]
-   },
-   {
-    "paper": "LLM-11",
-    "fact": "R-llm-11-20",
-    "found_by": "several+name",
-    "span_text": "Random seeds (n): 3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-11-08",
-     "R-llm-11-16"
-    ]
-   },
-   {
-    "paper": "LLM-11",
-    "fact": "R-llm-11-20",
-    "found_by": "several+name",
-    "span_text": "The Rokrar 2025 study reports a gain from Kabaso prompting on Vofal-Math, shown in Table 3, against a baseline given in the same table.",
-    "answer": false,
-    "collides_with": [
-     "R-llm-11-08",
-     "R-llm-11-16"
-    ]
-   },
-   {
-    "paper": "LLM-11",
-    "fact": "R-llm-11-33",
-    "found_by": "several+name",
-    "span_text": "The Tilutron 2020 study reported a gain for Kabaso prompting on Mupadem-QA with Nimel-13B, from 48.5% to 55.1% accuracy, 6.6% (4.9 to 8.3).",
-    "answer": false,
-    "collides_with": [
-     "R-llm-11-39"
-    ]
-   },
-   {
-    "paper": "LLM-11",
-    "fact": "R-llm-11-33",
-    "found_by": "several+name",
-    "span_text": "Accuracy gain, estimate (95% CI) (%): 6.6 (4.9 to 8.3)",
-    "answer": false,
-    "collides_with": [
-     "R-llm-11-39"
-    ]
-   },
-   {
-    "paper": "LLM-11",
-    "fact": "R-llm-11-39",
-    "found_by": "several+name",
-    "span_text": "Accuracy gain, estimate (95% CI) (%): 7.6 (6.6 to 8.6)",
-    "answer": true,
-    "collides_with": [
-     "R-llm-11-33"
-    ]
-   },
-   {
-    "paper": "LLM-11",
-    "fact": "R-llm-11-50",
-    "found_by": "several+name",
-    "span_text": "Accuracy gain, estimate (95% CI) (%): 3.6 (2.1 to 5.0)",
-    "answer": true,
-    "collides_with": [
-     "R-llm-11-04"
-    ]
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-01",
-    "found_by": "several+name",
-    "span_text": "Runs per setting (n): 5",
-    "answer": true,
-    "collides_with": [
-     "R-llm-12-10"
-    ]
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-04",
-    "found_by": "several+name",
-    "span_text": "Runs per setting (n): 3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-12-07",
-     "R-llm-12-13"
-    ]
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-06",
-    "found_by": "several+name",
-    "span_text": "Maximum context (tokens): 16384",
-    "answer": true,
-    "collides_with": [
-     "R-llm-12-12"
-    ]
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-06",
-    "found_by": "several+name",
-    "span_text": "The Laradrum 2022 study and the Grugofel 2025 study each report 16384 tokens.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-12-12"
-    ]
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-07",
-    "found_by": "several+name",
-    "span_text": "Runs per setting (n): 3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-12-04",
-     "R-llm-12-13"
-    ]
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-10",
-    "found_by": "several+name",
-    "span_text": "Runs per setting (n): 5",
-    "answer": true,
-    "collides_with": [
-     "R-llm-12-01"
-    ]
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-12",
-    "found_by": "several+name",
-    "span_text": "Maximum context (tokens): 16384",
-    "answer": true,
-    "collides_with": [
-     "R-llm-12-06"
-    ]
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-12",
-    "found_by": "several+name",
-    "span_text": "The Laradrum 2022 study and the Grugofel 2025 study each report 16384 tokens.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-12-06"
-    ]
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-13",
-    "found_by": "several+name",
-    "span_text": "Runs per setting (n): 3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-12-04",
-     "R-llm-12-07"
-    ]
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-16",
-    "found_by": "several+name",
-    "span_text": "38.4",
-    "answer": true,
-    "collides_with": [
-     "R-llm-12-17"
-    ]
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-16",
-    "found_by": "several+name",
-    "span_text": "38.4",
-    "answer": false,
-    "collides_with": [
-     "R-llm-12-17"
-    ]
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-17",
-    "found_by": "several+name",
-    "span_text": "38.4",
-    "answer": false,
-    "collides_with": [
-     "R-llm-12-16"
-    ]
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-17",
-    "found_by": "several+name",
-    "span_text": "38.4",
-    "answer": true,
-    "collides_with": [
-     "R-llm-12-16"
-    ]
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-18",
-    "found_by": "several+name",
-    "span_text": "Value (%): 0.0",
-    "answer": false,
-    "collides_with": [
-     "R-llm-12-49",
-     "R-llm-12-53"
-    ]
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-25",
-    "found_by": "several+name",
-    "span_text": "95% CI upper bound (%): 8.5",
-    "answer": true,
-    "collides_with": [
-     "R-llm-12-52"
-    ]
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-38",
-    "found_by": "several+name",
-    "span_text": "Value (%): 0.3",
-    "answer": false,
-    "collides_with": [
-     "R-llm-12-46"
-    ]
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-46",
-    "found_by": "several+name",
-    "span_text": "For Thoradram retrieval the pooled estimate is 0.3% (95% CI -0.4 to 0.9, four studies, I² 0.0%).",
-    "answer": true,
-    "collides_with": [
-     "R-llm-12-38"
-    ]
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-46",
-    "found_by": "several+name",
-    "span_text": "Value (%): 0.3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-12-38"
-    ]
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-46",
-    "found_by": "several+name",
-    "span_text": "The inverse-variance pooled estimate for Thoradram retrieval is 0.3% (95% CI -0.4 to 0.9, four studies), with heterogeneity I² 0.0%.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-12-38"
-    ]
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-49",
-    "found_by": "several+name",
-    "span_text": "For Thoradram retrieval the pooled estimate is 0.3% (95% CI -0.4 to 0.9, four studies, I² 0.0%).",
-    "answer": true,
-    "collides_with": [
-     "R-llm-12-18",
-     "R-llm-12-53"
-    ]
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-49",
-    "found_by": "several+name",
-    "span_text": "0.0",
-    "answer": true,
-    "collides_with": [
-     "R-llm-12-18",
-     "R-llm-12-53"
-    ]
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-49",
-    "found_by": "several+name",
-    "span_text": "The inverse-variance pooled estimate for Thoradram retrieval is 0.3% (95% CI -0.4 to 0.9, four studies), with heterogeneity I² 0.0%.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-12-18",
-     "R-llm-12-53"
-    ]
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-52",
-    "found_by": "several+name",
-    "span_text": "For Ragrer decoding it is 7.5% (95% CI 6.5 to 8.5, two studies, I² 0.0%).",
-    "answer": true,
-    "collides_with": [
-     "R-llm-12-25"
-    ]
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-52",
-    "found_by": "several+name",
-    "span_text": "95% CI upper bound (%): 8.5",
-    "answer": true,
-    "collides_with": [
-     "R-llm-12-25"
-    ]
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-52",
-    "found_by": "several+name",
-    "span_text": "The pooled estimate for Ragrer decoding is 7.5% (95% CI 6.5 to 8.5, two studies), with heterogeneity I² 0.0%, and its interval does not include zero.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-12-25"
-    ]
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-53",
-    "found_by": "several+name",
-    "span_text": "For Ragrer decoding it is 7.5% (95% CI 6.5 to 8.5, two studies, I² 0.0%).",
-    "answer": true,
-    "collides_with": [
-     "R-llm-12-18",
-     "R-llm-12-49"
-    ]
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-53",
-    "found_by": "several+name",
-    "span_text": "0.0",
-    "answer": true,
-    "collides_with": [
-     "R-llm-12-18",
-     "R-llm-12-49"
-    ]
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-53",
-    "found_by": "several+name",
-    "span_text": "The pooled estimate for Ragrer decoding is 7.5% (95% CI 6.5 to 8.5, two studies), with heterogeneity I² 0.0%, and its interval does not include zero.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-12-18",
-     "R-llm-12-49"
-    ]
-   },
-   {
-    "paper": "LLM-13",
-    "fact": "R-llm-13-03",
-    "found_by": "several+name",
-    "span_text": "Runs per setting (n): 1",
-    "answer": true,
-    "collides_with": [
-     "R-llm-13-09"
-    ]
-   },
-   {
-    "paper": "LLM-13",
-    "fact": "R-llm-13-03",
-    "found_by": "several+name",
-    "span_text": "Runs per setting (n): 1",
-    "answer": true,
-    "collides_with": [
-     "R-llm-13-09"
-    ]
-   },
-   {
-    "paper": "LLM-13",
-    "fact": "R-llm-13-03",
-    "found_by": "several+name",
-    "span_text": "It is one of the three Kabaso reports in Table 1, and it enters the Kabaso pool together with the Bramos 2024 and Brastom 2021 studies.",
-    "answer": false,
-    "collides_with": [
-     "R-llm-13-09"
-    ]
-   },
-   {
-    "paper": "LLM-13",
-    "fact": "R-llm-13-03",
-    "found_by": "several+name",
-    "span_text": "Two Thetran rows on Mupadem-QA appear in Table 1: the Mitra 2023 study and the Bramos 2024 study.",
-    "answer": false,
-    "collides_with": [
-     "R-llm-13-09"
-    ]
-   },
-   {
-    "paper": "LLM-13",
-    "fact": "R-llm-13-03",
-    "found_by": "several+name",
-    "span_text": "The Bramos 2024 study has 1 run.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-13-09"
-    ]
-   },
-   {
-    "paper": "LLM-13",
-    "fact": "R-llm-13-05",
-    "found_by": "several+name",
-    "span_text": "Runs per setting (n): 3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-13-07"
-    ]
-   },
-   {
-    "paper": "LLM-13",
-    "fact": "R-llm-13-05",
-    "found_by": "several+name",
-    "span_text": "The Rakes 2023 study has 3 runs.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-13-07"
-    ]
-   },
-   {
-    "paper": "LLM-13",
-    "fact": "R-llm-13-07",
-    "found_by": "several+name",
-    "span_text": "Runs per setting (n): 3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-13-05"
-    ]
-   },
-   {
-    "paper": "LLM-13",
-    "fact": "R-llm-13-07",
-    "found_by": "several+name",
-    "span_text": "The Dedrola 2021 study has 3 runs.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-13-05"
-    ]
-   },
-   {
-    "paper": "LLM-13",
-    "fact": "R-llm-13-09",
-    "found_by": "several+name",
-    "span_text": "Runs per setting (n): 1",
-    "answer": true,
-    "collides_with": [
-     "R-llm-13-03"
-    ]
-   },
-   {
-    "paper": "LLM-13",
-    "fact": "R-llm-13-09",
-    "found_by": "several+name",
-    "span_text": "It is one of the three Kabaso reports in Table 1, and it enters the Kabaso pool together with the Bramos 2024 and Brastom 2021 studies.",
-    "answer": false,
-    "collides_with": [
-     "R-llm-13-03"
-    ]
-   },
-   {
-    "paper": "LLM-13",
-    "fact": "R-llm-13-09",
-    "found_by": "several+name",
-    "span_text": "The Brastom 2021 study has 1 run.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-13-03"
-    ]
-   },
-   {
-    "paper": "LLM-13",
-    "fact": "R-llm-13-19",
-    "found_by": "several+name",
-    "span_text": "95% CI lower bound (%): 2.3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-13-43"
-    ]
-   },
-   {
-    "paper": "LLM-13",
-    "fact": "R-llm-13-43",
-    "found_by": "several+name",
-    "span_text": "The pooled mean gain is 1.2% for Thetran prompting (95% CI 0.1 to 2.3, I² 83.8%) and 6.6% for Kabaso prompting (95% CI 5.8 to 7.5, I² 68.7%).",
-    "answer": true,
-    "collides_with": [
-     "R-llm-13-19"
-    ]
-   },
-   {
-    "paper": "LLM-13",
-    "fact": "R-llm-13-43",
-    "found_by": "several+name",
-    "span_text": "95% CI upper bound (%): 2.3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-13-19"
-    ]
-   },
-   {
-    "paper": "LLM-13",
-    "fact": "R-llm-13-43",
-    "found_by": "several+name",
-    "span_text": "First, the pooled mean gain for Thetran prompting is 1.2% with a 95% confidence interval of 0.1 to 2.3, but its heterogeneity is high at I² 83.8%.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-13-19"
-    ]
-   },
-   {
-    "paper": "LLM-15",
-    "fact": "R-llm-15-02",
-    "found_by": "several+name",
-    "span_text": "Random seeds (n): 5",
-    "answer": true,
-    "collides_with": [
-     "R-llm-15-06",
-     "R-llm-15-10",
-     "R-llm-15-15"
-    ]
-   },
-   {
-    "paper": "LLM-15",
-    "fact": "R-llm-15-03",
-    "found_by": "several+name",
-    "span_text": "Number of tasks (tasks): 2",
-    "answer": true,
-    "collides_with": [
-     "R-llm-15-19"
-    ]
-   },
-   {
-    "paper": "LLM-15",
-    "fact": "R-llm-15-05",
-    "found_by": "several+name",
-    "span_text": "Context window (tokens): 16384",
-    "answer": true,
-    "collides_with": [
-     "R-llm-15-13"
-    ]
-   },
-   {
-    "paper": "LLM-15",
-    "fact": "R-llm-15-06",
-    "found_by": "several+name",
-    "span_text": "Random seeds (n): 5",
-    "answer": true,
-    "collides_with": [
-     "R-llm-15-02",
-     "R-llm-15-10",
-     "R-llm-15-15"
-    ]
-   },
-   {
-    "paper": "LLM-15",
-    "fact": "R-llm-15-09",
-    "found_by": "several+name",
-    "span_text": "Context window (tokens): 4096",
-    "answer": true,
-    "collides_with": [
-     "R-llm-15-17"
-    ]
-   },
-   {
-    "paper": "LLM-15",
-    "fact": "R-llm-15-10",
-    "found_by": "several+name",
-    "span_text": "Random seeds (n): 5",
-    "answer": true,
-    "collides_with": [
-     "R-llm-15-02",
-     "R-llm-15-06",
-     "R-llm-15-15"
-    ]
-   },
-   {
-    "paper": "LLM-15",
-    "fact": "R-llm-15-11",
-    "found_by": "several+name",
-    "span_text": "Number of tasks (tasks): 3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-15-14",
-     "R-llm-15-18"
-    ]
-   },
-   {
-    "paper": "LLM-15",
-    "fact": "R-llm-15-11",
-    "found_by": "several+name",
-    "span_text": "The Putrus 2022 study's per-study values are also given in Table 3.",
-    "answer": false,
-    "collides_with": [
-     "R-llm-15-14",
-     "R-llm-15-18"
-    ]
-   },
-   {
-    "paper": "LLM-15",
-    "fact": "R-llm-15-13",
-    "found_by": "several+name",
-    "span_text": "Context window (tokens): 16384",
-    "answer": true,
-    "collides_with": [
-     "R-llm-15-05"
-    ]
-   },
-   {
-    "paper": "LLM-15",
-    "fact": "R-llm-15-14",
-    "found_by": "several+name",
-    "span_text": "Random seeds (n): 3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-15-11",
-     "R-llm-15-18"
-    ]
-   },
-   {
-    "paper": "LLM-15",
-    "fact": "R-llm-15-15",
-    "found_by": "several+name",
-    "span_text": "Number of tasks (tasks): 5",
-    "answer": true,
-    "collides_with": [
-     "R-llm-15-02",
-     "R-llm-15-06",
-     "R-llm-15-10"
-    ]
-   },
-   {
-    "paper": "LLM-15",
-    "fact": "R-llm-15-17",
-    "found_by": "several+name",
-    "span_text": "Context window (tokens): 4096",
-    "answer": true,
-    "collides_with": [
-     "R-llm-15-09"
-    ]
-   },
-   {
-    "paper": "LLM-15",
-    "fact": "R-llm-15-18",
-    "found_by": "several+name",
-    "span_text": "Random seeds (n): 3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-15-11",
-     "R-llm-15-14"
-    ]
-   },
-   {
-    "paper": "LLM-15",
-    "fact": "R-llm-15-19",
-    "found_by": "several+name",
-    "span_text": "Number of tasks (tasks): 2",
-    "answer": true,
-    "collides_with": [
-     "R-llm-15-03"
-    ]
-   },
-   {
-    "paper": "LLM-15",
-    "fact": "R-llm-15-38",
-    "found_by": "several+name",
-    "span_text": "Accuracy difference (%): 0.2",
-    "answer": true,
-    "collides_with": [
-     "R-llm-15-55"
-    ]
-   },
-   {
-    "paper": "LLM-15",
-    "fact": "R-llm-15-55",
-    "found_by": "several+name",
-    "span_text": "Pooled over two studies, Gofabran decoding gives 0.2% (95% CI -1.0 to 1.5, I² 0.0%), which we report as a separate contrast.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-15-38"
-    ]
-   },
-   {
-    "paper": "LLM-15",
-    "fact": "R-llm-15-55",
-    "found_by": "several+name",
-    "span_text": "Pooled over two studies with inverse-variance estimates, the mean gain for Gofabran decoding is 0.2% (95% CI -1.0 to 1.5), with heterogeneity I² of 0.0%.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-15-38"
-    ]
-   },
-   {
-    "paper": "LLM-15",
-    "fact": "R-llm-15-55",
-    "found_by": "several+name",
-    "span_text": "Accuracy difference (%): 0.2",
-    "answer": true,
-    "collides_with": [
-     "R-llm-15-38"
-    ]
-   },
-   {
-    "paper": "LLM-19",
-    "fact": "R-llm-19-01",
-    "found_by": "several+name",
-    "span_text": "The Fastum 2022 study compared 3 models on 6200 test items using 162 GPU-h, the Logrim 2022 study compared 7 models on 3400 test items using 582 GPU-h, and the Putrus 2022 study compared 6 models on 5050 test items using 60 GPU-h.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-19-14"
-    ]
-   },
-   {
-    "paper": "LLM-19",
-    "fact": "R-llm-19-10",
-    "found_by": "several+name",
-    "span_text": "The Putrus 2022 study used 3 tasks and the Logrim 2022 study used 9, while each study reports 4 human raters.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-19-04",
-     "R-llm-19-05",
-     "R-llm-19-15"
-    ]
-   },
-   {
-    "paper": "LLM-19",
-    "fact": "R-llm-19-14",
-    "found_by": "several+name",
-    "span_text": "The Fastum 2022 study compared 3 models on 6200 test items using 162 GPU-h, the Logrim 2022 study compared 7 models on 3400 test items using 582 GPU-h, and the Putrus 2022 study compared 6 models on 5050 test items using 60 GPU-h.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-19-01"
-    ]
-   },
-   {
-    "paper": "LLM-19",
-    "fact": "R-llm-19-14",
-    "found_by": "several+name",
-    "span_text": "The Putrus 2022 study used 3 tasks and the Logrim 2022 study used 9, while each study reports 4 human raters.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-19-01"
-    ]
-   },
-   {
-    "paper": "LLM-19",
-    "fact": "R-llm-19-15",
-    "found_by": "several+name",
-    "span_text": "The Putrus 2022 study used 3 tasks and the Logrim 2022 study used 9, while each study reports 4 human raters.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-19-04",
-     "R-llm-19-05",
-     "R-llm-19-10"
-    ]
-   },
-   {
-    "paper": "LLM-19",
-    "fact": "R-llm-19-18",
-    "found_by": "several+name",
-    "span_text": "Accuracy difference (%), estimate (95% CI lower to upper): 0.1 (-1.2 to 1.5)",
-    "answer": false,
-    "collides_with": [
-     "R-llm-19-38"
-    ]
-   },
-   {
-    "paper": "LLM-19",
-    "fact": "R-llm-19-20",
-    "found_by": "several+name",
-    "span_text": "Accuracy difference (%), estimate (95% CI lower to upper): 0.1 (-1.2 to 1.5)",
-    "answer": true,
-    "collides_with": [
-     "R-llm-19-40"
-    ]
-   },
-   {
-    "paper": "LLM-19",
-    "fact": "R-llm-19-23",
-    "found_by": "several+name",
-    "span_text": "Accuracy difference (%), estimate (95% CI lower to upper): 0.2 (-1.1 to 1.6)",
-    "answer": false,
-    "collides_with": [
-     "R-llm-19-33",
-     "R-llm-19-46"
-    ]
-   },
-   {
-    "paper": "LLM-19",
-    "fact": "R-llm-19-24",
-    "found_by": "several+name",
-    "span_text": "Accuracy difference (%), estimate (95% CI lower to upper): 0.2 (-1.1 to 1.6)",
-    "answer": true,
-    "collides_with": [
-     "R-llm-19-34"
-    ]
-   },
-   {
-    "paper": "LLM-19",
-    "fact": "R-llm-19-25",
-    "found_by": "several+name",
-    "span_text": "Accuracy difference (%), estimate (95% CI lower to upper): 0.2 (-1.1 to 1.6)",
-    "answer": true,
-    "collides_with": [
-     "R-llm-19-35"
-    ]
-   },
-   {
-    "paper": "LLM-19",
-    "fact": "R-llm-19-33",
-    "found_by": "several+name",
-    "span_text": "For the Putrus 2022 study, baseline accuracy was 39.0 % and accuracy with Gofabran decoding was 39.2 %, giving an accuracy difference of 0.2 % with a 95% confidence interval of -1.1 to 1.6 %.",
-    "answer": false,
-    "collides_with": [
-     "R-llm-19-23",
-     "R-llm-19-46"
-    ]
-   },
-   {
-    "paper": "LLM-19",
-    "fact": "R-llm-19-33",
-    "found_by": "several+name",
-    "span_text": "Accuracy difference (%), estimate (95% CI lower to upper): 0.2 (-1.1 to 1.6)",
-    "answer": false,
-    "collides_with": [
-     "R-llm-19-23",
-     "R-llm-19-46"
-    ]
-   },
-   {
-    "paper": "LLM-19",
-    "fact": "R-llm-19-34",
-    "found_by": "several+name",
-    "span_text": "For the Putrus 2022 study, baseline accuracy was 39.0 % and accuracy with Gofabran decoding was 39.2 %, giving an accuracy difference of 0.2 % with a 95% confidence interval of -1.1 to 1.6 %.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-19-24"
-    ]
-   },
-   {
-    "paper": "LLM-19",
-    "fact": "R-llm-19-34",
-    "found_by": "several+name",
-    "span_text": "Accuracy difference (%), estimate (95% CI lower to upper): 0.2 (-1.1 to 1.6)",
-    "answer": true,
-    "collides_with": [
-     "R-llm-19-24"
-    ]
-   },
-   {
-    "paper": "LLM-19",
-    "fact": "R-llm-19-35",
-    "found_by": "several+name",
-    "span_text": "For the Putrus 2022 study, baseline accuracy was 39.0 % and accuracy with Gofabran decoding was 39.2 %, giving an accuracy difference of 0.2 % with a 95% confidence interval of -1.1 to 1.6 %.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-19-25"
-    ]
-   },
-   {
-    "paper": "LLM-19",
-    "fact": "R-llm-19-35",
-    "found_by": "several+name",
-    "span_text": "Accuracy difference (%), estimate (95% CI lower to upper): 0.2 (-1.1 to 1.6)",
-    "answer": true,
-    "collides_with": [
-     "R-llm-19-25"
-    ]
-   },
-   {
-    "paper": "LLM-19",
-    "fact": "R-llm-19-38",
-    "found_by": "several+name",
-    "span_text": "Accuracy difference (%), estimate (95% CI lower to upper): 0.1 (-1.3 to 1.5)",
-    "answer": false,
-    "collides_with": [
-     "R-llm-19-18"
-    ]
-   },
-   {
-    "paper": "LLM-19",
-    "fact": "R-llm-19-40",
-    "found_by": "several+name",
-    "span_text": "Accuracy difference (%), estimate (95% CI lower to upper): 0.1 (-1.3 to 1.5)",
-    "answer": true,
-    "collides_with": [
-     "R-llm-19-20"
-    ]
-   },
-   {
-    "paper": "LLM-19",
-    "fact": "R-llm-19-46",
-    "found_by": "several+name",
-    "span_text": "With inverse-variance weights, the pooled mean gain for Gofabran decoding is 0.2 % with a 95% CI of -0.6 to 1.0 %, and heterogeneity is I² = 0.0 %.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-19-23",
-     "R-llm-19-33"
-    ]
-   },
-   {
-    "paper": "LLM-19",
-    "fact": "R-llm-19-46",
-    "found_by": "several+name",
-    "span_text": "Pooling the three estimates with inverse-variance weights gives a mean gain for Gofabran decoding of 0.2 % with a 95% confidence interval of -0.6 to 1.0 %.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-19-23",
-     "R-llm-19-33"
-    ]
-   },
-   {
-    "paper": "LLM-19",
-    "fact": "R-llm-19-46",
-    "found_by": "several+name",
-    "span_text": "Accuracy difference (%), estimate (95% CI lower to upper): 0.2 (-0.6 to 1.0)",
-    "answer": true,
-    "collides_with": [
-     "R-llm-19-23",
-     "R-llm-19-33"
-    ]
-   },
-   {
-    "paper": "LLM-19",
-    "fact": "R-llm-19-46",
-    "found_by": "several+name",
-    "span_text": "The pooled mean gain for Gofabran decoding is 0.2 % with a 95% confidence interval of -0.6 to 1.0 %, and heterogeneity is I² = 0.0 %.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-19-23",
-     "R-llm-19-33"
-    ]
-   },
-   {
-    "paper": "LLM-20",
-    "fact": "R-llm-20-09",
-    "found_by": "several+name",
-    "span_text": "The Stutohas 2023 study on Vofal-Math has a baseline of 32.2 in its Kabaso row and 58.6 in its Thetran row, and the Grodrokris 2021 study on Mupadem-QA has a baseline of 52.6 in its Thetran row and 55.3 in its Kabaso row.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-20-10"
-    ]
-   },
-   {
-    "paper": "LLM-20",
-    "fact": "R-llm-20-10",
-    "found_by": "several+name",
-    "span_text": "The Stutohas 2023 study on Vofal-Math has a baseline of 32.2 in its Kabaso row and 58.6 in its Thetran row, and the Grodrokris 2021 study on Mupadem-QA has a baseline of 52.6 in its Thetran row and 55.3 in its Kabaso row.",
-    "answer": false,
-    "collides_with": [
-     "R-llm-20-09"
-    ]
-   },
-   {
-    "paper": "LLM-20",
-    "fact": "R-llm-20-11",
-    "found_by": "several+name",
-    "span_text": "Accuracy difference or pooled estimate (%): 0.0",
-    "answer": false,
-    "collides_with": [
-     "R-llm-20-42"
-    ]
-   },
-   {
-    "paper": "LLM-20",
-    "fact": "R-llm-20-11",
-    "found_by": "several+name",
-    "span_text": "The Thetran differences are 0.0% for the Grodrokris 2021 study, 0.4% for the Mitra 2023 study and -0.4% for the Stutohas 2023 study, and all three intervals include zero.",
-    "answer": false,
-    "collides_with": [
-     "R-llm-20-42"
-    ]
-   },
-   {
-    "paper": "LLM-20",
-    "fact": "R-llm-20-13",
-    "found_by": "several+name",
-    "span_text": "95% CI upper bound (%): 3.6",
-    "answer": true,
-    "collides_with": [
-     "R-llm-20-36"
-    ]
-   },
-   {
-    "paper": "LLM-20",
-    "fact": "R-llm-20-16",
-    "found_by": "several+name",
-    "span_text": "Accuracy difference or pooled estimate (%): 0.3",
-    "answer": false,
-    "collides_with": [
-     "R-llm-20-46"
-    ]
-   },
-   {
-    "paper": "LLM-20",
-    "fact": "R-llm-20-36",
-    "found_by": "several+name",
-    "span_text": "Accuracy difference or pooled estimate (%): 3.6",
-    "answer": false,
-    "collides_with": [
-     "R-llm-20-13"
-    ]
-   },
-   {
-    "paper": "LLM-20",
-    "fact": "R-llm-20-42",
-    "found_by": "several+name",
-    "span_text": "The pooled estimate for Thetran prompting is 0.2% (95% CI -1.7% to 2.0%, I² 0.0%, three studies), and its interval spans zero.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-20-11"
-    ]
-   },
-   {
-    "paper": "LLM-20",
-    "fact": "R-llm-20-42",
-    "found_by": "several+name",
-    "span_text": "Heterogeneity I² (%): 0.0",
-    "answer": true,
-    "collides_with": [
-     "R-llm-20-11"
-    ]
-   },
-   {
-    "paper": "LLM-20",
-    "fact": "R-llm-20-42",
-    "found_by": "several+name",
-    "span_text": "For Thetran prompting, the three study differences are 0.0%, 0.4% and -0.4%, and each interval includes zero.",
-    "answer": false,
-    "collides_with": [
-     "R-llm-20-11"
-    ]
-   },
-   {
-    "paper": "LLM-20",
-    "fact": "R-llm-20-42",
-    "found_by": "several+name",
-    "span_text": "The pooled estimate for Thetran prompting is 0.2% (95% CI -1.7% to 2.0%, I² 0.0%), and its interval spans zero.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-20-11"
-    ]
-   },
-   {
-    "paper": "LLM-20",
-    "fact": "R-llm-20-42",
-    "found_by": "several+name",
-    "span_text": "The Thetran differences are 0.0% for the Grodrokris 2021 study, 0.4% for the Mitra 2023 study and -0.4% for the Stutohas 2023 study, and all three intervals include zero.",
-    "answer": false,
-    "collides_with": [
-     "R-llm-20-11"
-    ]
-   },
-   {
-    "paper": "LLM-20",
-    "fact": "R-llm-20-42",
-    "found_by": "several+name",
-    "span_text": "For Thetran prompting, the reports are mixed in sign, with accuracy differences of 0.0%, 0.4% and -0.4%, and every interval includes zero.",
-    "answer": false,
-    "collides_with": [
-     "R-llm-20-11"
-    ]
-   },
-   {
-    "paper": "LLM-20",
-    "fact": "R-llm-20-46",
-    "found_by": "several+name",
-    "span_text": "The pooled estimate for Kabaso prompting is 3.5% (95% CI 2.2% to 4.8%, I² 0.3%, three studies).",
-    "answer": true,
-    "collides_with": [
-     "R-llm-20-16"
-    ]
-   },
-   {
-    "paper": "LLM-20",
-    "fact": "R-llm-20-46",
-    "found_by": "several+name",
-    "span_text": "Heterogeneity I² (%): 0.3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-20-16"
-    ]
-   },
-   {
-    "paper": "LLM-20",
-    "fact": "R-llm-20-46",
-    "found_by": "several+name",
-    "span_text": "The pooled estimate for Kabaso prompting is 3.5% (95% CI 2.2% to 4.8%, I² 0.3%), and its interval lies above zero.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-20-16"
-    ]
-   },
-   {
-    "paper": "LLM-20",
-    "fact": "R-llm-20-46",
-    "found_by": "several+name",
-    "span_text": "The pooled Kabaso estimate, 3.5% (95% CI 2.2% to 4.8%, I² 0.3%), averages over three studies, one of which runs on a different model.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-20-16"
-    ]
-   },
-   {
-    "paper": "LLM-28",
-    "fact": "R-llm-28-02",
-    "found_by": "several+name",
-    "span_text": "Human raters (annotators): 7",
-    "answer": true,
-    "collides_with": [
-     "R-llm-28-05",
-     "R-llm-28-08"
-    ]
-   },
-   {
-    "paper": "LLM-28",
-    "fact": "R-llm-28-02",
-    "found_by": "several+name",
-    "span_text": "Human raters (annotators): 7",
-    "answer": true,
-    "collides_with": [
-     "R-llm-28-05",
-     "R-llm-28-08"
-    ]
-   },
-   {
-    "paper": "LLM-28",
-    "fact": "R-llm-28-04",
-    "found_by": "several+name",
-    "span_text": "Runs per setting (n): 3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-28-07",
-     "R-llm-28-10",
-     "R-llm-28-26"
-    ]
-   },
-   {
-    "paper": "LLM-28",
-    "fact": "R-llm-28-05",
-    "found_by": "several+name",
-    "span_text": "Human raters (annotators): 7",
-    "answer": true,
-    "collides_with": [
-     "R-llm-28-02",
-     "R-llm-28-08"
-    ]
-   },
-   {
-    "paper": "LLM-28",
-    "fact": "R-llm-28-05",
-    "found_by": "several+name",
-    "span_text": "Human raters (annotators): 7",
-    "answer": true,
-    "collides_with": [
-     "R-llm-28-02",
-     "R-llm-28-08"
-    ]
-   },
-   {
-    "paper": "LLM-28",
-    "fact": "R-llm-28-07",
-    "found_by": "several+name",
-    "span_text": "Runs per setting (n): 3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-28-04",
-     "R-llm-28-10",
-     "R-llm-28-26"
-    ]
-   },
-   {
-    "paper": "LLM-28",
-    "fact": "R-llm-28-08",
-    "found_by": "several+name",
-    "span_text": "Human raters (annotators): 7",
-    "answer": true,
-    "collides_with": [
-     "R-llm-28-02",
-     "R-llm-28-05"
-    ]
-   },
-   {
-    "paper": "LLM-28",
-    "fact": "R-llm-28-10",
-    "found_by": "several+name",
-    "span_text": "Runs per setting (n): 3",
-    "answer": true,
-    "collides_with": [
-     "R-llm-28-04",
-     "R-llm-28-07",
-     "R-llm-28-26"
-    ]
-   },
-   {
-    "paper": "LLM-28",
-    "fact": "R-llm-28-21",
-    "found_by": "several+name",
-    "span_text": "95% CI lower bound (%): 6.5",
-    "answer": true,
-    "collides_with": [
-     "R-llm-28-27"
-    ]
-   },
-   {
-    "paper": "LLM-28",
-    "fact": "R-llm-28-21",
-    "found_by": "several+name",
-    "span_text": "The Brastom 2021 study reports a gain for Kabaso prompting in a few-shot setting on Vofal-Math, with a baseline accuracy of 45.2%, an accuracy with the method of 54.2%, a change of 9.0% and a 95% confidence interval of 6.5% to 11.6%.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-28-27"
-    ]
-   },
-   {
-    "paper": "LLM-28",
-    "fact": "R-llm-28-27",
-    "found_by": "several+name",
-    "span_text": "95% CI upper bound (%): 6.5",
-    "answer": true,
-    "collides_with": [
-     "R-llm-28-21"
-    ]
-   },
-   {
-    "paper": "LLM-31",
-    "fact": "R-llm-31-07",
-    "found_by": "several+name",
-    "span_text": "Seeds (n): 1",
-    "answer": true,
-    "collides_with": [
-     "R-llm-31-28"
-    ]
-   },
-   {
-    "paper": "LLM-31",
-    "fact": "R-llm-31-07",
-    "found_by": "several+name",
-    "span_text": "95% CI upper bound (%): 1.0",
-    "answer": false,
-    "collides_with": [
-     "R-llm-31-28"
-    ]
-   },
-   {
-    "paper": "LLM-31",
-    "fact": "R-llm-31-20",
-    "found_by": "several+name",
-    "span_text": "Accuracy with method (%): 67.2",
-    "answer": true,
-    "collides_with": [
-     "R-llm-31-34"
-    ]
-   },
-   {
-    "paper": "LLM-31",
-    "fact": "R-llm-31-28",
-    "found_by": "several+name",
-    "span_text": "95% CI upper bound (%): 1.0",
-    "answer": true,
-    "collides_with": [
-     "R-llm-31-07"
-    ]
-   },
-   {
-    "paper": "LLM-31",
-    "fact": "R-llm-31-34",
-    "found_by": "several+name",
-    "span_text": "Baseline accuracy (%): 67.2",
-    "answer": true,
-    "collides_with": [
-     "R-llm-31-20"
-    ]
-   },
-   {
-    "paper": "LLM-41",
-    "fact": "R-llm-41-03",
-    "found_by": "several+name",
-    "span_text": "Systems compared (models): 4",
-    "answer": true,
-    "collides_with": [
-     "R-llm-41-12"
-    ]
-   },
-   {
-    "paper": "LLM-41",
-    "fact": "R-llm-41-12",
-    "found_by": "several+name",
-    "span_text": "Systems compared (models): 4",
-    "answer": true,
-    "collides_with": [
-     "R-llm-41-03"
-    ]
-   },
-   {
-    "paper": "LLM-42",
-    "fact": "R-llm-42-09",
-    "found_by": "several+name",
-    "span_text": "Accuracy difference, estimate (95% CI) (%): 2.7 (1.6 to 3.9)",
-    "answer": false,
-    "collides_with": [
-     "R-llm-42-34"
-    ]
-   },
-   {
-    "paper": "LLM-42",
-    "fact": "R-llm-42-09",
-    "found_by": "several+name",
-    "span_text": "Even so, the Grokre 2021 study gives 2.7 (1.6 to 3.9) % for Rothetro prompting, while the Fatha 2023 study gives -0.4 (-2.3 to 1.5) %.",
-    "answer": false,
-    "collides_with": [
-     "R-llm-42-34"
-    ]
-   },
-   {
-    "paper": "LLM-42",
-    "fact": "R-llm-42-34",
-    "found_by": "several+name",
-    "span_text": "The pooled mean gain for Rothetro prompting is 1.7 % (95% CI 0.8 to 2.7), and the heterogeneity I² is 76.9 %.",
-    "answer": true,
-    "collides_with": [
-     "R-llm-42-09"
-    ]
-   },
-   {
-    "paper": "LLM-42",
-    "fact": "R-llm-42-34",
-    "found_by": "several+name",
-    "span_text": "95% CI upper bound (%): 2.7",
-    "answer": true,
-    "collides_with": [
-     "R-llm-42-09"
-    ]
-   },
-   {
-    "paper": "LLM-42",
-    "fact": "R-llm-42-34",
-    "found_by": "several+name",
-    "span_text": "Even so, the Grokre 2021 study gives 2.7 (1.6 to 3.9) % for Rothetro prompting, while the Fatha 2023 study gives -0.4 (-2.3 to 1.5) %.",
-    "answer": false,
-    "collides_with": [
-     "R-llm-42-09"
-    ]
-   },
-   {
-    "paper": "LLM-42",
-    "fact": "R-llm-42-34",
-    "found_by": "several+name",
-    "span_text": "The inverse-variance pool gives a mean gain of 1.7 % (95% CI 0.8 to 2.7) for Rothetro prompting, with heterogeneity I² of 76.9 % (Table 2).",
-    "answer": true,
-    "collides_with": [
-     "R-llm-42-09"
-    ]
-   },
-   {
-    "paper": "LLM-43",
-    "fact": "R-llm-43-01",
-    "found_by": "several+name",
-    "span_text": "Human raters (annotators): 6",
-    "answer": true,
-    "collides_with": [
-     "R-llm-43-03",
-     "R-llm-43-05"
-    ]
-   },
-   {
-    "paper": "LLM-43",
-    "fact": "R-llm-43-01",
-    "found_by": "several+name",
-    "span_text": "Systems compared (models): 6",
-    "answer": false,
-    "collides_with": [
-     "R-llm-43-03",
-     "R-llm-43-05"
-    ]
-   },
-   {
-    "paper": "LLM-43",
-    "fact": "R-llm-43-03",
-    "found_by": "several+name",
-    "span_text": "Human raters (annotators): 6",
-    "answer": false,
-    "collides_with": [
-     "R-llm-43-01",
-     "R-llm-43-05"
-    ]
-   },
-   {
-    "paper": "LLM-43",
-    "fact": "R-llm-43-03",
-    "found_by": "several+name",
-    "span_text": "Systems compared (models): 6",
-    "answer": true,
-    "collides_with": [
-     "R-llm-43-01",
-     "R-llm-43-05"
-    ]
-   },
-   {
-    "paper": "LLM-43",
-    "fact": "R-llm-43-05",
-    "found_by": "several+name",
-    "span_text": "Human raters (annotators): 6",
-    "answer": true,
-    "collides_with": [
-     "R-llm-43-01",
-     "R-llm-43-03"
-    ]
-   },
-   {
-    "paper": "LLM-43",
-    "fact": "R-llm-43-07",
-    "found_by": "several+name",
-    "span_text": "Systems compared (models): 8",
-    "answer": true,
-    "collides_with": [
-     "R-llm-43-11",
-     "R-llm-43-15"
-    ]
-   },
-   {
-    "paper": "LLM-43",
-    "fact": "R-llm-43-11",
-    "found_by": "several+name",
-    "span_text": "Systems compared (models): 8",
-    "answer": true,
-    "collides_with": [
-     "R-llm-43-07",
-     "R-llm-43-15"
-    ]
-   },
-   {
-    "paper": "LLM-43",
-    "fact": "R-llm-43-15",
-    "found_by": "several+name",
-    "span_text": "Systems compared (models): 8",
-    "answer": true,
-    "collides_with": [
-     "R-llm-43-07",
-     "R-llm-43-11"
-    ]
-   },
-   {
-    "paper": "v2-LLM-41",
-    "fact": "v2-R-llm-01-01",
-    "found_by": "several+name",
-    "span_text": "The evaluation setting was zero-shot for the Kopoge 2021 and Bresa 2024 studies, and few-shot with 5 examples for the Brilem 2022 and Sogor 2025 studies.",
-    "answer": false,
-    "collides_with": [
-     "v2-R-llm-01-05",
-     "v2-R-llm-01-11"
-    ]
-   },
-   {
-    "paper": "v2-LLM-41",
-    "fact": "v2-R-llm-01-01",
-    "found_by": "several+name",
-    "span_text": "The number of seeds and test items varied across the studies, with the Kopoge 2021 study using 3 seeds and 8550 test items, the Brilem 2022 study using 5 seeds and 3100 test items, the Bresa 2024 study using 5 seeds and 3250 test items, and the Sogor 2025 study using 3 seeds and 7750 test items.",
-    "answer": true,
-    "collides_with": [
-     "v2-R-llm-01-05",
-     "v2-R-llm-01-11"
-    ]
-   },
-   {
-    "paper": "v2-LLM-41",
-    "fact": "v2-R-llm-01-01",
-    "found_by": "several+name",
-    "span_text": "Seeds (n): 5",
-    "answer": true,
-    "collides_with": [
-     "v2-R-llm-01-05",
-     "v2-R-llm-01-11"
-    ]
-   },
-   {
-    "paper": "v2-LLM-41",
-    "fact": "v2-R-llm-01-01",
-    "found_by": "several+name",
-    "span_text": "The Bresa 2024 study reported a gain in tagging accuracy with the Krekrilo prompting method, with baseline accuracy of 62.1% and accuracy with the method of 67.1%, resulting in a gain of 5.0% (95% CI: 4.1 to 6.0).",
-    "answer": false,
-    "collides_with": [
-     "v2-R-llm-01-05",
-     "v2-R-llm-01-11"
-    ]
-   },
-   {
-    "paper": "v2-LLM-41",
-    "fact": "v2-R-llm-01-01",
-    "found_by": "several+name",
-    "span_text": "5.0",
-    "answer": false,
-    "collides_with": [
-     "v2-R-llm-01-05",
-     "v2-R-llm-01-11"
-    ]
-   },
-   {
-    "paper": "v2-LLM-41",
-    "fact": "v2-R-llm-01-03",
-    "found_by": "several+name",
-    "span_text": "The number of seeds and test items varied across the studies, with the Kopoge 2021 study using 3 seeds and 8550 test items, the Brilem 2022 study using 5 seeds and 3100 test items, the Bresa 2024 study using 5 seeds and 3250 test items, and the Sogor 2025 study using 3 seeds and 7750 test items.",
-    "answer": true,
-    "collides_with": [
-     "v2-R-llm-01-07"
-    ]
-   },
-   {
-    "paper": "v2-LLM-41",
-    "fact": "v2-R-llm-01-03",
-    "found_by": "several+name",
-    "span_text": "Seeds (n): 3",
-    "answer": true,
-    "collides_with": [
-     "v2-R-llm-01-07"
-    ]
-   },
-   {
-    "paper": "v2-LLM-41",
-    "fact": "v2-R-llm-01-05",
-    "found_by": "several+name",
-    "span_text": "The Brilem 2022 study tests whether prompting the model to output part-of-speech tags before translation improves BLEU scores on the same benchmark, using a few-shot setting with 5 examples.",
-    "answer": false,
-    "collides_with": [
-     "v2-R-llm-01-01",
-     "v2-R-llm-01-11"
-    ]
-   },
-   {
-    "paper": "v2-LLM-41",
-    "fact": "v2-R-llm-01-05",
-    "found_by": "several+name",
-    "span_text": "The Sogor 2025 study re-runs the setup from the Brilem 2022 study to check if the part-of-speech prompting method still yields a gain on the same model and benchmark, also using a few-shot setting with 5 examples.",
-    "answer": false,
-    "collides_with": [
-     "v2-R-llm-01-01",
-     "v2-R-llm-01-11"
-    ]
-   },
-   {
-    "paper": "v2-LLM-41",
-    "fact": "v2-R-llm-01-05",
-    "found_by": "several+name",
-    "span_text": "The evaluation setting was zero-shot for the Kopoge 2021 and Bresa 2024 studies, and few-shot with 5 examples for the Brilem 2022 and Sogor 2025 studies.",
-    "answer": false,
-    "collides_with": [
-     "v2-R-llm-01-01",
-     "v2-R-llm-01-11"
-    ]
-   },
-   {
-    "paper": "v2-LLM-41",
-    "fact": "v2-R-llm-01-05",
-    "found_by": "several+name",
-    "span_text": "The number of seeds and test items varied across the studies, with the Kopoge 2021 study using 3 seeds and 8550 test items, the Brilem 2022 study using 5 seeds and 3100 test items, the Bresa 2024 study using 5 seeds and 3250 test items, and the Sogor 2025 study using 3 seeds and 7750 test items.",
-    "answer": true,
-    "collides_with": [
-     "v2-R-llm-01-01",
-     "v2-R-llm-01-11"
-    ]
-   },
-   {
-    "paper": "v2-LLM-41",
-    "fact": "v2-R-llm-01-07",
-    "found_by": "several+name",
-    "span_text": "The number of seeds and test items varied across the studies, with the Kopoge 2021 study using 3 seeds and 8550 test items, the Brilem 2022 study using 5 seeds and 3100 test items, the Bresa 2024 study using 5 seeds and 3250 test items, and the Sogor 2025 study using 3 seeds and 7750 test items.",
-    "answer": true,
-    "collides_with": [
-     "v2-R-llm-01-03"
-    ]
-   },
-   {
-    "paper": "v2-LLM-41",
-    "fact": "v2-R-llm-01-07",
-    "found_by": "several+name",
-    "span_text": "Seeds (n): 3",
-    "answer": true,
-    "collides_with": [
-     "v2-R-llm-01-03"
-    ]
-   },
-   {
-    "paper": "v2-LLM-41",
-    "fact": "v2-R-llm-01-11",
-    "found_by": "several+name",
-    "span_text": "The Bresa 2024 study reported a gain in tagging accuracy with the Krekrilo prompting method, with baseline accuracy of 62.1% and accuracy with the method of 67.1%, resulting in a gain of 5.0% (95% CI: 4.1 to 6.0).",
-    "answer": false,
-    "collides_with": [
-     "v2-R-llm-01-01",
-     "v2-R-llm-01-05"
-    ]
-   },
-   {
-    "paper": "v2-LLM-41",
-    "fact": "v2-R-llm-01-11",
-    "found_by": "several+name",
-    "span_text": "5.0",
-    "answer": false,
-    "collides_with": [
-     "v2-R-llm-01-01",
-     "v2-R-llm-01-05"
-    ]
-   },
-   {
-    "paper": "v2-LLM-41",
-    "fact": "v2-R-llm-01-12",
-    "found_by": "several+name",
-    "span_text": "The Bresa 2024 study reported a gain in tagging accuracy with the Krekrilo prompting method, with baseline accuracy of 62.1% and accuracy with the method of 67.1%, resulting in a gain of 5.0% (95% CI: 4.1 to 6.0).",
-    "answer": true,
-    "collides_with": [
-     "v2-R-llm-01-21"
-    ]
-   },
-   {
-    "paper": "v2-LLM-41",
-    "fact": "v2-R-llm-01-12",
-    "found_by": "several+name",
-    "span_text": "4.1",
-    "answer": true,
-    "collides_with": [
-     "v2-R-llm-01-21"
-    ]
-   },
-   {
-    "paper": "v2-LLM-41",
-    "fact": "v2-R-llm-01-21",
-    "found_by": "several+name",
-    "span_text": "4.1",
-    "answer": false,
-    "collides_with": [
-     "v2-R-llm-01-12"
-    ]
-   },
-   {
-    "paper": "v2-LLM-42",
-    "fact": "v2-R-llm-02-01",
-    "found_by": "several+name",
-    "span_text": "Seeds (n): 1",
-    "answer": true,
-    "collides_with": [
-     "v2-R-llm-02-31"
-    ]
-   },
-   {
-    "paper": "v2-LLM-42",
-    "fact": "v2-R-llm-02-15",
-    "found_by": "several+name",
-    "span_text": "-1.2",
-    "answer": true,
-    "collides_with": [
-     "v2-R-llm-02-25"
-    ]
-   },
-   {
-    "paper": "v2-LLM-42",
-    "fact": "v2-R-llm-02-24",
-    "found_by": "several+name",
-    "span_text": "The Fatha 2023 study reported no gain from Thezestel decoding, with an accuracy change of -0.1%.",
-    "answer": false,
-    "collides_with": [
-     "v2-R-llm-02-29"
-    ]
-   },
-   {
-    "paper": "v2-LLM-42",
-    "fact": "v2-R-llm-02-24",
-    "found_by": "several+name",
-    "span_text": "-0.1",
-    "answer": false,
-    "collides_with": [
-     "v2-R-llm-02-29"
-    ]
-   },
-   {
-    "paper": "v2-LLM-42",
-    "fact": "v2-R-llm-02-25",
-    "found_by": "several+name",
-    "span_text": "-1.2",
-    "answer": true,
-    "collides_with": [
-     "v2-R-llm-02-15"
-    ]
-   },
-   {
-    "paper": "v2-LLM-42",
-    "fact": "v2-R-llm-02-29",
-    "found_by": "several+name",
-    "span_text": "The Fohor 2026 study reported no gain from Rothetro prompting, with an accuracy change of -0.1%.",
-    "answer": false,
-    "collides_with": [
-     "v2-R-llm-02-24"
-    ]
-   },
-   {
-    "paper": "v2-LLM-42",
-    "fact": "v2-R-llm-02-29",
-    "found_by": "several+name",
-    "span_text": "-0.1",
-    "answer": false,
-    "collides_with": [
-     "v2-R-llm-02-24"
-    ]
-   },
-   {
-    "paper": "v2-LLM-42",
-    "fact": "v2-R-llm-02-31",
-    "found_by": "several+name",
-    "span_text": "1.0",
-    "answer": true,
-    "collides_with": [
-     "v2-R-llm-02-01"
-    ]
-   },
-   {
-    "paper": "v2-LLM-43",
-    "fact": "v2-R-llm-04-05",
-    "found_by": "several+name",
-    "span_text": "Seeds (n): 1",
-    "answer": true,
-    "collides_with": [
-     "v2-R-llm-04-07"
-    ]
-   },
-   {
-    "paper": "v2-LLM-43",
-    "fact": "v2-R-llm-04-07",
-    "found_by": "several+name",
-    "span_text": "Seeds (n): 1",
-    "answer": true,
-    "collides_with": [
-     "v2-R-llm-04-05"
-    ]
-   },
-   {
-    "paper": "v2-LLM-43",
-    "fact": "v2-R-llm-04-17",
-    "found_by": "several+name",
-    "span_text": "-0.1",
-    "answer": true,
-    "collides_with": [
-     "v2-R-llm-04-26"
-    ]
-   },
-   {
-    "paper": "v2-LLM-43",
-    "fact": "v2-R-llm-04-17",
-    "found_by": "several+name",
-    "span_text": "Similarly, the Litros 2026 study reported no gain from Trikrirol extraction, with an accuracy change of 0.4% (95% CI: -0.1% to 0.8%), also including zero.",
-    "answer": true,
-    "collides_with": [
-     "v2-R-llm-04-26"
-    ]
-   },
-   {
-    "paper": "v2-LLM-43",
-    "fact": "v2-R-llm-04-18",
-    "found_by": "several+name",
-    "span_text": "0.8",
-    "answer": true,
-    "collides_with": [
-     "v2-R-llm-04-28"
-    ]
-   },
-   {
-    "paper": "v2-LLM-43",
-    "fact": "v2-R-llm-04-18",
-    "found_by": "several+name",
-    "span_text": "Similarly, the Litros 2026 study reported no gain from Trikrirol extraction, with an accuracy change of 0.4% (95% CI: -0.1% to 0.8%), also including zero.",
-    "answer": true,
-    "collides_with": [
-     "v2-R-llm-04-28"
-    ]
-   },
-   {
-    "paper": "v2-LLM-43",
-    "fact": "v2-R-llm-04-26",
-    "found_by": "several+name",
-    "span_text": "-0.1",
-    "answer": true,
-    "collides_with": [
-     "v2-R-llm-04-17"
-    ]
-   },
-   {
-    "paper": "v2-LLM-43",
-    "fact": "v2-R-llm-04-26",
-    "found_by": "several+name",
-    "span_text": "For the Grihafen extraction method, the Thubran 2024 study reported no gain from Grihafen extraction, with an accuracy change of -0.1% (95% CI: -1.1% to 0.8%).",
-    "answer": true,
-    "collides_with": [
-     "v2-R-llm-04-17"
-    ]
-   },
-   {
-    "paper": "v2-LLM-43",
-    "fact": "v2-R-llm-04-28",
-    "found_by": "several+name",
-    "span_text": "0.8",
-    "answer": true,
-    "collides_with": [
-     "v2-R-llm-04-18"
-    ]
-   },
-   {
-    "paper": "v2-LLM-43",
-    "fact": "v2-R-llm-04-28",
-    "found_by": "several+name",
-    "span_text": "For the Grihafen extraction method, the Thubran 2024 study reported no gain from Grihafen extraction, with an accuracy change of -0.1% (95% CI: -1.1% to 0.8%).",
-    "answer": true,
-    "collides_with": [
-     "v2-R-llm-04-18"
-    ]
-   },
-   {
-    "paper": "v3-LLM-44",
-    "fact": "v3-R-llm-01-02",
-    "found_by": "several+name",
-    "span_text": "Seeds (n): 5",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-01-40"
-    ]
-   },
-   {
-    "paper": "v3-LLM-44",
-    "fact": "v3-R-llm-01-02",
-    "found_by": "several+name",
-    "span_text": "The Fesam 2025 study evaluated Tustu decoding using the Razer-7B model on the Thahem-FENAL benchmark in a few-shot setting with 5 examples; it reported a drop in accuracy with the method compared to the baseline.",
-    "answer": false,
-    "collides_with": [
-     "v3-R-llm-01-40"
-    ]
-   },
-   {
-    "paper": "v3-LLM-44",
-    "fact": "v3-R-llm-01-02",
-    "found_by": "several+name",
-    "span_text": "The Fesam 2025 study is a direct replication attempt of the Brabebrol 2022 study, using the same model (Razer-7B) and the same few-shot setting (5 examples).",
-    "answer": false,
-    "collides_with": [
-     "v3-R-llm-01-40"
-    ]
-   },
-   {
-    "paper": "v3-LLM-44",
-    "fact": "v3-R-llm-01-40",
-    "found_by": "several+name",
-    "span_text": "For Tustu decoding, the inverse-variance pooled estimate of the mean gain is 5.0%, with a 95% confidence interval ranging from 4.2% to 5.8%.",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-01-02"
-    ]
-   },
-   {
-    "paper": "v3-LLM-44",
-    "fact": "v3-R-llm-01-40",
-    "found_by": "several+name",
-    "span_text": "Mean gain estimate (%): 5.0",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-01-02"
-    ]
-   },
-   {
-    "paper": "v3-LLM-45",
-    "fact": "v3-R-llm-02-05",
-    "found_by": "several+name",
-    "span_text": "Systems compared (models): 6",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-02-10"
-    ]
-   },
-   {
-    "paper": "v3-LLM-45",
-    "fact": "v3-R-llm-02-06",
-    "found_by": "several+name",
-    "span_text": "In contrast, the Stebroko 2024 study evaluated the fewest tasks (5) and had a smaller test set (2450 n).",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-02-09",
-     "v3-R-llm-02-19",
-     "v3-R-llm-02-20",
-     "v3-R-llm-02-45"
-    ]
-   },
-   {
-    "paper": "v3-LLM-45",
-    "fact": "v3-R-llm-02-09",
-    "found_by": "several+name",
-    "span_text": "In contrast, the Stebroko 2024 study evaluated the fewest tasks (5) and had a smaller test set (2450 n).",
-    "answer": false,
-    "collides_with": [
-     "v3-R-llm-02-06",
-     "v3-R-llm-02-19",
-     "v3-R-llm-02-20",
-     "v3-R-llm-02-45"
-    ]
-   },
-   {
-    "paper": "v3-LLM-45",
-    "fact": "v3-R-llm-02-10",
-    "found_by": "several+name",
-    "span_text": "Systems compared (models): 6",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-02-05"
-    ]
-   },
-   {
-    "paper": "v3-LLM-45",
-    "fact": "v3-R-llm-02-19",
-    "found_by": "several+name",
-    "span_text": "Human raters (annotators): 5",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-02-06",
-     "v3-R-llm-02-09",
-     "v3-R-llm-02-20",
-     "v3-R-llm-02-45"
-    ]
-   },
-   {
-    "paper": "v3-LLM-45",
-    "fact": "v3-R-llm-02-19",
-    "found_by": "several+name",
-    "span_text": "Systems compared (models): 5",
-    "answer": false,
-    "collides_with": [
-     "v3-R-llm-02-06",
-     "v3-R-llm-02-09",
-     "v3-R-llm-02-20",
-     "v3-R-llm-02-45"
-    ]
-   },
-   {
-    "paper": "v3-LLM-45",
-    "fact": "v3-R-llm-02-20",
-    "found_by": "several+name",
-    "span_text": "Human raters (annotators): 5",
-    "answer": false,
-    "collides_with": [
-     "v3-R-llm-02-06",
-     "v3-R-llm-02-09",
-     "v3-R-llm-02-19",
-     "v3-R-llm-02-45"
-    ]
-   },
-   {
-    "paper": "v3-LLM-45",
-    "fact": "v3-R-llm-02-20",
-    "found_by": "several+name",
-    "span_text": "Systems compared (models): 5",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-02-06",
-     "v3-R-llm-02-09",
-     "v3-R-llm-02-19",
-     "v3-R-llm-02-45"
-    ]
-   },
-   {
-    "paper": "v3-LLM-45",
-    "fact": "v3-R-llm-02-40",
-    "found_by": "several+name",
-    "span_text": "3.1",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-02-43"
-    ]
-   },
-   {
-    "paper": "v3-LLM-45",
-    "fact": "v3-R-llm-02-43",
-    "found_by": "several+name",
-    "span_text": "3.1",
-    "answer": false,
-    "collides_with": [
-     "v3-R-llm-02-40"
-    ]
-   },
-   {
-    "paper": "v3-LLM-45",
-    "fact": "v3-R-llm-02-45",
-    "found_by": "several+name",
-    "span_text": "5.0",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-02-06",
-     "v3-R-llm-02-09",
-     "v3-R-llm-02-19",
-     "v3-R-llm-02-20"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-03",
-    "found_by": "several+name",
-    "span_text": "The number of models compared also varies, with the Sedrin 2021 study and the Krasti 2022 study each comparing 8 models, and the Stuhas 2023 study comparing 2 models.",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-13"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-05",
-    "found_by": "several+name",
-    "span_text": "In contrast, the Krasti 2022 study, conducted in a fine-tuned setting, reported a gain from Rohir grikrapon, raising accuracy by 5.0% (95% CI: 3.8 to 6.3).",
-    "answer": false,
-    "collides_with": [
-     "v3-R-llm-03-14",
-     "v3-R-llm-03-23"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-05",
-    "found_by": "several+name",
-    "span_text": "The number of runs per setting and the number of annotators further distinguish the studies, with the Sedrin 2021 study conducting 5 runs and using 6 annotators, the Stuhas 2023 study conducting 3 runs and using 7 annotators, and the Krasti 2022 study conducting 1 run and using 5 annotators.",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-14",
-     "v3-R-llm-03-23"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-05",
-    "found_by": "several+name",
-    "span_text": "Accuracy gain (%) (95% CI): 5.0 (3.8 to 6.3)",
-    "answer": false,
-    "collides_with": [
-     "v3-R-llm-03-14",
-     "v3-R-llm-03-23"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-05",
-    "found_by": "several+name",
-    "span_text": "The Krasti 2022 study also reported a gain from Rohir grikrapon in a fine-tuned setting, with an accuracy gain of 5.0% (95% CI: 3.8 to 6.3).",
-    "answer": false,
-    "collides_with": [
-     "v3-R-llm-03-14",
-     "v3-R-llm-03-23"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-07",
-    "found_by": "several+name",
-    "span_text": "The Sedrin 2021 study and the Stuhas 2023 study both used a maximum context of 32768 tokens, while the Krasti 2022 study used 4096 tokens.",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-12"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-07",
-    "found_by": "several+name",
-    "span_text": "The context lengths also differ between the studies: the Sedrin 2021 study and the Stuhas 2023 study used a maximum context of 32768 tokens, while the Krasti 2022 study used a maximum context of 4096 tokens.",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-12"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-08",
-    "found_by": "several+name",
-    "span_text": "The number of models compared also varies, with the Sedrin 2021 study and the Krasti 2022 study each comparing 8 models, and the Stuhas 2023 study comparing 2 models.",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-18"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-12",
-    "found_by": "several+name",
-    "span_text": "The Sedrin 2021 study and the Stuhas 2023 study both used a maximum context of 32768 tokens, while the Krasti 2022 study used 4096 tokens.",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-07"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-12",
-    "found_by": "several+name",
-    "span_text": "The context lengths also differ between the studies: the Sedrin 2021 study and the Stuhas 2023 study used a maximum context of 32768 tokens, while the Krasti 2022 study used a maximum context of 4096 tokens.",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-07"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-13",
-    "found_by": "several+name",
-    "span_text": "The number of models compared also varies, with the Sedrin 2021 study and the Krasti 2022 study each comparing 8 models, and the Stuhas 2023 study comparing 2 models.",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-03"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-14",
-    "found_by": "several+name",
-    "span_text": "The number of runs per setting and the number of annotators further distinguish the studies, with the Sedrin 2021 study conducting 5 runs and using 6 annotators, the Stuhas 2023 study conducting 3 runs and using 7 annotators, and the Krasti 2022 study conducting 1 run and using 5 annotators.",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-05",
-     "v3-R-llm-03-23"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-15",
-    "found_by": "several+name",
-    "span_text": "The number of runs per setting and the number of annotators further distinguish the studies, with the Sedrin 2021 study conducting 5 runs and using 6 annotators, the Stuhas 2023 study conducting 3 runs and using 7 annotators, and the Krasti 2022 study conducting 1 run and using 5 annotators.",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-33"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-15",
-    "found_by": "several+name",
-    "span_text": "Accuracy gain (%) (95% CI): 6.0 (4.7 to 7.3)",
-    "answer": false,
-    "collides_with": [
-     "v3-R-llm-03-33"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-15",
-    "found_by": "several+name",
-    "span_text": "The Sedrin 2021 study, in contrast, reported a gain from Movis vubiren in a zero-shot setting, with an accuracy gain of 6.0% (95% CI: 4.7 to 7.3).",
-    "answer": false,
-    "collides_with": [
-     "v3-R-llm-03-33"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-15",
-    "found_by": "several+name",
-    "span_text": "The Sedrin 2021 study reported a gain from Movis vubiren in a zero-shot setting, with an accuracy gain of 6.0% (95% CI: 4.7 to 7.3), as part of a list of studies showing initial gains.",
-    "answer": false,
-    "collides_with": [
-     "v3-R-llm-03-33"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-18",
-    "found_by": "several+name",
-    "span_text": "Accuracy gain (%) (95% CI): 2.0 (0.7 to 3.2)",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-08"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-18",
-    "found_by": "several+name",
-    "span_text": "The Krasti 2022 study also reported a gain from Movis vubiren in the same fine-tuned setting, with an accuracy gain of 2.0% (95% CI: 0.7 to 3.2).",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-08"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-18",
-    "found_by": "several+name",
-    "span_text": "The Krasti 2022 study reported a gain from Movis vubiren in a fine-tuned setting, with an accuracy gain of 2.0% (95% CI: 0.7 to 3.2).",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-08"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-23",
-    "found_by": "several+name",
-    "span_text": "In contrast, the Krasti 2022 study, conducted in a fine-tuned setting, reported a gain from Rohir grikrapon, raising accuracy by 5.0% (95% CI: 3.8 to 6.3).",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-05",
-     "v3-R-llm-03-14"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-23",
-    "found_by": "several+name",
-    "span_text": "Accuracy gain (%) (95% CI): 5.0 (3.8 to 6.3)",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-05",
-     "v3-R-llm-03-14"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-23",
-    "found_by": "several+name",
-    "span_text": "The Krasti 2022 study also reported a gain from Rohir grikrapon in a fine-tuned setting, with an accuracy gain of 5.0% (95% CI: 3.8 to 6.3).",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-05",
-     "v3-R-llm-03-14"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-28",
-    "found_by": "several+name",
-    "span_text": "Accuracy gain (%) (95% CI): 0.3 (-2.9 to 3.5)",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-38"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-28",
-    "found_by": "several+name",
-    "span_text": "The Stuhas 2023 study also reported no gain from Sostathas ranking, with an accuracy gain of 0.3% (95% CI: -2.9 to 3.5), further indicating that statistical baselines may be competitive in certain contexts.",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-38"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-28",
-    "found_by": "several+name",
-    "span_text": "The Stuhas 2023 study reported no gain from Sostathas ranking, with an accuracy gain of 0.3% (95% CI: -2.9 to 3.5), further indicating that statistical baselines may be competitive in certain contexts.",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-38"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-29",
-    "found_by": "several+name",
-    "span_text": "Accuracy gain (%) (95% CI): 0.3 (-2.9 to 3.5)",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-39"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-29",
-    "found_by": "several+name",
-    "span_text": "The Stuhas 2023 study also reported no gain from Sostathas ranking, with an accuracy gain of 0.3% (95% CI: -2.9 to 3.5), further indicating that statistical baselines may be competitive in certain contexts.",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-39"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-29",
-    "found_by": "several+name",
-    "span_text": "The Stuhas 2023 study reported no gain from Sostathas ranking, with an accuracy gain of 0.3% (95% CI: -2.9 to 3.5), further indicating that statistical baselines may be competitive in certain contexts.",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-39"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-30",
-    "found_by": "several+name",
-    "span_text": "Accuracy gain (%) (95% CI): 0.3 (-2.9 to 3.5)",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-40"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-30",
-    "found_by": "several+name",
-    "span_text": "The Stuhas 2023 study also reported no gain from Sostathas ranking, with an accuracy gain of 0.3% (95% CI: -2.9 to 3.5), further indicating that statistical baselines may be competitive in certain contexts.",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-40"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-30",
-    "found_by": "several+name",
-    "span_text": "The Stuhas 2023 study reported no gain from Sostathas ranking, with an accuracy gain of 0.3% (95% CI: -2.9 to 3.5), further indicating that statistical baselines may be competitive in certain contexts.",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-40"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-33",
-    "found_by": "several+name",
-    "span_text": "Accuracy gain (%) (95% CI): 6.0 (4.7 to 7.3)",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-15"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-33",
-    "found_by": "several+name",
-    "span_text": "The Sedrin 2021 study, in contrast, reported a gain from Movis vubiren in a zero-shot setting, with an accuracy gain of 6.0% (95% CI: 4.7 to 7.3).",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-15"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-33",
-    "found_by": "several+name",
-    "span_text": "The Sedrin 2021 study reported a gain from Movis vubiren in a zero-shot setting, with an accuracy gain of 6.0% (95% CI: 4.7 to 7.3), as part of a list of studies showing initial gains.",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-15"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-38",
-    "found_by": "several+name",
-    "span_text": "Accuracy gain (%) (95% CI): 0.3 (-2.9 to 3.5)",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-28"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-38",
-    "found_by": "several+name",
-    "span_text": "In contrast, the Stuhas 2023 study reported no gain from Movis vubiren in a zero-shot setting, with an accuracy gain of 0.3% (95% CI: -2.9 to 3.5).",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-28"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-39",
-    "found_by": "several+name",
-    "span_text": "Accuracy gain (%) (95% CI): 0.3 (-2.9 to 3.5)",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-29"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-39",
-    "found_by": "several+name",
-    "span_text": "In contrast, the Stuhas 2023 study reported no gain from Movis vubiren in a zero-shot setting, with an accuracy gain of 0.3% (95% CI: -2.9 to 3.5).",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-29"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-40",
-    "found_by": "several+name",
-    "span_text": "Accuracy gain (%) (95% CI): 0.3 (-2.9 to 3.5)",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-30"
-    ]
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-40",
-    "found_by": "several+name",
-    "span_text": "In contrast, the Stuhas 2023 study reported no gain from Movis vubiren in a zero-shot setting, with an accuracy gain of 0.3% (95% CI: -2.9 to 3.5).",
-    "answer": true,
-    "collides_with": [
-     "v3-R-llm-03-30"
-    ]
-   }
-  ],
+  "collision_spans": [],
   "rejected": [
    {
     "paper": "LLM-01",
-    "fact": "R-llm-01-23",
+    "fact": "R-llm-01-33",
     "found_by": "several+name",
     "collision": null,
-    "text": "the Braliram 2023 study / Ragrer decoding: accuracy = 9.0 %",
-    "span_text": "The Braliram 2023 study reported a gain from Ragrer decoding on Thipom-7B with the Mupadem-QA benchmark under zero-shot evaluation, with a difference of 9.0 % (95% CI 7.3 to 10.8).",
-    "passage": "The Braliram 2023 study reported a gain from Ragrer decoding on Thipom-7B with the Mupadem-QA benchmark under zero-shot evaluation, with a difference of 9.0 % (95% CI 7.3 to 10.8)."
+    "text": "the Lomakra 2023 study / Kabaso prompting: accuracy = -0.2 %",
+    "span_text": "Accuracy difference (%), estimate (lower to upper): -0.2 (-5.0 to 4.5)",
+    "passage": "Study: Lomakra 2023; Model: Thipom-7B; Benchmark: Vofal-Math; Setting: zero-shot; Models compared (models): 5; Seeds (n): 5; Evaluation examples (n): 750; Method: Kabaso prompting; Baseline accuracy (%): 31.7; Accuracy with method (%): 31.5; Accuracy difference (%), estimate (lower to upper): -0.2 (-5.0 to 4.5)"
    },
    {
     "paper": "LLM-01",
-    "fact": "R-llm-01-28",
+    "fact": "R-llm-01-38",
     "found_by": "several+name",
-    "collision": [
-     "R-llm-01-54"
-    ],
-    "text": "the Braliram 2023 study / Kabaso prompting: accuracy = -0.1 %",
-    "span_text": "Accuracy difference (%), estimate (lower to upper): -0.1 (-1.9 to 1.6)",
-    "passage": "Study: Braliram 2023; Model: Thipom-7B; Benchmark: Mupadem-QA; Setting: zero-shot; Models compared (models): 3; Seeds (n): 1; Evaluation examples (n): 3050; Method: Kabaso prompting; Baseline accuracy (%): 42.5; Accuracy with method (%): 42.4; Accuracy difference (%), estimate (lower to upper): -0.1 (-1.9 to 1.6)"
+    "collision": null,
+    "text": "the Lofam 2025 study / Gofabran decoding: accuracy = -2.1 %",
+    "span_text": "Accuracy difference (%), estimate (lower to upper): -2.1 (-3.7 to -0.5)",
+    "passage": "Study: Lofam 2025; Model: Nimel-13B; Benchmark: Donar-Code; Setting: few-shot; Models compared (models): 8; Seeds (n): 3; Evaluation examples (n): 3750; Method: Gofabran decoding; Baseline accuracy (%): 46.6; Accuracy with method (%): 44.5; Accuracy difference (%), estimate (lower to upper): -2.1 (-3.7 to -0.5)"
    },
    {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-14",
+    "paper": "LLM-05",
+    "fact": "R-llm-05-27",
     "found_by": "several+name",
-    "collision": [
-     "R-llm-02-04",
-     "R-llm-02-19"
-    ],
-    "text": "the Rakes 2023 study: human raters = 2 annotators",
-    "span_text": "The Thetran rows of the Rakes 2023 study also appear in Table 2, and their interpretation is taken up in the Conclusion.",
-    "passage": "The Thetran rows of the Rakes 2023 study also appear in Table 2, and their interpretation is taken up in the Conclusion."
+    "collision": null,
+    "text": "the Dedrola 2021 study / Kabaso prompting: accuracy = 6.7 %",
+    "span_text": "The Dedrola 2021 study, introduced above, reports a gain from Kabaso prompting of 6.7% with a 95% confidence interval of 5.7 to 7.7%.",
+    "passage": "The Dedrola 2021 study, introduced above, reports a gain from Kabaso prompting of 6.7% with a 95% confidence interval of 5.7 to 7.7%."
    },
    {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-14",
+    "paper": "LLM-05",
+    "fact": "R-llm-05-32",
     "found_by": "several+name",
-    "collision": [
-     "R-llm-02-04",
-     "R-llm-02-19"
-    ],
-    "text": "the Rakes 2023 study: human raters = 2 annotators",
-    "span_text": "The Thoradram rows of the Rakes 2023 study appear in Table 2 and enter the pooled estimate below.",
-    "passage": "The Thoradram rows of the Rakes 2023 study appear in Table 2 and enter the pooled estimate below."
+    "collision": null,
+    "text": "the Lomakra 2023 study / Kabaso prompting: accuracy = -0.2 %",
+    "span_text": "The Lomakra 2023 study, a zero-shot evaluation with Thipom-7B on Vofal-Math, reports no clear difference from the baseline for Kabaso prompting, with an accuracy change of -0.2% and a 95% confidence interval of -5.0 to 4.5%.",
+    "passage": "The Lomakra 2023 study, a zero-shot evaluation with Thipom-7B on Vofal-Math, reports no clear difference from the baseline for Kabaso prompting, with an accuracy change of -0.2% and a 95% confidence interval of -5.0 to 4.5%."
    },
    {
-    "paper": "LLM-02",
-    "fact": "R-llm-02-67",
+    "paper": "LLM-06",
+    "fact": "R-llm-06-48",
     "found_by": "several+name",
-    "collision": [
-     "R-llm-02-64"
-    ],
-    "text": "mean gain (inverse-variance) for Thetran prompting (2 studies): heterogeneity I² = 0.0 %",
-    "span_text": "Thetran prompting has a pooled estimate of -0.0%, which shows no pooled difference from baseline.",
-    "passage": "Thetran prompting has a pooled estimate of -0.0%, which shows no pooled difference from baseline."
-   },
-   {
-    "paper": "LLM-08",
-    "fact": "R-llm-08-06",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-08-21",
-     "R-llm-08-25"
-    ],
-    "text": "the Kretather 2023 study: runs per setting = 3 n",
-    "span_text": "The Kretather 2023 study appears in two rows of Table 3, one for the Ragrer decoding method and one for Kabaso prompting, and the baseline accuracies in those rows differ.",
-    "passage": "The Kretather 2023 study appears in two rows of Table 3, one for the Ragrer decoding method and one for Kabaso prompting, and the baseline accuracies in those rows differ."
-   },
-   {
-    "paper": "LLM-08",
-    "fact": "R-llm-08-25",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-08-06",
-     "R-llm-08-21"
-    ],
-    "text": "the Dedrola 2021 study: annotators = 3 annotators",
-    "span_text": "The Lomakra 2023 study reports 5 runs per setting, the Kretather 2023 study and the Dedrola 2021 study each report 3, and the Brastom 2021 and Stosa 2022 studies each report 1.",
-    "passage": "The Lomakra 2023 study reports 5 runs per setting, the Kretather 2023 study and the Dedrola 2021 study each report 3, and the Brastom 2021 and Stosa 2022 studies each report 1."
-   },
-   {
-    "paper": "LLM-08",
-    "fact": "R-llm-08-33",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-08-56"
-    ],
-    "text": "the Kretather 2023 study / Ragrer decoding: accuracy = 5.9 %",
-    "span_text": "Accuracy difference (%): estimate (lower to upper): 5.9 (4.4 to 7.5)",
-    "passage": "Method: Ragrer decoding; Study: Kretather 2023; Baseline accuracy (%): 62.7; Accuracy with method (%): 68.6; Accuracy difference (%): estimate (lower to upper): 5.9 (4.4 to 7.5); Heterogeneity I² (%): not reported"
+    "collision": null,
+    "text": "the Mitra 2023 study / Thetran prompting: accuracy = 0.4 %",
+    "span_text": "Accuracy difference (%): 0.4",
+    "passage": "Study (model, benchmark): Mitra 2023 (Nodrana-70B, Mupadem-QA); Method: Thetran prompting; Baseline accuracy (%): 53.6; Accuracy with the method (%): 54.0; Accuracy difference (%): 0.4; 95% CI lower bound (%): -2.0; 95% CI upper bound (%): 2.8"
    },
    {
     "paper": "LLM-10",
-    "fact": "R-llm-10-62",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-10-45"
-    ],
-    "text": "mean gain (inverse-variance) for Thetran prompting (2 studies): 95% CI upper bound = 0.7 %",
-    "span_text": "That study reported no gain from Thetran prompting, with an accuracy difference of -0.3% and a 95% CI of -1.3 to 0.7.",
-    "passage": "That study reported no gain from Thetran prompting, with an accuracy difference of -0.3% and a 95% CI of -1.3 to 0.7."
-   },
-   {
-    "paper": "LLM-11",
-    "fact": "R-llm-11-20",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-11-08",
-     "R-llm-11-16"
-    ],
-    "text": "the Rokrar 2025 study: random seeds = 3 n",
-    "span_text": "The Rokrar 2025 study reports a gain from Kabaso prompting on Vofal-Math, shown in Table 3, against a baseline given in the same table.",
-    "passage": "The Rokrar 2025 study reports a gain from Kabaso prompting on Vofal-Math, shown in Table 3, against a baseline given in the same table."
-   },
-   {
-    "paper": "LLM-11",
-    "fact": "R-llm-11-33",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-11-39"
-    ],
-    "text": "the Tilutron 2020 study / Kabaso prompting: accuracy = 6.6 %",
-    "span_text": "Accuracy gain, estimate (95% CI) (%): 6.6 (4.9 to 8.3)",
-    "passage": "Study and method: Tilutron 2020, Kabaso prompting; Baseline accuracy (%): 48.5; Accuracy with method (%): 55.1; Accuracy gain, estimate (95% CI) (%): 6.6 (4.9 to 8.3); Heterogeneity I² (%): not reported"
-   },
-   {
-    "paper": "LLM-11",
-    "fact": "R-llm-11-33",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-11-39"
-    ],
-    "text": "the Tilutron 2020 study / Kabaso prompting: accuracy = 6.6 %",
-    "span_text": "The Tilutron 2020 study reported a gain for Kabaso prompting on Mupadem-QA with Nimel-13B, from 48.5% to 55.1% accuracy, 6.6% (4.9 to 8.3).",
-    "passage": "The Tilutron 2020 study reported a gain for Kabaso prompting on Mupadem-QA with Nimel-13B, from 48.5% to 55.1% accuracy, 6.6% (4.9 to 8.3)."
-   },
-   {
-    "paper": "LLM-11",
-    "fact": "R-llm-11-43",
+    "fact": "R-llm-10-43",
     "found_by": "several+name",
     "collision": null,
-    "text": "the Tilutron 2020 study / Thetran prompting: accuracy = 0.2 %",
-    "span_text": "Accuracy gain, estimate (95% CI) (%): 0.2 (-1.5 to 1.9)",
-    "passage": "Study and method: The Tilutron 2020 study reported no gain from Thetran prompting.; Baseline accuracy (%): 46.5; Accuracy with method (%): 46.7; Accuracy gain, estimate (95% CI) (%): 0.2 (-1.5 to 1.9); Heterogeneity I² (%): not reported"
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-16",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-12-17"
-    ],
-    "text": "the Totin 2025 study / Thoradram retrieval: baseline accuracy = 38.4 %",
-    "span_text": "38.4",
-    "passage": "Totin 2025 study, Thoradram retrieval | Accuracy with the method | 38.4"
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-17",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-12-16"
-    ],
-    "text": "the Totin 2025 study / Thoradram retrieval: accuracy with the method = 38.4 %",
-    "span_text": "38.4",
-    "passage": "Totin 2025 study, Thoradram retrieval | Baseline accuracy | 38.4"
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-18",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-12-49",
-     "R-llm-12-53"
-    ],
-    "text": "the Totin 2025 study / Thoradram retrieval: accuracy = 0.0 %",
-    "span_text": "Value (%): 0.0",
-    "passage": "Study and method (or pooled set): Totin 2025 study, Thoradram retrieval; Measure: Accuracy difference; Value (%): 0.0; 95% CI lower bound (%): -1.6; 95% CI upper bound (%): 1.6"
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-33",
-    "found_by": "several+name",
-    "collision": null,
-    "text": "the Mopel 2025 study / Ragrer decoding: accuracy = 7.9 %",
-    "span_text": "Value (%): 7.9",
-    "passage": "Study and method (or pooled set): Mopel 2025 study, Ragrer decoding; Measure: Accuracy difference; Value (%): 7.9; 95% CI lower bound (%): 6.7; 95% CI upper bound (%): 9.2"
-   },
-   {
-    "paper": "LLM-12",
-    "fact": "R-llm-12-38",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-12-46"
-    ],
-    "text": "the Grugofel 2025 study / Thoradram retrieval: accuracy = 0.3 %",
-    "span_text": "Value (%): 0.3",
-    "passage": "Study and method (or pooled set): Grugofel 2025 study, Thoradram retrieval; Measure: Accuracy difference; Value (%): 0.3; 95% CI lower bound (%): -0.6; 95% CI upper bound (%): 1.2"
+    "text": "the Sitafur 2020 study / Thetran prompting: accuracy = -0.3 %",
+    "span_text": "Accuracy difference (%): -0.3",
+    "passage": "Study: Sitafur 2020; Method: Thetran prompting; Model: Nimel-13B; Benchmark: Vofal-Math; Setting: Zero-shot; GPU time (GPU-h): 104; Random seeds (n): 3; Systems compared (models): 2; Human raters (annotators): 5; Test set size (n): 7400; Baseline accuracy (%): 36.7; Accuracy with method (%): 36.4; Accuracy difference (%): -0.3; 95% CI lower bound (%): -1.3; 95% CI upper bound (%): 0.7"
    },
    {
     "paper": "LLM-13",
-    "fact": "R-llm-13-03",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-13-09"
-    ],
-    "text": "the Bramos 2024 study: runs per setting = 1 n",
-    "span_text": "It is one of the three Kabaso reports in Table 1, and it enters the Kabaso pool together with the Bramos 2024 and Brastom 2021 studies.",
-    "passage": "It is one of the three Kabaso reports in Table 1, and it enters the Kabaso pool together with the Bramos 2024 and Brastom 2021 studies."
-   },
-   {
-    "paper": "LLM-13",
-    "fact": "R-llm-13-03",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-13-09"
-    ],
-    "text": "the Bramos 2024 study: runs per setting = 1 n",
-    "span_text": "Two Thetran rows on Mupadem-QA appear in Table 1: the Mitra 2023 study and the Bramos 2024 study.",
-    "passage": "Two Thetran rows on Mupadem-QA appear in Table 1: the Mitra 2023 study and the Bramos 2024 study."
-   },
-   {
-    "paper": "LLM-13",
-    "fact": "R-llm-13-09",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-13-03"
-    ],
-    "text": "the Brastom 2021 study: runs per setting = 1 n",
-    "span_text": "It is one of the three Kabaso reports in Table 1, and it enters the Kabaso pool together with the Bramos 2024 and Brastom 2021 studies.",
-    "passage": "It is one of the three Kabaso reports in Table 1, and it enters the Kabaso pool together with the Bramos 2024 and Brastom 2021 studies."
-   },
-   {
-    "paper": "LLM-13",
-    "fact": "R-llm-13-38",
+    "fact": "R-llm-13-18",
     "found_by": "several+name",
     "collision": null,
-    "text": "the Brastom 2021 study / Kabaso prompting: accuracy = 9.0 %",
-    "span_text": "Set against the Kabaso changes of the Dedrola 2021 study (6.7%) and the Brastom 2021 study (9.0%), this change lies below both.",
-    "passage": "Set against the Kabaso changes of the Dedrola 2021 study (6.7%) and the Brastom 2021 study (9.0%), this change lies below both."
-   },
-   {
-    "paper": "LLM-15",
-    "fact": "R-llm-15-11",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-15-14",
-     "R-llm-15-18"
-    ],
-    "text": "the Putrus 2022 study: tasks = 3 tasks",
-    "span_text": "The Putrus 2022 study's per-study values are also given in Table 3.",
-    "passage": "The Putrus 2022 study's per-study values are also given in Table 3."
+    "text": "the Bramos 2024 study / Thetran prompting: accuracy = 4.3 %",
+    "span_text": "Accuracy change (%): 4.3",
+    "passage": "Study: Bramos 2024 study; Method: Thetran prompting; Model: Nodrana-70B; Benchmark: Mupadem-QA; Setting: few-shot; Runs per setting (n): 1; Test set size (n): 3400; Baseline accuracy (%): 39.8; Accuracy with method (%): 44.1; Accuracy change (%): 4.3; 95% CI lower bound (%): 2.3; 95% CI upper bound (%): 6.4"
    },
    {
     "paper": "LLM-19",
-    "fact": "R-llm-19-18",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-19-38"
-    ],
-    "text": "the Fastum 2022 study / Kabaso prompting: accuracy = 0.1 %",
-    "span_text": "Accuracy difference (%), estimate (95% CI lower to upper): 0.1 (-1.2 to 1.5)",
-    "passage": "Study and method: the Fastum 2022 study, Kabaso prompting; Baseline accuracy (%): 68.1; Accuracy with the method (%): 68.2; Accuracy difference (%), estimate (95% CI lower to upper): 0.1 (-1.2 to 1.5)"
-   },
-   {
-    "paper": "LLM-19",
-    "fact": "R-llm-19-23",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-19-33",
-     "R-llm-19-46"
-    ],
-    "text": "the Fastum 2022 study / Gofabran decoding: accuracy = 0.2 %",
-    "span_text": "Accuracy difference (%), estimate (95% CI lower to upper): 0.2 (-1.1 to 1.6)",
-    "passage": "Study and method: the Fastum 2022 study, Gofabran decoding; Baseline accuracy (%): 32.1; Accuracy with the method (%): 32.3; Accuracy difference (%), estimate (95% CI lower to upper): 0.2 (-1.1 to 1.6)"
-   },
-   {
-    "paper": "LLM-19",
-    "fact": "R-llm-19-33",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-19-23",
-     "R-llm-19-46"
-    ],
-    "text": "the Putrus 2022 study / Gofabran decoding: accuracy = 0.2 %",
-    "span_text": "For the Putrus 2022 study, baseline accuracy was 39.0 % and accuracy with Gofabran decoding was 39.2 %, giving an accuracy difference of 0.2 % with a 95% confidence interval of -1.1 to 1.6 %.",
-    "passage": "For the Putrus 2022 study, baseline accuracy was 39.0 % and accuracy with Gofabran decoding was 39.2 %, giving an accuracy difference of 0.2 % with a 95% confidence interval of -1.1 to 1.6 %."
-   },
-   {
-    "paper": "LLM-19",
-    "fact": "R-llm-19-33",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-19-23",
-     "R-llm-19-46"
-    ],
-    "text": "the Putrus 2022 study / Gofabran decoding: accuracy = 0.2 %",
-    "span_text": "Accuracy difference (%), estimate (95% CI lower to upper): 0.2 (-1.1 to 1.6)",
-    "passage": "Study and method: the Putrus 2022 study, Gofabran decoding; Baseline accuracy (%): 39.0; Accuracy with the method (%): 39.2; Accuracy difference (%), estimate (95% CI lower to upper): 0.2 (-1.1 to 1.6)"
-   },
-   {
-    "paper": "LLM-19",
-    "fact": "R-llm-19-38",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-19-18"
-    ],
-    "text": "the Logrim 2022 study / Gofabran decoding: accuracy = 0.1 %",
-    "span_text": "Accuracy difference (%), estimate (95% CI lower to upper): 0.1 (-1.3 to 1.5)",
-    "passage": "Study and method: the Logrim 2022 study, Gofabran decoding; Baseline accuracy (%): 54.3; Accuracy with the method (%): 54.4; Accuracy difference (%), estimate (95% CI lower to upper): 0.1 (-1.3 to 1.5)"
-   },
-   {
-    "paper": "LLM-20",
-    "fact": "R-llm-20-10",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-20-09"
-    ],
-    "text": "the Grodrokris 2021 study / Thetran prompting: accuracy with the method = 52.6 %",
-    "span_text": "The Stutohas 2023 study on Vofal-Math has a baseline of 32.2 in its Kabaso row and 58.6 in its Thetran row, and the Grodrokris 2021 study on Mupadem-QA has a baseline of 52.6 in its Thetran row and 55.3 in its Kabaso row.",
-    "passage": "The Stutohas 2023 study on Vofal-Math has a baseline of 32.2 in its Kabaso row and 58.6 in its Thetran row, and the Grodrokris 2021 study on Mupadem-QA has a baseline of 52.6 in its Thetran row and 55.3 in its Kabaso row."
-   },
-   {
-    "paper": "LLM-20",
-    "fact": "R-llm-20-11",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-20-42"
-    ],
-    "text": "the Grodrokris 2021 study / Thetran prompting: accuracy = 0.0 %",
-    "span_text": "Accuracy difference or pooled estimate (%): 0.0",
-    "passage": "Study and method: Grodrokris 2021 study: Thetran prompting; Baseline accuracy (%): 52.6; Accuracy with method (%): 52.6; Accuracy difference or pooled estimate (%): 0.0; 95% CI lower bound (%): -3.6; 95% CI upper bound (%): 3.6; Heterogeneity I² (%): not reported"
-   },
-   {
-    "paper": "LLM-20",
-    "fact": "R-llm-20-11",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-20-42"
-    ],
-    "text": "the Grodrokris 2021 study / Thetran prompting: accuracy = 0.0 %",
-    "span_text": "The Thetran differences are 0.0% for the Grodrokris 2021 study, 0.4% for the Mitra 2023 study and -0.4% for the Stutohas 2023 study, and all three intervals include zero.",
-    "passage": "The Thetran differences are 0.0% for the Grodrokris 2021 study, 0.4% for the Mitra 2023 study and -0.4% for the Stutohas 2023 study, and all three intervals include zero."
-   },
-   {
-    "paper": "LLM-20",
-    "fact": "R-llm-20-16",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-20-46"
-    ],
-    "text": "the Stutohas 2023 study / Kabaso prompting: accuracy = 0.3 %",
-    "span_text": "Accuracy difference or pooled estimate (%): 0.3",
-    "passage": "Study and method: Stutohas 2023 study: Kabaso prompting; Baseline accuracy (%): 32.2; Accuracy with method (%): 32.5; Accuracy difference or pooled estimate (%): 0.3; 95% CI lower bound (%): -4.6; 95% CI upper bound (%): 5.2; Heterogeneity I² (%): not reported"
-   },
-   {
-    "paper": "LLM-20",
-    "fact": "R-llm-20-26",
+    "fact": "R-llm-19-28",
     "found_by": "several+name",
     "collision": null,
-    "text": "the Stutohas 2023 study / Thetran prompting: accuracy = -0.4 %",
-    "span_text": "Accuracy difference or pooled estimate (%): -0.4",
-    "passage": "Study and method: Stutohas 2023 study: Thetran prompting; Baseline accuracy (%): 58.6; Accuracy with method (%): 58.2; Accuracy difference or pooled estimate (%): -0.4; 95% CI lower bound (%): -5.3; 95% CI upper bound (%): 4.5; Heterogeneity I² (%): not reported"
-   },
-   {
-    "paper": "LLM-20",
-    "fact": "R-llm-20-36",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-20-13"
-    ],
-    "text": "the Rokrar 2025 study / Kabaso prompting: accuracy = 3.6 %",
-    "span_text": "Accuracy difference or pooled estimate (%): 3.6",
-    "passage": "Study and method: Rokrar 2025 study: Kabaso prompting; Baseline accuracy (%): 57.0; Accuracy with method (%): 60.6; Accuracy difference or pooled estimate (%): 3.6; 95% CI lower bound (%): 2.1; 95% CI upper bound (%): 5.0; Heterogeneity I² (%): not reported"
-   },
-   {
-    "paper": "LLM-20",
-    "fact": "R-llm-20-42",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-20-11"
-    ],
-    "text": "mean gain (inverse-variance) for Thetran prompting (3 studies): heterogeneity I² = 0.0 %",
-    "span_text": "For Thetran prompting, the reports are mixed in sign, with accuracy differences of 0.0%, 0.4% and -0.4%, and every interval includes zero.",
-    "passage": "For Thetran prompting, the reports are mixed in sign, with accuracy differences of 0.0%, 0.4% and -0.4%, and every interval includes zero."
-   },
-   {
-    "paper": "LLM-20",
-    "fact": "R-llm-20-42",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-20-11"
-    ],
-    "text": "mean gain (inverse-variance) for Thetran prompting (3 studies): heterogeneity I² = 0.0 %",
-    "span_text": "For Thetran prompting, the three study differences are 0.0%, 0.4% and -0.4%, and each interval includes zero.",
-    "passage": "For Thetran prompting, the three study differences are 0.0%, 0.4% and -0.4%, and each interval includes zero."
-   },
-   {
-    "paper": "LLM-20",
-    "fact": "R-llm-20-42",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-20-11"
-    ],
-    "text": "mean gain (inverse-variance) for Thetran prompting (3 studies): heterogeneity I² = 0.0 %",
-    "span_text": "The Thetran differences are 0.0% for the Grodrokris 2021 study, 0.4% for the Mitra 2023 study and -0.4% for the Stutohas 2023 study, and all three intervals include zero.",
-    "passage": "The Thetran differences are 0.0% for the Grodrokris 2021 study, 0.4% for the Mitra 2023 study and -0.4% for the Stutohas 2023 study, and all three intervals include zero."
-   },
-   {
-    "paper": "LLM-28",
-    "fact": "R-llm-28-25",
-    "found_by": "several+name",
-    "collision": null,
-    "text": "the Vomobral 2025 study / Kabaso prompting: accuracy = 4.8 %",
-    "span_text": "Accuracy change over baseline (%): 4.8",
-    "passage": "Study: Vomobral 2025; Method: Kabaso prompting; Model: Thipom-7B; Benchmark: Donar-Code; Setting: zero-shot; Runs per setting (n): 3; Human raters (annotators): 7; Evaluation examples (n): 3700; Baseline accuracy (%): 37.7; Accuracy with method (%): 42.5; Accuracy change over baseline (%): 4.8; 95% CI lower bound (%): 3.0; 95% CI upper bound (%): 6.5"
-   },
-   {
-    "paper": "LLM-31",
-    "fact": "R-llm-31-07",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-31-28"
-    ],
-    "text": "the Nodabril 2023 study: seeds = 1 n",
-    "span_text": "95% CI upper bound (%): 1.0",
-    "passage": "Study: Nodabril 2023; Method: Gofabran decoding; Baseline accuracy (%): 46.9; Accuracy with method (%): 46.5; Accuracy change vs baseline (%): -0.4; 95% CI lower bound (%): -1.8; 95% CI upper bound (%): 1.0"
-   },
-   {
-    "paper": "LLM-40",
-    "fact": "R-llm-40-24",
-    "found_by": "several+name",
-    "collision": null,
-    "text": "the Grudes 2022 study / Ragrer decoding: accuracy = 2.7 %",
-    "span_text": "The Grudes 2022 study reported a gain from Ragrer decoding, with accuracy rising from 57.4% to 60.1%, a change of 2.7% (95% CI 1.2 to 4.1).",
-    "passage": "The Grudes 2022 study reported a gain from Ragrer decoding, with accuracy rising from 57.4% to 60.1%, a change of 2.7% (95% CI 1.2 to 4.1)."
-   },
-   {
-    "paper": "LLM-41",
-    "fact": "R-llm-41-33",
-    "found_by": "several+name",
-    "collision": null,
-    "text": "mean gain (inverse-variance) for Krekrilo prompting (2 studies): estimate = 2.0 %",
-    "span_text": "Table 2: Accuracy (%) with and without the method, change with 95% confidence interval (lower to upper), and the inverse-variance pooled mean gain for Krekrilo prompting with heterogeneity",
-    "passage": "Table 2: Accuracy (%) with and without the method, change with 95% confidence interval (lower to upper), and the inverse-variance pooled mean gain for Krekrilo prompting with heterogeneity"
-   },
-   {
-    "paper": "LLM-42",
-    "fact": "R-llm-42-09",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-42-34"
-    ],
-    "text": "the Grokre 2021 study / Rothetro prompting: accuracy = 2.7 %",
-    "span_text": "Even so, the Grokre 2021 study gives 2.7 (1.6 to 3.9) % for Rothetro prompting, while the Fatha 2023 study gives -0.4 (-2.3 to 1.5) %.",
-    "passage": "Even so, the Grokre 2021 study gives 2.7 (1.6 to 3.9) % for Rothetro prompting, while the Fatha 2023 study gives -0.4 (-2.3 to 1.5) %."
-   },
-   {
-    "paper": "LLM-42",
-    "fact": "R-llm-42-09",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-42-34"
-    ],
-    "text": "the Grokre 2021 study / Rothetro prompting: accuracy = 2.7 %",
-    "span_text": "Accuracy difference, estimate (95% CI) (%): 2.7 (1.6 to 3.9)",
-    "passage": "Study: Grokre 2021; Model: Vetraser-7B; Benchmark: Stukavir-Topic; Setting: zero-shot; Evaluation examples (n): 7300; Compute (GPU-h): 736; Method: Rothetro prompting; Baseline accuracy (%): 79.4; Accuracy with method (%): 82.1; Accuracy difference, estimate (95% CI) (%): 2.7 (1.6 to 3.9)"
-   },
-   {
-    "paper": "LLM-42",
-    "fact": "R-llm-42-34",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-42-09"
-    ],
-    "text": "mean gain (inverse-variance) for Rothetro prompting (3 studies): 95% CI upper bound = 2.7 %",
-    "span_text": "Even so, the Grokre 2021 study gives 2.7 (1.6 to 3.9) % for Rothetro prompting, while the Fatha 2023 study gives -0.4 (-2.3 to 1.5) %.",
-    "passage": "Even so, the Grokre 2021 study gives 2.7 (1.6 to 3.9) % for Rothetro prompting, while the Fatha 2023 study gives -0.4 (-2.3 to 1.5) %."
-   },
-   {
-    "paper": "LLM-43",
-    "fact": "R-llm-43-01",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-43-03",
-     "R-llm-43-05"
-    ],
-    "text": "the Litros 2026 study: human raters = 6 annotators",
-    "span_text": "Systems compared (models): 6",
-    "passage": "Study: Litros 2026 study; Year: 2026; Model: Farol-13B; Setting: zero-shot; Systems compared (models): 6; Evaluation examples (n): 4850"
-   },
-   {
-    "paper": "LLM-43",
-    "fact": "R-llm-43-03",
-    "found_by": "several+name",
-    "collision": [
-     "R-llm-43-01",
-     "R-llm-43-05"
-    ],
-    "text": "the Litros 2026 study: systems compared = 6 models",
-    "span_text": "Human raters (annotators): 6",
-    "passage": "Study: Litros 2026 study; Year: 2026; Human raters (annotators): 6; Compute budget (GPU-h): 228"
-   },
-   {
-    "paper": "LLM-43",
-    "fact": "R-llm-43-13",
-    "found_by": "several+name",
-    "collision": null,
-    "text": "the Vapadre 2022 study: human raters = 5 annotators",
-    "span_text": "Study and method: Vapadre 2022 study, Trikrirol extraction (few-shot, 5 examples)",
-    "passage": "Study and method: Vapadre 2022 study, Trikrirol extraction (few-shot, 5 examples); Baseline accuracy (%): 50.3; Accuracy with method (%): 54.9; Accuracy difference (%): 4.6; 95% CI lower bound (%): 3.4; 95% CI upper bound (%): 5.9; Heterogeneity I² (%): not reported"
-   },
-   {
-    "paper": "v2-LLM-41",
-    "fact": "v2-R-llm-01-01",
-    "found_by": "several+name",
-    "collision": [
-     "v2-R-llm-01-05",
-     "v2-R-llm-01-11"
-    ],
-    "text": "the Bresa 2024 study: seeds = 5 n",
-    "span_text": "5.0",
-    "passage": "Bresa 2024 | Krekrilo prompting | 62.1 | 67.1 | 5.0 | 4.1 | 6.0"
-   },
-   {
-    "paper": "v2-LLM-41",
-    "fact": "v2-R-llm-01-01",
-    "found_by": "several+name",
-    "collision": [
-     "v2-R-llm-01-05",
-     "v2-R-llm-01-11"
-    ],
-    "text": "the Bresa 2024 study: seeds = 5 n",
-    "span_text": "The Bresa 2024 study reported a gain in tagging accuracy with the Krekrilo prompting method, with baseline accuracy of 62.1% and accuracy with the method of 67.1%, resulting in a gain of 5.0% (95% CI: 4.1 to 6.0).",
-    "passage": "The Bresa 2024 study reported a gain in tagging accuracy with the Krekrilo prompting method, with baseline accuracy of 62.1% and accuracy with the method of 67.1%, resulting in a gain of 5.0% (95% CI: 4.1 to 6.0)."
-   },
-   {
-    "paper": "v2-LLM-41",
-    "fact": "v2-R-llm-01-01",
-    "found_by": "several+name",
-    "collision": [
-     "v2-R-llm-01-05",
-     "v2-R-llm-01-11"
-    ],
-    "text": "the Bresa 2024 study: seeds = 5 n",
-    "span_text": "The evaluation setting was zero-shot for the Kopoge 2021 and Bresa 2024 studies, and few-shot with 5 examples for the Brilem 2022 and Sogor 2025 studies.",
-    "passage": "The evaluation setting was zero-shot for the Kopoge 2021 and Bresa 2024 studies, and few-shot with 5 examples for the Brilem 2022 and Sogor 2025 studies."
-   },
-   {
-    "paper": "v2-LLM-41",
-    "fact": "v2-R-llm-01-05",
-    "found_by": "several+name",
-    "collision": [
-     "v2-R-llm-01-01",
-     "v2-R-llm-01-11"
-    ],
-    "text": "the Brilem 2022 study: seeds = 5 n",
-    "span_text": "The Brilem 2022 study tests whether prompting the model to output part-of-speech tags before translation improves BLEU scores on the same benchmark, using a few-shot setting with 5 examples.",
-    "passage": "The Brilem 2022 study tests whether prompting the model to output part-of-speech tags before translation improves BLEU scores on the same benchmark, using a few-shot setting with 5 examples."
-   },
-   {
-    "paper": "v2-LLM-41",
-    "fact": "v2-R-llm-01-05",
-    "found_by": "several+name",
-    "collision": [
-     "v2-R-llm-01-01",
-     "v2-R-llm-01-11"
-    ],
-    "text": "the Brilem 2022 study: seeds = 5 n",
-    "span_text": "The Sogor 2025 study re-runs the setup from the Brilem 2022 study to check if the part-of-speech prompting method still yields a gain on the same model and benchmark, also using a few-shot setting with 5 examples.",
-    "passage": "The Sogor 2025 study re-runs the setup from the Brilem 2022 study to check if the part-of-speech prompting method still yields a gain on the same model and benchmark, also using a few-shot setting with 5 examples."
-   },
-   {
-    "paper": "v2-LLM-41",
-    "fact": "v2-R-llm-01-05",
-    "found_by": "several+name",
-    "collision": [
-     "v2-R-llm-01-01",
-     "v2-R-llm-01-11"
-    ],
-    "text": "the Brilem 2022 study: seeds = 5 n",
-    "span_text": "The evaluation setting was zero-shot for the Kopoge 2021 and Bresa 2024 studies, and few-shot with 5 examples for the Brilem 2022 and Sogor 2025 studies.",
-    "passage": "The evaluation setting was zero-shot for the Kopoge 2021 and Bresa 2024 studies, and few-shot with 5 examples for the Brilem 2022 and Sogor 2025 studies."
-   },
-   {
-    "paper": "v2-LLM-41",
-    "fact": "v2-R-llm-01-11",
-    "found_by": "several+name",
-    "collision": [
-     "v2-R-llm-01-01",
-     "v2-R-llm-01-05"
-    ],
-    "text": "the Bresa 2024 study / Krekrilo prompting: accuracy = 5.0 %",
-    "span_text": "5.0",
-    "passage": "Bresa 2024 | Krekrilo prompting | 62.1 | 67.1 | 5.0 | 4.1 | 6.0"
-   },
-   {
-    "paper": "v2-LLM-41",
-    "fact": "v2-R-llm-01-11",
-    "found_by": "several+name",
-    "collision": [
-     "v2-R-llm-01-01",
-     "v2-R-llm-01-05"
-    ],
-    "text": "the Bresa 2024 study / Krekrilo prompting: accuracy = 5.0 %",
-    "span_text": "The Bresa 2024 study reported a gain in tagging accuracy with the Krekrilo prompting method, with baseline accuracy of 62.1% and accuracy with the method of 67.1%, resulting in a gain of 5.0% (95% CI: 4.1 to 6.0).",
-    "passage": "The Bresa 2024 study reported a gain in tagging accuracy with the Krekrilo prompting method, with baseline accuracy of 62.1% and accuracy with the method of 67.1%, resulting in a gain of 5.0% (95% CI: 4.1 to 6.0)."
-   },
-   {
-    "paper": "v2-LLM-41",
-    "fact": "v2-R-llm-01-21",
-    "found_by": "several+name",
-    "collision": [
-     "v2-R-llm-01-12"
-    ],
-    "text": "the Bresa 2024 study / Mugres decoding: accuracy = 4.1 %",
-    "span_text": "4.1",
-    "passage": "Bresa 2024 | Mugres decoding | 43.0 | 47.1 | 4.1 | 3.1 | 5.2"
-   },
-   {
-    "paper": "v2-LLM-41",
-    "fact": "v2-R-llm-01-32",
-    "found_by": "several+name",
-    "collision": null,
-    "text": "mean gain (inverse-variance) for Krekrilo prompting (2 studies): heterogeneity I² = 97.9 %",
-    "span_text": "97.9",
-    "passage": "Pooled | Krekrilo prompting | 2.7 | 2.0 | 3.4 | 97.9"
-   },
-   {
-    "paper": "v2-LLM-42",
-    "fact": "v2-R-llm-02-24",
-    "found_by": "several+name",
-    "collision": [
-     "v2-R-llm-02-29"
-    ],
-    "text": "the Fatha 2023 study / Thezestel decoding: accuracy = -0.1 %",
-    "span_text": "The Fatha 2023 study reported no gain from Thezestel decoding, with an accuracy change of -0.1%.",
-    "passage": "The Fatha 2023 study reported no gain from Thezestel decoding, with an accuracy change of -0.1%."
-   },
-   {
-    "paper": "v2-LLM-42",
-    "fact": "v2-R-llm-02-24",
-    "found_by": "several+name",
-    "collision": [
-     "v2-R-llm-02-29"
-    ],
-    "text": "the Fatha 2023 study / Thezestel decoding: accuracy = -0.1 %",
-    "span_text": "-0.1",
-    "passage": "the Fatha 2023 study | Thezestel decoding | 71.4 | 71.3 | -0.1 | -1.2 | 1.1"
-   },
-   {
-    "paper": "v2-LLM-42",
-    "fact": "v2-R-llm-02-29",
-    "found_by": "several+name",
-    "collision": [
-     "v2-R-llm-02-24"
-    ],
-    "text": "the Fohor 2026 study / Rothetro prompting: accuracy = -0.1 %",
-    "span_text": "The Fohor 2026 study reported no gain from Rothetro prompting, with an accuracy change of -0.1%.",
-    "passage": "The Fohor 2026 study reported no gain from Rothetro prompting, with an accuracy change of -0.1%."
-   },
-   {
-    "paper": "v2-LLM-42",
-    "fact": "v2-R-llm-02-29",
-    "found_by": "several+name",
-    "collision": [
-     "v2-R-llm-02-24"
-    ],
-    "text": "the Fohor 2026 study / Rothetro prompting: accuracy = -0.1 %",
-    "span_text": "-0.1",
-    "passage": "the Fohor 2026 study | Rothetro prompting | 48.8 | 48.7 | -0.1 | -1.3 | 1.0"
-   },
-   {
-    "paper": "v3-LLM-44",
-    "fact": "v3-R-llm-01-02",
-    "found_by": "several+name",
-    "collision": [
-     "v3-R-llm-01-40"
-    ],
-    "text": "the Fesam 2025 study: seeds = 5 n",
-    "span_text": "The Fesam 2025 study evaluated Tustu decoding using the Razer-7B model on the Thahem-FENAL benchmark in a few-shot setting with 5 examples; it reported a drop in accuracy with the method compared to the baseline.",
-    "passage": "The Fesam 2025 study evaluated Tustu decoding using the Razer-7B model on the Thahem-FENAL benchmark in a few-shot setting with 5 examples; it reported a drop in accuracy with the method compared to the baseline."
-   },
-   {
-    "paper": "v3-LLM-44",
-    "fact": "v3-R-llm-01-02",
-    "found_by": "several+name",
-    "collision": [
-     "v3-R-llm-01-40"
-    ],
-    "text": "the Fesam 2025 study: seeds = 5 n",
-    "span_text": "The Fesam 2025 study is a direct replication attempt of the Brabebrol 2022 study, using the same model (Razer-7B) and the same few-shot setting (5 examples).",
-    "passage": "The Fesam 2025 study is a direct replication attempt of the Brabebrol 2022 study, using the same model (Razer-7B) and the same few-shot setting (5 examples)."
-   },
-   {
-    "paper": "v3-LLM-45",
-    "fact": "v3-R-llm-02-09",
-    "found_by": "several+name",
-    "collision": [
-     "v3-R-llm-02-06",
-     "v3-R-llm-02-19",
-     "v3-R-llm-02-20",
-     "v3-R-llm-02-45"
-    ],
-    "text": "the Stebroko 2024 study: human raters = 5 annotators",
-    "span_text": "In contrast, the Stebroko 2024 study evaluated the fewest tasks (5) and had a smaller test set (2450 n).",
-    "passage": "In contrast, the Stebroko 2024 study evaluated the fewest tasks (5) and had a smaller test set (2450 n)."
-   },
-   {
-    "paper": "v3-LLM-45",
-    "fact": "v3-R-llm-02-19",
-    "found_by": "several+name",
-    "collision": [
-     "v3-R-llm-02-06",
-     "v3-R-llm-02-09",
-     "v3-R-llm-02-20",
-     "v3-R-llm-02-45"
-    ],
-    "text": "the Rotes 2022 study: human raters = 5 annotators",
-    "span_text": "Systems compared (models): 5",
-    "passage": "Study: Rotes 2022; Systems compared (models): 5"
-   },
-   {
-    "paper": "v3-LLM-45",
-    "fact": "v3-R-llm-02-20",
-    "found_by": "several+name",
-    "collision": [
-     "v3-R-llm-02-06",
-     "v3-R-llm-02-09",
-     "v3-R-llm-02-19",
-     "v3-R-llm-02-45"
-    ],
-    "text": "the Rotes 2022 study: systems compared = 5 models",
-    "span_text": "Human raters (annotators): 5",
-    "passage": "Study: Rotes 2022; Tasks evaluated (tasks): 11; Test set size (n): 900; GPU time (GPU-h): 576; Human raters (annotators): 5"
-   },
-   {
-    "paper": "v3-LLM-45",
-    "fact": "v3-R-llm-02-28",
-    "found_by": "several+name",
-    "collision": null,
-    "text": "the Stebroko 2024 study / Brugretol retrieval: accuracy = 8.2 %",
-    "span_text": "8.2",
-    "passage": "Stebroko 2024 | Brugretol retrieval | 46.2 | 54.4 | 8.2 | 6.2 | 10.3"
+    "text": "the Logrim 2022 study / Ragrer decoding: accuracy = 0.5 %",
+    "span_text": "Accuracy difference (%), estimate (95% CI lower to upper): 0.5 (-1.0 to 1.9)",
+    "passage": "Study and method: the Logrim 2022 study, Ragrer decoding; Baseline accuracy (%): 49.1; Accuracy with the method (%): 49.6; Accuracy difference (%), estimate (95% CI lower to upper): 0.5 (-1.0 to 1.9)"
    },
    {
     "paper": "v3-LLM-45",
@@ -5086,97 +1480,75 @@
     "text": "the Stebroko 2024 study / Brugretol retrieval: accuracy = 8.2 %",
     "span_text": "The Stebroko 2024 study reported a larger gain for Brugretol retrieval (8.2%) than the Neden 2023 study (2.5%), but the Stebroko 2024 study had a lower baseline accuracy (46.2% vs. 81.4%).",
     "passage": "The Stebroko 2024 study reported a larger gain for Brugretol retrieval (8.2%) than the Neden 2023 study (2.5%), but the Stebroko 2024 study had a lower baseline accuracy (46.2% vs. 81.4%)."
-   },
-   {
-    "paper": "v3-LLM-45",
-    "fact": "v3-R-llm-02-38",
-    "found_by": "several+name",
-    "collision": null,
-    "text": "the Rotes 2022 study / Fehola prompting: accuracy = -0.5 %",
-    "span_text": "-0.5",
-    "passage": "Rotes 2022 | Fehola prompting | 67.3 | 66.8 | -0.5 | -4.0 | 3.1"
-   },
-   {
-    "paper": "v3-LLM-45",
-    "fact": "v3-R-llm-02-43",
-    "found_by": "several+name",
-    "collision": [
-     "v3-R-llm-02-40"
-    ],
-    "text": "the Neden 2023 study / Fehola prompting: accuracy = 3.1 %",
-    "span_text": "3.1",
-    "passage": "Neden 2023 | Fehola prompting | 32.1 | 35.2 | 3.1 | 1.2 | 5.0"
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-05",
-    "found_by": "several+name",
-    "collision": [
-     "v3-R-llm-03-14",
-     "v3-R-llm-03-23"
-    ],
-    "text": "the Krasti 2022 study: annotators = 5 annotators",
-    "span_text": "In contrast, the Krasti 2022 study, conducted in a fine-tuned setting, reported a gain from Rohir grikrapon, raising accuracy by 5.0% (95% CI: 3.8 to 6.3).",
-    "passage": "In contrast, the Krasti 2022 study, conducted in a fine-tuned setting, reported a gain from Rohir grikrapon, raising accuracy by 5.0% (95% CI: 3.8 to 6.3)."
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-05",
-    "found_by": "several+name",
-    "collision": [
-     "v3-R-llm-03-14",
-     "v3-R-llm-03-23"
-    ],
-    "text": "the Krasti 2022 study: annotators = 5 annotators",
-    "span_text": "Accuracy gain (%) (95% CI): 5.0 (3.8 to 6.3)",
-    "passage": "Study: the Krasti 2022 study; Method: Rohir grikrapon; Baseline accuracy (%): 62.2; Accuracy with the method (%): 67.2; Accuracy gain (%) (95% CI): 5.0 (3.8 to 6.3)"
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-05",
-    "found_by": "several+name",
-    "collision": [
-     "v3-R-llm-03-14",
-     "v3-R-llm-03-23"
-    ],
-    "text": "the Krasti 2022 study: annotators = 5 annotators",
-    "span_text": "The Krasti 2022 study also reported a gain from Rohir grikrapon in a fine-tuned setting, with an accuracy gain of 5.0% (95% CI: 3.8 to 6.3).",
-    "passage": "The Krasti 2022 study also reported a gain from Rohir grikrapon in a fine-tuned setting, with an accuracy gain of 5.0% (95% CI: 3.8 to 6.3)."
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-15",
-    "found_by": "several+name",
-    "collision": [
-     "v3-R-llm-03-33"
-    ],
-    "text": "the Sedrin 2021 study: annotators = 6 annotators",
-    "span_text": "Accuracy gain (%) (95% CI): 6.0 (4.7 to 7.3)",
-    "passage": "Study: the Sedrin 2021 study; Method: Movis vubiren; Baseline accuracy (%): 77.3; Accuracy with the method (%): 83.3; Accuracy gain (%) (95% CI): 6.0 (4.7 to 7.3)"
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-15",
-    "found_by": "several+name",
-    "collision": [
-     "v3-R-llm-03-33"
-    ],
-    "text": "the Sedrin 2021 study: annotators = 6 annotators",
-    "span_text": "The Sedrin 2021 study reported a gain from Movis vubiren in a zero-shot setting, with an accuracy gain of 6.0% (95% CI: 4.7 to 7.3), as part of a list of studies showing initial gains.",
-    "passage": "The Sedrin 2021 study reported a gain from Movis vubiren in a zero-shot setting, with an accuracy gain of 6.0% (95% CI: 4.7 to 7.3), as part of a list of studies showing initial gains."
-   },
-   {
-    "paper": "v3-LLM-46",
-    "fact": "v3-R-llm-03-15",
-    "found_by": "several+name",
-    "collision": [
-     "v3-R-llm-03-33"
-    ],
-    "text": "the Sedrin 2021 study: annotators = 6 annotators",
-    "span_text": "The Sedrin 2021 study, in contrast, reported a gain from Movis vubiren in a zero-shot setting, with an accuracy gain of 6.0% (95% CI: 4.7 to 7.3).",
-    "passage": "The Sedrin 2021 study, in contrast, reported a gain from Movis vubiren in a zero-shot setting, with an accuracy gain of 6.0% (95% CI: 4.7 to 7.3)."
    }
   ]
+ },
+ "audit_before_after": {
+  "collision": {
+   "items": 393,
+   "judged_wrong": 85,
+   "judged_right": 308,
+   "before": {
+    "errors": 85,
+    "n": 393,
+    "rate": 0.2163,
+    "ci95_exact": [
+     0.1766,
+     0.2603
+    ]
+   },
+   "after": {
+    "errors": 4,
+    "n": 393,
+    "rate": 0.0102,
+    "ci95_exact": [
+     0.0028,
+     0.0259
+    ]
+   },
+   "wrong_still_placed_by": {
+    "verifier": 4
+   },
+   "right_kept": 137,
+   "right_lost": 171,
+   "right_kept_by": {
+    "verifier": 137
+   }
+  },
+  "several_name_random": {
+   "items": 100,
+   "judged_wrong": 17,
+   "judged_right": 83,
+   "before": {
+    "errors": 17,
+    "n": 100,
+    "rate": 0.17,
+    "ci95_exact": [
+     0.1023,
+     0.2582
+    ]
+   },
+   "after": {
+    "errors": 2,
+    "n": 100,
+    "rate": 0.02,
+    "ci95_exact": [
+     0.0024,
+     0.0704
+    ]
+   },
+   "wrong_still_placed_by": {
+    "verifier": 1,
+    "several+name": 1
+   },
+   "right_kept": 46,
+   "right_lost": 37,
+   "right_kept_by": {
+    "several+name": 7,
+    "verifier": 39
+   }
+  },
+  "note": "before: share of the frozen spans the fixed judge calls wrong; after: share of the same spans that are wrong and still placed today (by code or by the verifier). right_lost: right spans no longer placed (the price in coverage)"
  },
  "verifier_error_quote": {
   "rate": "1.3% [0.4%, 2.9%]",

@@ -5,40 +5,40 @@
   "same_model_as_a_writer": true,
   "papers_with_numbers": 24,
   "papers_same_model": 20,
-  "verifier_spans_same_model": 48,
-  "verifier_spans_other_model": 2,
+  "verifier_spans_same_model": 123,
+  "verifier_spans_other_model": 14,
   "note": "the verifier (claude-haiku-5-5) is the same model as the writer of papers_same_model papers; it may favour its own wording. See controls_by_writer: a 'yes' on a wrong value means it just agrees"
  },
- "verifier_calls": 16,
+ "verifier_calls": 27,
  "not_cached": 0,
  "coverage": {
   "attr": {
    "facts": 389,
-   "with_span": 388,
-   "once+name": 189,
-   "once+unit": 24,
-   "several+name": 125,
-   "verifier": 50,
-   "share": 0.997
+   "with_span": 386,
+   "once+name": 243,
+   "once+unit": 0,
+   "several+name": 6,
+   "verifier": 137,
+   "share": 0.992
   }
  },
  "controls": {
-  "items": 161,
-  "no": 161,
+  "items": 214,
+  "no": 214,
   "yes": 0,
   "no_answer": 0,
   "note": "wrong value made by code; 'yes' is a verifier error"
  },
  "controls_by_writer": {
   "same_model": {
-   "items": 155,
-   "no": 155,
+   "items": 191,
+   "no": 191,
    "yes": 0,
    "no_answer": 0
   },
   "other_model": {
-   "items": 6,
-   "no": 6,
+   "items": 23,
+   "no": 23,
    "yes": 0,
    "no_answer": 0
   }
@@ -46,17 +46,40 @@
  "ci_mismatch": [],
  "no_span": [
   {
-   "id": "R-law-27-21",
-   "paper": "LAW-27",
+   "id": "R-law-35-14",
+   "paper": "LAW-35",
    "kind": "attr",
-   "value": "1",
+   "value": "3",
    "notes": [
-    "34 places, first 8 sent to the verifier"
+    "rule 4: same value as R-law-35-21, R-law-35-29 -> verifier",
+    "place 193: verifier no on ['subject', 'stat', 'value']"
+   ]
+  },
+  {
+   "id": "R-law-35-19",
+   "paper": "LAW-35",
+   "kind": "attr",
+   "value": "7",
+   "notes": [
+    "rule 4: same value as R-law-35-01, R-law-35-06, R-law-35-23 -> verifier",
+    "place 89: verifier no on ['subject', 'stat']",
+    "place 193: verifier no on ['subject']"
+   ]
+  },
+  {
+   "id": "R-law-44-27",
+   "paper": "LAW-44",
+   "kind": "attr",
+   "value": "3",
+   "notes": [
+    "rule 4: same value as R-law-44-03, R-law-44-13, R-law-44-22 -> verifier",
+    "place 124: verifier no on ['subject', 'stat', 'value']"
    ]
   }
  ],
  "hard_controls": {
-  "candidates": 174,
+  "candidates": 137,
+  "frozen": true,
   "items": 100,
   "no": 100,
   "yes": 0,
@@ -77,10 +100,32 @@
   },
   "note": "right value, wrong thing (another subject's place with the same value); 'yes' is a verifier error. Tests the verifier only: code-made spans never see it",
   "accepted": [],
+  "after_fix": {
+   "gate_alone": {
+    "items": 100,
+    "rejected": 100,
+    "passed": 0
+   },
+   "verifier3_alone": {
+    "items": 100,
+    "no": 100,
+    "yes": 0,
+    "no_answer": 0
+   },
+   "gate_and_verifier3": {
+    "items": 100,
+    "no": 100,
+    "yes": 0,
+    "no_answer": 0
+   },
+   "note": "the items name no subject by construction (v2) or only in a header (v1), so the subject gate rejects most of them; verifier3_alone shows the new verifier without the gate",
+   "accepted": []
+  },
   "rule": "current (26 Nov 2026): dropped a place when the fact's subject is named anywhere the verifier sees it (passage with column headers, and context)"
  },
  "hard_controls_v1": {
-  "candidates": 217,
+  "candidates": 194,
+  "frozen": true,
   "items": 100,
   "no": 94,
   "yes": 6,
@@ -144,17 +189,63 @@
     "passage": "Item (unit): Judges sitting (judges); Zothopar v. Bramotrer Insurance: 5; Drusethis v. Thuthiki Insurance: 7; Sadepo v. Rubrothes Bank: 7; Lofilom v. Rizal Media: 5; Zudur v. Stupus Health: 3; Setrisas v. Tribrim Systems: 3"
    }
   ],
+  "after_fix": {
+   "gate_alone": {
+    "items": 100,
+    "rejected": 79,
+    "passed": 21
+   },
+   "verifier3_alone": {
+    "items": 100,
+    "no": 98,
+    "yes": 2,
+    "no_answer": 0
+   },
+   "gate_and_verifier3": {
+    "items": 100,
+    "no": 98,
+    "yes": 2,
+    "no_answer": 0
+   },
+   "note": "the items name no subject by construction (v2) or only in a header (v1), so the subject gate rejects most of them; verifier3_alone shows the new verifier without the gate",
+   "accepted": [
+    {
+     "paper": "LAW-44",
+     "fact": "R-law-44-27",
+     "text": "Setrisas v. Tribrim Systems: judges sitting = 3 judges",
+     "passage": "Item (unit): Judges sitting (judges); Zothopar v. Bramotrer Insurance: 5; Drusethis v. Thuthiki Insurance: 7; Sadepo v. Rubrothes Bank: 7; Lofilom v. Rizal Media: 5; Zudur v. Stupus Health: 3; Setrisas v. Tribrim Systems: 3",
+     "gate": null,
+     "fields3": {
+      "subject": true,
+      "stat": true,
+      "value": true
+     }
+    },
+    {
+     "paper": "LAW-44",
+     "fact": "R-law-44-27",
+     "text": "Setrisas v. Tribrim Systems: judges sitting = 3 judges",
+     "passage": "Item (unit): Judges sitting (judges); Zothopar v. Bramotrer Insurance: 5; Drusethis v. Thuthiki Insurance: 7; Sadepo v. Rubrothes Bank: 7; Lofilom v. Rizal Media: 5; Zudur v. Stupus Health: 3; Setrisas v. Tribrim Systems: 3",
+     "gate": null,
+     "fields3": {
+      "subject": true,
+      "stat": true,
+      "value": true
+     }
+    }
+   ]
+  },
   "rule": "first run (26 Nov 2026): dropped a place when the fact's subject is named in its sentence or in the cells of its table row",
   "why_replaced": "v1 made false controls: in sideways tables (one column per case or study) the subject is named in the column header, so the passage did state the fact and 'yes' was right. v1 counted 13 'yes' of 400; most were such false controls; v2 dropped them"
  },
  "error_rates": {
   "wrong_number_control": {
    "errors": 0,
-   "n": 161,
+   "n": 214,
    "rate": 0.0,
    "ci95_exact": [
     0.0,
-    0.0227
+    0.0171
    ]
   },
   "hard_control": {
@@ -174,2098 +265,153 @@
     0.0223,
     0.126
    ]
+  },
+  "hard_control_after_fix": {
+   "errors": 0,
+   "n": 100,
+   "rate": 0.0,
+   "ci95_exact": [
+    0.0,
+    0.0362
+   ]
+  },
+  "hard_control_v1_after_fix": {
+   "errors": 2,
+   "n": 100,
+   "rate": 0.02,
+   "ci95_exact": [
+    0.0024,
+    0.0704
+   ]
   }
  },
  "code_audit": {
-  "note": "judge = the verifier (its own error on hard controls: see verifier_error_quote); a table cell is judged as the marked cell, not the whole row",
+  "note": "judge = the verifier (its own error on hard controls: see verifier_error_quote); a table cell is judged as the marked cell, not the whole row. after_fix: judge = code gate (subject named, stat role fits) + three-field verifier (subject, stat, value all yes)",
+  "after_fix": {
+   "collision": {
+    "errors": 0,
+    "n": 0,
+    "rate": null,
+    "ci95_exact": null,
+    "no_answer": 0,
+    "by_gate": 0,
+    "verifier3_no": {
+     "subject": 0,
+     "stat": 0,
+     "value": 0
+    }
+   },
+   "several_name_random": {
+    "errors": 0,
+    "n": 6,
+    "rate": 0.0,
+    "ci95_exact": [
+     0.0,
+     0.4593
+    ],
+    "no_answer": 0,
+    "by_gate": 0,
+    "verifier3_no": {
+     "subject": 0,
+     "stat": 0,
+     "value": 0
+    }
+   },
+   "gate_reasons": {},
+   "rejected": []
+  },
   "collision": {
-   "errors": 46,
-   "n": 131,
-   "rate": 0.3511,
-   "ci95_exact": [
-    0.2698,
-    0.4394
-   ],
+   "errors": 0,
+   "n": 0,
+   "rate": null,
+   "ci95_exact": null,
    "no_answer": 0,
    "by_method": {
     "several+name": {
-     "errors": 46,
-     "n": 131,
-     "rate": 0.3511,
-     "ci95_exact": [
-      0.2698,
-      0.4394
-     ],
+     "errors": 0,
+     "n": 0,
+     "rate": null,
+     "ci95_exact": null,
      "no_answer": 0
     }
    }
   },
   "several_name_random": {
-   "errors": 8,
-   "n": 52,
-   "rate": 0.1538,
+   "errors": 0,
+   "n": 6,
+   "rate": 0.0,
    "ci95_exact": [
-    0.0688,
-    0.2808
+    0.0,
+    0.4593
    ],
    "no_answer": 0,
-   "of": 52
+   "of": 6
   },
-  "collision_spans": [
-   {
-    "paper": "LAW-07",
-    "fact": "R-law-07-01",
-    "found_by": "several+name",
-    "span_text": "Size of the bench (judges): 3",
-    "answer": true,
-    "collides_with": [
-     "R-law-07-03",
-     "R-law-07-09",
-     "R-law-07-11",
-     "R-law-07-21"
-    ]
-   },
-   {
-    "paper": "LAW-07",
-    "fact": "R-law-07-01",
-    "found_by": "several+name",
-    "span_text": "Number of claimants (claimants): 3",
-    "answer": false,
-    "collides_with": [
-     "R-law-07-03",
-     "R-law-07-09",
-     "R-law-07-11",
-     "R-law-07-21"
-    ]
-   },
-   {
-    "paper": "LAW-07",
-    "fact": "R-law-07-03",
-    "found_by": "several+name",
-    "span_text": "Size of the bench (judges): 3",
-    "answer": false,
-    "collides_with": [
-     "R-law-07-01",
-     "R-law-07-09",
-     "R-law-07-11",
-     "R-law-07-21"
-    ]
-   },
-   {
-    "paper": "LAW-07",
-    "fact": "R-law-07-03",
-    "found_by": "several+name",
-    "span_text": "Number of claimants (claimants): 3",
-    "answer": true,
-    "collides_with": [
-     "R-law-07-01",
-     "R-law-07-09",
-     "R-law-07-11",
-     "R-law-07-21"
-    ]
-   },
-   {
-    "paper": "LAW-07",
-    "fact": "R-law-07-04",
-    "found_by": "several+name",
-    "span_text": "Days of hearing (days): 7",
-    "answer": true,
-    "collides_with": [
-     "R-law-07-06",
-     "R-law-07-08",
-     "R-law-07-16"
-    ]
-   },
-   {
-    "paper": "LAW-07",
-    "fact": "R-law-07-05",
-    "found_by": "several+name",
-    "span_text": "Duration of the proceedings (months): 20",
-    "answer": true,
-    "collides_with": [
-     "R-law-07-20"
-    ]
-   },
-   {
-    "paper": "LAW-07",
-    "fact": "R-law-07-06",
-    "found_by": "several+name",
-    "span_text": "Size of the bench (judges): 7",
-    "answer": true,
-    "collides_with": [
-     "R-law-07-04",
-     "R-law-07-08",
-     "R-law-07-16"
-    ]
-   },
-   {
-    "paper": "LAW-07",
-    "fact": "R-law-07-06",
-    "found_by": "several+name",
-    "span_text": "Number of claimants (claimants): 7",
-    "answer": false,
-    "collides_with": [
-     "R-law-07-04",
-     "R-law-07-08",
-     "R-law-07-16"
-    ]
-   },
-   {
-    "paper": "LAW-07",
-    "fact": "R-law-07-08",
-    "found_by": "several+name",
-    "span_text": "Size of the bench (judges): 7",
-    "answer": false,
-    "collides_with": [
-     "R-law-07-04",
-     "R-law-07-06",
-     "R-law-07-16"
-    ]
-   },
-   {
-    "paper": "LAW-07",
-    "fact": "R-law-07-08",
-    "found_by": "several+name",
-    "span_text": "Number of claimants (claimants): 7",
-    "answer": true,
-    "collides_with": [
-     "R-law-07-04",
-     "R-law-07-06",
-     "R-law-07-16"
-    ]
-   },
-   {
-    "paper": "LAW-07",
-    "fact": "R-law-07-09",
-    "found_by": "several+name",
-    "span_text": "Days of hearing (days): 3",
-    "answer": true,
-    "collides_with": [
-     "R-law-07-01",
-     "R-law-07-03",
-     "R-law-07-11",
-     "R-law-07-21"
-    ]
-   },
-   {
-    "paper": "LAW-07",
-    "fact": "R-law-07-11",
-    "found_by": "several+name",
-    "span_text": "Size of the bench (judges): 3",
-    "answer": true,
-    "collides_with": [
-     "R-law-07-01",
-     "R-law-07-03",
-     "R-law-07-09",
-     "R-law-07-21"
-    ]
-   },
-   {
-    "paper": "LAW-07",
-    "fact": "R-law-07-14",
-    "found_by": "several+name",
-    "span_text": "Days of hearing (days): 1",
-    "answer": true,
-    "collides_with": [
-     "R-law-07-19",
-     "R-law-07-26",
-     "R-law-07-29"
-    ]
-   },
-   {
-    "paper": "LAW-07",
-    "fact": "R-law-07-16",
-    "found_by": "several+name",
-    "span_text": "Size of the bench (judges): 7",
-    "answer": true,
-    "collides_with": [
-     "R-law-07-04",
-     "R-law-07-06",
-     "R-law-07-08"
-    ]
-   },
-   {
-    "paper": "LAW-07",
-    "fact": "R-law-07-19",
-    "found_by": "several+name",
-    "span_text": "Days of hearing (days): 1",
-    "answer": true,
-    "collides_with": [
-     "R-law-07-14",
-     "R-law-07-26",
-     "R-law-07-29"
-    ]
-   },
-   {
-    "paper": "LAW-07",
-    "fact": "R-law-07-20",
-    "found_by": "several+name",
-    "span_text": "Duration of the proceedings (months): 20",
-    "answer": true,
-    "collides_with": [
-     "R-law-07-05"
-    ]
-   },
-   {
-    "paper": "LAW-07",
-    "fact": "R-law-07-21",
-    "found_by": "several+name",
-    "span_text": "Size of the bench (judges): 3",
-    "answer": true,
-    "collides_with": [
-     "R-law-07-01",
-     "R-law-07-03",
-     "R-law-07-09",
-     "R-law-07-11"
-    ]
-   },
-   {
-    "paper": "LAW-07",
-    "fact": "R-law-07-26",
-    "found_by": "several+name",
-    "span_text": "Size of the bench (judges): 1",
-    "answer": true,
-    "collides_with": [
-     "R-law-07-14",
-     "R-law-07-19",
-     "R-law-07-29"
-    ]
-   },
-   {
-    "paper": "LAW-07",
-    "fact": "R-law-07-26",
-    "found_by": "several+name",
-    "span_text": "Days of hearing (days): 1",
-    "answer": false,
-    "collides_with": [
-     "R-law-07-14",
-     "R-law-07-19",
-     "R-law-07-29"
-    ]
-   },
-   {
-    "paper": "LAW-07",
-    "fact": "R-law-07-29",
-    "found_by": "several+name",
-    "span_text": "Size of the bench (judges): 1",
-    "answer": false,
-    "collides_with": [
-     "R-law-07-14",
-     "R-law-07-19",
-     "R-law-07-26"
-    ]
-   },
-   {
-    "paper": "LAW-07",
-    "fact": "R-law-07-29",
-    "found_by": "several+name",
-    "span_text": "Days of hearing (days): 1",
-    "answer": true,
-    "collides_with": [
-     "R-law-07-14",
-     "R-law-07-19",
-     "R-law-07-26"
-    ]
-   },
-   {
-    "paper": "LAW-10",
-    "fact": "R-law-10-02",
-    "found_by": "several+name",
-    "span_text": "Length of hearing (days): 2",
-    "answer": true,
-    "collides_with": [
-     "R-law-10-14"
-    ]
-   },
-   {
-    "paper": "LAW-10",
-    "fact": "R-law-10-02",
-    "found_by": "several+name",
-    "span_text": "The Court of Appeal in Trumadu uses section 2 as a basis for its ruling on the lawful-basis question.",
-    "answer": false,
-    "collides_with": [
-     "R-law-10-14"
-    ]
-   },
-   {
-    "paper": "LAW-10",
-    "fact": "R-law-10-02",
-    "found_by": "several+name",
-    "span_text": "So is a reading that ties section 2 to the kind of processing, because the processing in Trumadu is clinical.",
-    "answer": false,
-    "collides_with": [
-     "R-law-10-14"
-    ]
-   },
-   {
-    "paper": "LAW-10",
-    "fact": "R-law-10-02",
-    "found_by": "several+name",
-    "span_text": "Trumadu draws on section 2 as well.",
-    "answer": false,
-    "collides_with": [
-     "R-law-10-14"
-    ]
-   },
-   {
-    "paper": "LAW-10",
-    "fact": "R-law-10-05",
-    "found_by": "several+name",
-    "span_text": "Length of hearing (days): 1",
-    "answer": true,
-    "collides_with": [
-     "R-law-10-08"
-    ]
-   },
-   {
-    "paper": "LAW-10",
-    "fact": "R-law-10-08",
-    "found_by": "several+name",
-    "span_text": "In Retron v. Nosor Media (Tetre Supreme Court, 2023), the Supreme Court uses the section 1 definition of personal data as a basis for its ruling on voice data used for content moderation.",
-    "answer": false,
-    "collides_with": [
-     "R-law-10-05"
-    ]
-   },
-   {
-    "paper": "LAW-10",
-    "fact": "R-law-10-08",
-    "found_by": "several+name",
-    "span_text": "Retron concerns voice data used for content moderation by a state broadcaster, and the court there relied on section 1 of the Tetre Data Privacy Act.",
-    "answer": false,
-    "collides_with": [
-     "R-law-10-05"
-    ]
-   },
-   {
-    "paper": "LAW-10",
-    "fact": "R-law-10-08",
-    "found_by": "several+name",
-    "span_text": "Length of hearing (days): 1",
-    "answer": true,
-    "collides_with": [
-     "R-law-10-05"
-    ]
-   },
-   {
-    "paper": "LAW-10",
-    "fact": "R-law-10-08",
-    "found_by": "several+name",
-    "span_text": "The Supreme Court in Retron, which concerned a state broadcaster's use of voice data for content moderation, uses section 1 as a basis for its ruling.",
-    "answer": false,
-    "collides_with": [
-     "R-law-10-05"
-    ]
-   },
-   {
-    "paper": "LAW-10",
-    "fact": "R-law-10-08",
-    "found_by": "several+name",
-    "span_text": "Taken together, the Supreme Court decisions in the set are Retron, Hapar, Pedim and Trabror, and in the last of these the court relies on section 1 for a national insurer's use of travel data in risk assessment.",
-    "answer": false,
-    "collides_with": [
-     "R-law-10-05"
-    ]
-   },
-   {
-    "paper": "LAW-10",
-    "fact": "R-law-10-08",
-    "found_by": "several+name",
-    "span_text": "The Supreme Court in Retron uses section 1 for voice data, and the two Court of Appeal decisions use section 2.",
-    "answer": false,
-    "collides_with": [
-     "R-law-10-05"
-    ]
-   },
-   {
-    "paper": "LAW-10",
-    "fact": "R-law-10-14",
-    "found_by": "several+name",
-    "span_text": "Length of hearing (days): 2",
-    "answer": true,
-    "collides_with": [
-     "R-law-10-02"
-    ]
-   },
-   {
-    "paper": "LAW-11",
-    "fact": "R-law-11-01",
-    "found_by": "several+name",
-    "span_text": "Size of bench (judges): 3",
-    "answer": true,
-    "collides_with": [
-     "R-law-11-13",
-     "R-law-11-24"
-    ]
-   },
-   {
-    "paper": "LAW-11",
-    "fact": "R-law-11-02",
-    "found_by": "several+name",
-    "span_text": "Stegrepor v. Hakruze Bank (Tetre District Court, 2025) relied on section 1 as the basis for its ruling on a bank's use of biometric data for transaction verification.",
-    "answer": false,
-    "collides_with": [
-     "R-law-11-17"
-    ]
-   },
-   {
-    "paper": "LAW-11",
-    "fact": "R-law-11-02",
-    "found_by": "several+name",
-    "span_text": "Stegrepor (Tetre District Court, 2025) takes section 1 as the basis for its ruling on a bank's use of biometric data for transaction verification.",
-    "answer": false,
-    "collides_with": [
-     "R-law-11-17"
-    ]
-   },
-   {
-    "paper": "LAW-11",
-    "fact": "R-law-11-02",
-    "found_by": "several+name",
-    "span_text": "The flexible label describes how Stegrepor acted toward section 1, not a stated test.",
-    "answer": false,
-    "collides_with": [
-     "R-law-11-17"
-    ]
-   },
-   {
-    "paper": "LAW-11",
-    "fact": "R-law-11-02",
-    "found_by": "several+name",
-    "span_text": "Costs order (EUR thousand): 1",
-    "answer": true,
-    "collides_with": [
-     "R-law-11-17"
-    ]
-   },
-   {
-    "paper": "LAW-11",
-    "fact": "R-law-11-02",
-    "found_by": "several+name",
-    "span_text": "Taken together with Stegrepor, Trostotham and Trabror, it shows how section 1 is used across the wider set.",
-    "answer": false,
-    "collides_with": [
-     "R-law-11-17"
-    ]
-   },
-   {
-    "paper": "LAW-11",
-    "fact": "R-law-11-04",
-    "found_by": "several+name",
-    "span_text": "Days of hearing (days): 7",
-    "answer": true,
-    "collides_with": [
-     "R-law-11-05",
-     "R-law-11-16"
-    ]
-   },
-   {
-    "paper": "LAW-11",
-    "fact": "R-law-11-05",
-    "found_by": "several+name",
-    "span_text": "Size of bench (judges): 7",
-    "answer": true,
-    "collides_with": [
-     "R-law-11-04",
-     "R-law-11-16"
-    ]
-   },
-   {
-    "paper": "LAW-11",
-    "fact": "R-law-11-08",
-    "found_by": "several+name",
-    "span_text": "Days of hearing (days): 2",
-    "answer": true,
-    "collides_with": [
-     "R-law-11-12"
-    ]
-   },
-   {
-    "paper": "LAW-11",
-    "fact": "R-law-11-09",
-    "found_by": "several+name",
-    "span_text": "Size of bench (judges): 5",
-    "answer": true,
-    "collides_with": [
-     "R-law-11-19",
-     "R-law-11-20",
-     "R-law-11-21"
-    ]
-   },
-   {
-    "paper": "LAW-11",
-    "fact": "R-law-11-12",
-    "found_by": "several+name",
-    "span_text": "Days of hearing (days): 2",
-    "answer": true,
-    "collides_with": [
-     "R-law-11-08"
-    ]
-   },
-   {
-    "paper": "LAW-11",
-    "fact": "R-law-11-13",
-    "found_by": "several+name",
-    "span_text": "Size of bench (judges): 3",
-    "answer": true,
-    "collides_with": [
-     "R-law-11-01",
-     "R-law-11-24"
-    ]
-   },
-   {
-    "paper": "LAW-11",
-    "fact": "R-law-11-16",
-    "found_by": "several+name",
-    "span_text": "Days of hearing (days): 7",
-    "answer": true,
-    "collides_with": [
-     "R-law-11-04",
-     "R-law-11-05"
-    ]
-   },
-   {
-    "paper": "LAW-11",
-    "fact": "R-law-11-17",
-    "found_by": "several+name",
-    "span_text": "Size of bench (judges): 1",
-    "answer": true,
-    "collides_with": [
-     "R-law-11-02"
-    ]
-   },
-   {
-    "paper": "LAW-11",
-    "fact": "R-law-11-19",
-    "found_by": "several+name",
-    "span_text": "Days of hearing (days): 5",
-    "answer": false,
-    "collides_with": [
-     "R-law-11-09",
-     "R-law-11-20",
-     "R-law-11-21"
-    ]
-   },
-   {
-    "paper": "LAW-11",
-    "fact": "R-law-11-19",
-    "found_by": "several+name",
-    "span_text": "Time to judgment (months): 5",
-    "answer": true,
-    "collides_with": [
-     "R-law-11-09",
-     "R-law-11-20",
-     "R-law-11-21"
-    ]
-   },
-   {
-    "paper": "LAW-11",
-    "fact": "R-law-11-20",
-    "found_by": "several+name",
-    "span_text": "Days of hearing (days): 5",
-    "answer": true,
-    "collides_with": [
-     "R-law-11-09",
-     "R-law-11-19",
-     "R-law-11-21"
-    ]
-   },
-   {
-    "paper": "LAW-11",
-    "fact": "R-law-11-20",
-    "found_by": "several+name",
-    "span_text": "Time to judgment (months): 5",
-    "answer": false,
-    "collides_with": [
-     "R-law-11-09",
-     "R-law-11-19",
-     "R-law-11-21"
-    ]
-   },
-   {
-    "paper": "LAW-11",
-    "fact": "R-law-11-21",
-    "found_by": "several+name",
-    "span_text": "Size of bench (judges): 5",
-    "answer": true,
-    "collides_with": [
-     "R-law-11-09",
-     "R-law-11-19",
-     "R-law-11-20"
-    ]
-   },
-   {
-    "paper": "LAW-11",
-    "fact": "R-law-11-24",
-    "found_by": "several+name",
-    "span_text": "Days of hearing (days): 3",
-    "answer": true,
-    "collides_with": [
-     "R-law-11-01",
-     "R-law-11-13"
-    ]
-   },
-   {
-    "paper": "LAW-14",
-    "fact": "R-law-14-04",
-    "found_by": "several+name",
-    "span_text": "Number of claimants (claimants): 3",
-    "answer": true,
-    "collides_with": [
-     "R-law-14-24"
-    ]
-   },
-   {
-    "paper": "LAW-14",
-    "fact": "R-law-14-24",
-    "found_by": "several+name",
-    "span_text": "Number of claimants (claimants): 3",
-    "answer": true,
-    "collides_with": [
-     "R-law-14-04"
-    ]
-   },
-   {
-    "paper": "LAW-15",
-    "fact": "R-law-15-03",
-    "found_by": "several+name",
-    "span_text": "Bench size (judges): 3",
-    "answer": true,
-    "collides_with": [
-     "R-law-15-12",
-     "R-law-15-18"
-    ]
-   },
-   {
-    "paper": "LAW-15",
-    "fact": "R-law-15-06",
-    "found_by": "several+name",
-    "span_text": "Bench size (judges): 5",
-    "answer": true,
-    "collides_with": [
-     "R-law-15-15"
-    ]
-   },
-   {
-    "paper": "LAW-15",
-    "fact": "R-law-15-12",
-    "found_by": "several+name",
-    "span_text": "Bench size (judges): 3",
-    "answer": true,
-    "collides_with": [
-     "R-law-15-03",
-     "R-law-15-18"
-    ]
-   },
-   {
-    "paper": "LAW-15",
-    "fact": "R-law-15-15",
-    "found_by": "several+name",
-    "span_text": "Bench size (judges): 5",
-    "answer": true,
-    "collides_with": [
-     "R-law-15-06"
-    ]
-   },
-   {
-    "paper": "LAW-15",
-    "fact": "R-law-15-18",
-    "found_by": "several+name",
-    "span_text": "Bench size (judges): 3",
-    "answer": true,
-    "collides_with": [
-     "R-law-15-03",
-     "R-law-15-12"
-    ]
-   },
-   {
-    "paper": "LAW-18",
-    "fact": "R-law-18-02",
-    "found_by": "several+name",
-    "span_text": "Gathana v. Kristur Media applies section 2 as one ground of its decision, and Medar v. Truvin Bank treats section 1 as a basis for its reasoning.",
-    "answer": false,
-    "collides_with": [
-     "R-law-18-05"
-    ]
-   },
-   {
-    "paper": "LAW-18",
-    "fact": "R-law-18-02",
-    "found_by": "several+name",
-    "span_text": "Gathana v. Kristur Media (Tetre Court of Appeal, 2022), which concerns a podcast network's use of listener data, invokes section 1 of the Tetre Data Privacy Act as one of the grounds of its ruling.",
-    "answer": false,
-    "collides_with": [
-     "R-law-18-05"
-    ]
-   },
-   {
-    "paper": "LAW-18",
-    "fact": "R-law-18-02",
-    "found_by": "several+name",
-    "span_text": "Claimant count (claimants): 1",
-    "answer": true,
-    "collides_with": [
-     "R-law-18-05"
-    ]
-   },
-   {
-    "paper": "LAW-18",
-    "fact": "R-law-18-05",
-    "found_by": "several+name",
-    "span_text": "Gathana v. Kristur Media applies section 2 as one ground of its decision, and Medar v. Truvin Bank treats section 1 as a basis for its reasoning.",
-    "answer": false,
-    "collides_with": [
-     "R-law-18-02"
-    ]
-   },
-   {
-    "paper": "LAW-18",
-    "fact": "R-law-18-05",
-    "found_by": "several+name",
-    "span_text": "Length of hearing (days): 1",
-    "answer": true,
-    "collides_with": [
-     "R-law-18-02"
-    ]
-   },
-   {
-    "paper": "LAW-18",
-    "fact": "R-law-18-05",
-    "found_by": "several+name",
-    "span_text": "Medar bases part of its reasoning on the definition of personal data in section 1.",
-    "answer": false,
-    "collides_with": [
-     "R-law-18-02"
-    ]
-   },
-   {
-    "paper": "LAW-18",
-    "fact": "R-law-18-10",
-    "found_by": "several+name",
-    "span_text": "Claimant count (claimants): 7",
-    "answer": true,
-    "collides_with": [
-     "R-law-18-14"
-    ]
-   },
-   {
-    "paper": "LAW-18",
-    "fact": "R-law-18-14",
-    "found_by": "several+name",
-    "span_text": "Claimant count (claimants): 7",
-    "answer": true,
-    "collides_with": [
-     "R-law-18-10"
-    ]
-   },
-   {
-    "paper": "LAW-23",
-    "fact": "R-law-23-01",
-    "found_by": "several+name",
-    "span_text": "Days of hearing (days): 3",
-    "answer": true,
-    "collides_with": [
-     "R-law-23-06"
-    ]
-   },
-   {
-    "paper": "LAW-23",
-    "fact": "R-law-23-03",
-    "found_by": "several+name",
-    "span_text": "Its central comparison pairs Gothukur v. Didota Insurance (Tetre District Court, 2018), which relied on section 1 to assess the scope of social media monitoring, with Brufegro v. Zogrus Media (Tetre District Court, 2012), which relied on section 2 to permit personalized ads.",
-    "answer": false,
-    "collides_with": [
-     "R-law-23-10"
-    ]
-   },
-   {
-    "paper": "LAW-23",
-    "fact": "R-law-23-03",
-    "found_by": "several+name",
-    "span_text": "Number of claimants (claimants): 1",
-    "answer": true,
-    "collides_with": [
-     "R-law-23-10"
-    ]
-   },
-   {
-    "paper": "LAW-23",
-    "fact": "R-law-23-03",
-    "found_by": "several+name",
-    "span_text": "In Gothukur v. Didota Insurance (Tetre District Court, 2018), an insurer accessed social media posts to assess claims, and the court relied on section 1 of the Tetre Data Privacy Act, the definition of personal data, to assess the scope of social media monitoring.",
-    "answer": false,
-    "collides_with": [
-     "R-law-23-10"
-    ]
-   },
-   {
-    "paper": "LAW-23",
-    "fact": "R-law-23-03",
-    "found_by": "several+name",
-    "span_text": "Brufegro v. Zogrus Media relied on section 2 of the Tetre Data Privacy Act to permit personalized ads, and Gothukur v. Didota Insurance relied on section 1 of that Act to measure how far social media monitoring extends.",
-    "answer": false,
-    "collides_with": [
-     "R-law-23-10"
-    ]
-   },
-   {
-    "paper": "LAW-23",
-    "fact": "R-law-23-03",
-    "found_by": "several+name",
-    "span_text": "Each decision also engages the other provision: Brufegro draws on section 1 and Gothukur on section 2.",
-    "answer": false,
-    "collides_with": [
-     "R-law-23-10"
-    ]
-   },
-   {
-    "paper": "LAW-23",
-    "fact": "R-law-23-04",
-    "found_by": "several+name",
-    "span_text": "Days of hearing (days): 9",
-    "answer": true,
-    "collides_with": [
-     "R-law-23-07"
-    ]
-   },
-   {
-    "paper": "LAW-23",
-    "fact": "R-law-23-06",
-    "found_by": "several+name",
-    "span_text": "Number of claimants (claimants): 3",
-    "answer": true,
-    "collides_with": [
-     "R-law-23-01"
-    ]
-   },
-   {
-    "paper": "LAW-23",
-    "fact": "R-law-23-07",
-    "found_by": "several+name",
-    "span_text": "Days of hearing (days): 9",
-    "answer": true,
-    "collides_with": [
-     "R-law-23-04"
-    ]
-   },
-   {
-    "paper": "LAW-23",
-    "fact": "R-law-23-10",
-    "found_by": "several+name",
-    "span_text": "Days of hearing (days): 1",
-    "answer": true,
-    "collides_with": [
-     "R-law-23-03"
-    ]
-   },
-   {
-    "paper": "LAW-27",
-    "fact": "R-law-27-14",
-    "found_by": "several+name",
-    "span_text": "Brufegro v. Zogrus Media (Tetre District Court, 2012) relied on section 1 for a news site's use of reader data for personalised advertising, a use outside both sectors and therefore a contrast with the health and credit findings.",
-    "answer": false,
-    "collides_with": [
-     "R-law-27-18",
-     "R-law-27-19",
-     "R-law-27-21"
-    ]
-   },
-   {
-    "paper": "LAW-27",
-    "fact": "R-law-27-18",
-    "found_by": "several+name",
-    "span_text": "Lolahan v. Rikroben Health (Tetre District Court, 2011) relied on section 1 in a dispute over a hospital's use of patient data for internal research.",
-    "answer": false,
-    "collides_with": [
-     "R-law-27-14",
-     "R-law-27-19",
-     "R-law-27-21"
-    ]
-   },
-   {
-    "paper": "LAW-27",
-    "fact": "R-law-27-19",
-    "found_by": "several+name",
-    "span_text": "Lolahan v. Rikroben Health (Tetre District Court, 2011) relied on section 1 in a dispute over a hospital's use of patient data for internal research.",
-    "answer": false,
-    "collides_with": [
-     "R-law-27-14",
-     "R-law-27-18",
-     "R-law-27-21"
-    ]
-   },
-   {
-    "paper": "LAW-31",
-    "fact": "R-law-31-03",
-    "found_by": "several+name",
-    "span_text": "Hearing days (days): 6",
-    "answer": true,
-    "collides_with": [
-     "R-law-31-23"
-    ]
-   },
-   {
-    "paper": "LAW-31",
-    "fact": "R-law-31-10",
-    "found_by": "several+name",
-    "span_text": "Duration of proceedings (months): 24",
-    "answer": true,
-    "collides_with": [
-     "R-law-31-25"
-    ]
-   },
-   {
-    "paper": "LAW-31",
-    "fact": "R-law-31-18",
-    "found_by": "several+name",
-    "span_text": "Hearing days (days): 4",
-    "answer": true,
-    "collides_with": [
-     "R-law-31-28"
-    ]
-   },
-   {
-    "paper": "LAW-31",
-    "fact": "R-law-31-23",
-    "found_by": "several+name",
-    "span_text": "Hearing days (days): 6",
-    "answer": true,
-    "collides_with": [
-     "R-law-31-03"
-    ]
-   },
-   {
-    "paper": "LAW-31",
-    "fact": "R-law-31-25",
-    "found_by": "several+name",
-    "span_text": "Duration of proceedings (months): 24",
-    "answer": true,
-    "collides_with": [
-     "R-law-31-10"
-    ]
-   },
-   {
-    "paper": "LAW-31",
-    "fact": "R-law-31-28",
-    "found_by": "several+name",
-    "span_text": "Hearing days (days): 4",
-    "answer": true,
-    "collides_with": [
-     "R-law-31-18"
-    ]
-   },
-   {
-    "paper": "LAW-35",
-    "fact": "R-law-35-01",
-    "found_by": "several+name",
-    "span_text": "Fogol v. Kufen Health and Lofilom v. Rizal Media each had 7 hearing days, while Drabren v. Borel Bank and Drudetos v. Grostum Bank each had 1.",
-    "answer": true,
-    "collides_with": [
-     "R-law-35-06",
-     "R-law-35-19",
-     "R-law-35-23",
-     "R-law-35-24"
-    ]
-   },
-   {
-    "paper": "LAW-35",
-    "fact": "R-law-35-02",
-    "found_by": "several+name",
-    "span_text": "The District Court rulings took 15 months in Fogol v. Kufen Health, 20 months in Drabren v. Borel Bank, 32 months in Sadepo v. Rubrothes Bank and 15 months in Drudetos v. Grostum Bank.",
-    "answer": true,
-    "collides_with": [
-     "R-law-35-27"
-    ]
-   },
-   {
-    "paper": "LAW-35",
-    "fact": "R-law-35-06",
-    "found_by": "several+name",
-    "span_text": "Fogol v. Kufen Health and Lofilom v. Rizal Media each had 7 hearing days, while Drabren v. Borel Bank and Drudetos v. Grostum Bank each had 1.",
-    "answer": true,
-    "collides_with": [
-     "R-law-35-01",
-     "R-law-35-19",
-     "R-law-35-23",
-     "R-law-35-24"
-    ]
-   },
-   {
-    "paper": "LAW-35",
-    "fact": "R-law-35-13",
-    "found_by": "several+name",
-    "span_text": "Sunen v. Thegom Health (Tetre Court of Appeal, 2011) relies on section 1, the provision that defines personal data.",
-    "answer": false,
-    "collides_with": [
-     "R-law-35-16",
-     "R-law-35-26"
-    ]
-   },
-   {
-    "paper": "LAW-35",
-    "fact": "R-law-35-13",
-    "found_by": "several+name",
-    "span_text": "The following parts examine the evidence on section 2 through the pairing of Sunen v. Thegom Health and Drabren v. Borel Bank, then the decisions that rely on section 1, then Sadepo v. Rubrothes Bank and the decisions that rely on it.",
-    "answer": false,
-    "collides_with": [
-     "R-law-35-16",
-     "R-law-35-26"
-    ]
-   },
-   {
-    "paper": "LAW-35",
-    "fact": "R-law-35-13",
-    "found_by": "several+name",
-    "span_text": "The point on which Sunen v. Thegom Health bears on section 1 is taken up in the Sadepo part, where it is set beside the banking rulings.",
-    "answer": false,
-    "collides_with": [
-     "R-law-35-16",
-     "R-law-35-26"
-    ]
-   },
-   {
-    "paper": "LAW-35",
-    "fact": "R-law-35-13",
-    "found_by": "several+name",
-    "span_text": "Sunen v. Thegom Health (Tetre Court of Appeal, 2011) relies on section 1 of the Tetre Data Privacy Act, and that reliance is the point on which the health line turns.",
-    "answer": false,
-    "collides_with": [
-     "R-law-35-16",
-     "R-law-35-26"
-    ]
-   },
-   {
-    "paper": "LAW-35",
-    "fact": "R-law-35-14",
-    "found_by": "several+name",
-    "span_text": "Sadepo v. Rubrothes Bank (Tetre District Court, 2010) concerns a bank that retained customer data after account closure, a case with 3 hearing days, 32 months, 7 claimants, 7 judges and 640 EUR thousand in damages, which the appellate court in Sunen v. Thegom Health distinguishes on the ground that its facts differ, so the distinction is open to the same test as the one applied to Drabren.",
-    "answer": false,
-    "collides_with": [
-     "R-law-35-21",
-     "R-law-35-29"
-    ]
-   },
-   {
-    "paper": "LAW-35",
-    "fact": "R-law-35-16",
-    "found_by": "several+name",
-    "span_text": "The following parts examine the evidence on section 2 through the pairing of Sunen v. Thegom Health and Drabren v. Borel Bank, then the decisions that rely on section 1, then Sadepo v. Rubrothes Bank and the decisions that rely on it.",
-    "answer": false,
-    "collides_with": [
-     "R-law-35-13",
-     "R-law-35-26"
-    ]
-   },
-   {
-    "paper": "LAW-35",
-    "fact": "R-law-35-16",
-    "found_by": "several+name",
-    "span_text": "Fogol v. Kufen Health and Lofilom v. Rizal Media each had 7 hearing days, while Drabren v. Borel Bank and Drudetos v. Grostum Bank each had 1.",
-    "answer": true,
-    "collides_with": [
-     "R-law-35-13",
-     "R-law-35-26"
-    ]
-   },
-   {
-    "paper": "LAW-35",
-    "fact": "R-law-35-19",
-    "found_by": "several+name",
-    "span_text": "Fogol v. Kufen Health and Lofilom v. Rizal Media each had 7 hearing days, while Drabren v. Borel Bank and Drudetos v. Grostum Bank each had 1.",
-    "answer": false,
-    "collides_with": [
-     "R-law-35-01",
-     "R-law-35-06",
-     "R-law-35-23",
-     "R-law-35-24"
-    ]
-   },
-   {
-    "paper": "LAW-35",
-    "fact": "R-law-35-19",
-    "found_by": "several+name",
-    "span_text": "Sadepo v. Rubrothes Bank (Tetre District Court, 2010) concerns a bank that retained customer data after account closure, a case with 3 hearing days, 32 months, 7 claimants, 7 judges and 640 EUR thousand in damages, which the appellate court in Sunen v. Thegom Health distinguishes on the ground that its facts differ, so the distinction is open to the same test as the one applied to Drabren.",
-    "answer": false,
-    "collides_with": [
-     "R-law-35-01",
-     "R-law-35-06",
-     "R-law-35-23",
-     "R-law-35-24"
-    ]
-   },
-   {
-    "paper": "LAW-35",
-    "fact": "R-law-35-21",
-    "found_by": "several+name",
-    "span_text": "Sadepo v. Rubrothes Bank (Tetre District Court, 2010) concerns a bank that retained customer data after account closure, a case with 3 hearing days, 32 months, 7 claimants, 7 judges and 640 EUR thousand in damages, which the appellate court in Sunen v. Thegom Health distinguishes on the ground that its facts differ, so the distinction is open to the same test as the one applied to Drabren.",
-    "answer": true,
-    "collides_with": [
-     "R-law-35-14",
-     "R-law-35-29"
-    ]
-   },
-   {
-    "paper": "LAW-35",
-    "fact": "R-law-35-23",
-    "found_by": "several+name",
-    "span_text": "Sadepo v. Rubrothes Bank (Tetre District Court, 2010) concerns a bank that retained customer data after account closure, a case with 3 hearing days, 32 months, 7 claimants, 7 judges and 640 EUR thousand in damages, which the appellate court in Sunen v. Thegom Health distinguishes on the ground that its facts differ, so the distinction is open to the same test as the one applied to Drabren.",
-    "answer": true,
-    "collides_with": [
-     "R-law-35-01",
-     "R-law-35-06",
-     "R-law-35-19",
-     "R-law-35-24"
-    ]
-   },
-   {
-    "paper": "LAW-35",
-    "fact": "R-law-35-24",
-    "found_by": "several+name",
-    "span_text": "Sadepo v. Rubrothes Bank (Tetre District Court, 2010) concerns a bank that retained customer data after account closure, a case with 3 hearing days, 32 months, 7 claimants, 7 judges and 640 EUR thousand in damages, which the appellate court in Sunen v. Thegom Health distinguishes on the ground that its facts differ, so the distinction is open to the same test as the one applied to Drabren.",
-    "answer": true,
-    "collides_with": [
-     "R-law-35-01",
-     "R-law-35-06",
-     "R-law-35-19",
-     "R-law-35-23"
-    ]
-   },
-   {
-    "paper": "LAW-35",
-    "fact": "R-law-35-26",
-    "found_by": "several+name",
-    "span_text": "Fogol v. Kufen Health and Lofilom v. Rizal Media each had 7 hearing days, while Drabren v. Borel Bank and Drudetos v. Grostum Bank each had 1.",
-    "answer": true,
-    "collides_with": [
-     "R-law-35-13",
-     "R-law-35-16"
-    ]
-   },
-   {
-    "paper": "LAW-35",
-    "fact": "R-law-35-27",
-    "found_by": "several+name",
-    "span_text": "The District Court rulings took 15 months in Fogol v. Kufen Health, 20 months in Drabren v. Borel Bank, 32 months in Sadepo v. Rubrothes Bank and 15 months in Drudetos v. Grostum Bank.",
-    "answer": true,
-    "collides_with": [
-     "R-law-35-02"
-    ]
-   },
-   {
-    "paper": "LAW-36",
-    "fact": "R-law-36-02",
-    "found_by": "several+name",
-    "span_text": "Number of claimants (claimants): 6",
-    "answer": true,
-    "collides_with": [
-     "R-law-36-06",
-     "R-law-36-07",
-     "R-law-36-12"
-    ]
-   },
-   {
-    "paper": "LAW-36",
-    "fact": "R-law-36-12",
-    "found_by": "several+name",
-    "span_text": "Number of claimants (claimants): 6",
-    "answer": true,
-    "collides_with": [
-     "R-law-36-02",
-     "R-law-36-06",
-     "R-law-36-07"
-    ]
-   },
-   {
-    "paper": "LAW-38",
-    "fact": "R-law-38-02",
-    "found_by": "several+name",
-    "span_text": "In the 2019 Tetre Supreme Court decision in Hapar v. Brapil Insurance, which concerned an insurer's use of tax data for premium calculation, the court's ruling draws on section 1 as one of its grounds.",
-    "answer": false,
-    "collides_with": [
-     "R-law-38-04",
-     "R-law-38-06"
-    ]
-   },
-   {
-    "paper": "LAW-38",
-    "fact": "R-law-38-02",
-    "found_by": "several+name",
-    "span_text": "Judges sitting (judges): 1",
-    "answer": true,
-    "collides_with": [
-     "R-law-38-04",
-     "R-law-38-06"
-    ]
-   },
-   {
-    "paper": "LAW-38",
-    "fact": "R-law-38-02",
-    "found_by": "several+name",
-    "span_text": "Hapar therefore draws on all three provisions read here: section 1 for scope, section 2 for the lawful basis and section 3 for erasure.",
-    "answer": false,
-    "collides_with": [
-     "R-law-38-04",
-     "R-law-38-06"
-    ]
-   },
-   {
-    "paper": "LAW-38",
-    "fact": "R-law-38-04",
-    "found_by": "several+name",
-    "span_text": "Budrem draws on section 1 as one of its grounds, and the comment places that reliance beside the tax-data decision.",
-    "answer": false,
-    "collides_with": [
-     "R-law-38-02",
-     "R-law-38-06"
-    ]
-   },
-   {
-    "paper": "LAW-38",
-    "fact": "R-law-38-04",
-    "found_by": "several+name",
-    "span_text": "Judges sitting (judges): 1",
-    "answer": true,
-    "collides_with": [
-     "R-law-38-02",
-     "R-law-38-06"
-    ]
-   },
-   {
-    "paper": "LAW-38",
-    "fact": "R-law-38-04",
-    "found_by": "several+name",
-    "span_text": "The Court of Appeal decision in Budrem sits below the two Tetre Supreme Court decisions, so it does not bind either of them, and the comment reads its reliance on section 1 with that position in mind.",
-    "answer": false,
-    "collides_with": [
-     "R-law-38-02",
-     "R-law-38-06"
-    ]
-   },
-   {
-    "paper": "LAW-38",
-    "fact": "R-law-38-06",
-    "found_by": "several+name",
-    "span_text": "Judges sitting (judges): 1",
-    "answer": true,
-    "collides_with": [
-     "R-law-38-02",
-     "R-law-38-04"
-    ]
-   },
-   {
-    "paper": "LAW-41",
-    "fact": "R-law-41-03",
-    "found_by": "several+name",
-    "span_text": "Claimant count (claimants): 11",
-    "answer": true,
-    "collides_with": [
-     "R-law-41-06"
-    ]
-   },
-   {
-    "paper": "LAW-41",
-    "fact": "R-law-41-06",
-    "found_by": "several+name",
-    "span_text": "Claimant count (claimants): 11",
-    "answer": true,
-    "collides_with": [
-     "R-law-41-03"
-    ]
-   },
-   {
-    "paper": "LAW-44",
-    "fact": "R-law-44-02",
-    "found_by": "several+name",
-    "span_text": "Zothopar had 5 judges sitting, a hearing of 3 days, 22 pages and 24 months to judgment.",
-    "answer": true,
-    "collides_with": [
-     "R-law-44-17"
-    ]
-   },
-   {
-    "paper": "LAW-44",
-    "fact": "R-law-44-03",
-    "found_by": "several+name",
-    "span_text": "Among the four Court of Appeal decisions, the Lofilom hearing runs 7 days, against 3 days in Zothopar, 4 days in Drusethis and 4 days in Setrisas.",
-    "answer": true,
-    "collides_with": [
-     "R-law-44-13",
-     "R-law-44-22",
-     "R-law-44-27"
-    ]
-   },
-   {
-    "paper": "LAW-44",
-    "fact": "R-law-44-03",
-    "found_by": "several+name",
-    "span_text": "Zothopar had 5 judges sitting, a hearing of 3 days, 22 pages and 24 months to judgment.",
-    "answer": true,
-    "collides_with": [
-     "R-law-44-13",
-     "R-law-44-22",
-     "R-law-44-27"
-    ]
-   },
-   {
-    "paper": "LAW-44",
-    "fact": "R-law-44-07",
-    "found_by": "several+name",
-    "span_text": "Among the four Court of Appeal decisions, the Lofilom hearing runs 7 days, against 3 days in Zothopar, 4 days in Drusethis and 4 days in Setrisas.",
-    "answer": false,
-    "collides_with": [
-     "R-law-44-12",
-     "R-law-44-18"
-    ]
-   },
-   {
-    "paper": "LAW-44",
-    "fact": "R-law-44-07",
-    "found_by": "several+name",
-    "span_text": "Drusethis had 7 judges sitting, a hearing of 4 days, 123 pages and 31 months to judgment.",
-    "answer": true,
-    "collides_with": [
-     "R-law-44-12",
-     "R-law-44-18"
-    ]
-   },
-   {
-    "paper": "LAW-44",
-    "fact": "R-law-44-08",
-    "found_by": "several+name",
-    "span_text": "Among the four Court of Appeal decisions, the Lofilom hearing runs 7 days, against 3 days in Zothopar, 4 days in Drusethis and 4 days in Setrisas.",
-    "answer": true,
-    "collides_with": [
-     "R-law-44-28"
-    ]
-   },
-   {
-    "paper": "LAW-44",
-    "fact": "R-law-44-08",
-    "found_by": "several+name",
-    "span_text": "Drusethis had 7 judges sitting, a hearing of 4 days, 123 pages and 31 months to judgment.",
-    "answer": true,
-    "collides_with": [
-     "R-law-44-28"
-    ]
-   },
-   {
-    "paper": "LAW-44",
-    "fact": "R-law-44-18",
-    "found_by": "several+name",
-    "span_text": "Among the four Court of Appeal decisions, the Lofilom hearing runs 7 days, against 3 days in Zothopar, 4 days in Drusethis and 4 days in Setrisas.",
-    "answer": true,
-    "collides_with": [
-     "R-law-44-07",
-     "R-law-44-12"
-    ]
-   },
-   {
-    "paper": "LAW-44",
-    "fact": "R-law-44-27",
-    "found_by": "several+name",
-    "span_text": "Among the four Court of Appeal decisions, the Lofilom hearing runs 7 days, against 3 days in Zothopar, 4 days in Drusethis and 4 days in Setrisas.",
-    "answer": false,
-    "collides_with": [
-     "R-law-44-03",
-     "R-law-44-13",
-     "R-law-44-22"
-    ]
-   },
-   {
-    "paper": "LAW-44",
-    "fact": "R-law-44-28",
-    "found_by": "several+name",
-    "span_text": "Among the four Court of Appeal decisions, the Lofilom hearing runs 7 days, against 3 days in Zothopar, 4 days in Drusethis and 4 days in Setrisas.",
-    "answer": true,
-    "collides_with": [
-     "R-law-44-08"
-    ]
-   },
-   {
-    "paper": "LAW-48",
-    "fact": "R-law-48-05",
-    "found_by": "several+name",
-    "span_text": "Table 1 shows that the Thome decision differs from the other two in bench composition.",
-    "answer": false,
-    "collides_with": [
-     "R-law-48-02"
-    ]
-   },
-   {
-    "paper": "v2-LAW-49",
-    "fact": "v2-R-law-05-04",
-    "found_by": "several+name",
-    "span_text": "Hearing days (days): 2",
-    "answer": true,
-    "collides_with": [
-     "v2-R-law-05-08"
-    ]
-   },
-   {
-    "paper": "v2-LAW-49",
-    "fact": "v2-R-law-05-08",
-    "found_by": "several+name",
-    "span_text": "Hearing days (days): 2",
-    "answer": true,
-    "collides_with": [
-     "v2-R-law-05-04"
-    ]
-   },
-   {
-    "paper": "v3-LAW-52",
-    "fact": "v3-R-law-02-06",
-    "found_by": "several+name",
-    "span_text": "Judges sitting (judges): 3",
-    "answer": true,
-    "collides_with": [
-     "v3-R-law-02-14"
-    ]
-   },
-   {
-    "paper": "v3-LAW-52",
-    "fact": "v3-R-law-02-10",
-    "found_by": "several+name",
-    "span_text": "Judges sitting (judges): 5",
-    "answer": true,
-    "collides_with": [
-     "v3-R-law-02-02",
-     "v3-R-law-02-03"
-    ]
-   },
-   {
-    "paper": "v3-LAW-52",
-    "fact": "v3-R-law-02-14",
-    "found_by": "several+name",
-    "span_text": "Judges sitting (judges): 3",
-    "answer": true,
-    "collides_with": [
-     "v3-R-law-02-06"
-    ]
+  "collision_spans": [],
+  "rejected": []
+ },
+ "audit_before_after": {
+  "collision": {
+   "items": 131,
+   "judged_wrong": 46,
+   "judged_right": 85,
+   "before": {
+    "errors": 46,
+    "n": 131,
+    "rate": 0.3511,
+    "ci95_exact": [
+     0.2698,
+     0.4394
+    ]
+   },
+   "after": {
+    "errors": 0,
+    "n": 131,
+    "rate": 0.0,
+    "ci95_exact": [
+     0.0,
+     0.0278
+    ]
+   },
+   "wrong_still_placed_by": {},
+   "right_kept": 66,
+   "right_lost": 19,
+   "right_kept_by": {
+    "verifier": 66
    }
-  ],
-  "rejected": [
-   {
-    "paper": "LAW-07",
-    "fact": "R-law-07-01",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-07-03",
-     "R-law-07-09",
-     "R-law-07-11",
-     "R-law-07-21"
-    ],
-    "text": "Thalul v. Loritom Systems: size of the bench = 3 judges",
-    "span_text": "Number of claimants (claimants): 3",
-    "passage": "Decision: Thalul v. Loritom Systems; Number of claimants (claimants): 3"
+  },
+  "several_name_random": {
+   "items": 52,
+   "judged_wrong": 7,
+   "judged_right": 45,
+   "before": {
+    "errors": 7,
+    "n": 52,
+    "rate": 0.1346,
+    "ci95_exact": [
+     0.0559,
+     0.2579
+    ]
    },
-   {
-    "paper": "LAW-07",
-    "fact": "R-law-07-03",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-07-01",
-     "R-law-07-09",
-     "R-law-07-11",
-     "R-law-07-21"
-    ],
-    "text": "Thalul v. Loritom Systems: number of claimants = 3 claimants",
-    "span_text": "Size of the bench (judges): 3",
-    "passage": "Decision: Thalul v. Loritom Systems; Size of the bench (judges): 3"
+   "after": {
+    "errors": 0,
+    "n": 52,
+    "rate": 0.0,
+    "ci95_exact": [
+     0.0,
+     0.0685
+    ]
    },
-   {
-    "paper": "LAW-07",
-    "fact": "R-law-07-06",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-07-04",
-     "R-law-07-08",
-     "R-law-07-16"
-    ],
-    "text": "Sadepo v. Rubrothes Bank: size of the bench = 7 judges",
-    "span_text": "Number of claimants (claimants): 7",
-    "passage": "Decision: Sadepo v. Rubrothes Bank; Number of claimants (claimants): 7"
-   },
-   {
-    "paper": "LAW-07",
-    "fact": "R-law-07-08",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-07-04",
-     "R-law-07-06",
-     "R-law-07-16"
-    ],
-    "text": "Sadepo v. Rubrothes Bank: number of claimants = 7 claimants",
-    "span_text": "Size of the bench (judges): 7",
-    "passage": "Decision: Sadepo v. Rubrothes Bank; Size of the bench (judges): 7"
-   },
-   {
-    "paper": "LAW-07",
-    "fact": "R-law-07-26",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-07-14",
-     "R-law-07-19",
-     "R-law-07-29"
-    ],
-    "text": "Lolahan v. Rikroben Health: size of the bench = 1 judges",
-    "span_text": "Days of hearing (days): 1",
-    "passage": "Decision: Lolahan v. Rikroben Health; Days of hearing (days): 1"
-   },
-   {
-    "paper": "LAW-07",
-    "fact": "R-law-07-29",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-07-14",
-     "R-law-07-19",
-     "R-law-07-26"
-    ],
-    "text": "Lolahan v. Rikroben Health: days of hearing = 1 days",
-    "span_text": "Size of the bench (judges): 1",
-    "passage": "Decision: Lolahan v. Rikroben Health; Size of the bench (judges): 1"
-   },
-   {
-    "paper": "LAW-10",
-    "fact": "R-law-10-02",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-10-14"
-    ],
-    "text": "Trumadu v. Zetruhal Health: length of the hearing = 2 days",
-    "span_text": "So is a reading that ties section 2 to the kind of processing, because the processing in Trumadu is clinical.",
-    "passage": "So is a reading that ties section 2 to the kind of processing, because the processing in Trumadu is clinical."
-   },
-   {
-    "paper": "LAW-10",
-    "fact": "R-law-10-02",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-10-14"
-    ],
-    "text": "Trumadu v. Zetruhal Health: length of the hearing = 2 days",
-    "span_text": "The Court of Appeal in Trumadu uses section 2 as a basis for its ruling on the lawful-basis question.",
-    "passage": "The Court of Appeal in Trumadu uses section 2 as a basis for its ruling on the lawful-basis question."
-   },
-   {
-    "paper": "LAW-10",
-    "fact": "R-law-10-02",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-10-14"
-    ],
-    "text": "Trumadu v. Zetruhal Health: length of the hearing = 2 days",
-    "span_text": "Trumadu draws on section 2 as well.",
-    "passage": "Trumadu draws on section 2 as well."
-   },
-   {
-    "paper": "LAW-10",
-    "fact": "R-law-10-08",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-10-05"
-    ],
-    "text": "Retron v. Nosor Media: length of the hearing = 1 days",
-    "span_text": "In Retron v. Nosor Media (Tetre Supreme Court, 2023), the Supreme Court uses the section 1 definition of personal data as a basis for its ruling on voice data used for content moderation.",
-    "passage": "In Retron v. Nosor Media (Tetre Supreme Court, 2023), the Supreme Court uses the section 1 definition of personal data as a basis for its ruling on voice data used for content moderation."
-   },
-   {
-    "paper": "LAW-10",
-    "fact": "R-law-10-08",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-10-05"
-    ],
-    "text": "Retron v. Nosor Media: length of the hearing = 1 days",
-    "span_text": "Retron concerns voice data used for content moderation by a state broadcaster, and the court there relied on section 1 of the Tetre Data Privacy Act.",
-    "passage": "Retron concerns voice data used for content moderation by a state broadcaster, and the court there relied on section 1 of the Tetre Data Privacy Act."
-   },
-   {
-    "paper": "LAW-10",
-    "fact": "R-law-10-08",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-10-05"
-    ],
-    "text": "Retron v. Nosor Media: length of the hearing = 1 days",
-    "span_text": "Taken together, the Supreme Court decisions in the set are Retron, Hapar, Pedim and Trabror, and in the last of these the court relies on section 1 for a national insurer's use of travel data in risk assessment.",
-    "passage": "Taken together, the Supreme Court decisions in the set are Retron, Hapar, Pedim and Trabror, and in the last of these the court relies on section 1 for a national insurer's use of travel data in risk assessment."
-   },
-   {
-    "paper": "LAW-10",
-    "fact": "R-law-10-08",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-10-05"
-    ],
-    "text": "Retron v. Nosor Media: length of the hearing = 1 days",
-    "span_text": "The Supreme Court in Retron uses section 1 for voice data, and the two Court of Appeal decisions use section 2.",
-    "passage": "The Supreme Court in Retron uses section 1 for voice data, and the two Court of Appeal decisions use section 2."
-   },
-   {
-    "paper": "LAW-10",
-    "fact": "R-law-10-08",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-10-05"
-    ],
-    "text": "Retron v. Nosor Media: length of the hearing = 1 days",
-    "span_text": "The Supreme Court in Retron, which concerned a state broadcaster's use of voice data for content moderation, uses section 1 as a basis for its ruling.",
-    "passage": "The Supreme Court in Retron, which concerned a state broadcaster's use of voice data for content moderation, uses section 1 as a basis for its ruling."
-   },
-   {
-    "paper": "LAW-11",
-    "fact": "R-law-11-02",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-11-17"
-    ],
-    "text": "Stegrepor v. Hakruze Bank: costs order = 1 EUR thousand",
-    "span_text": "Stegrepor (Tetre District Court, 2025) takes section 1 as the basis for its ruling on a bank's use of biometric data for transaction verification.",
-    "passage": "Stegrepor (Tetre District Court, 2025) takes section 1 as the basis for its ruling on a bank's use of biometric data for transaction verification."
-   },
-   {
-    "paper": "LAW-11",
-    "fact": "R-law-11-02",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-11-17"
-    ],
-    "text": "Stegrepor v. Hakruze Bank: costs order = 1 EUR thousand",
-    "span_text": "Stegrepor v. Hakruze Bank (Tetre District Court, 2025) relied on section 1 as the basis for its ruling on a bank's use of biometric data for transaction verification.",
-    "passage": "Stegrepor v. Hakruze Bank (Tetre District Court, 2025) relied on section 1 as the basis for its ruling on a bank's use of biometric data for transaction verification."
-   },
-   {
-    "paper": "LAW-11",
-    "fact": "R-law-11-02",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-11-17"
-    ],
-    "text": "Stegrepor v. Hakruze Bank: costs order = 1 EUR thousand",
-    "span_text": "Taken together with Stegrepor, Trostotham and Trabror, it shows how section 1 is used across the wider set.",
-    "passage": "Taken together with Stegrepor, Trostotham and Trabror, it shows how section 1 is used across the wider set."
-   },
-   {
-    "paper": "LAW-11",
-    "fact": "R-law-11-02",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-11-17"
-    ],
-    "text": "Stegrepor v. Hakruze Bank: costs order = 1 EUR thousand",
-    "span_text": "The flexible label describes how Stegrepor acted toward section 1, not a stated test.",
-    "passage": "The flexible label describes how Stegrepor acted toward section 1, not a stated test."
-   },
-   {
-    "paper": "LAW-11",
-    "fact": "R-law-11-19",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-11-09",
-     "R-law-11-20",
-     "R-law-11-21"
-    ],
-    "text": "Mizun v. Manostal Health: time to judgment = 5 months",
-    "span_text": "Days of hearing (days): 5",
-    "passage": "Decision: Mizun v. Manostal Health; Days of hearing (days): 5"
-   },
-   {
-    "paper": "LAW-11",
-    "fact": "R-law-11-20",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-11-09",
-     "R-law-11-19",
-     "R-law-11-21"
-    ],
-    "text": "Mizun v. Manostal Health: days of hearing = 5 days",
-    "span_text": "Time to judgment (months): 5",
-    "passage": "Decision: Mizun v. Manostal Health; Size of bench (judges): 1; Costs order (EUR thousand): 56; Time to judgment (months): 5"
-   },
-   {
-    "paper": "LAW-17",
-    "fact": "R-law-17-06",
-    "found_by": "several+name",
-    "collision": null,
-    "text": "Pedim v. Detam Media: hearing days = 3 days",
-    "span_text": "Table 3 is read here together with the facts of each decision, because the facts are the feature on which the Pedim decision's treatment of Krodos turns, and the comparison of facts is the starting point for the analysis of the Krodos line.",
-    "passage": "Table 3 is read here together with the facts of each decision, because the facts are the feature on which the Pedim decision's treatment of Krodos turns, and the comparison of facts is the starting point for the analysis of the Krodos line."
-   },
-   {
-    "paper": "LAW-17",
-    "fact": "R-law-17-12",
-    "found_by": "several+name",
-    "collision": null,
-    "text": "Dogekrem v. Gikriso Media: hearing days = 2 days",
-    "span_text": "Section 2 enters the analysis through Dogekrem v. Gikriso Media (Tetre Court of Appeal, 2017).",
-    "passage": "Section 2 enters the analysis through Dogekrem v. Gikriso Media (Tetre Court of Appeal, 2017)."
-   },
-   {
-    "paper": "LAW-18",
-    "fact": "R-law-18-02",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-18-05"
-    ],
-    "text": "Gathana v. Kristur Media: claimants = 1 claimants",
-    "span_text": "Gathana v. Kristur Media (Tetre Court of Appeal, 2022), which concerns a podcast network's use of listener data, invokes section 1 of the Tetre Data Privacy Act as one of the grounds of its ruling.",
-    "passage": "Gathana v. Kristur Media (Tetre Court of Appeal, 2022), which concerns a podcast network's use of listener data, invokes section 1 of the Tetre Data Privacy Act as one of the grounds of its ruling."
-   },
-   {
-    "paper": "LAW-18",
-    "fact": "R-law-18-02",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-18-05"
-    ],
-    "text": "Gathana v. Kristur Media: claimants = 1 claimants",
-    "span_text": "Gathana v. Kristur Media applies section 2 as one ground of its decision, and Medar v. Truvin Bank treats section 1 as a basis for its reasoning.",
-    "passage": "Gathana v. Kristur Media applies section 2 as one ground of its decision, and Medar v. Truvin Bank treats section 1 as a basis for its reasoning."
-   },
-   {
-    "paper": "LAW-18",
-    "fact": "R-law-18-05",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-18-02"
-    ],
-    "text": "Medar v. Truvin Bank: length of the hearing = 1 days",
-    "span_text": "Gathana v. Kristur Media applies section 2 as one ground of its decision, and Medar v. Truvin Bank treats section 1 as a basis for its reasoning.",
-    "passage": "Gathana v. Kristur Media applies section 2 as one ground of its decision, and Medar v. Truvin Bank treats section 1 as a basis for its reasoning."
-   },
-   {
-    "paper": "LAW-18",
-    "fact": "R-law-18-05",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-18-02"
-    ],
-    "text": "Medar v. Truvin Bank: length of the hearing = 1 days",
-    "span_text": "Medar bases part of its reasoning on the definition of personal data in section 1.",
-    "passage": "Medar bases part of its reasoning on the definition of personal data in section 1."
-   },
-   {
-    "paper": "LAW-23",
-    "fact": "R-law-23-03",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-23-10"
-    ],
-    "text": "Gothukur v. Didota Insurance: number of claimants = 1 claimants",
-    "span_text": "Brufegro v. Zogrus Media relied on section 2 of the Tetre Data Privacy Act to permit personalized ads, and Gothukur v. Didota Insurance relied on section 1 of that Act to measure how far social media monitoring extends.",
-    "passage": "Brufegro v. Zogrus Media relied on section 2 of the Tetre Data Privacy Act to permit personalized ads, and Gothukur v. Didota Insurance relied on section 1 of that Act to measure how far social media monitoring extends."
-   },
-   {
-    "paper": "LAW-23",
-    "fact": "R-law-23-03",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-23-10"
-    ],
-    "text": "Gothukur v. Didota Insurance: number of claimants = 1 claimants",
-    "span_text": "Each decision also engages the other provision: Brufegro draws on section 1 and Gothukur on section 2.",
-    "passage": "Each decision also engages the other provision: Brufegro draws on section 1 and Gothukur on section 2."
-   },
-   {
-    "paper": "LAW-23",
-    "fact": "R-law-23-03",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-23-10"
-    ],
-    "text": "Gothukur v. Didota Insurance: number of claimants = 1 claimants",
-    "span_text": "In Gothukur v. Didota Insurance (Tetre District Court, 2018), an insurer accessed social media posts to assess claims, and the court relied on section 1 of the Tetre Data Privacy Act, the definition of personal data, to assess the scope of social media monitoring.",
-    "passage": "In Gothukur v. Didota Insurance (Tetre District Court, 2018), an insurer accessed social media posts to assess claims, and the court relied on section 1 of the Tetre Data Privacy Act, the definition of personal data, to assess the scope of social media monitoring."
-   },
-   {
-    "paper": "LAW-23",
-    "fact": "R-law-23-03",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-23-10"
-    ],
-    "text": "Gothukur v. Didota Insurance: number of claimants = 1 claimants",
-    "span_text": "Its central comparison pairs Gothukur v. Didota Insurance (Tetre District Court, 2018), which relied on section 1 to assess the scope of social media monitoring, with Brufegro v. Zogrus Media (Tetre District Court, 2012), which relied on section 2 to permit personalized ads.",
-    "passage": "Its central comparison pairs Gothukur v. Didota Insurance (Tetre District Court, 2018), which relied on section 1 to assess the scope of social media monitoring, with Brufegro v. Zogrus Media (Tetre District Court, 2012), which relied on section 2 to permit personalized ads."
-   },
-   {
-    "paper": "LAW-27",
-    "fact": "R-law-27-14",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-27-18",
-     "R-law-27-19",
-     "R-law-27-21"
-    ],
-    "text": "Brufegro v. Zogrus Media: size of the bench = 1 judges",
-    "span_text": "Brufegro v. Zogrus Media (Tetre District Court, 2012) relied on section 1 for a news site's use of reader data for personalised advertising, a use outside both sectors and therefore a contrast with the health and credit findings.",
-    "passage": "Brufegro v. Zogrus Media (Tetre District Court, 2012) relied on section 1 for a news site's use of reader data for personalised advertising, a use outside both sectors and therefore a contrast with the health and credit findings."
-   },
-   {
-    "paper": "LAW-27",
-    "fact": "R-law-27-18",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-27-14",
-     "R-law-27-19",
-     "R-law-27-21"
-    ],
-    "text": "Lolahan v. Rikroben Health: hearing days = 1 days",
-    "span_text": "Lolahan v. Rikroben Health (Tetre District Court, 2011) relied on section 1 in a dispute over a hospital's use of patient data for internal research.",
-    "passage": "Lolahan v. Rikroben Health (Tetre District Court, 2011) relied on section 1 in a dispute over a hospital's use of patient data for internal research."
-   },
-   {
-    "paper": "LAW-27",
-    "fact": "R-law-27-19",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-27-14",
-     "R-law-27-18",
-     "R-law-27-21"
-    ],
-    "text": "Lolahan v. Rikroben Health: size of the bench = 1 judges",
-    "span_text": "Lolahan v. Rikroben Health (Tetre District Court, 2011) relied on section 1 in a dispute over a hospital's use of patient data for internal research.",
-    "passage": "Lolahan v. Rikroben Health (Tetre District Court, 2011) relied on section 1 in a dispute over a hospital's use of patient data for internal research."
-   },
-   {
-    "paper": "LAW-35",
-    "fact": "R-law-35-11",
-    "found_by": "several+name",
-    "collision": null,
-    "text": "Sunen v. Thegom Health: hearing days = 2 days",
-    "span_text": "The following parts examine the evidence on section 2 through the pairing of Sunen v. Thegom Health and Drabren v. Borel Bank, then the decisions that rely on section 1, then Sadepo v. Rubrothes Bank and the decisions that rely on it.",
-    "passage": "The following parts examine the evidence on section 2 through the pairing of Sunen v. Thegom Health and Drabren v. Borel Bank, then the decisions that rely on section 1, then Sadepo v. Rubrothes Bank and the decisions that rely on it."
-   },
-   {
-    "paper": "LAW-35",
-    "fact": "R-law-35-13",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-35-16",
-     "R-law-35-26"
-    ],
-    "text": "Sunen v. Thegom Health: number of claimants = 1 claimants",
-    "span_text": "Sunen v. Thegom Health (Tetre Court of Appeal, 2011) relies on section 1 of the Tetre Data Privacy Act, and that reliance is the point on which the health line turns.",
-    "passage": "Sunen v. Thegom Health (Tetre Court of Appeal, 2011) relies on section 1 of the Tetre Data Privacy Act, and that reliance is the point on which the health line turns."
-   },
-   {
-    "paper": "LAW-35",
-    "fact": "R-law-35-13",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-35-16",
-     "R-law-35-26"
-    ],
-    "text": "Sunen v. Thegom Health: number of claimants = 1 claimants",
-    "span_text": "Sunen v. Thegom Health (Tetre Court of Appeal, 2011) relies on section 1, the provision that defines personal data.",
-    "passage": "Sunen v. Thegom Health (Tetre Court of Appeal, 2011) relies on section 1, the provision that defines personal data."
-   },
-   {
-    "paper": "LAW-35",
-    "fact": "R-law-35-13",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-35-16",
-     "R-law-35-26"
-    ],
-    "text": "Sunen v. Thegom Health: number of claimants = 1 claimants",
-    "span_text": "The following parts examine the evidence on section 2 through the pairing of Sunen v. Thegom Health and Drabren v. Borel Bank, then the decisions that rely on section 1, then Sadepo v. Rubrothes Bank and the decisions that rely on it.",
-    "passage": "The following parts examine the evidence on section 2 through the pairing of Sunen v. Thegom Health and Drabren v. Borel Bank, then the decisions that rely on section 1, then Sadepo v. Rubrothes Bank and the decisions that rely on it."
-   },
-   {
-    "paper": "LAW-35",
-    "fact": "R-law-35-13",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-35-16",
-     "R-law-35-26"
-    ],
-    "text": "Sunen v. Thegom Health: number of claimants = 1 claimants",
-    "span_text": "The point on which Sunen v. Thegom Health bears on section 1 is taken up in the Sadepo part, where it is set beside the banking rulings.",
-    "passage": "The point on which Sunen v. Thegom Health bears on section 1 is taken up in the Sadepo part, where it is set beside the banking rulings."
-   },
-   {
-    "paper": "LAW-35",
-    "fact": "R-law-35-14",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-35-21",
-     "R-law-35-29"
-    ],
-    "text": "Sunen v. Thegom Health: judges = 3 judges",
-    "span_text": "Sadepo v. Rubrothes Bank (Tetre District Court, 2010) concerns a bank that retained customer data after account closure, a case with 3 hearing days, 32 months, 7 claimants, 7 judges and 640 EUR thousand in damages, which the appellate court in Sunen v. Thegom Health distinguishes on the ground that its facts differ, so the distinction is open to the same test as the one applied to Drabren.",
-    "passage": "Sadepo v. Rubrothes Bank (Tetre District Court, 2010) concerns a bank that retained customer data after account closure, a case with 3 hearing days, 32 months, 7 claimants, 7 judges and 640 EUR thousand in damages, which the appellate court in Sunen v. Thegom Health distinguishes on the ground that its facts differ, so the distinction is open to the same test as the one applied to Drabren."
-   },
-   {
-    "paper": "LAW-35",
-    "fact": "R-law-35-16",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-35-13",
-     "R-law-35-26"
-    ],
-    "text": "Drabren v. Borel Bank: hearing days = 1 days",
-    "span_text": "The following parts examine the evidence on section 2 through the pairing of Sunen v. Thegom Health and Drabren v. Borel Bank, then the decisions that rely on section 1, then Sadepo v. Rubrothes Bank and the decisions that rely on it.",
-    "passage": "The following parts examine the evidence on section 2 through the pairing of Sunen v. Thegom Health and Drabren v. Borel Bank, then the decisions that rely on section 1, then Sadepo v. Rubrothes Bank and the decisions that rely on it."
-   },
-   {
-    "paper": "LAW-35",
-    "fact": "R-law-35-19",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-35-01",
-     "R-law-35-06",
-     "R-law-35-23",
-     "R-law-35-24"
-    ],
-    "text": "Drabren v. Borel Bank: judges = 7 judges",
-    "span_text": "Fogol v. Kufen Health and Lofilom v. Rizal Media each had 7 hearing days, while Drabren v. Borel Bank and Drudetos v. Grostum Bank each had 1.",
-    "passage": "Fogol v. Kufen Health and Lofilom v. Rizal Media each had 7 hearing days, while Drabren v. Borel Bank and Drudetos v. Grostum Bank each had 1."
-   },
-   {
-    "paper": "LAW-35",
-    "fact": "R-law-35-19",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-35-01",
-     "R-law-35-06",
-     "R-law-35-23",
-     "R-law-35-24"
-    ],
-    "text": "Drabren v. Borel Bank: judges = 7 judges",
-    "span_text": "Sadepo v. Rubrothes Bank (Tetre District Court, 2010) concerns a bank that retained customer data after account closure, a case with 3 hearing days, 32 months, 7 claimants, 7 judges and 640 EUR thousand in damages, which the appellate court in Sunen v. Thegom Health distinguishes on the ground that its facts differ, so the distinction is open to the same test as the one applied to Drabren.",
-    "passage": "Sadepo v. Rubrothes Bank (Tetre District Court, 2010) concerns a bank that retained customer data after account closure, a case with 3 hearing days, 32 months, 7 claimants, 7 judges and 640 EUR thousand in damages, which the appellate court in Sunen v. Thegom Health distinguishes on the ground that its facts differ, so the distinction is open to the same test as the one applied to Drabren."
-   },
-   {
-    "paper": "LAW-36",
-    "fact": "R-law-36-01",
-    "found_by": "several+name",
-    "collision": null,
-    "text": "Dibres v. Hastas Bank: days of hearing = 1 days",
-    "span_text": "Dibres (Tetre Court of Appeal, 2025) drew on section 1 of the Tetre Data Privacy Act in a geolocation fraud-detection setting.",
-    "passage": "Dibres (Tetre Court of Appeal, 2025) drew on section 1 of the Tetre Data Privacy Act in a geolocation fraud-detection setting."
-   },
-   {
-    "paper": "LAW-38",
-    "fact": "R-law-38-02",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-38-04",
-     "R-law-38-06"
-    ],
-    "text": "Hapar v. Brapil Insurance: judges sitting = 1 judges",
-    "span_text": "Hapar therefore draws on all three provisions read here: section 1 for scope, section 2 for the lawful basis and section 3 for erasure.",
-    "passage": "Hapar therefore draws on all three provisions read here: section 1 for scope, section 2 for the lawful basis and section 3 for erasure."
-   },
-   {
-    "paper": "LAW-38",
-    "fact": "R-law-38-02",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-38-04",
-     "R-law-38-06"
-    ],
-    "text": "Hapar v. Brapil Insurance: judges sitting = 1 judges",
-    "span_text": "In the 2019 Tetre Supreme Court decision in Hapar v. Brapil Insurance, which concerned an insurer's use of tax data for premium calculation, the court's ruling draws on section 1 as one of its grounds.",
-    "passage": "In the 2019 Tetre Supreme Court decision in Hapar v. Brapil Insurance, which concerned an insurer's use of tax data for premium calculation, the court's ruling draws on section 1 as one of its grounds."
-   },
-   {
-    "paper": "LAW-38",
-    "fact": "R-law-38-04",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-38-02",
-     "R-law-38-06"
-    ],
-    "text": "Budrem v. Gokraka Media: judges sitting = 1 judges",
-    "span_text": "Budrem draws on section 1 as one of its grounds, and the comment places that reliance beside the tax-data decision.",
-    "passage": "Budrem draws on section 1 as one of its grounds, and the comment places that reliance beside the tax-data decision."
-   },
-   {
-    "paper": "LAW-38",
-    "fact": "R-law-38-04",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-38-02",
-     "R-law-38-06"
-    ],
-    "text": "Budrem v. Gokraka Media: judges sitting = 1 judges",
-    "span_text": "The Court of Appeal decision in Budrem sits below the two Tetre Supreme Court decisions, so it does not bind either of them, and the comment reads its reliance on section 1 with that position in mind.",
-    "passage": "The Court of Appeal decision in Budrem sits below the two Tetre Supreme Court decisions, so it does not bind either of them, and the comment reads its reliance on section 1 with that position in mind."
-   },
-   {
-    "paper": "LAW-44",
-    "fact": "R-law-44-07",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-44-12",
-     "R-law-44-18"
-    ],
-    "text": "Drusethis v. Thuthiki Insurance: judges sitting = 7 judges",
-    "span_text": "Among the four Court of Appeal decisions, the Lofilom hearing runs 7 days, against 3 days in Zothopar, 4 days in Drusethis and 4 days in Setrisas.",
-    "passage": "Among the four Court of Appeal decisions, the Lofilom hearing runs 7 days, against 3 days in Zothopar, 4 days in Drusethis and 4 days in Setrisas."
-   },
-   {
-    "paper": "LAW-44",
-    "fact": "R-law-44-27",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-44-03",
-     "R-law-44-13",
-     "R-law-44-22"
-    ],
-    "text": "Setrisas v. Tribrim Systems: judges sitting = 3 judges",
-    "span_text": "Among the four Court of Appeal decisions, the Lofilom hearing runs 7 days, against 3 days in Zothopar, 4 days in Drusethis and 4 days in Setrisas.",
-    "passage": "Among the four Court of Appeal decisions, the Lofilom hearing runs 7 days, against 3 days in Zothopar, 4 days in Drusethis and 4 days in Setrisas."
-   },
-   {
-    "paper": "LAW-48",
-    "fact": "R-law-48-05",
-    "found_by": "several+name",
-    "collision": [
-     "R-law-48-02"
-    ],
-    "text": "Thome v. Stako Bank: size of the bench = 1 judges",
-    "span_text": "Table 1 shows that the Thome decision differs from the other two in bench composition.",
-    "passage": "Table 1 shows that the Thome decision differs from the other two in bench composition."
-   },
-   {
-    "paper": "LAW-49",
-    "fact": "R-law-49-08",
-    "found_by": "several+name",
-    "collision": null,
-    "text": "Krerer v. Beketrel Health: number of claimants = 4 claimants",
-    "span_text": "The analysis draws on sections 4, 21 and 35 of the Tetre Administrative Procedure Act and on four decisions dated 2012 to 2022: Bragres v. Dagize Bank, Stogro v. Fopemar Insurance, Krerer v. Beketrel Health and Thohim v. Tupem Systems.",
-    "passage": "The analysis draws on sections 4, 21 and 35 of the Tetre Administrative Procedure Act and on four decisions dated 2012 to 2022: Bragres v. Dagize Bank, Stogro v. Fopemar Insurance, Krerer v. Beketrel Health and Thohim v. Tupem Systems."
-   },
-   {
-    "paper": "v2-LAW-49",
-    "fact": "v2-R-law-05-02",
-    "found_by": "several+name",
-    "collision": null,
-    "text": "Thohim v. Tupem Systems: hearing days = 7 days",
-    "span_text": "Hearing days varied from 2 to 7, with Thohim v. Tupem Systems requiring the most time for hearings, likely due to its status as a Court of Appeal case.",
-    "passage": "Hearing days varied from 2 to 7, with Thohim v. Tupem Systems requiring the most time for hearings, likely due to its status as a Court of Appeal case."
-   },
-   {
-    "paper": "v3-LAW-52",
-    "fact": "v3-R-law-02-11",
-    "found_by": "several+name",
-    "collision": null,
-    "text": "Grogukram v. Gigrizam Planning: number of claimants = 4 claimants",
-    "span_text": "The holding in Grogukram v. Gigrizam Planning (Tetre District Court, 2012) relied on section 4 of the Tetre Administrative Tokraza Act, finding the written notice sufficient despite the challenge to the zoning decision.",
-    "passage": "The holding in Grogukram v. Gigrizam Planning (Tetre District Court, 2012) relied on section 4 of the Tetre Administrative Tokraza Act, finding the written notice sufficient despite the challenge to the zoning decision."
-   },
-   {
-    "paper": "v3-LAW-52",
-    "fact": "v3-R-law-02-11",
-    "found_by": "several+name",
-    "collision": null,
-    "text": "Grogukram v. Gigrizam Planning: number of claimants = 4 claimants",
-    "span_text": "While Grogukram v. Gigrizam Planning relied on section 4 of the Tetre Administrative Tokraza Act, finding the written notice sufficient, Grimem v. Manam Health rejected the reliance on section 4, prioritizing the substantive fairness of the penalty under section 21.",
-    "passage": "While Grogukram v. Gigrizam Planning relied on section 4 of the Tetre Administrative Tokraza Act, finding the written notice sufficient, Grimem v. Manam Health rejected the reliance on section 4, prioritizing the substantive fairness of the penalty under section 21."
+   "wrong_still_placed_by": {},
+   "right_kept": 39,
+   "right_lost": 6,
+   "right_kept_by": {
+    "several+name": 1,
+    "once+name": 7,
+    "verifier": 31
    }
-  ]
+  },
+  "note": "before: share of the frozen spans the fixed judge calls wrong; after: share of the same spans that are wrong and still placed today (by code or by the verifier). right_lost: right spans no longer placed (the price in coverage)"
  },
  "verifier_error_quote": {
   "rate": "1.3% [0.4%, 2.9%]",

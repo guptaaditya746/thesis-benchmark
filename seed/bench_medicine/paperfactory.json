@@ -135,9 +135,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -158,8 +158,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -180,8 +180,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -202,8 +202,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -224,8 +224,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -246,8 +246,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -463,21 +463,11 @@
      "stat": "estimate",
      "spans": [
       [
-       800,
-       891
-      ],
-      [
-       6903,
-       7007
-      ],
-      [
        11984,
        12003
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -490,21 +480,11 @@
      "stat": "ci_low",
      "spans": [
       [
-       800,
-       891
-      ],
-      [
-       6903,
-       7007
-      ],
-      [
        11984,
        12003
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -517,31 +497,11 @@
      "stat": "ci_high",
      "spans": [
       [
-       800,
-       891
-      ],
-      [
-       6903,
-       7007
-      ],
-      [
-       7473,
-       7615
-      ],
-      [
-       7724,
-       7857
-      ],
-      [
        11984,
        12003
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -554,26 +514,11 @@
      "stat": "i2",
      "spans": [
       [
-       800,
-       891
-      ],
-      [
-       6903,
-       7007
-      ],
-      [
        12006,
        12009
-      ],
-      [
-       12241,
-       12281
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -586,21 +531,11 @@
      "stat": "estimate",
      "spans": [
       [
-       694,
-       799
-      ],
-      [
-       7008,
-       7112
-      ],
-      [
        12030,
        12049
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -613,21 +548,11 @@
      "stat": "ci_low",
      "spans": [
       [
-       694,
-       799
-      ],
-      [
-       7008,
-       7112
-      ],
-      [
        12030,
        12049
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -640,21 +565,11 @@
      "stat": "ci_high",
      "spans": [
       [
-       694,
-       799
-      ],
-      [
-       7008,
-       7112
-      ],
-      [
        12030,
        12049
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -667,31 +582,11 @@
      "stat": "i2",
      "spans": [
       [
-       694,
-       799
-      ],
-      [
-       7008,
-       7112
-      ],
-      [
        12052,
        12056
-      ],
-      [
-       12417,
-       12542
-      ],
-      [
-       14615,
-       14773
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name",
       "several+name"
      ]
     }
@@ -841,12 +736,17 @@
      "stat": null,
      "spans": [
       [
+       2881,
+       2884
+      ],
+      [
        13511,
        13717
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -862,13 +762,18 @@
        1466
       ],
       [
+       2922,
+       2925
+      ],
+      [
        13511,
        13717
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -885,7 +790,7 @@
       ]
      ],
      "found_by": [
-      "verifier"
+      "once+name"
      ]
     },
     {
@@ -902,7 +807,7 @@
       ]
      ],
      "found_by": [
-      "verifier"
+      "once+name"
      ]
     },
     {
@@ -914,12 +819,17 @@
      "stat": null,
      "spans": [
       [
+       3067,
+       3071
+      ],
+      [
        13511,
        13717
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -931,12 +841,17 @@
      "stat": null,
      "spans": [
       [
+       2887,
+       2889
+      ],
+      [
        12947,
        13141
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -952,13 +867,18 @@
        1466
       ],
       [
+       2928,
+       2931
+      ],
+      [
        12947,
        13141
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -975,7 +895,7 @@
       ]
      ],
      "found_by": [
-      "verifier"
+      "once+name"
      ]
     },
     {
@@ -987,12 +907,17 @@
      "stat": null,
      "spans": [
       [
+       3027,
+       3031
+      ],
+      [
        12947,
        13141
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -1009,7 +934,7 @@
       ]
      ],
      "found_by": [
-      "verifier"
+      "once+name"
      ]
     },
     {
@@ -1023,14 +948,9 @@
       [
        2892,
        2894
-      ],
-      [
-       2897,
-       2899
       ]
      ],
      "found_by": [
-      "verifier",
       "verifier"
      ]
     },
@@ -1045,10 +965,15 @@
       [
        1287,
        1466
+      ],
+      [
+       2934,
+       2937
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -1065,7 +990,7 @@
       ]
      ],
      "found_by": [
-      "verifier"
+      "once+name"
      ]
     },
     {
@@ -1082,7 +1007,7 @@
       ]
      ],
      "found_by": [
-      "verifier"
+      "once+name"
      ]
     },
     {
@@ -1099,7 +1024,7 @@
       ]
      ],
      "found_by": [
-      "verifier"
+      "once+name"
      ]
     },
     {
@@ -1111,16 +1036,11 @@
      "stat": null,
      "spans": [
       [
-       2892,
-       2894
-      ],
-      [
        2897,
        2899
       ]
      ],
      "found_by": [
-      "verifier",
       "verifier"
      ]
     },
@@ -1135,10 +1055,15 @@
       [
        1287,
        1466
+      ],
+      [
+       2940,
+       2943
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -1155,7 +1080,7 @@
       ]
      ],
      "found_by": [
-      "verifier"
+      "once+name"
      ]
     },
     {
@@ -1172,7 +1097,7 @@
       ]
      ],
      "found_by": [
-      "verifier"
+      "once+name"
      ]
     },
     {
@@ -1189,7 +1114,7 @@
       ]
      ],
      "found_by": [
-      "verifier"
+      "once+name"
      ]
     },
     {
@@ -1206,7 +1131,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -1363,8 +1288,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -1385,8 +1310,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -1407,8 +1332,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -1420,27 +1345,12 @@
      "stat": "estimate",
      "spans": [
       [
-       747,
-       951
-      ],
-      [
-       9328,
-       9440
-      ],
-      [
-       11608,
-       11812
-      ],
-      [
        12242,
        12246
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -1452,21 +1362,11 @@
      "stat": "ci_low",
      "spans": [
       [
-       747,
-       951
-      ],
-      [
-       11608,
-       11812
-      ],
-      [
        12249,
        12253
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -1479,21 +1379,11 @@
      "stat": "ci_high",
      "spans": [
       [
-       747,
-       951
-      ],
-      [
-       11608,
-       11812
-      ],
-      [
        12256,
        12260
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -1506,17 +1396,12 @@
      "stat": "i2",
      "spans": [
       [
-       747,
-       951
-      ],
-      [
        12263,
        12266
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -1528,27 +1413,12 @@
      "stat": "estimate",
      "spans": [
       [
-       747,
-       951
-      ],
-      [
-       9328,
-       9440
-      ],
-      [
-       11608,
-       11812
-      ],
-      [
        12288,
        12292
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -1560,21 +1430,11 @@
      "stat": "ci_low",
      "spans": [
       [
-       747,
-       951
-      ],
-      [
-       11608,
-       11812
-      ],
-      [
        12295,
        12299
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -1587,21 +1447,11 @@
      "stat": "ci_high",
      "spans": [
       [
-       747,
-       951
-      ],
-      [
-       11608,
-       11812
-      ],
-      [
        12302,
        12306
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -1614,17 +1464,12 @@
      "stat": "i2",
      "spans": [
       [
-       747,
-       951
-      ],
-      [
        12309,
        12312
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     }
    ],
@@ -1773,12 +1618,17 @@
      "stat": null,
      "spans": [
       [
+       5838,
+       5840
+      ],
+      [
        6257,
        6423
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -1790,12 +1640,17 @@
      "stat": null,
      "spans": [
       [
+       5880,
+       5883
+      ],
+      [
        6461,
        6597
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -1807,12 +1662,17 @@
      "stat": null,
      "spans": [
       [
+       5935,
+       5938
+      ],
+      [
        6676,
        6800
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -1824,6 +1684,10 @@
      "stat": null,
      "spans": [
       [
+       5978,
+       5981
+      ],
+      [
        6676,
        6800
       ],
@@ -1833,8 +1697,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -1848,15 +1713,10 @@
       [
        6022,
        6024
-      ],
-      [
-       11311,
-       11501
       ]
      ],
      "found_by": [
-      "verifier",
-      "verifier"
+      "several+name"
      ]
     },
     {
@@ -1868,32 +1728,17 @@
      "stat": null,
      "spans": [
       [
+       5843,
+       5844
+      ],
+      [
        6257,
        6423
-      ],
-      [
-       9261,
-       9347
-      ],
-      [
-       9348,
-       9528
-      ],
-      [
-       10447,
-       10522
-      ],
-      [
-       11623,
-       11822
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -1905,12 +1750,17 @@
      "stat": null,
      "spans": [
       [
+       5886,
+       5890
+      ],
+      [
        6461,
        6597
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -1922,6 +1772,10 @@
      "stat": null,
      "spans": [
       [
+       5941,
+       5943
+      ],
+      [
        6257,
        6423
       ],
@@ -1931,8 +1785,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -1943,6 +1798,10 @@
      "unit": "n",
      "stat": null,
      "spans": [
+      [
+       5984,
+       5987
+      ],
       [
        6116,
        6256
@@ -1957,9 +1816,10 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -1971,6 +1831,10 @@
      "stat": null,
      "spans": [
       [
+       6027,
+       6030
+      ],
+      [
        6116,
        6256
       ],
@@ -1980,8 +1844,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -1998,7 +1863,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -2010,12 +1875,17 @@
      "stat": null,
      "spans": [
       [
+       5873,
+       5877
+      ],
+      [
        6461,
        6597
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -2029,15 +1899,10 @@
       [
        5930,
        5932
-      ],
-      [
-       7374,
-       7485
       ]
      ],
      "found_by": [
-      "verifier",
-      "verifier"
+      "several+name"
      ]
     },
     {
@@ -2051,15 +1916,10 @@
       [
        5972,
        5975
-      ],
-      [
-       7374,
-       7485
       ]
      ],
      "found_by": [
-      "verifier",
-      "verifier"
+      "several+name"
      ]
     },
     {
@@ -2073,15 +1933,10 @@
       [
        6017,
        6019
-      ],
-      [
-       7374,
-       7485
       ]
      ],
      "found_by": [
-      "verifier",
-      "verifier"
+      "several+name"
      ]
     },
     {
@@ -2098,7 +1953,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -2110,12 +1965,17 @@
      "stat": null,
      "spans": [
       [
+       5867,
+       5870
+      ],
+      [
        6461,
        6597
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -2127,12 +1987,17 @@
      "stat": null,
      "spans": [
       [
+       5924,
+       5927
+      ],
+      [
        7673,
        7873
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -2144,6 +2009,10 @@
      "stat": null,
      "spans": [
       [
+       5966,
+       5969
+      ],
+      [
        6116,
        6256
       ],
@@ -2153,8 +2022,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -2165,6 +2035,10 @@
      "unit": "weeks",
      "stat": null,
      "spans": [
+      [
+       6012,
+       6014
+      ],
       [
        6116,
        6256
@@ -2179,9 +2053,10 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -2210,10 +2085,10 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -2227,14 +2102,9 @@
       [
        8966,
        8970
-      ],
-      [
-       9038,
-       9160
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -2249,14 +2119,9 @@
       [
        8973,
        8977
-      ],
-      [
-       9038,
-       9160
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -2275,16 +2140,11 @@
       [
        10226,
        10348
-      ],
-      [
-       11823,
-       11977
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -2298,20 +2158,10 @@
       [
        10156,
        10160
-      ],
-      [
-       10226,
-       10348
-      ],
-      [
-       11823,
-       11977
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -2325,20 +2175,10 @@
       [
        10163,
        10167
-      ],
-      [
-       10226,
-       10348
-      ],
-      [
-       11823,
-       11977
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -2363,9 +2203,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -2379,20 +2219,10 @@
       [
        9023,
        9027
-      ],
-      [
-       9161,
-       9260
-      ],
-      [
-       11823,
-       11977
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -2406,20 +2236,10 @@
       [
        9030,
        9034
-      ],
-      [
-       9161,
-       9260
-      ],
-      [
-       11823,
-       11977
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -2444,9 +2264,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -2460,20 +2280,10 @@
       [
        10211,
        10215
-      ],
-      [
-       10349,
-       10446
-      ],
-      [
-       13366,
-       13486
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -2487,19 +2297,9 @@
       [
        10218,
        10222
-      ],
-      [
-       10349,
-       10446
-      ],
-      [
-       13366,
-       13486
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -2514,15 +2314,10 @@
       [
        12958,
        12962
-      ],
-      [
-       13042,
-       13140
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -2536,15 +2331,10 @@
       [
        12965,
        12969
-      ],
-      [
-       13042,
-       13140
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -2558,15 +2348,10 @@
       [
        12972,
        12976
-      ],
-      [
-       13042,
-       13140
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -2580,14 +2365,9 @@
       [
        12979,
        12982
-      ],
-      [
-       13042,
-       13140
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -2608,19 +2388,14 @@
        13018
       ],
       [
-       13141,
-       13238
-      ],
-      [
        14643,
        14742
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -2638,21 +2413,11 @@
       [
        13021,
        13025
-      ],
-      [
-       13141,
-       13238
-      ],
-      [
-       14643,
-       14742
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -2670,21 +2435,11 @@
       [
        13028,
        13032
-      ],
-      [
-       13141,
-       13238
-      ],
-      [
-       14643,
-       14742
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -2702,16 +2457,11 @@
       [
        13035,
        13038
-      ],
-      [
-       13141,
-       13238
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     }
    ],
@@ -2838,15 +2588,10 @@
       [
        7787,
        7791
-      ],
-      [
-       8060,
-       8221
       ]
      ],
      "found_by": [
-      "verifier",
-      "verifier"
+      "several+name"
      ]
     },
     {
@@ -2858,12 +2603,17 @@
      "stat": null,
      "spans": [
       [
+       7827,
+       7828
+      ],
+      [
        8222,
        8362
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -2875,12 +2625,17 @@
      "stat": null,
      "spans": [
       [
+       7854,
+       7855
+      ],
+      [
        7972,
        8059
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -2894,6 +2649,50 @@
       [
        7883,
        7887
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-med-07-05",
+     "kind": "attr",
+     "label": "the STABROR-5 trial: randomised (n)",
+     "value": "150",
+     "unit": "n",
+     "stat": null,
+     "spans": [
+      [
+       7916,
+       7919
+      ],
+      [
+       8222,
+       8362
+      ],
+      [
+       12154,
+       12275
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier",
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-med-07-06",
+     "kind": "attr",
+     "label": "the PEGROSTOL-7 trial: female participants",
+     "value": "46.2",
+     "unit": "%",
+     "stat": null,
+     "spans": [
+      [
+       7794,
+       7798
       ],
       [
        8060,
@@ -2906,45 +2705,6 @@
      ]
     },
     {
-     "id": "R-med-07-05",
-     "kind": "attr",
-     "label": "the STABROR-5 trial: randomised (n)",
-     "value": "150",
-     "unit": "n",
-     "stat": null,
-     "spans": [
-      [
-       8222,
-       8362
-      ],
-      [
-       12154,
-       12275
-      ]
-     ],
-     "found_by": [
-      "several+name",
-      "several+name"
-     ]
-    },
-    {
-     "id": "R-med-07-06",
-     "kind": "attr",
-     "label": "the PEGROSTOL-7 trial: female participants",
-     "value": "46.2",
-     "unit": "%",
-     "stat": null,
-     "spans": [
-      [
-       8060,
-       8221
-      ]
-     ],
-     "found_by": [
-      "several+name"
-     ]
-    },
-    {
      "id": "R-med-07-07",
      "kind": "attr",
      "label": "the PEGROSTOL-7 trial: countries",
@@ -2953,12 +2713,17 @@
      "stat": null,
      "spans": [
       [
+       7831,
+       7832
+      ],
+      [
        8222,
        8362
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -2970,37 +2735,17 @@
      "stat": null,
      "spans": [
       [
-       91,
-       333
-      ],
-      [
-       3500,
-       3744
+       7858,
+       7859
       ],
       [
        7972,
        8059
-      ],
-      [
-       10526,
-       10683
-      ],
-      [
-       10818,
-       10934
-      ],
-      [
-       13071,
-       13210
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3012,12 +2757,17 @@
      "stat": null,
      "spans": [
       [
+       7890,
+       7894
+      ],
+      [
        8060,
        8221
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3028,6 +2778,10 @@
      "unit": "n",
      "stat": null,
      "spans": [
+      [
+       7922,
+       7925
+      ],
       [
        8222,
        8362
@@ -3042,9 +2796,10 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3065,8 +2820,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3087,8 +2842,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3109,8 +2864,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3131,8 +2886,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3153,8 +2908,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3175,8 +2930,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3197,8 +2952,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3219,8 +2974,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3241,8 +2996,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3263,8 +3018,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3285,8 +3040,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3307,8 +3062,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3329,8 +3084,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3351,8 +3106,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3373,8 +3128,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3408,7 +3163,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -3437,10 +3192,6 @@
      "stat": "estimate",
      "spans": [
       [
-       537,
-       631
-      ],
-      [
        10258,
        10277
       ],
@@ -3450,9 +3201,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3464,10 +3214,6 @@
      "stat": "ci_low",
      "spans": [
       [
-       537,
-       631
-      ],
-      [
        10258,
        10277
       ],
@@ -3477,9 +3223,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3491,10 +3236,6 @@
      "stat": "ci_high",
      "spans": [
       [
-       537,
-       631
-      ],
-      [
        10258,
        10277
       ],
@@ -3504,9 +3245,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3518,10 +3258,6 @@
      "stat": "i2",
      "spans": [
       [
-       537,
-       631
-      ],
-      [
        10280,
        10283
       ],
@@ -3531,9 +3267,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3545,10 +3280,6 @@
      "stat": "estimate",
      "spans": [
       [
-       632,
-       727
-      ],
-      [
        10326,
        10345
       ],
@@ -3558,9 +3289,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3572,10 +3302,6 @@
      "stat": "ci_low",
      "spans": [
       [
-       632,
-       727
-      ],
-      [
        10326,
        10345
       ],
@@ -3585,9 +3311,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3599,10 +3324,6 @@
      "stat": "ci_high",
      "spans": [
       [
-       632,
-       727
-      ],
-      [
        10326,
        10345
       ],
@@ -3612,9 +3333,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3626,10 +3346,6 @@
      "stat": "i2",
      "spans": [
       [
-       632,
-       727
-      ],
-      [
        10348,
        10351
       ],
@@ -3639,9 +3355,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     }
    ],
@@ -3771,8 +3486,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3793,8 +3508,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3819,9 +3534,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3833,32 +3548,12 @@
      "stat": null,
      "spans": [
       [
-       9246,
-       9430
-      ],
-      [
        10817,
        10818
-      ],
-      [
-       10988,
-       11084
-      ],
-      [
-       12789,
-       12896
-      ],
-      [
-       15725,
-       15877
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -3879,8 +3574,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3892,18 +3587,6 @@
      "stat": null,
      "spans": [
       [
-       90,
-       229
-      ],
-      [
-       5811,
-       5955
-      ],
-      [
-       6039,
-       6236
-      ],
-      [
        10673,
        10674
       ],
@@ -3913,11 +3596,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3942,9 +3622,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3969,9 +3649,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -3985,14 +3665,9 @@
       [
        10821,
        10840
-      ],
-      [
-       10843,
-       10862
       ]
      ],
      "found_by": [
-      "verifier",
       "verifier"
      ]
     },
@@ -4044,7 +3719,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -4058,10 +3733,15 @@
       [
        9246,
        9430
+      ],
+      [
+       10843,
+       10862
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -4075,10 +3755,15 @@
       [
        9246,
        9430
+      ],
+      [
+       10843,
+       10862
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -4143,10 +3828,15 @@
       [
        8063,
        8212
+      ],
+      [
+       10732,
+       10751
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -4160,10 +3850,15 @@
       [
        8063,
        8212
+      ],
+      [
+       10732,
+       10751
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -4177,10 +3872,15 @@
       [
        8063,
        8212
+      ],
+      [
+       10732,
+       10751
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -4245,10 +3945,15 @@
       [
        8459,
        8602
+      ],
+      [
+       10865,
+       10884
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -4262,10 +3967,15 @@
       [
        8459,
        8602
+      ],
+      [
+       10865,
+       10884
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -4279,10 +3989,15 @@
       [
        8459,
        8602
+      ],
+      [
+       10865,
+       10884
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -4296,14 +4011,9 @@
       [
        11676,
        11680
-      ],
-      [
-       11959,
-       12039
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -4318,14 +4028,9 @@
       [
        11683,
        11687
-      ],
-      [
-       11959,
-       12039
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -4340,14 +4045,9 @@
       [
        11690,
        11694
-      ],
-      [
-       11959,
-       12039
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -4360,21 +4060,11 @@
      "stat": "i2",
      "spans": [
       [
-       9432,
-       9543
-      ],
-      [
        11697,
        11701
-      ],
-      [
-       11959,
-       12039
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -4387,21 +4077,11 @@
      "stat": "estimate",
      "spans": [
       [
-       738,
-       926
-      ],
-      [
        11722,
        11726
-      ],
-      [
-       11798,
-       11877
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -4414,31 +4094,11 @@
      "stat": "ci_low",
      "spans": [
       [
-       738,
-       926
-      ],
-      [
        11729,
        11733
-      ],
-      [
-       11798,
-       11877
-      ],
-      [
-       12040,
-       12147
-      ],
-      [
-       15107,
-       15257
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -4451,21 +4111,11 @@
      "stat": "ci_high",
      "spans": [
       [
-       738,
-       926
-      ],
-      [
        11736,
        11740
-      ],
-      [
-       11798,
-       11877
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -4478,26 +4128,11 @@
      "stat": "i2",
      "spans": [
       [
-       738,
-       926
-      ],
-      [
-       9432,
-       9543
-      ],
-      [
        11743,
        11747
-      ],
-      [
-       11798,
-       11877
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -4510,21 +4145,11 @@
      "stat": "estimate",
      "spans": [
       [
-       738,
-       926
-      ],
-      [
        11769,
        11773
-      ],
-      [
-       11878,
-       11958
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -4537,21 +4162,11 @@
      "stat": "ci_low",
      "spans": [
       [
-       738,
-       926
-      ],
-      [
        11776,
        11780
-      ],
-      [
-       11878,
-       11958
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -4564,22 +4179,12 @@
      "stat": "ci_high",
      "spans": [
       [
-       738,
-       926
-      ],
-      [
        11783,
        11787
-      ],
-      [
-       11878,
-       11958
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -4591,26 +4196,11 @@
      "stat": "i2",
      "spans": [
       [
-       738,
-       926
-      ],
-      [
-       9432,
-       9543
-      ],
-      [
        11790,
        11794
-      ],
-      [
-       11878,
-       11958
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
       "several+name"
      ]
     }
@@ -4733,7 +4323,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -4750,7 +4340,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -4762,12 +4352,17 @@
      "stat": null,
      "spans": [
       [
+       9408,
+       9409
+      ],
+      [
        13452,
        13527
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -4784,7 +4379,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -4796,12 +4391,17 @@
      "stat": null,
      "spans": [
       [
+       9368,
+       9370
+      ],
+      [
        13528,
        13606
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -4818,7 +4418,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -4830,12 +4430,17 @@
      "stat": null,
      "spans": [
       [
+       9313,
+       9316
+      ],
+      [
        13607,
        13695
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -4852,7 +4457,7 @@
       ]
      ],
      "found_by": [
-      "verifier"
+      "several+name"
      ]
     },
     {
@@ -4864,12 +4469,8 @@
      "stat": null,
      "spans": [
       [
-       279,
-       432
-      ],
-      [
-       2697,
-       2856
+       9416,
+       9417
       ],
       [
        13607,
@@ -4877,9 +4478,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -4891,12 +4491,17 @@
      "stat": null,
      "spans": [
       [
+       9319,
+       9322
+      ],
+      [
        13696,
        13783
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -4913,7 +4518,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -4930,7 +4535,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -4947,7 +4552,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -4964,7 +4569,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -4981,7 +4586,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -5066,7 +4671,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -5185,7 +4790,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -5197,10 +4802,6 @@
      "stat": "estimate",
      "spans": [
       [
-       629,
-       867
-      ],
-      [
        8448,
        8570
       ],
@@ -5210,9 +4811,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -5224,10 +4824,6 @@
      "stat": "ci_low",
      "spans": [
       [
-       629,
-       867
-      ],
-      [
        8448,
        8570
       ],
@@ -5237,9 +4833,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -5251,10 +4846,6 @@
      "stat": "ci_high",
      "spans": [
       [
-       629,
-       867
-      ],
-      [
        8448,
        8570
       ],
@@ -5264,9 +4855,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -5278,10 +4868,6 @@
      "stat": "i2",
      "spans": [
       [
-       629,
-       867
-      ],
-      [
        8448,
        8570
       ],
@@ -5291,9 +4877,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -5305,10 +4890,6 @@
      "stat": "estimate",
      "spans": [
       [
-       629,
-       867
-      ],
-      [
        8571,
        8697
       ],
@@ -5318,9 +4899,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -5332,10 +4912,6 @@
      "stat": "ci_low",
      "spans": [
       [
-       629,
-       867
-      ],
-      [
        8571,
        8697
       ],
@@ -5345,9 +4921,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -5359,10 +4934,6 @@
      "stat": "ci_high",
      "spans": [
       [
-       629,
-       867
-      ],
-      [
        8571,
        8697
       ],
@@ -5372,9 +4943,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -5386,10 +4956,6 @@
      "stat": "i2",
      "spans": [
       [
-       629,
-       867
-      ],
-      [
        8571,
        8697
       ],
@@ -5399,9 +4965,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     }
    ],
@@ -5583,10 +5148,10 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -5615,10 +5180,10 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -5643,9 +5208,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -5670,9 +5235,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -5693,8 +5258,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -5715,8 +5280,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -5737,8 +5302,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -5759,8 +5324,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -5896,7 +5461,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -5934,8 +5499,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -5956,8 +5521,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -5978,8 +5543,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -6000,8 +5565,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -6022,8 +5587,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -6044,8 +5609,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -6057,16 +5622,11 @@
      "stat": "estimate",
      "spans": [
       [
-       804,
-       993
-      ],
-      [
        12524,
        12528
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -6079,26 +5639,11 @@
      "stat": "ci_low",
      "spans": [
       [
-       804,
-       993
-      ],
-      [
        12531,
        12535
-      ],
-      [
-       12611,
-       12711
-      ],
-      [
-       15804,
-       15986
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -6111,26 +5656,11 @@
      "stat": "ci_high",
      "spans": [
       [
-       804,
-       993
-      ],
-      [
        12538,
        12542
-      ],
-      [
-       12611,
-       12711
-      ],
-      [
-       15804,
-       15986
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -6143,26 +5673,11 @@
      "stat": "i2",
      "spans": [
       [
-       804,
-       993
-      ],
-      [
        12545,
        12549
-      ],
-      [
-       12789,
-       12891
-      ],
-      [
-       17688,
-       17836
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -6175,16 +5690,11 @@
      "stat": "estimate",
      "spans": [
       [
-       804,
-       993
-      ],
-      [
        12582,
        12586
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -6197,26 +5707,11 @@
      "stat": "ci_low",
      "spans": [
       [
-       804,
-       993
-      ],
-      [
        12589,
        12593
-      ],
-      [
-       12611,
-       12711
-      ],
-      [
-       15804,
-       15986
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -6229,26 +5724,11 @@
      "stat": "ci_high",
      "spans": [
       [
-       804,
-       993
-      ],
-      [
        12596,
        12600
-      ],
-      [
-       12611,
-       12711
-      ],
-      [
-       15804,
-       15986
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -6261,26 +5741,11 @@
      "stat": "i2",
      "spans": [
       [
-       804,
-       993
-      ],
-      [
        12603,
        12607
-      ],
-      [
-       12789,
-       12891
-      ],
-      [
-       17688,
-       17836
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
       "several+name"
      ]
     }
@@ -6423,8 +5888,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -6445,8 +5910,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -6467,8 +5932,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -6489,8 +5954,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -6511,8 +5976,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -6533,8 +5998,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -6546,10 +6011,6 @@
      "stat": "estimate",
      "spans": [
       [
-       9830,
-       9849
-      ],
-      [
        10154,
        10315
       ],
@@ -6559,9 +6020,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -6573,10 +6033,6 @@
      "stat": "ci_low",
      "spans": [
       [
-       9830,
-       9849
-      ],
-      [
        10154,
        10315
       ],
@@ -6586,9 +6042,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -6600,10 +6055,6 @@
      "stat": "ci_high",
      "spans": [
       [
-       9830,
-       9849
-      ],
-      [
        10154,
        10315
       ],
@@ -6613,9 +6064,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -6627,17 +6077,12 @@
      "stat": "estimate",
      "spans": [
       [
-       9884,
-       9903
-      ],
-      [
        13291,
        13419
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -6649,17 +6094,12 @@
      "stat": "ci_low",
      "spans": [
       [
-       9884,
-       9903
-      ],
-      [
        13291,
        13419
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -6671,16 +6111,11 @@
      "stat": "ci_high",
      "spans": [
       [
-       9884,
-       9903
-      ],
-      [
        13291,
        13419
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -6693,16 +6128,11 @@
      "stat": "estimate",
      "spans": [
       [
-       9723,
-       9742
-      ],
-      [
        13771,
        13994
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -6715,17 +6145,12 @@
      "stat": "ci_low",
      "spans": [
       [
-       9723,
-       9742
-      ],
-      [
        13771,
        13994
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -6737,16 +6162,11 @@
      "stat": "ci_high",
      "spans": [
       [
-       9723,
-       9742
-      ],
-      [
        13771,
        13994
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -6759,16 +6179,11 @@
      "stat": "estimate",
      "spans": [
       [
-       9939,
-       9958
-      ],
-      [
        15037,
        15253
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -6781,16 +6196,11 @@
      "stat": "ci_low",
      "spans": [
       [
-       9939,
-       9958
-      ],
-      [
        15037,
        15253
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -6803,16 +6213,11 @@
      "stat": "ci_high",
      "spans": [
       [
-       9939,
-       9958
-      ],
-      [
        15037,
        15253
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -6825,10 +6230,6 @@
      "stat": "estimate",
      "spans": [
       [
-       9994,
-       10013
-      ],
-      [
        10154,
        10315
       ],
@@ -6838,9 +6239,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -6852,10 +6252,6 @@
      "stat": "ci_low",
      "spans": [
       [
-       9994,
-       10013
-      ],
-      [
        10154,
        10315
       ],
@@ -6865,9 +6261,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -6879,10 +6274,6 @@
      "stat": "ci_high",
      "spans": [
       [
-       9994,
-       10013
-      ],
-      [
        10154,
        10315
       ],
@@ -6892,9 +6283,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -6908,10 +6298,20 @@
       [
        9775,
        9794
+      ],
+      [
+       10413,
+       10528
+      ],
+      [
+       13420,
+       13613
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -6925,10 +6325,20 @@
       [
        9775,
        9794
+      ],
+      [
+       10413,
+       10528
+      ],
+      [
+       13420,
+       13613
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -6942,10 +6352,20 @@
       [
        9775,
        9794
+      ],
+      [
+       10413,
+       10528
+      ],
+      [
+       13420,
+       13613
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -6970,9 +6390,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -6997,9 +6417,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -7024,9 +6444,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -7051,9 +6471,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -7082,10 +6502,10 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -7114,10 +6534,10 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -7133,10 +6553,6 @@
        818
       ],
       [
-       975,
-       1077
-      ],
-      [
        10124,
        10143
       ],
@@ -7150,11 +6566,10 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -7183,10 +6598,10 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     }
    ],
@@ -7331,22 +6746,12 @@
      "stat": null,
      "spans": [
       [
-       129,
-       369
-      ],
-      [
-       5420,
-       5594
-      ],
-      [
        7492,
        7493
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -7503,8 +6908,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -7525,8 +6930,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -7547,8 +6952,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -7565,7 +6970,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -7620,8 +7025,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -7642,8 +7047,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -7664,8 +7069,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -7788,8 +7193,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -7810,8 +7215,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -7832,8 +7237,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -7858,9 +7263,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -7885,9 +7290,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -7912,9 +7317,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -7936,17 +7341,12 @@
       [
        10318,
        10442
-      ],
-      [
-       10859,
-       11023
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -7975,10 +7375,10 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -8007,10 +7407,10 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -8039,10 +7439,10 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -8068,18 +7468,13 @@
       [
        10443,
        10566
-      ],
-      [
-       10859,
-       11023
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     }
    ],
@@ -8225,8 +7620,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -8255,10 +7650,10 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -8279,8 +7674,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -8301,8 +7696,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -8335,11 +7730,11 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -8364,9 +7759,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -8391,9 +7786,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -8414,8 +7809,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -8436,8 +7831,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -8466,10 +7861,10 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -8490,8 +7885,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -8516,9 +7911,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -8539,8 +7934,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -8561,8 +7956,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -8591,10 +7986,10 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -8608,15 +8003,10 @@
       [
        8710,
        8729
-      ],
-      [
-       12296,
-       12410
       ]
      ],
      "found_by": [
-      "verifier",
-      "verifier"
+      "several+name"
      ]
     },
     {
@@ -8630,15 +8020,10 @@
       [
        8710,
        8729
-      ],
-      [
-       12296,
-       12410
       ]
      ],
      "found_by": [
-      "verifier",
-      "verifier"
+      "several+name"
      ]
     },
     {
@@ -8652,15 +8037,10 @@
       [
        8710,
        8729
-      ],
-      [
-       12296,
-       12410
       ]
      ],
      "found_by": [
-      "verifier",
-      "verifier"
+      "several+name"
      ]
     },
     {
@@ -8677,7 +8057,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -8694,7 +8074,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -8711,7 +8091,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -8725,15 +8105,10 @@
       [
        8754,
        8773
-      ],
-      [
-       12489,
-       12588
       ]
      ],
      "found_by": [
-      "verifier",
-      "verifier"
+      "several+name"
      ]
     },
     {
@@ -8747,15 +8122,10 @@
       [
        8754,
        8773
-      ],
-      [
-       12489,
-       12588
       ]
      ],
      "found_by": [
-      "verifier",
-      "verifier"
+      "several+name"
      ]
     },
     {
@@ -8769,15 +8139,10 @@
       [
        8754,
        8773
-      ],
-      [
-       12489,
-       12588
       ]
      ],
      "found_by": [
-      "verifier",
-      "verifier"
+      "several+name"
      ]
     },
     {
@@ -8789,12 +8154,17 @@
      "stat": "estimate",
      "spans": [
       [
+       8732,
+       8751
+      ],
+      [
        13129,
        13256
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -8806,12 +8176,17 @@
      "stat": "ci_low",
      "spans": [
       [
+       8732,
+       8751
+      ],
+      [
        13129,
        13256
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -8823,12 +8198,17 @@
      "stat": "ci_high",
      "spans": [
       [
+       8732,
+       8751
+      ],
+      [
        13129,
        13256
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -8840,12 +8220,17 @@
      "stat": "estimate",
      "spans": [
       [
+       8935,
+       8954
+      ],
+      [
        11632,
        11856
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -8857,12 +8242,17 @@
      "stat": "ci_low",
      "spans": [
       [
+       8935,
+       8954
+      ],
+      [
        11632,
        11856
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -8874,12 +8264,17 @@
      "stat": "ci_high",
      "spans": [
       [
+       8935,
+       8954
+      ],
+      [
        11632,
        11856
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -8896,7 +8291,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -8917,8 +8312,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -8939,8 +8334,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -8965,9 +8360,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -8988,8 +8383,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -9010,8 +8405,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -9036,9 +8431,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -9067,10 +8462,10 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -9095,9 +8490,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -9122,9 +8517,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -9146,17 +8541,12 @@
       [
        13257,
        13399
-      ],
-      [
-       14859,
-       15040
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     }
    ],
@@ -9290,7 +8680,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -9311,8 +8701,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -9350,8 +8740,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -9372,8 +8762,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -9398,9 +8788,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -9429,10 +8819,10 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -9478,10 +8868,10 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -9502,8 +8892,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -9515,17 +8905,12 @@
      "stat": null,
      "spans": [
       [
-       2329,
-       2476
-      ],
-      [
        5356,
        5470
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -9550,9 +8935,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -9594,9 +8979,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -9617,8 +9002,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -9652,7 +9037,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -9690,8 +9075,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -9712,8 +9097,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -9734,8 +9119,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -9769,7 +9154,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -9807,8 +9192,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -9820,17 +9205,12 @@
      "stat": "ci_low",
      "spans": [
       [
-       6714,
-       6733
-      ],
-      [
        12477,
        12800
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -9842,17 +9222,12 @@
      "stat": "ci_high",
      "spans": [
       [
-       6714,
-       6733
-      ],
-      [
        12477,
        12800
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -9879,15 +9254,8 @@
      "value": "1.09",
      "unit": "HR",
      "stat": "ci_low",
-     "spans": [
-      [
-       6833,
-       6852
-      ]
-     ],
-     "found_by": [
-      "several+name"
-     ]
+     "spans": [],
+     "found_by": []
     },
     {
      "id": "R-med-30-30",
@@ -9966,22 +9334,12 @@
      "stat": "estimate",
      "spans": [
       [
-       797,
-       959
-      ],
-      [
        7854,
        7858
-      ],
-      [
-       7938,
-       8039
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -9993,22 +9351,12 @@
      "stat": "ci_low",
      "spans": [
       [
-       797,
-       959
-      ],
-      [
        7861,
        7865
-      ],
-      [
-       7938,
-       8039
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -10020,21 +9368,11 @@
      "stat": "ci_high",
      "spans": [
       [
-       797,
-       959
-      ],
-      [
        7868,
        7872
-      ],
-      [
-       7938,
-       8039
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -10047,17 +9385,12 @@
      "stat": "i2",
      "spans": [
       [
-       797,
-       959
-      ],
-      [
        7875,
        7878
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -10069,21 +9402,11 @@
      "stat": "estimate",
      "spans": [
       [
-       797,
-       959
-      ],
-      [
        7910,
        7914
-      ],
-      [
-       8040,
-       8119
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -10096,21 +9419,11 @@
      "stat": "ci_low",
      "spans": [
       [
-       797,
-       959
-      ],
-      [
        7917,
        7921
-      ],
-      [
-       8040,
-       8119
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -10123,21 +9436,11 @@
      "stat": "ci_high",
      "spans": [
       [
-       797,
-       959
-      ],
-      [
        7924,
        7928
-      ],
-      [
-       8040,
-       8119
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -10150,17 +9453,12 @@
      "stat": "i2",
      "spans": [
       [
-       797,
-       959
-      ],
-      [
        7931,
        7934
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     }
    ],
@@ -10310,7 +9608,7 @@
       ]
      ],
      "found_by": [
-      "verifier"
+      "once+name"
      ]
     },
     {
@@ -10327,7 +9625,7 @@
       ]
      ],
      "found_by": [
-      "verifier"
+      "once+name"
      ]
     },
     {
@@ -10344,7 +9642,7 @@
       ]
      ],
      "found_by": [
-      "verifier"
+      "once+name"
      ]
     },
     {
@@ -10361,7 +9659,7 @@
       ]
      ],
      "found_by": [
-      "verifier"
+      "once+name"
      ]
     },
     {
@@ -10378,7 +9676,7 @@
       ]
      ],
      "found_by": [
-      "verifier"
+      "once+name"
      ]
     },
     {
@@ -10395,7 +9693,7 @@
       ]
      ],
      "found_by": [
-      "verifier"
+      "once+name"
      ]
     },
     {
@@ -10412,7 +9710,7 @@
       ]
      ],
      "found_by": [
-      "verifier"
+      "once+name"
      ]
     },
     {
@@ -10429,7 +9727,7 @@
       ]
      ],
      "found_by": [
-      "verifier"
+      "once+name"
      ]
     },
     {
@@ -10446,7 +9744,7 @@
       ]
      ],
      "found_by": [
-      "verifier"
+      "once+name"
      ]
     },
     {
@@ -10463,7 +9761,7 @@
       ]
      ],
      "found_by": [
-      "verifier"
+      "once+name"
      ]
     },
     {
@@ -10480,7 +9778,7 @@
       ]
      ],
      "found_by": [
-      "verifier"
+      "once+name"
      ]
     },
     {
@@ -10497,7 +9795,7 @@
       ]
      ],
      "found_by": [
-      "verifier"
+      "once+name"
      ]
     },
     {
@@ -10565,7 +9863,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -10752,7 +10050,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -10824,8 +10122,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -10846,8 +10144,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -10868,8 +10166,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -10885,18 +10183,13 @@
        864
       ],
       [
-       15083,
-       15164
-      ],
-      [
        18944,
        18948
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -10917,8 +10210,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -10939,8 +10232,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -10961,8 +10254,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -10978,18 +10271,13 @@
        971
       ],
       [
-       14813,
-       14953
-      ],
-      [
        19002,
        19006
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     }
    ],
@@ -11151,11 +10439,11 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -11184,10 +10472,10 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -11212,9 +10500,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -11235,8 +10523,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -11253,7 +10541,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -11308,8 +10596,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -11330,8 +10618,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -11352,8 +10640,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -11421,7 +10709,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -11480,9 +10768,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -11503,8 +10791,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -11525,8 +10813,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -11547,8 +10835,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -11569,8 +10857,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -11591,8 +10879,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -11617,9 +10905,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -11644,9 +10932,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -11671,9 +10959,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -11695,17 +10983,12 @@
       [
        11387,
        11515
-      ],
-      [
-       13629,
-       13724
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -11717,27 +11000,12 @@
      "stat": "estimate",
      "spans": [
       [
-       812,
-       900
-      ],
-      [
        11358,
        11362
-      ],
-      [
-       11516,
-       11612
-      ],
-      [
-       15462,
-       15589
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -11749,27 +11017,12 @@
      "stat": "ci_low",
      "spans": [
       [
-       812,
-       900
-      ],
-      [
        11365,
        11369
-      ],
-      [
-       11516,
-       11612
-      ],
-      [
-       15462,
-       15589
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -11781,26 +11034,11 @@
      "stat": "ci_high",
      "spans": [
       [
-       812,
-       900
-      ],
-      [
        11372,
        11376
-      ],
-      [
-       11516,
-       11612
-      ],
-      [
-       15462,
-       15589
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -11813,26 +11051,11 @@
      "stat": "i2",
      "spans": [
       [
-       812,
-       900
-      ],
-      [
        11379,
        11383
-      ],
-      [
-       11516,
-       11612
-      ],
-      [
-       13629,
-       13724
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
       "several+name"
      ]
     }
@@ -11987,8 +11210,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -12009,8 +11232,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -12031,8 +11254,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -12053,8 +11276,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -12092,8 +11315,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -12114,8 +11337,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -12136,8 +11359,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -12158,8 +11381,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -12197,8 +11420,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -12223,9 +11446,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -12246,8 +11469,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -12285,8 +11508,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -12320,7 +11543,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -12337,7 +11560,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -12358,8 +11581,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -12380,8 +11603,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -12402,8 +11625,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -12488,7 +11711,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -12505,7 +11728,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -12526,8 +11749,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -12548,8 +11771,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -12570,8 +11793,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -12592,8 +11815,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -12614,8 +11837,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -12636,8 +11859,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -12659,17 +11882,12 @@
       [
        12084,
        12203
-      ],
-      [
-       13700,
-       13822
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -12694,9 +11912,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -12721,9 +11939,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -12744,8 +11962,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -12767,17 +11985,12 @@
       [
        12204,
        12320
-      ],
-      [
-       13700,
-       13822
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -12802,9 +12015,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -12829,9 +12042,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -12852,8 +12065,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     }
    ],
@@ -12999,9 +12212,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13026,9 +12239,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13049,8 +12262,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13071,8 +12284,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13093,8 +12306,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13123,10 +12336,10 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13151,9 +12364,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13178,9 +12391,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13196,18 +12409,13 @@
        7842
       ],
       [
-       8554,
-       8772
-      ],
-      [
        14396,
        14537
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13232,9 +12440,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13263,10 +12471,10 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13287,8 +12495,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13309,8 +12517,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13331,8 +12539,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13353,8 +12561,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13368,10 +12576,15 @@
       [
        10530,
        10719
+      ],
+      [
+       11559,
+       11578
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13385,10 +12598,15 @@
       [
        10530,
        10719
+      ],
+      [
+       11559,
+       11578
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13402,10 +12620,15 @@
       [
        10530,
        10719
+      ],
+      [
+       11559,
+       11578
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13421,13 +12644,18 @@
        10961
       ],
       [
+       11675,
+       11694
+      ],
+      [
        13733,
        13860
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13441,10 +12669,15 @@
       [
        10720,
        10961
+      ],
+      [
+       11675,
+       11694
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13458,10 +12691,15 @@
       [
        10720,
        10961
+      ],
+      [
+       11675,
+       11694
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13475,10 +12713,15 @@
       [
        10720,
        10961
+      ],
+      [
+       11653,
+       11672
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13492,10 +12735,15 @@
       [
        10720,
        10961
+      ],
+      [
+       11653,
+       11672
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13509,10 +12757,15 @@
       [
        10720,
        10961
+      ],
+      [
+       11653,
+       11672
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13530,11 +12783,16 @@
       [
        10530,
        10719
+      ],
+      [
+       11581,
+       11600
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13552,11 +12810,16 @@
       [
        10530,
        10719
+      ],
+      [
+       11581,
+       11600
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13574,11 +12837,16 @@
       [
        10530,
        10719
+      ],
+      [
+       11581,
+       11600
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13594,13 +12862,18 @@
        11081
       ],
       [
+       11770,
+       11789
+      ],
+      [
        13733,
        13860
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13616,13 +12889,18 @@
        11081
       ],
       [
+       11770,
+       11789
+      ],
+      [
        15143,
        15288
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13638,13 +12916,18 @@
        11081
       ],
       [
+       11770,
+       11789
+      ],
+      [
        15143,
        15288
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13658,10 +12941,15 @@
       [
        10720,
        10961
+      ],
+      [
+       11697,
+       11716
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13675,10 +12963,15 @@
       [
        10720,
        10961
+      ],
+      [
+       11697,
+       11716
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13692,10 +12985,15 @@
       [
        10720,
        10961
+      ],
+      [
+       11697,
+       11716
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13707,27 +13005,17 @@
      "stat": "estimate",
      "spans": [
       [
-       792,
-       872
-      ],
-      [
        11833,
        11987
       ],
       [
        12375,
        12394
-      ],
-      [
-       13268,
-       13415
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13739,27 +13027,17 @@
      "stat": "ci_low",
      "spans": [
       [
-       792,
-       872
-      ],
-      [
        11833,
        11987
       ],
       [
        12375,
        12394
-      ],
-      [
-       13268,
-       13415
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13771,27 +13049,17 @@
      "stat": "ci_high",
      "spans": [
       [
-       792,
-       872
-      ],
-      [
        11833,
        11987
       ],
       [
        12375,
        12394
-      ],
-      [
-       13268,
-       13415
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13803,32 +13071,17 @@
      "stat": "i2",
      "spans": [
       [
-       792,
-       872
-      ],
-      [
        11833,
        11987
       ],
       [
        12397,
        12401
-      ],
-      [
-       13268,
-       13415
-      ],
-      [
-       13935,
-       14104
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13840,27 +13093,17 @@
      "stat": "estimate",
      "spans": [
       [
-       873,
-       954
-      ],
-      [
        11988,
        12150
       ],
       [
        12434,
        12453
-      ],
-      [
-       16457,
-       16649
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13872,27 +13115,17 @@
      "stat": "ci_low",
      "spans": [
       [
-       873,
-       954
-      ],
-      [
        11988,
        12150
       ],
       [
        12434,
        12453
-      ],
-      [
-       16457,
-       16649
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13904,27 +13137,17 @@
      "stat": "ci_high",
      "spans": [
       [
-       873,
-       954
-      ],
-      [
        11988,
        12150
       ],
       [
        12434,
        12453
-      ],
-      [
-       16457,
-       16649
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -13936,32 +13159,17 @@
      "stat": "i2",
      "spans": [
       [
-       873,
-       954
-      ],
-      [
        11988,
        12150
       ],
       [
        12456,
        12460
-      ],
-      [
-       13935,
-       14104
-      ],
-      [
-       16457,
-       16649
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     }
    ],
@@ -14106,12 +13314,17 @@
      "stat": null,
      "spans": [
       [
+       6010,
+       6013
+      ],
+      [
        6146,
        6208
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -14125,15 +13338,10 @@
       [
        6053,
        6057
-      ],
-      [
-       6209,
-       6298
       ]
      ],
      "found_by": [
-      "verifier",
-      "verifier"
+      "several+name"
      ]
     },
     {
@@ -14145,12 +13353,17 @@
      "stat": null,
      "spans": [
       [
+       6107,
+       6109
+      ],
+      [
        6489,
        6557
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -14162,12 +13375,17 @@
      "stat": null,
      "spans": [
       [
+       6131,
+       6135
+      ],
+      [
        6559,
        6635
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -14179,12 +13397,17 @@
      "stat": null,
      "spans": [
       [
+       6016,
+       6019
+      ],
+      [
        6146,
        6208
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -14198,15 +13421,10 @@
       [
        6060,
        6064
-      ],
-      [
-       6209,
-       6298
       ]
      ],
      "found_by": [
-      "verifier",
-      "verifier"
+      "several+name"
      ]
     },
     {
@@ -14218,12 +13436,17 @@
      "stat": null,
      "spans": [
       [
+       6112,
+       6114
+      ],
+      [
        6489,
        6557
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -14235,12 +13458,17 @@
      "stat": null,
      "spans": [
       [
+       6138,
+       6142
+      ],
+      [
        6559,
        6635
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -14265,9 +13493,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -14292,9 +13520,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -14319,9 +13547,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -14338,7 +13566,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -14355,7 +13583,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -14397,9 +13625,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -14424,9 +13652,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -14451,9 +13679,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -14470,7 +13698,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -14538,7 +13766,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -14576,8 +13804,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -14598,8 +13826,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -14620,8 +13848,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -14633,22 +13861,12 @@
      "stat": "estimate",
      "spans": [
       [
-       609,
-       767
-      ],
-      [
        9312,
        9331
-      ],
-      [
-       9904,
-       10027
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -14660,22 +13878,12 @@
      "stat": "ci_low",
      "spans": [
       [
-       609,
-       767
-      ],
-      [
        9312,
        9331
-      ],
-      [
-       9904,
-       10027
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -14687,22 +13895,12 @@
      "stat": "ci_high",
      "spans": [
       [
-       609,
-       767
-      ],
-      [
        9312,
        9331
-      ],
-      [
-       9904,
-       10027
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -14714,22 +13912,12 @@
      "stat": "i2",
      "spans": [
       [
-       609,
-       767
-      ],
-      [
        9334,
        9337
-      ],
-      [
-       9904,
-       10027
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -14741,22 +13929,12 @@
      "stat": "estimate",
      "spans": [
       [
-       609,
-       767
-      ],
-      [
        9381,
        9400
-      ],
-      [
-       9904,
-       10027
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -14768,22 +13946,12 @@
      "stat": "ci_low",
      "spans": [
       [
-       609,
-       767
-      ],
-      [
        9381,
        9400
-      ],
-      [
-       9904,
-       10027
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -14795,22 +13963,12 @@
      "stat": "ci_high",
      "spans": [
       [
-       609,
-       767
-      ],
-      [
        9381,
        9400
-      ],
-      [
-       9904,
-       10027
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -14822,22 +13980,12 @@
      "stat": "i2",
      "spans": [
       [
-       609,
-       767
-      ],
-      [
        9403,
        9406
-      ],
-      [
-       9904,
-       10027
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     }
    ],
@@ -14999,8 +14147,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15038,8 +14186,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15098,9 +14246,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15121,8 +14269,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15147,9 +14295,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15170,8 +14318,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15192,8 +14340,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15222,10 +14370,10 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15250,9 +14398,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15263,14 +14411,6 @@
      "unit": "weeks",
      "stat": null,
      "spans": [
-      [
-       128,
-       327
-      ],
-      [
-       7099,
-       7263
-      ],
       [
        11053,
        11054
@@ -15289,12 +14429,10 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15319,9 +14457,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15346,9 +14484,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15369,8 +14507,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15391,8 +14529,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15413,8 +14551,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15435,8 +14573,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15457,8 +14595,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15479,8 +14617,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15501,8 +14639,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15523,8 +14661,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15545,8 +14683,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15571,9 +14709,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15598,9 +14736,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15625,9 +14763,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15648,8 +14786,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15670,8 +14808,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15692,8 +14830,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15718,9 +14856,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15745,9 +14883,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15772,9 +14910,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15785,10 +14923,6 @@
      "unit": "HR",
      "stat": "estimate",
      "spans": [
-      [
-       654,
-       759
-      ],
       [
        12657,
        12661
@@ -15803,10 +14937,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15818,10 +14951,6 @@
      "stat": "ci_low",
      "spans": [
       [
-       654,
-       759
-      ],
-      [
        12664,
        12668
       ],
@@ -15831,9 +14960,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15845,10 +14973,6 @@
      "stat": "ci_high",
      "spans": [
       [
-       654,
-       759
-      ],
-      [
        12671,
        12675
       ],
@@ -15858,9 +14982,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -15872,10 +14995,6 @@
      "stat": "i2",
      "spans": [
       [
-       654,
-       759
-      ],
-      [
        12678,
        12682
       ],
@@ -15885,9 +15004,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     }
    ],
@@ -16250,7 +15368,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -16441,8 +15559,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -16463,8 +15581,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -16485,8 +15603,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -16507,8 +15625,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -16529,8 +15647,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -16551,8 +15669,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -16573,8 +15691,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -16595,8 +15713,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     }
    ],
@@ -16908,7 +16026,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -16993,7 +16111,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -17041,14 +16159,9 @@
       [
        700,
        827
-      ],
-      [
-       9196,
-       9200
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -17063,14 +16176,9 @@
       [
        700,
        827
-      ],
-      [
-       9203,
-       9207
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -17085,14 +16193,9 @@
       [
        700,
        827
-      ],
-      [
-       9210,
-       9214
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -17107,14 +16210,9 @@
       [
        700,
        827
-      ],
-      [
-       9217,
-       9221
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     }
@@ -17238,19 +16336,9 @@
       [
        8280,
        8281
-      ],
-      [
-       8289,
-       8290
-      ],
-      [
-       11645,
-       11812
       ]
      ],
      "found_by": [
-      "verifier",
-      "verifier",
       "verifier"
      ]
     },
@@ -17265,15 +16353,10 @@
       [
        8329,
        8331
-      ],
-      [
-       11645,
-       11812
       ]
      ],
      "found_by": [
-      "verifier",
-      "verifier"
+      "several+name"
      ]
     },
     {
@@ -17285,12 +16368,17 @@
      "stat": null,
      "spans": [
       [
+       8370,
+       8373
+      ],
+      [
        9127,
        9249
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -17304,15 +16392,10 @@
       [
        8414,
        8416
-      ],
-      [
-       11645,
-       11812
       ]
      ],
      "found_by": [
-      "verifier",
-      "verifier"
+      "several+name"
      ]
     },
     {
@@ -17326,15 +16409,10 @@
       [
        8284,
        8286
-      ],
-      [
-       16555,
-       16642
       ]
      ],
      "found_by": [
-      "verifier",
-      "verifier"
+      "several+name"
      ]
     },
     {
@@ -17348,15 +16426,10 @@
       [
        8334,
        8336
-      ],
-      [
-       16555,
-       16642
       ]
      ],
      "found_by": [
-      "verifier",
-      "verifier"
+      "several+name"
      ]
     },
     {
@@ -17368,6 +16441,10 @@
      "stat": null,
      "spans": [
       [
+       8376,
+       8378
+      ],
+      [
        9127,
        9249
       ],
@@ -17377,8 +16454,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -17392,15 +16470,10 @@
       [
        8419,
        8423
-      ],
-      [
-       16555,
-       16642
       ]
      ],
      "found_by": [
-      "verifier",
-      "verifier"
+      "several+name"
      ]
     },
     {
@@ -17412,16 +16485,11 @@
      "stat": null,
      "spans": [
       [
-       8280,
-       8281
-      ],
-      [
        8289,
        8290
       ]
      ],
      "found_by": [
-      "verifier",
       "verifier"
      ]
     },
@@ -17439,7 +16507,7 @@
       ]
      ],
      "found_by": [
-      "verifier"
+      "once+name"
      ]
     },
     {
@@ -17451,12 +16519,17 @@
      "stat": null,
      "spans": [
       [
+       8381,
+       8384
+      ],
+      [
        9127,
        9249
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -17473,7 +16546,7 @@
       ]
      ],
      "found_by": [
-      "verifier"
+      "once+name"
      ]
     },
     {
@@ -17487,15 +16560,10 @@
       [
        8293,
        8295
-      ],
-      [
-       10392,
-       10487
       ]
      ],
      "found_by": [
-      "verifier",
-      "verifier"
+      "several+name"
      ]
     },
     {
@@ -17509,15 +16577,10 @@
       [
        8345,
        8347
-      ],
-      [
-       10392,
-       10487
       ]
      ],
      "found_by": [
-      "verifier",
-      "verifier"
+      "several+name"
      ]
     },
     {
@@ -17529,6 +16592,10 @@
      "stat": null,
      "spans": [
       [
+       8387,
+       8390
+      ],
+      [
        9127,
        9249
       ],
@@ -17538,8 +16605,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -17553,15 +16621,10 @@
       [
        8433,
        8437
-      ],
-      [
-       10392,
-       10487
       ]
      ],
      "found_by": [
-      "verifier",
-      "verifier"
+      "several+name"
      ]
     },
     {
@@ -17582,8 +16645,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -17600,7 +16663,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -17614,14 +16677,9 @@
       [
        13034,
        13053
-      ],
-      [
-       13822,
-       13956
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -17745,8 +16803,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -17763,7 +16821,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -17777,14 +16835,9 @@
       [
        13236,
        13255
-      ],
-      [
-       13822,
-       13956
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -17814,10 +16867,10 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -17846,10 +16899,10 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -17878,10 +16931,10 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -17910,10 +16963,10 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     }
    ],
@@ -22061,8 +21114,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -22083,8 +21136,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -22105,8 +21158,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -22127,8 +21180,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -22149,8 +21202,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -22171,8 +21224,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -22193,8 +21246,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -22215,8 +21268,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -22237,8 +21290,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -22252,14 +21305,9 @@
       [
        8567,
        8668
-      ],
-      [
-       9889,
-       9893
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -22274,15 +21322,10 @@
       [
        8567,
        8668
-      ],
-      [
-       9896,
-       9900
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -22296,14 +21339,9 @@
       [
        8567,
        8668
-      ],
-      [
-       9903,
-       9907
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -22318,15 +21356,10 @@
       [
        8775,
        8892
-      ],
-      [
-       9998,
-       10002
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -22340,14 +21373,9 @@
       [
        8775,
        8892
-      ],
-      [
-       10005,
-       10009
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -22362,14 +21390,9 @@
       [
        8775,
        8892
-      ],
-      [
-       10012,
-       10016
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -22387,7 +21410,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -22397,15 +21420,8 @@
      "value": "0.63",
      "unit": "HR",
      "stat": "ci_low",
-     "spans": [
-      [
-       9952,
-       9956
-      ]
-     ],
-     "found_by": [
-      "several+name"
-     ]
+     "spans": [],
+     "found_by": []
     },
     {
      "id": "v2-R-med-01-18",
@@ -22414,15 +21430,8 @@
      "value": "0.93",
      "unit": "HR",
      "stat": "ci_high",
-     "spans": [
-      [
-       9959,
-       9963
-      ]
-     ],
-     "found_by": [
-      "several+name"
-     ]
+     "spans": [],
+     "found_by": []
     },
     {
      "id": "v2-R-med-01-19",
@@ -22435,14 +21444,9 @@
       [
        8893,
        8996
-      ],
-      [
-       10045,
-       10049
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -22457,14 +21461,9 @@
       [
        8893,
        8996
-      ],
-      [
-       10052,
-       10056
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -22479,14 +21478,9 @@
       [
        8893,
        8996
-      ],
-      [
-       10059,
-       10063
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -22501,15 +21495,10 @@
       [
        8997,
        9100
-      ],
-      [
-       10097,
-       10101
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -22523,15 +21512,10 @@
       [
        8997,
        9100
-      ],
-      [
-       10104,
-       10108
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -22545,14 +21529,9 @@
       [
        8997,
        9100
-      ],
-      [
-       10111,
-       10115
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -22565,26 +21544,11 @@
      "stat": "estimate",
      "spans": [
       [
-       848,
-       952
-      ],
-      [
        9102,
        9192
-      ],
-      [
-       10151,
-       10155
-      ],
-      [
-       10686,
-       10834
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -22597,26 +21561,11 @@
      "stat": "ci_low",
      "spans": [
       [
-       848,
-       952
-      ],
-      [
        9102,
        9192
-      ],
-      [
-       10158,
-       10162
-      ],
-      [
-       10686,
-       10834
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -22629,26 +21578,11 @@
      "stat": "ci_high",
      "spans": [
       [
-       848,
-       952
-      ],
-      [
        9102,
        9192
-      ],
-      [
-       10165,
-       10169
-      ],
-      [
-       10686,
-       10834
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -22674,9 +21608,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -22688,26 +21622,11 @@
      "stat": "estimate",
      "spans": [
       [
-       953,
-       1067
-      ],
-      [
        9256,
        9354
-      ],
-      [
-       10216,
-       10220
-      ],
-      [
-       10388,
-       10566
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -22720,32 +21639,12 @@
      "stat": "ci_low",
      "spans": [
       [
-       953,
-       1067
-      ],
-      [
-       8669,
-       8774
-      ],
-      [
        9256,
        9354
-      ],
-      [
-       10223,
-       10227
-      ],
-      [
-       10388,
-       10566
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -22757,26 +21656,11 @@
      "stat": "ci_high",
      "spans": [
       [
-       953,
-       1067
-      ],
-      [
        9256,
        9354
-      ],
-      [
-       10230,
-       10234
-      ],
-      [
-       10388,
-       10566
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
       "several+name"
      ]
     },
@@ -22798,8 +21682,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     }
    ],
@@ -22993,8 +21877,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -23015,8 +21899,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -23037,8 +21921,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -23059,8 +21943,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -23081,8 +21965,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -23103,8 +21987,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -23125,8 +22009,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -23147,8 +22031,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -23169,8 +22053,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -23186,10 +22070,6 @@
        1161
       ],
       [
-       7724,
-       7728
-      ],
-      [
        8054,
        8178
       ],
@@ -23199,10 +22079,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -23218,18 +22097,13 @@
        1161
       ],
       [
-       7731,
-       7735
-      ],
-      [
        8054,
        8178
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -23245,18 +22119,13 @@
        1161
       ],
       [
-       7738,
-       7742
-      ],
-      [
        8054,
        8178
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -23267,10 +22136,6 @@
      "unit": "HR",
      "stat": "estimate",
      "spans": [
-      [
-       7776,
-       7780
-      ],
       [
        8301,
        8428
@@ -23285,10 +22150,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -23300,10 +22164,6 @@
      "stat": "ci_low",
      "spans": [
       [
-       7783,
-       7787
-      ],
-      [
        8301,
        8428
       ],
@@ -23313,9 +22173,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -23327,10 +22186,6 @@
      "stat": "ci_high",
      "spans": [
       [
-       7790,
-       7794
-      ],
-      [
        8301,
        8428
       ],
@@ -23340,9 +22195,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -23354,16 +22208,11 @@
      "stat": "estimate",
      "spans": [
       [
-       7829,
-       7833
-      ],
-      [
        10526,
        10651
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -23376,16 +22225,11 @@
      "stat": "ci_low",
      "spans": [
       [
-       7836,
-       7840
-      ],
-      [
        10526,
        10651
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -23398,16 +22242,11 @@
      "stat": "ci_high",
      "spans": [
       [
-       7843,
-       7847
-      ],
-      [
        10526,
        10651
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -23424,18 +22263,13 @@
        1161
       ],
       [
-       7882,
-       7886
-      ],
-      [
        9361,
        9460
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -23449,14 +22283,9 @@
       [
        1004,
        1161
-      ],
-      [
-       7889,
-       7893
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -23471,14 +22300,9 @@
       [
        1004,
        1161
-      ],
-      [
-       7896,
-       7900
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -23501,22 +22325,12 @@
       [
        8564,
        8737
-      ],
-      [
-       9671,
-       9787
-      ],
-      [
-       11606,
-       11795
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -23538,22 +22352,12 @@
       [
        8564,
        8737
-      ],
-      [
-       9671,
-       9787
-      ],
-      [
-       11606,
-       11795
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -23575,22 +22379,12 @@
       [
        8564,
        8737
-      ],
-      [
-       9671,
-       9787
-      ],
-      [
-       11606,
-       11795
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -23612,17 +22406,12 @@
       [
        8564,
        8737
-      ],
-      [
-       11606,
-       11795
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     }
    ],
@@ -23776,7 +22565,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -23827,7 +22616,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -23977,14 +22766,9 @@
       [
        8822,
        8917
-      ],
-      [
-       9800,
-       9804
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -23999,14 +22783,9 @@
       [
        8822,
        8917
-      ],
-      [
-       9807,
-       9811
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -24021,20 +22800,10 @@
       [
        8822,
        8917
-      ],
-      [
-       9814,
-       9818
-      ],
-      [
-       10045,
-       10187
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -24050,18 +22819,13 @@
        9378
       ],
       [
-       9848,
-       9852
-      ],
-      [
        11316,
        11378
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -24075,14 +22839,9 @@
       [
        9283,
        9378
-      ],
-      [
-       9855,
-       9859
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -24097,15 +22856,10 @@
       [
        9283,
        9378
-      ],
-      [
-       9862,
-       9866
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -24119,14 +22873,9 @@
       [
        9186,
        9282
-      ],
-      [
-       9897,
-       9901
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -24141,14 +22890,9 @@
       [
        9186,
        9282
-      ],
-      [
-       9904,
-       9908
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -24163,14 +22907,9 @@
       [
        9186,
        9282
-      ],
-      [
-       9911,
-       9915
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -24185,15 +22924,10 @@
       [
        8918,
        9013
-      ],
-      [
-       9945,
-       9949
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -24207,20 +22941,10 @@
       [
        8918,
        9013
-      ],
-      [
-       9952,
-       9956
-      ],
-      [
-       10045,
-       10187
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -24234,14 +22958,9 @@
       [
        8918,
        9013
-      ],
-      [
-       9959,
-       9963
       ]
      ],
      "found_by": [
-      "several+name",
       "several+name"
      ]
     },
@@ -24262,29 +22981,14 @@
        9137
       ],
       [
-       9992,
-       9996
-      ],
-      [
-       10045,
-       10187
-      ],
-      [
        10649,
        10783
-      ],
-      [
-       13670,
-       13832
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -24302,21 +23006,11 @@
       [
        9014,
        9137
-      ],
-      [
-       9999,
-       10003
-      ],
-      [
-       10045,
-       10187
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -24334,21 +23028,11 @@
       [
        9014,
        9137
-      ],
-      [
-       10006,
-       10010
-      ],
-      [
-       10045,
-       10187
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -24366,16 +23050,11 @@
       [
        9014,
        9137
-      ],
-      [
-       10013,
-       10016
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     }
    ],
@@ -24466,7 +23145,7 @@
       ]
      ],
      "found_by": [
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -24491,9 +23170,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -24503,15 +23182,8 @@
      "value": "4",
      "unit": "countries",
      "stat": null,
-     "spans": [
-      [
-       8788,
-       8909
-      ]
-     ],
-     "found_by": [
-      "several+name"
-     ]
+     "spans": [],
+     "found_by": []
     },
     {
      "id": "v3-R-med-03-04",
@@ -24535,9 +23207,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -24562,9 +23234,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -24585,8 +23257,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -24607,8 +23279,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -24620,17 +23292,12 @@
      "stat": null,
      "spans": [
       [
-       8788,
-       8909
-      ],
-      [
        9768,
        9769
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -24651,8 +23318,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -24673,8 +23340,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -24695,8 +23362,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -24717,8 +23384,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -24739,8 +23406,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -24812,8 +23479,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -24834,8 +23501,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -24856,8 +23523,8 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -24879,17 +23546,12 @@
       [
        11187,
        11191
-      ],
-      [
-       12135,
-       12283
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -24901,22 +23563,12 @@
      "stat": "ci_low",
      "spans": [
       [
-       864,
-       1032
-      ],
-      [
-       10537,
-       10654
-      ],
-      [
        11194,
        11198
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier"
      ]
     },
     {
@@ -24941,9 +23593,9 @@
       ]
      ],
      "found_by": [
-      "several+name",
-      "several+name",
-      "several+name"
+      "verifier",
+      "verifier",
+      "verifier"
      ]
     },
     {
@@ -24973,8 +23625,8 @@
    "same_model_as_a_writer": true,
    "papers_with_numbers": 24,
    "papers_same_model": 20,
-   "verifier_spans_same_model": 54,
-   "verifier_spans_other_model": 0,
+   "verifier_spans_same_model": 443,
+   "verifier_spans_other_model": 66,
    "note": "the verifier (claude-haiku-5-5) is the same model as the writer of papers_same_model papers; it may favour its own wording. See controls_by_writer: a 'yes' on a wrong value means it just agrees"
   }
  }
