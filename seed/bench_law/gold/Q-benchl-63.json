@@ -32,9 +32,15 @@
   "level": "hard"
  },
  "wording": {
-  "template": "For Drabren v. Vebopes Systems, what number is reported for length of the judgment?",
+  "template": "In Drabren v. Vebopes Systems before the Tetre District Court, what number is reported for length of the judgment?",
   "source": "template",
-  "text": "For Drabren v. Vebopes Systems, what number is reported for length of the judgment?"
+  "text": "In Drabren v. Vebopes Systems before the Tetre District Court, what number is reported for length of the judgment?",
+  "version": "court-2",
+  "before": {
+   "template": "For Drabren v. Vebopes Systems, what number is reported for length of the judgment?",
+   "source": "template",
+   "text": "For Drabren v. Vebopes Systems, what number is reported for length of the judgment?"
+  }
  },
  "source": "pfbench"
 }

@@ -44,9 +44,15 @@
   ]
  },
  "wording": {
-  "template": "For Pedim v. Detam Media, what number is reported for costs awarded?",
+  "template": "In Pedim v. Detam Media before the Tetre Supreme Court, what number is reported for costs awarded?",
   "source": "template",
-  "text": "For Pedim v. Detam Media, what number is reported for costs awarded?"
+  "text": "In Pedim v. Detam Media before the Tetre Supreme Court, what number is reported for costs awarded?",
+  "version": "court-2",
+  "before": {
+   "template": "For Pedim v. Detam Media, what number is reported for costs awarded?",
+   "source": "template",
+   "text": "For Pedim v. Detam Media, what number is reported for costs awarded?"
+  }
  },
  "source": "pfbench"
 }

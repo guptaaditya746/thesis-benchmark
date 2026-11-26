@@ -30,9 +30,15 @@
   ]
  },
  "wording": {
-  "template": "For Hosom v. Tavul Bank, what number is reported for claimants?",
+  "template": "In Hosom v. Tavul Bank before the Tetre Court of Appeal, what number is reported for claimants?",
   "source": "template",
-  "text": "For Hosom v. Tavul Bank, what number is reported for claimants?"
+  "text": "In Hosom v. Tavul Bank before the Tetre Court of Appeal, what number is reported for claimants?",
+  "version": "court-2",
+  "before": {
+   "template": "For Hosom v. Tavul Bank, what number is reported for claimants?",
+   "source": "template",
+   "text": "For Hosom v. Tavul Bank, what number is reported for claimants?"
+  }
  },
  "source": "pfbench"
 }

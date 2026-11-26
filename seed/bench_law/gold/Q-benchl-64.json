@@ -32,9 +32,15 @@
   "level": "hard"
  },
  "wording": {
-  "template": "For Bepor v. Gikriso Media, what number is reported for hearing days?",
+  "template": "In Bepor v. Gikriso Media before the Tetre District Court, what number is reported for hearing days?",
   "source": "template",
-  "text": "For Bepor v. Gikriso Media, what number is reported for hearing days?"
+  "text": "In Bepor v. Gikriso Media before the Tetre District Court, what number is reported for hearing days?",
+  "version": "court-2",
+  "before": {
+   "template": "For Bepor v. Gikriso Media, what number is reported for hearing days?",
+   "source": "template",
+   "text": "For Bepor v. Gikriso Media, what number is reported for hearing days?"
+  }
  },
  "source": "pfbench"
 }

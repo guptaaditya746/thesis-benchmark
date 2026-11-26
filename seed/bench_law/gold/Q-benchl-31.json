@@ -30,9 +30,15 @@
   ]
  },
  "wording": {
-  "template": "For Bragres v. Dagize Bank, what number is reported for judges?",
+  "template": "In Bragres v. Dagize Bank before the Tetre District Court, what number is reported for judges?",
   "source": "template",
-  "text": "For Bragres v. Dagize Bank, what number is reported for judges?"
+  "text": "In Bragres v. Dagize Bank before the Tetre District Court, what number is reported for judges?",
+  "version": "court-2",
+  "before": {
+   "template": "For Bragres v. Dagize Bank, what number is reported for judges?",
+   "source": "template",
+   "text": "For Bragres v. Dagize Bank, what number is reported for judges?"
+  }
  },
  "source": "pfbench"
 }

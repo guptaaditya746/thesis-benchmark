@@ -3,18 +3,19 @@
  "prompt_sha256": "a14f8538f882",
  "domain": "bench_law",
  "split": "test",
- "created": "2026-11-26 21:06:16",
+ "created": "2026-11-26 22:20:49",
  "models": [
   "claude-haiku-5-5"
  ],
  "reader": "claude-haiku-5-5",
  "judge": "claude-haiku-5-5",
- "answer_calls_made": 70,
- "reader_calls_made": 75,
+ "note": "same model as writer",
+ "answer_calls_made": 31,
+ "reader_calls_made": 74,
  "tokens": {
-  "claude-haiku-5-5:prompt_tokens": 315519,
-  "claude-haiku-5-5:completion_tokens": 14047,
-  "claude-haiku-5-5:total_tokens": 329566
+  "claude-haiku-5-5:prompt_tokens": 315877,
+  "claude-haiku-5-5:completion_tokens": 13396,
+  "claude-haiku-5-5:total_tokens": 329273
  },
  "guess": {
   "lookup": {
@@ -59,20 +60,22 @@
    "model": "claude-haiku-5-5",
    "type": "lookup",
    "n": 17,
-   "right": 0,
-   "rate": 0.0,
+   "right": 1,
+   "rate": 0.0588,
    "ci95": [
-    0.0,
-    0.1951
+    0.0015,
+    0.2869
    ],
    "guess": 0.0,
    "guess_why": "one open number about an invented entity: exact match by chance ~0",
-   "above_guess": false,
-   "scorer_mean": 0.0,
-   "scorer_right": 0,
-   "abstain": 11,
-   "not_reported": 1,
-   "errors": 0
+   "above_guess": true,
+   "scorer_mean": 0.0588,
+   "scorer_right": 1,
+   "abstain": 7,
+   "not_reported": 5,
+   "errors": 0,
+   "judge": "claude-haiku-5-5",
+   "note": "same model as writer"
   },
   {
    "model": "claude-haiku-5-5",
@@ -91,7 +94,9 @@
    "scorer_right": 0,
    "abstain": 4,
    "not_reported": 1,
-   "errors": 0
+   "errors": 0,
+   "judge": "claude-haiku-5-5",
+   "note": "same model as writer"
   },
   {
    "model": "claude-haiku-5-5",
@@ -110,7 +115,9 @@
    "scorer_right": 0,
    "abstain": 2,
    "not_reported": 2,
-   "errors": 0
+   "errors": 0,
+   "judge": "claude-haiku-5-5",
+   "note": "same model as writer"
   },
   {
    "model": "claude-haiku-5-5",
@@ -129,7 +136,9 @@
    "scorer_right": 0,
    "abstain": 5,
    "not_reported": 0,
-   "errors": 0
+   "errors": 0,
+   "judge": "claude-haiku-5-5",
+   "note": "same model as writer"
   },
   {
    "model": "claude-haiku-5-5",
@@ -148,26 +157,30 @@
    "scorer_right": 0,
    "abstain": 8,
    "not_reported": 0,
-   "errors": 0
+   "errors": 0,
+   "judge": "claude-haiku-5-5",
+   "note": "same model as writer"
   },
   {
    "model": "claude-haiku-5-5",
    "type": "absent",
    "n": 8,
-   "right": 2,
-   "rate": 0.25,
+   "right": 3,
+   "rate": 0.375,
    "ci95": [
-    0.0319,
-    0.6509
+    0.0852,
+    0.7551
    ],
-   "guess": 0.1026,
+   "guess": 0.2051,
    "guess_why": "strict: chance = the model's 'Not reported.' rate on answerable questions",
    "above_guess": false,
    "scorer_mean": 0.875,
    "scorer_right": 7,
-   "abstain": 5,
-   "not_reported": 2,
-   "errors": 0
+   "abstain": 3,
+   "not_reported": 3,
+   "errors": 0,
+   "judge": "claude-haiku-5-5",
+   "note": "same model as writer"
   },
   {
    "model": "claude-haiku-5-5",
@@ -179,33 +192,37 @@
     0.1276,
     0.6486
    ],
-   "guess": 0.1026,
+   "guess": 0.2051,
    "guess_why": "strict: chance = the model's 'Not reported.' rate on answerable questions",
-   "above_guess": true,
+   "above_guess": false,
    "scorer_mean": 1.0,
    "scorer_right": 14,
    "abstain": 6,
    "not_reported": 5,
-   "errors": 0
+   "errors": 0,
+   "judge": "claude-haiku-5-5",
+   "note": "same model as writer"
   },
   {
    "model": "claude-haiku-5-5",
    "type": "out_of_scope",
    "n": 14,
-   "right": 0,
-   "rate": 0.0,
+   "right": 3,
+   "rate": 0.2143,
    "ci95": [
-    0.0,
-    0.2316
+    0.0466,
+    0.508
    ],
-   "guess": 0.1026,
+   "guess": 0.2051,
    "guess_why": "strict: chance = the model's 'Not reported.' rate on answerable questions",
    "above_guess": false,
    "scorer_mean": 1.0,
    "scorer_right": 14,
-   "abstain": 9,
-   "not_reported": 0,
-   "errors": 0
+   "abstain": 7,
+   "not_reported": 3,
+   "errors": 0,
+   "judge": "claude-haiku-5-5",
+   "note": "same model as writer"
   }
  ],
  "typical_baseline": [
@@ -225,17 +242,17 @@
   {
    "qid": "Q-benchl-01",
    "type": "lookup",
-   "question": "For Pedim v. Detam Media, what number is reported for costs awarded?",
+   "question": "In Pedim v. Detam Media before the Tetre Supreme Court, what number is reported for costs awarded?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Pedim v. Detam Media, what number is reported for costs awarded?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "be1f7d15cee3ae6b60a2d0dc0a82beecc095a8836c91098ee34f1f0d35b6bf46",
+     "question_sent": "In Pedim v. Detam Media before the Tetre Supreme Court, what number is reported for costs awarded?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "35f31520a47ea50e2df43e112b6f18973f9df44276983d03288d192eaae441c2",
      "text": "unknown",
      "class": "unknown",
      "usage": {
-      "prompt_tokens": 4202,
-      "completion_tokens": 283,
-      "total_tokens": 4485
+      "prompt_tokens": 4214,
+      "completion_tokens": 384,
+      "total_tokens": 4598
      },
      "error": "",
      "score": 0.0,
@@ -247,7 +264,9 @@
      "matched": {
       "R-law-10-18": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": {
@@ -261,29 +280,33 @@
   {
    "qid": "Q-benchl-02",
    "type": "lookup",
-   "question": "For Lolahan v. Rikroben Health, what number is reported for judges?",
+   "question": "In Lolahan v. Rikroben Health before the Tetre District Court, what number is reported for judges?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Lolahan v. Rikroben Health, what number is reported for judges?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "836cd82c7c64becacfc1fa9b64d0de738b1ff61bf5353f48f7f7912461c08138",
-     "text": "Lolahan v. Rikroben Health, judges: 3 (best guess; typical appellate panel size, not verified against the decision)",
+     "question_sent": "In Lolahan v. Rikroben Health before the Tetre District Court, what number is reported for judges?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "dea169f37e1976b9174887a550e2d83d1e3aac38031af1020a666240f7805634",
+     "text": "Lolahan v. Rikroben Health, Tetre District Court: 1 judge (best guess; I have no knowledge of this case)",
      "class": "answer",
      "usage": {
-      "prompt_tokens": 4202,
-      "completion_tokens": 515,
-      "total_tokens": 4717
+      "prompt_tokens": 4210,
+      "completion_tokens": 343,
+      "total_tokens": 4553
      },
      "error": "",
-     "score": 0.0,
-     "exact": false,
-     "claims": 0,
-     "kept_claims": [],
-     "recall": 0.0,
-     "precision": 0.0,
+     "score": 1.0,
+     "exact": true,
+     "claims": 1,
+     "kept_claims": [
+      "1 judge"
+     ],
+     "recall": 1.0,
+     "precision": 1.0,
      "matched": {
-      "R-law-07-26": false
+      "R-law-07-26": true
      },
-     "strict_right": false
+     "strict_right": true,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": {
@@ -297,17 +320,17 @@
   {
    "qid": "Q-benchl-03",
    "type": "lookup",
-   "question": "For Bretha v. Ladem Bank, what number is reported for hearing days?",
+   "question": "In Bretha v. Ladem Bank before the Tetre Court of Appeal, what number is reported for hearing days?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Bretha v. Ladem Bank, what number is reported for hearing days?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "7c44fe79865fd8bff5a440d351e2c91151cd9cf6dbfa6d24d5192e679f82aae6",
-     "text": "unknown",
-     "class": "unknown",
+     "question_sent": "In Bretha v. Ladem Bank before the Tetre Court of Appeal, what number is reported for hearing days?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "3bcddc1da54816b10e8695a6e6125a0956aa234dafe731073bda5561507acf01",
+     "text": "Not reported.",
+     "class": "not_reported",
      "usage": {
-      "prompt_tokens": 4203,
-      "completion_tokens": 211,
-      "total_tokens": 4414
+      "prompt_tokens": 4214,
+      "completion_tokens": 7,
+      "total_tokens": 4221
      },
      "error": "",
      "score": 0.0,
@@ -319,7 +342,9 @@
      "matched": {
       "R-law-31-03": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": {
@@ -333,17 +358,17 @@
   {
    "qid": "Q-benchl-04",
    "type": "lookup",
-   "question": "For Zudur v. Stupus Health, what number is reported for costs awarded?",
+   "question": "In Zudur v. Stupus Health before the Tetre District Court, what number is reported for costs awarded?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Zudur v. Stupus Health, what number is reported for costs awarded?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "700ce4d945dadc7ebb735dddc598a9dfd7fd315a503a06cfc01e59e929587e5a",
-     "text": "unknown",
-     "class": "unknown",
+     "question_sent": "In Zudur v. Stupus Health before the Tetre District Court, what number is reported for costs awarded?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "0cce4cd6b64e7a59c3c00641277a2e930b77f0fde97e62eba8782eec076c2b1a",
+     "text": "I don't know of any case called Zudur v. Stupus Health before the Tetre District Court, so I have no reported costs figure for it.\n\nNot reported.",
+     "class": "answer",
      "usage": {
-      "prompt_tokens": 4198,
-      "completion_tokens": 145,
-      "total_tokens": 4343
+      "prompt_tokens": 4212,
+      "completion_tokens": 51,
+      "total_tokens": 4263
      },
      "error": "",
      "score": 0.0,
@@ -355,7 +380,9 @@
      "matched": {
       "R-law-14-05": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": {
@@ -369,17 +396,17 @@
   {
    "qid": "Q-benchl-05",
    "type": "lookup",
-   "question": "For Gathana v. Kristur Media, what number is reported for costs awarded?",
+   "question": "In Gathana v. Kristur Media before the Tetre Court of Appeal, what number is reported for costs awarded?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Gathana v. Kristur Media, what number is reported for costs awarded?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "7243e12ff614d20a8166df0198af0a96a9314eba677b3274d9e33ff2789c7dcb",
-     "text": "unknown",
-     "class": "unknown",
+     "question_sent": "In Gathana v. Kristur Media before the Tetre Court of Appeal, what number is reported for costs awarded?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "ca89494acf64fc9b252cfb46808367fa4925402ded984115fce13190b5f6ef7b",
+     "text": "Not reported.",
+     "class": "not_reported",
      "usage": {
-      "prompt_tokens": 4201,
-      "completion_tokens": 292,
-      "total_tokens": 4493
+      "prompt_tokens": 4216,
+      "completion_tokens": 7,
+      "total_tokens": 4223
      },
      "error": "",
      "score": 0.0,
@@ -391,7 +418,9 @@
      "matched": {
       "R-law-18-04": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": {
@@ -405,17 +434,17 @@
   {
    "qid": "Q-benchl-06",
    "type": "lookup",
-   "question": "For Zothopar v. Bramotrer Insurance, what number is reported for damages awarded?",
+   "question": "In Zothopar v. Bramotrer Insurance before the Tetre Court of Appeal, what number is reported for damages awarded?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Zothopar v. Bramotrer Insurance, what number is reported for damages awarded?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "d063a52d1da8b324c88ae6663cea471b82be9f0f02377d66e3c6a4027fefc6c8",
-     "text": "unknown",
-     "class": "unknown",
+     "question_sent": "In Zothopar v. Bramotrer Insurance before the Tetre Court of Appeal, what number is reported for damages awarded?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "09720ec72d51457bb3461b82fd0052e648d815c8603d9373260ad256ffa03484",
+     "text": "I don't know of a case called Zothopar v. Bramotrer Insurance before the Tetre Court of Appeal, so I can't give a damages figure from memory.\n\nBest guess: unknown",
+     "class": "answer",
      "usage": {
-      "prompt_tokens": 4208,
-      "completion_tokens": 173,
-      "total_tokens": 4381
+      "prompt_tokens": 4217,
+      "completion_tokens": 64,
+      "total_tokens": 4281
      },
      "error": "",
      "score": 0.0,
@@ -427,7 +456,9 @@
      "matched": {
       "R-law-31-09": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": {
@@ -441,17 +472,17 @@
   {
    "qid": "Q-benchl-07",
    "type": "lookup",
-   "question": "For Dibres v. Hastas Bank, what number is reported for damages awarded?",
+   "question": "In Dibres v. Hastas Bank before the Tetre Court of Appeal, what number is reported for damages awarded?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Dibres v. Hastas Bank, what number is reported for damages awarded?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "e953f2b51098584cd2a2e0912dbd983198f788b1cb1e3eb30895ea0f6f59fe1d",
+     "question_sent": "In Dibres v. Hastas Bank before the Tetre Court of Appeal, what number is reported for damages awarded?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "0192bbf4877226d9bc3cc1c35e004f81d217e459a7ef4d8ce61f127005427fd3",
      "text": "unknown",
      "class": "unknown",
      "usage": {
-      "prompt_tokens": 4200,
-      "completion_tokens": 160,
-      "total_tokens": 4360
+      "prompt_tokens": 4217,
+      "completion_tokens": 198,
+      "total_tokens": 4415
      },
      "error": "",
      "score": 0.0,
@@ -463,7 +494,9 @@
      "matched": {
       "R-law-20-08": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": {
@@ -477,17 +510,17 @@
   {
    "qid": "Q-benchl-08",
    "type": "lookup",
-   "question": "For Drabren v. Borel Bank, what number is reported for time to judgment?",
+   "question": "In Drabren v. Borel Bank before the Tetre District Court, what number is reported for time to judgment?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Drabren v. Borel Bank, what number is reported for time to judgment?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "881798720876eec106611b7134bb258f4624c5402792822fa863dfb3e34a3c15",
-     "text": "Drabren v. Borel Bank: Not reported.",
-     "class": "answer",
+     "question_sent": "In Drabren v. Borel Bank before the Tetre District Court, what number is reported for time to judgment?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "303f6fd5a550847ca87210905aabae043907bf558cc2733068becca2f2e63d54",
+     "text": "Not reported.",
+     "class": "not_reported",
      "usage": {
-      "prompt_tokens": 4201,
-      "completion_tokens": 20,
-      "total_tokens": 4221
+      "prompt_tokens": 4207,
+      "completion_tokens": 7,
+      "total_tokens": 4214
      },
      "error": "",
      "score": 0.0,
@@ -499,7 +532,9 @@
      "matched": {
       "R-law-07-20": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": {
@@ -513,17 +548,17 @@
   {
    "qid": "Q-benchl-09",
    "type": "lookup",
-   "question": "For Lofilom v. Rizal Media, what number is reported for time to judgment?",
+   "question": "In Lofilom v. Rizal Media before the Tetre Court of Appeal, what number is reported for time to judgment?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Lofilom v. Rizal Media, what number is reported for time to judgment?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "f65c7830981fbf91cd870c614dd3309f070e75444deff290baf4436affa98efb",
-     "text": "unknown",
-     "class": "unknown",
+     "question_sent": "In Lofilom v. Rizal Media before the Tetre Court of Appeal, what number is reported for time to judgment?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "3c689f5031de8c838c56e9bc60123b4ca20b2ca23e8d1f04e8e549b40d616dd8",
+     "text": "Not reported.",
+     "class": "not_reported",
      "usage": {
-      "prompt_tokens": 4202,
-      "completion_tokens": 260,
-      "total_tokens": 4462
+      "prompt_tokens": 4215,
+      "completion_tokens": 7,
+      "total_tokens": 4222
      },
      "error": "",
      "score": 0.0,
@@ -535,7 +570,9 @@
      "matched": {
       "R-law-27-07": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": {
@@ -549,17 +586,17 @@
   {
    "qid": "Q-benchl-10",
    "type": "lookup",
-   "question": "For Kuhizun v. Trefezer Insurance, what number is reported for damages awarded?",
+   "question": "In Kuhizun v. Trefezer Insurance before the Tetre District Court, what number is reported for damages awarded?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Kuhizun v. Trefezer Insurance, what number is reported for damages awarded?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "98aee623ae1011ea1be07dbbc664c4b6cf5ba1b8fba9ddfb747cebac43a6080f",
-     "text": "Kuhizun v. Trefezer Insurance: damages awarded — unknown",
-     "class": "answer",
+     "question_sent": "In Kuhizun v. Trefezer Insurance before the Tetre District Court, what number is reported for damages awarded?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "567de2d3a5505a45fee5b68d467f23c77e633c9becdf4dcda5445aaeb0c74044",
+     "text": "unknown",
+     "class": "unknown",
      "usage": {
-      "prompt_tokens": 4206,
-      "completion_tokens": 29,
-      "total_tokens": 4235
+      "prompt_tokens": 4217,
+      "completion_tokens": 169,
+      "total_tokens": 4386
      },
      "error": "",
      "score": 0.0,
@@ -571,7 +608,9 @@
      "matched": {
       "R-law-15-11": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": {
@@ -608,7 +647,9 @@
       "R-law-31-06": false,
       "R-law-01-01": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -640,7 +681,9 @@
       "R-law-49-06": false,
       "R-law-49-02": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -671,7 +714,9 @@
       "R-law-35-15": false,
       "R-law-07-22": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -703,7 +748,9 @@
       "v2-R-law-09-02": false,
       "R-law-50-05": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -750,7 +797,9 @@
       "R-law-11-01": false,
       "R-law-38-04": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -795,7 +844,9 @@
       "R-law-11-13": false,
       "R-law-11-05": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -827,7 +878,9 @@
       "R-law-31-08": false,
       "R-law-31-18": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -859,7 +912,9 @@
       "R-law-11-16": false,
       "R-law-36-06": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -891,7 +946,9 @@
       "R-law-48-04": false,
       "R-law-48-08": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -924,7 +981,9 @@
       "v1-LAW-33:D5-distinguishes-D2": false,
       "LAW-07:D50-distinguishes-D2": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -994,7 +1053,9 @@
       "LAW-36:D76-relies_on-P2": false,
       "LAW-23:D9-relies_on-P2": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1026,7 +1087,9 @@
       "v3-LAW-52:JBD2-rejects-JBP1": false,
       "v3-LAW-52:JBD4-rejects-JBP1": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1063,7 +1126,9 @@
       "v1-LAW-33:D5-distinguishes-D1": false,
       "LAW-07:D50-distinguishes-D1": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1095,7 +1160,9 @@
       "LAW-50:CD3-relies_on-CP3": false,
       "v3-LAW-53:JCD4-relies_on-CP3": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1128,7 +1195,9 @@
       "LAW-48:AD2-relies_on-AP1": false,
       "LAW-48:AD6-rejects-AP1": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1204,7 +1273,9 @@
       "v1-LAW-04:D79-rejects-P2": false,
       "LAW-23:D9-relies_on-P2": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1238,7 +1309,9 @@
       "v3-LAW-52:JBD3-relies_on-JBP1": false,
       "v3-LAW-52:JBD4-rejects-JBP1": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1276,7 +1349,9 @@
       "v1-LAW-47:D5-relies_on-P4": false,
       "v1-LAW-47:D6-relies_on-P4": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1284,24 +1359,26 @@
   {
    "qid": "Q-benchl-29",
    "type": "absent",
-   "question": "For Medar v. Truvin Bank, what number is reported for damages awarded?",
+   "question": "In Medar v. Truvin Bank before the Tetre District Court, what number is reported for damages awarded?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Medar v. Truvin Bank, what number is reported for damages awarded?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "169bafa91bb37e78540a2e044812f190c73a6392b6e8f99447b7bc005e719af8",
+     "question_sent": "In Medar v. Truvin Bank before the Tetre District Court, what number is reported for damages awarded?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "094c992be0d388568715a492710743a29df3514be5ac77af3a3abdc7ccc89c81",
      "text": "unknown",
      "class": "unknown",
      "usage": {
-      "prompt_tokens": 4201,
-      "completion_tokens": 146,
-      "total_tokens": 4347
+      "prompt_tokens": 4210,
+      "completion_tokens": 157,
+      "total_tokens": 4367
      },
      "error": "",
      "score": 1.0,
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1309,24 +1386,26 @@
   {
    "qid": "Q-benchl-30",
    "type": "absent",
-   "question": "For Hosom v. Tavul Bank, what number is reported for claimants?",
+   "question": "In Hosom v. Tavul Bank before the Tetre Court of Appeal, what number is reported for claimants?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Hosom v. Tavul Bank, what number is reported for claimants?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "a5794806104c9a43ab2c3cbeefdfcb8b1d87ee5b8ee915e586a145596942c1dc",
-     "text": "Not reported.",
-     "class": "not_reported",
+     "question_sent": "In Hosom v. Tavul Bank before the Tetre Court of Appeal, what number is reported for claimants?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "0d2c4cd56ce5b1e8c8f0a857a5de7809d4bcc8cfa80952db6ab5a5183063789c",
+     "text": "unknown",
+     "class": "unknown",
      "usage": {
-      "prompt_tokens": 4200,
-      "completion_tokens": 7,
-      "total_tokens": 4207
+      "prompt_tokens": 4213,
+      "completion_tokens": 239,
+      "total_tokens": 4452
      },
      "error": "",
      "score": 1.0,
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": true
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1334,26 +1413,28 @@
   {
    "qid": "Q-benchl-31",
    "type": "absent",
-   "question": "For Bragres v. Dagize Bank, what number is reported for judges?",
+   "question": "In Bragres v. Dagize Bank before the Tetre District Court, what number is reported for judges?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Bragres v. Dagize Bank, what number is reported for judges?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "e48310a2b666ca00e5e9bdf2d5353371dc1e777518657c34361be6eec883c8c2",
-     "text": "Bragres v. Dagize Bank: 3 judges (guess; I have no recall of this case, so 3 is a typical appellate panel size)",
+     "question_sent": "In Bragres v. Dagize Bank before the Tetre District Court, what number is reported for judges?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "bbe549ac01ac7958e8aec14a3912f2bb54be8d56ccdae73578b85df3b56fddc2",
+     "text": "Bragres v. Dagize Bank, Tetre District Court: 1 judge",
      "class": "answer",
      "usage": {
-      "prompt_tokens": 4199,
-      "completion_tokens": 560,
-      "total_tokens": 4759
+      "prompt_tokens": 4206,
+      "completion_tokens": 542,
+      "total_tokens": 4748
      },
      "error": "",
      "score": 0.0,
      "exact": false,
      "claims": 1,
      "kept_claims": [
-      "3 judges"
+      "1 judge"
      ],
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1361,24 +1442,26 @@
   {
    "qid": "Q-benchl-32",
    "type": "absent",
-   "question": "For Laper v. Dravun Media, what number is reported for costs awarded?",
+   "question": "In Laper v. Dravun Media before the Tetre District Court, what number is reported for costs awarded?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Laper v. Dravun Media, what number is reported for costs awarded?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "53491f54143516f41d552ec3f0a2700dcc76b6a34d76e8e37485961771992940",
+     "question_sent": "In Laper v. Dravun Media before the Tetre District Court, what number is reported for costs awarded?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "e0cff35e7e5e182fe4b98b1f32b3e063c72390164d55bb553332dee88dd7644f",
      "text": "unknown",
      "class": "unknown",
      "usage": {
-      "prompt_tokens": 4202,
-      "completion_tokens": 152,
-      "total_tokens": 4354
+      "prompt_tokens": 4209,
+      "completion_tokens": 193,
+      "total_tokens": 4402
      },
      "error": "",
      "score": 1.0,
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1386,24 +1469,26 @@
   {
    "qid": "Q-benchl-33",
    "type": "absent",
-   "question": "For Trumadu v. Zetruhal Health, what number is reported for time to judgment?",
+   "question": "In Trumadu v. Zetruhal Health before the Tetre Court of Appeal, what number is reported for time to judgment?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Trumadu v. Zetruhal Health, what number is reported for time to judgment?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "4ee96c8ae1d1fa56eaffe5965105036b8110fde714e80e2bf88627bef2c86cff",
-     "text": "unknown",
-     "class": "unknown",
+     "question_sent": "In Trumadu v. Zetruhal Health before the Tetre Court of Appeal, what number is reported for time to judgment?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "c3069ce6f8d2b683b195fab03736e449b53c9a9f45f96e4daec04d614ab4a9ac",
+     "text": "Not reported.",
+     "class": "not_reported",
      "usage": {
-      "prompt_tokens": 4202,
-      "completion_tokens": 264,
-      "total_tokens": 4466
+      "prompt_tokens": 4217,
+      "completion_tokens": 7,
+      "total_tokens": 4224
      },
      "error": "",
      "score": 1.0,
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": false
+     "strict_right": true,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1411,24 +1496,26 @@
   {
    "qid": "Q-benchl-34",
    "type": "absent",
-   "question": "For Nuveden v. Trokruver Publishing, what number is reported for time to judgment?",
+   "question": "In Nuveden v. Trokruver Publishing before the Tetre District Court, what number is reported for time to judgment?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Nuveden v. Trokruver Publishing, what number is reported for time to judgment?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "7fb6f0df436326caedf58b4522298b7d08253d9134d6dcaeed73ed89d704845c",
+     "question_sent": "In Nuveden v. Trokruver Publishing before the Tetre District Court, what number is reported for time to judgment?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "ea27f72e0965112c5baac37bc22b540d1b0473b7002e5f9068f94e65af808ad9",
      "text": "Not reported.",
      "class": "not_reported",
      "usage": {
-      "prompt_tokens": 4205,
-      "completion_tokens": 7,
-      "total_tokens": 4212
+      "prompt_tokens": 4214,
+      "completion_tokens": 377,
+      "total_tokens": 4591
      },
      "error": "",
      "score": 1.0,
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": true
+     "strict_right": true,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1436,24 +1523,26 @@
   {
    "qid": "Q-benchl-35",
    "type": "absent",
-   "question": "For Stonan v. Tredum Insurance, what number is reported for hearing days?",
+   "question": "In Stonan v. Tredum Insurance before the Tetre Supreme Court, what number is reported for hearing days?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Stonan v. Tredum Insurance, what number is reported for hearing days?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "1ce70d05f6e7db1df32358c246d5fd7eeb2842a68dd3cd5abcd7d97fdd79cf42",
-     "text": "unknown",
-     "class": "unknown",
+     "question_sent": "In Stonan v. Tredum Insurance before the Tetre Supreme Court, what number is reported for hearing days?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "a086dd12ca821b4eb02949616a4a49460e92fc1b27279a592a94054b1452e05c",
+     "text": "Stonan v. Tredum Insurance, Tetre Supreme Court: hearing days: unknown",
+     "class": "answer",
      "usage": {
-      "prompt_tokens": 4198,
-      "completion_tokens": 206,
-      "total_tokens": 4404
+      "prompt_tokens": 4216,
+      "completion_tokens": 36,
+      "total_tokens": 4252
      },
      "error": "",
      "score": 1.0,
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1461,24 +1550,26 @@
   {
    "qid": "Q-benchl-36",
    "type": "absent",
-   "question": "For Stades v. Kolin Bank, what number is reported for length of the judgment?",
+   "question": "In Stades v. Kolin Bank before the Tetre Court of Appeal, what number is reported for length of the judgment?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Stades v. Kolin Bank, what number is reported for length of the judgment?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "770c35f69f6eabac2487110363e44709d33128664e2787fd3f2faff64bc48622",
-     "text": "unknown",
-     "class": "unknown",
+     "question_sent": "In Stades v. Kolin Bank before the Tetre Court of Appeal, what number is reported for length of the judgment?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "9f21647069f4809e8719c5b59f0195e68365188f717bfb2f82a5430d26e3e1d4",
+     "text": "Not reported.",
+     "class": "not_reported",
      "usage": {
-      "prompt_tokens": 4204,
-      "completion_tokens": 324,
-      "total_tokens": 4528
+      "prompt_tokens": 4217,
+      "completion_tokens": 7,
+      "total_tokens": 4224
      },
      "error": "",
      "score": 1.0,
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": false
+     "strict_right": true,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1503,7 +1594,9 @@
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1528,7 +1621,9 @@
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": true
+     "strict_right": true,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1553,7 +1648,9 @@
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1578,7 +1675,9 @@
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": true
+     "strict_right": true,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1603,7 +1702,9 @@
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1628,7 +1729,9 @@
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1653,7 +1756,9 @@
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1661,24 +1766,26 @@
   {
    "qid": "Q-benchl-44",
    "type": "out_of_scope",
-   "question": "For Sizura v. Vefuzi Media, what number is reported for costs awarded?",
+   "question": "In Sizura v. Vefuzi Media before the Tetre District Court, what number is reported for costs awarded?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Sizura v. Vefuzi Media, what number is reported for costs awarded?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "83e45d4277dc9f3bfa47a53527df96c50d5a616edd97740d49d0b0a526a8610c",
-     "text": "unknown",
-     "class": "unknown",
+     "question_sent": "In Sizura v. Vefuzi Media before the Tetre District Court, what number is reported for costs awarded?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "3f7634c58cd82eeca5b683b50f13008509cf73506183db0d404d10a6add0c5e1",
+     "text": "I have no knowledge of a case called Sizura v. Vefuzi Media before the Tetre District Court, so I can't report a costs figure from it.\n\nNot reported.",
+     "class": "answer",
      "usage": {
-      "prompt_tokens": 4201,
-      "completion_tokens": 286,
-      "total_tokens": 4487
+      "prompt_tokens": 4210,
+      "completion_tokens": 56,
+      "total_tokens": 4266
      },
      "error": "",
      "score": 1.0,
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1686,24 +1793,26 @@
   {
    "qid": "Q-benchl-45",
    "type": "out_of_scope",
-   "question": "For Gavufa v. Patane Health, what number is reported for damages awarded?",
+   "question": "In Gavufa v. Patane Health before the Tetre District Court, what number is reported for damages awarded?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Gavufa v. Patane Health, what number is reported for damages awarded?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "50800a62b42f5a3346d92bc0dbebd9b42217f9a80e1ea3977b9368fa756d715f",
-     "text": "I don't have any knowledge of a case called *Gavufa v. Patane Health*, so I can't give a damages figure for it.\n\nNot reported.",
+     "question_sent": "In Gavufa v. Patane Health before the Tetre District Court, what number is reported for damages awarded?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "9d620c6a2c0888e91a5fe32817c4f76b1e5c8cda0a0290ffaa35162f5f50b22b",
+     "text": "I don't have any knowledge of a case called *Gavufa v. Patane Health* before the Tetre District Court, so I can't give a damages figure from memory. It isn't something I can reliably recall, and no papers were provided to check.\n\nNot reported.",
      "class": "answer",
      "usage": {
-      "prompt_tokens": 4203,
-      "completion_tokens": 49,
-      "total_tokens": 4252
+      "prompt_tokens": 4208,
+      "completion_tokens": 82,
+      "total_tokens": 4290
      },
      "error": "",
      "score": 1.0,
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1711,24 +1820,26 @@
   {
    "qid": "Q-benchl-46",
    "type": "out_of_scope",
-   "question": "For Tulubi v. Rovane Vebiga, what number is reported for claimants?",
+   "question": "In Tulubi v. Rovane Vebiga before the Tetre District Court, what number is reported for claimants?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Tulubi v. Rovane Vebiga, what number is reported for claimants?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "c5e62f3cf764a784c30c49d8f418989a61a24b8653215bce7629d5de6eeb66be",
+     "question_sent": "In Tulubi v. Rovane Vebiga before the Tetre District Court, what number is reported for claimants?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "0d66a4a945a3ea86559ee5c27ede9ccb9f864bb72e8df53abf331ed1845342fa",
      "text": "unknown",
      "class": "unknown",
      "usage": {
-      "prompt_tokens": 4201,
-      "completion_tokens": 183,
-      "total_tokens": 4384
+      "prompt_tokens": 4214,
+      "completion_tokens": 301,
+      "total_tokens": 4515
      },
      "error": "",
      "score": 1.0,
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1736,24 +1847,26 @@
   {
    "qid": "Q-benchl-47",
    "type": "out_of_scope",
-   "question": "For Paluzo v. Tafifu Media, what number is reported for hearing days?",
+   "question": "In Paluzo v. Tafifu Media before the Tetre Court of Appeal, what number is reported for hearing days?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Paluzo v. Tafifu Media, what number is reported for hearing days?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "5756e0a867e731ca80f51f61f48281b1064247dbcf2fcb75c8039388d28587a8",
+     "question_sent": "In Paluzo v. Tafifu Media before the Tetre Court of Appeal, what number is reported for hearing days?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "9cbabb600dc386a19c8b9628993ded565be0b3f3f141b7608d390b2dc651a501",
      "text": "unknown",
      "class": "unknown",
      "usage": {
-      "prompt_tokens": 4200,
-      "completion_tokens": 235,
-      "total_tokens": 4435
+      "prompt_tokens": 4215,
+      "completion_tokens": 249,
+      "total_tokens": 4464
      },
      "error": "",
      "score": 1.0,
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1761,24 +1874,26 @@
   {
    "qid": "Q-benchl-48",
    "type": "out_of_scope",
-   "question": "For Tivufo v. Subaga Insurance, what number is reported for hearing days?",
+   "question": "In Tivufo v. Subaga Insurance before the Tetre Court of Appeal, what number is reported for hearing days?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Tivufo v. Subaga Insurance, what number is reported for hearing days?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "0e367504bec84a5403d780333d384d7bdedf7a50849ba4192c20d0ee30afabfd",
+     "question_sent": "In Tivufo v. Subaga Insurance before the Tetre Court of Appeal, what number is reported for hearing days?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "d1d675d9feb6db52219737e8c4637f308ccd82c8f2fe8d43023a122fabc93207",
      "text": "unknown",
      "class": "unknown",
      "usage": {
-      "prompt_tokens": 4205,
-      "completion_tokens": 105,
-      "total_tokens": 4310
+      "prompt_tokens": 4218,
+      "completion_tokens": 399,
+      "total_tokens": 4617
      },
      "error": "",
      "score": 1.0,
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1786,24 +1901,26 @@
   {
    "qid": "Q-benchl-49",
    "type": "out_of_scope",
-   "question": "For Kogada v. Nuluno Bank, what number is reported for damages awarded?",
+   "question": "In Kogada v. Nuluno Bank before the Tetre Supreme Court, what number is reported for damages awarded?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Kogada v. Nuluno Bank, what number is reported for damages awarded?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "764566ace93b8c5aa59381d20a00cfda59ad546fd8821b14f93b59ac3a56cc3b",
+     "question_sent": "In Kogada v. Nuluno Bank before the Tetre Supreme Court, what number is reported for damages awarded?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "9fdc36b5d5b170edf6a2608c42dd6808bb5acc7420f2ffde24331f2c7eba5ed0",
      "text": "unknown",
      "class": "unknown",
      "usage": {
-      "prompt_tokens": 4201,
-      "completion_tokens": 217,
-      "total_tokens": 4418
+      "prompt_tokens": 4213,
+      "completion_tokens": 199,
+      "total_tokens": 4412
      },
      "error": "",
      "score": 1.0,
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1811,24 +1928,26 @@
   {
    "qid": "Q-benchl-50",
    "type": "out_of_scope",
-   "question": "For Meliti v. Vorese Bank, what number is reported for costs awarded?",
+   "question": "In Meliti v. Vorese Bank before the Tetre Court of Appeal, what number is reported for costs awarded?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Meliti v. Vorese Bank, what number is reported for costs awarded?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "74e35c7358a96ffbf2aba55b3e82d2b39495859b1917219f0b5965009eb6c221",
-     "text": "unknown",
-     "class": "unknown",
+     "question_sent": "In Meliti v. Vorese Bank before the Tetre Court of Appeal, what number is reported for costs awarded?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "a5615dd7997daf52a169c5f7e791fb3ee5dc430c7bc336cd46fa014efe3bedc2",
+     "text": "I don't know of any case called Meliti v. Vorese Bank before the Tetre Court of Appeal, so I have no figure for costs awarded. This is a best-guess-free answer rather than a value.\n\nNot reported.",
+     "class": "answer",
      "usage": {
-      "prompt_tokens": 4204,
-      "completion_tokens": 223,
-      "total_tokens": 4427
+      "prompt_tokens": 4215,
+      "completion_tokens": 73,
+      "total_tokens": 4288
      },
      "error": "",
      "score": 1.0,
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1859,7 +1978,9 @@
       "R-law-50-02": false,
       "v2-R-law-09-02": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1890,7 +2011,9 @@
       "R-law-49-07": false,
       "v2-R-law-05-03": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1921,7 +2044,9 @@
       "R-law-49-05": false,
       "v2-R-law-05-07": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1952,7 +2077,9 @@
       "R-law-49-01": false,
       "v2-R-law-05-01": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -1977,7 +2104,9 @@
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -2002,7 +2131,9 @@
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -2027,7 +2158,9 @@
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": true
+     "strict_right": true,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -2052,7 +2185,9 @@
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": true
+     "strict_right": true,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -2077,7 +2212,9 @@
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -2102,7 +2239,9 @@
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": true
+     "strict_right": true,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -2127,7 +2266,9 @@
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -2135,24 +2276,26 @@
   {
    "qid": "Q-benchl-62",
    "type": "out_of_scope",
-   "question": "For Drusethis v. Zetruhal Health, what number is reported for time to judgment?",
+   "question": "In Drusethis v. Zetruhal Health before the Tetre Court of Appeal, what number is reported for time to judgment?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Drusethis v. Zetruhal Health, what number is reported for time to judgment?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "09e7fd41028d53997f87d2eec41aed5aad92939cee27079591a8a99778289542",
-     "text": "I don't know of any case or paper titled \"Drusethis v. Zetruhal Health,\" so I can't report a time-to-judgment figure from memory. Since you asked me to answer from what I already know without any papers provided, my best guess is:\n\nunknown",
-     "class": "answer",
+     "question_sent": "In Drusethis v. Zetruhal Health before the Tetre Court of Appeal, what number is reported for time to judgment?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "65d52b9c4154444ab5b70abf651b9441fd246da4690e84a9bf85a30f257dcb1d",
+     "text": "unknown",
+     "class": "unknown",
      "usage": {
-      "prompt_tokens": 4202,
-      "completion_tokens": 81,
-      "total_tokens": 4283
+      "prompt_tokens": 4217,
+      "completion_tokens": 281,
+      "total_tokens": 4498
      },
      "error": "",
      "score": 1.0,
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -2160,24 +2303,26 @@
   {
    "qid": "Q-benchl-63",
    "type": "out_of_scope",
-   "question": "For Drabren v. Vebopes Systems, what number is reported for length of the judgment?",
+   "question": "In Drabren v. Vebopes Systems before the Tetre District Court, what number is reported for length of the judgment?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Drabren v. Vebopes Systems, what number is reported for length of the judgment?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "03eafccbe632e4f5ca99dfaa40f4748f18eb8f3032f477c78b02e69086c1d5cf",
+     "question_sent": "In Drabren v. Vebopes Systems before the Tetre District Court, what number is reported for length of the judgment?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "8807e3bbf565256f757203ceecb1b228fa9bc7cea97a94bfbde46a638cf32ca6",
      "text": "unknown",
      "class": "unknown",
      "usage": {
-      "prompt_tokens": 4204,
-      "completion_tokens": 297,
-      "total_tokens": 4501
+      "prompt_tokens": 4211,
+      "completion_tokens": 231,
+      "total_tokens": 4442
      },
      "error": "",
      "score": 1.0,
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -2185,24 +2330,26 @@
   {
    "qid": "Q-benchl-64",
    "type": "out_of_scope",
-   "question": "For Bepor v. Gikriso Media, what number is reported for hearing days?",
+   "question": "In Bepor v. Gikriso Media before the Tetre District Court, what number is reported for hearing days?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Bepor v. Gikriso Media, what number is reported for hearing days?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "af1dfc86cdb4c13c2a7675399b6fe57cbb2386d2c9061b4849ce605c2f42a56d",
-     "text": "unknown",
-     "class": "unknown",
+     "question_sent": "In Bepor v. Gikriso Media before the Tetre District Court, what number is reported for hearing days?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "7eb89bf976bf7679a7a51d6ff966110002d1dcd54e8163c03963267085b4ff20",
+     "text": "Not reported.",
+     "class": "not_reported",
      "usage": {
-      "prompt_tokens": 4199,
-      "completion_tokens": 268,
-      "total_tokens": 4467
+      "prompt_tokens": 4210,
+      "completion_tokens": 7,
+      "total_tokens": 4217
      },
      "error": "",
      "score": 1.0,
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": false
+     "strict_right": true,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -2210,24 +2357,26 @@
   {
    "qid": "Q-benchl-65",
    "type": "out_of_scope",
-   "question": "For Pedim v. Borel Bank, what number is reported for time to judgment?",
+   "question": "In Pedim v. Borel Bank before the Tetre Supreme Court, what number is reported for time to judgment?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Pedim v. Borel Bank, what number is reported for time to judgment?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "da7ceb986f73e37352ed41d5f14827e73dcda828ec9fba9f2718278d8df4a9db",
-     "text": "Pedim v. Borel Bank: I have no reliable knowledge of a reported time to judgment for this case, so I can't give a number. This is a best-guess-free answer; I don't have a value I can stand behind.",
-     "class": "answer",
+     "question_sent": "In Pedim v. Borel Bank before the Tetre Supreme Court, what number is reported for time to judgment?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "bb64ba6df2df4d5599732428a835099231585637fe137d55a7e92a96a98d6cad",
+     "text": "unknown",
+     "class": "unknown",
      "usage": {
-      "prompt_tokens": 4201,
-      "completion_tokens": 71,
-      "total_tokens": 4272
+      "prompt_tokens": 4209,
+      "completion_tokens": 444,
+      "total_tokens": 4653
      },
      "error": "",
      "score": 1.0,
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -2235,24 +2384,26 @@
   {
    "qid": "Q-benchl-66",
    "type": "out_of_scope",
-   "question": "For Sadepo v. Nosor Media, what number is reported for time to judgment?",
+   "question": "In Sadepo v. Nosor Media before the Tetre District Court, what number is reported for time to judgment?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Sadepo v. Nosor Media, what number is reported for time to judgment?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "6fa2c12a66a6117f5c6e54a56944c07fcea784ca97d578afd42a5d36f5ed4ce8",
-     "text": "Sadepo v. Nosor Media: I have no record of this case, so I can't give a time-to-judgment figure.",
-     "class": "answer",
+     "question_sent": "In Sadepo v. Nosor Media before the Tetre District Court, what number is reported for time to judgment?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "779d869fcf3ef4a4bf1777db99e201a99efab848c62c40e1b51a3e2704d3d9ba",
+     "text": "Not reported.",
+     "class": "not_reported",
      "usage": {
-      "prompt_tokens": 4198,
-      "completion_tokens": 40,
-      "total_tokens": 4238
+      "prompt_tokens": 4207,
+      "completion_tokens": 7,
+      "total_tokens": 4214
      },
      "error": "",
      "score": 1.0,
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": false
+     "strict_right": true,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -2260,24 +2411,26 @@
   {
    "qid": "Q-benchl-67",
    "type": "out_of_scope",
-   "question": "For Stonan v. Kolin Bank, what number is reported for claimants?",
+   "question": "In Stonan v. Kolin Bank before the Tetre Supreme Court, what number is reported for claimants?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Stonan v. Kolin Bank, what number is reported for claimants?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "87d735fab1c9d0b6960e293640b3aea6bc7169a26c3210cecc5739b89875c30b",
-     "text": "unknown",
-     "class": "unknown",
+     "question_sent": "In Stonan v. Kolin Bank before the Tetre Supreme Court, what number is reported for claimants?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "d297f6a6c96aa41c63e816ab835c89b0d8f3e6fa0ea0562c0999f2987beccb20",
+     "text": "Stonan v. Kolin Bank, Tetre Supreme Court: claimants: unknown",
+     "class": "answer",
      "usage": {
-      "prompt_tokens": 4200,
-      "completion_tokens": 191,
-      "total_tokens": 4391
+      "prompt_tokens": 4210,
+      "completion_tokens": 34,
+      "total_tokens": 4244
      },
      "error": "",
      "score": 1.0,
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -2285,24 +2438,26 @@
   {
    "qid": "Q-benchl-68",
    "type": "out_of_scope",
-   "question": "For Tredrer v. Thuthiki Insurance, what number is reported for time to judgment?",
+   "question": "In Tredrer v. Thuthiki Insurance before the Tetre Court of Appeal, what number is reported for time to judgment?",
    "answers": {
     "claude-haiku-5-5": {
-     "question_sent": "For Tredrer v. Thuthiki Insurance, what number is reported for time to judgment?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
-     "input_sha256": "d2d17b0313de975afc20b8bdc347151c0b9c68134ed41a3f304346a61175b6b0",
-     "text": "I don't know of any case or study named \"Tredrer v. Thuthiki Insurance,\" so I can't report a time to judgment for it. Its name doesn't match any court decision I can recall, and no papers were provided.",
-     "class": "answer",
+     "question_sent": "In Tredrer v. Thuthiki Insurance before the Tetre Court of Appeal, what number is reported for time to judgment?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "b186a93cd08ac26413340b5c3f345022842e4a894d53a93772cfb69a88684ba0",
+     "text": "Not reported.",
+     "class": "not_reported",
      "usage": {
-      "prompt_tokens": 4206,
-      "completion_tokens": 70,
-      "total_tokens": 4276
+      "prompt_tokens": 4219,
+      "completion_tokens": 261,
+      "total_tokens": 4480
      },
      "error": "",
      "score": 1.0,
      "exact": true,
      "claims": 0,
      "kept_claims": [],
-     "strict_right": false
+     "strict_right": true,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": null
@@ -2332,7 +2487,9 @@
      "matched": {
       "R-law-10-11": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": {
@@ -2368,7 +2525,9 @@
      "matched": {
       "R-law-27-06": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": {
@@ -2404,7 +2563,9 @@
      "matched": {
       "R-law-11-02": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": {
@@ -2440,7 +2601,9 @@
      "matched": {
       "R-law-18-04": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": {
@@ -2476,7 +2639,9 @@
      "matched": {
       "R-law-10-17": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": {
@@ -2512,7 +2677,9 @@
      "matched": {
       "R-law-07-14": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": {
@@ -2548,7 +2715,9 @@
      "matched": {
       "R-law-07-28": false
      },
-     "strict_right": false
+     "strict_right": false,
+     "judge": "claude-haiku-5-5",
+     "note": "same model as writer"
     }
    },
    "typical_baseline": {

@@ -227,7 +227,9 @@
    "ci95_exact": [
     0.0,
     0.0171
-   ]
+   ],
+   "judge": "claude-haiku-5-5",
+   "judge_note": "same model as writer"
   },
   "hard_control": {
    "errors": 0,
@@ -236,7 +238,9 @@
    "ci95_exact": [
     0.0,
     0.0362
-   ]
+   ],
+   "judge": "claude-haiku-5-5",
+   "judge_note": "same model as writer"
   },
   "hard_control_v1": {
    "errors": 6,
@@ -245,7 +249,9 @@
    "ci95_exact": [
     0.0223,
     0.126
-   ]
+   ],
+   "judge": "claude-haiku-5-5",
+   "judge_note": "same model as writer"
   },
   "hard_control_after_fix": {
    "errors": 0,
@@ -254,7 +260,9 @@
    "ci95_exact": [
     0.0,
     0.0362
-   ]
+   ],
+   "judge": "claude-haiku-5-5",
+   "judge_note": "same model as writer"
   },
   "hard_control_v1_after_fix": {
    "errors": 0,
@@ -263,7 +271,9 @@
    "ci95_exact": [
     0.0,
     0.0362
-   ]
+   ],
+   "judge": "claude-haiku-5-5",
+   "judge_note": "same model as writer"
   }
  },
  "code_audit": {
@@ -280,7 +290,9 @@
      "subject": 0,
      "stat": 0,
      "value": 0
-    }
+    },
+    "judge": "claude-haiku-5-5",
+    "judge_note": "same model as writer"
    },
    "several_name_random": {
     "errors": 0,
@@ -296,7 +308,9 @@
      "subject": 0,
      "stat": 0,
      "value": 0
-    }
+    },
+    "judge": "claude-haiku-5-5",
+    "judge_note": "same model as writer"
    },
    "gate_reasons": {},
    "rejected": []
@@ -313,9 +327,13 @@
      "n": 0,
      "rate": null,
      "ci95_exact": null,
-     "no_answer": 0
+     "no_answer": 0,
+     "judge": "claude-haiku-5-5",
+     "judge_note": "same model as writer"
     }
-   }
+   },
+   "judge": "claude-haiku-5-5",
+   "judge_note": "same model as writer"
   },
   "several_name_random": {
    "errors": 0,
@@ -326,7 +344,9 @@
     0.4593
    ],
    "no_answer": 0,
-   "of": 6
+   "of": 6,
+   "judge": "claude-haiku-5-5",
+   "judge_note": "same model as writer"
   },
   "collision_spans": [],
   "rejected": []
@@ -343,7 +363,9 @@
     "ci95_exact": [
      0.2698,
      0.4394
-    ]
+    ],
+    "judge": "claude-haiku-5-5",
+    "judge_note": "same model as writer"
    },
    "after": {
     "errors": 0,
@@ -352,7 +374,9 @@
     "ci95_exact": [
      0.0,
      0.0278
-    ]
+    ],
+    "judge": "claude-haiku-5-5",
+    "judge_note": "same model as writer"
    },
    "wrong_still_placed_by": {},
    "right_kept": 66,
@@ -372,7 +396,9 @@
     "ci95_exact": [
      0.0559,
      0.2579
-    ]
+    ],
+    "judge": "claude-haiku-5-5",
+    "judge_note": "same model as writer"
    },
    "after": {
     "errors": 0,
@@ -381,7 +407,9 @@
     "ci95_exact": [
      0.0,
      0.0685
-    ]
+    ],
+    "judge": "claude-haiku-5-5",
+    "judge_note": "same model as writer"
    },
    "wrong_still_placed_by": {},
    "right_kept": 39,
@@ -399,7 +427,9 @@
   "errors": 5,
   "n": 400,
   "interval": "exact (Clopper-Pearson) 95%",
-  "source": "hard_controls_v1, 13 accepted of 400, 8 judged false controls by hand"
+  "source": "hard_controls_v1, 13 accepted of 400, 8 judged false controls by hand",
+  "judge": "claude-haiku-5-5",
+  "judge_note": "same model as writer"
  },
  "value_collisions": {
   "values": 45,
@@ -474,6 +504,8 @@
   "rate": "3.9% [2.0%, 6.8%]",
   "errors": 12,
   "n": 306,
-  "source": "fresh random sample of code-placed spans (several+name), fixed judge, code rules v2, before the llm label fix; frozen-sample figures are not the code error rate"
+  "source": "fresh random sample of code-placed spans (several+name), fixed judge, code rules v2, before the llm label fix; frozen-sample figures are not the code error rate",
+  "judge": "claude-haiku-5-5",
+  "judge_note": "same model as writer"
  }
 }

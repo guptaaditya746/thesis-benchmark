@@ -30,9 +30,15 @@
   ]
  },
  "wording": {
-  "template": "For Tivufo v. Subaga Insurance, what number is reported for hearing days?",
+  "template": "In Tivufo v. Subaga Insurance before the Tetre Court of Appeal, what number is reported for hearing days?",
   "source": "template",
-  "text": "For Tivufo v. Subaga Insurance, what number is reported for hearing days?"
+  "text": "In Tivufo v. Subaga Insurance before the Tetre Court of Appeal, what number is reported for hearing days?",
+  "version": "court-2",
+  "before": {
+   "template": "For Tivufo v. Subaga Insurance, what number is reported for hearing days?",
+   "source": "template",
+   "text": "For Tivufo v. Subaga Insurance, what number is reported for hearing days?"
+  }
  },
  "source": "pfbench"
 }

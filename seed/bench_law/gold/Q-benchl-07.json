@@ -41,9 +41,15 @@
   ]
  },
  "wording": {
-  "template": "For Dibres v. Hastas Bank, what number is reported for damages awarded?",
+  "template": "In Dibres v. Hastas Bank before the Tetre Court of Appeal, what number is reported for damages awarded?",
   "source": "template",
-  "text": "For Dibres v. Hastas Bank, what number is reported for damages awarded?"
+  "text": "In Dibres v. Hastas Bank before the Tetre Court of Appeal, what number is reported for damages awarded?",
+  "version": "court-2",
+  "before": {
+   "template": "For Dibres v. Hastas Bank, what number is reported for damages awarded?",
+   "source": "template",
+   "text": "For Dibres v. Hastas Bank, what number is reported for damages awarded?"
+  }
  },
  "source": "pfbench"
 }

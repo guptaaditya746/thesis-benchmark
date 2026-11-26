@@ -32,9 +32,15 @@
   "level": "hard"
  },
  "wording": {
-  "template": "For Pedim v. Borel Bank, what number is reported for time to judgment?",
+  "template": "In Pedim v. Borel Bank before the Tetre Supreme Court, what number is reported for time to judgment?",
   "source": "template",
-  "text": "For Pedim v. Borel Bank, what number is reported for time to judgment?"
+  "text": "In Pedim v. Borel Bank before the Tetre Supreme Court, what number is reported for time to judgment?",
+  "version": "court-2",
+  "before": {
+   "template": "For Pedim v. Borel Bank, what number is reported for time to judgment?",
+   "source": "template",
+   "text": "For Pedim v. Borel Bank, what number is reported for time to judgment?"
+  }
  },
  "source": "pfbench"
 }

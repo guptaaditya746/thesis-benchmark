@@ -30,9 +30,15 @@
   ]
  },
  "wording": {
-  "template": "For Sizura v. Vefuzi Media, what number is reported for costs awarded?",
+  "template": "In Sizura v. Vefuzi Media before the Tetre District Court, what number is reported for costs awarded?",
   "source": "template",
-  "text": "For Sizura v. Vefuzi Media, what number is reported for costs awarded?"
+  "text": "In Sizura v. Vefuzi Media before the Tetre District Court, what number is reported for costs awarded?",
+  "version": "court-2",
+  "before": {
+   "template": "For Sizura v. Vefuzi Media, what number is reported for costs awarded?",
+   "source": "template",
+   "text": "For Sizura v. Vefuzi Media, what number is reported for costs awarded?"
+  }
  },
  "source": "pfbench"
 }

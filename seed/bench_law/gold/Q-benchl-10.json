@@ -41,9 +41,15 @@
   ]
  },
  "wording": {
-  "template": "For Kuhizun v. Trefezer Insurance, what number is reported for damages awarded?",
+  "template": "In Kuhizun v. Trefezer Insurance before the Tetre District Court, what number is reported for damages awarded?",
   "source": "template",
-  "text": "For Kuhizun v. Trefezer Insurance, what number is reported for damages awarded?"
+  "text": "In Kuhizun v. Trefezer Insurance before the Tetre District Court, what number is reported for damages awarded?",
+  "version": "court-2",
+  "before": {
+   "template": "For Kuhizun v. Trefezer Insurance, what number is reported for damages awarded?",
+   "source": "template",
+   "text": "For Kuhizun v. Trefezer Insurance, what number is reported for damages awarded?"
+  }
  },
  "source": "pfbench"
 }

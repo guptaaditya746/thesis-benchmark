@@ -30,9 +30,15 @@
   ]
  },
  "wording": {
-  "template": "For Stonan v. Tredum Insurance, what number is reported for hearing days?",
+  "template": "In Stonan v. Tredum Insurance before the Tetre Supreme Court, what number is reported for hearing days?",
   "source": "template",
-  "text": "For Stonan v. Tredum Insurance, what number is reported for hearing days?"
+  "text": "In Stonan v. Tredum Insurance before the Tetre Supreme Court, what number is reported for hearing days?",
+  "version": "court-2",
+  "before": {
+   "template": "For Stonan v. Tredum Insurance, what number is reported for hearing days?",
+   "source": "template",
+   "text": "For Stonan v. Tredum Insurance, what number is reported for hearing days?"
+  }
  },
  "source": "pfbench"
 }

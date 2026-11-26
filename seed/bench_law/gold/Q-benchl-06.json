@@ -42,9 +42,15 @@
   ]
  },
  "wording": {
-  "template": "For Zothopar v. Bramotrer Insurance, what number is reported for damages awarded?",
+  "template": "In Zothopar v. Bramotrer Insurance before the Tetre Court of Appeal, what number is reported for damages awarded?",
   "source": "template",
-  "text": "For Zothopar v. Bramotrer Insurance, what number is reported for damages awarded?"
+  "text": "In Zothopar v. Bramotrer Insurance before the Tetre Court of Appeal, what number is reported for damages awarded?",
+  "version": "court-2",
+  "before": {
+   "template": "For Zothopar v. Bramotrer Insurance, what number is reported for damages awarded?",
+   "source": "template",
+   "text": "For Zothopar v. Bramotrer Insurance, what number is reported for damages awarded?"
+  }
  },
  "source": "pfbench"
 }

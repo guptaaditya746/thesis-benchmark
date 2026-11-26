@@ -30,9 +30,15 @@
   ]
  },
  "wording": {
-  "template": "For Nuveden v. Trokruver Publishing, what number is reported for time to judgment?",
+  "template": "In Nuveden v. Trokruver Publishing before the Tetre District Court, what number is reported for time to judgment?",
   "source": "template",
-  "text": "For Nuveden v. Trokruver Publishing, what number is reported for time to judgment?"
+  "text": "In Nuveden v. Trokruver Publishing before the Tetre District Court, what number is reported for time to judgment?",
+  "version": "court-2",
+  "before": {
+   "template": "For Nuveden v. Trokruver Publishing, what number is reported for time to judgment?",
+   "source": "template",
+   "text": "For Nuveden v. Trokruver Publishing, what number is reported for time to judgment?"
+  }
  },
  "source": "pfbench"
 }

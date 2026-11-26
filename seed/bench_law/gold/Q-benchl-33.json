@@ -30,9 +30,15 @@
   ]
  },
  "wording": {
-  "template": "For Trumadu v. Zetruhal Health, what number is reported for time to judgment?",
+  "template": "In Trumadu v. Zetruhal Health before the Tetre Court of Appeal, what number is reported for time to judgment?",
   "source": "template",
-  "text": "For Trumadu v. Zetruhal Health, what number is reported for time to judgment?"
+  "text": "In Trumadu v. Zetruhal Health before the Tetre Court of Appeal, what number is reported for time to judgment?",
+  "version": "court-2",
+  "before": {
+   "template": "For Trumadu v. Zetruhal Health, what number is reported for time to judgment?",
+   "source": "template",
+   "text": "For Trumadu v. Zetruhal Health, what number is reported for time to judgment?"
+  }
  },
  "source": "pfbench"
 }

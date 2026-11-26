@@ -41,9 +41,15 @@
   ]
  },
  "wording": {
-  "template": "For Gathana v. Kristur Media, what number is reported for costs awarded?",
+  "template": "In Gathana v. Kristur Media before the Tetre Court of Appeal, what number is reported for costs awarded?",
   "source": "template",
-  "text": "For Gathana v. Kristur Media, what number is reported for costs awarded?"
+  "text": "In Gathana v. Kristur Media before the Tetre Court of Appeal, what number is reported for costs awarded?",
+  "version": "court-2",
+  "before": {
+   "template": "For Gathana v. Kristur Media, what number is reported for costs awarded?",
+   "source": "template",
+   "text": "For Gathana v. Kristur Media, what number is reported for costs awarded?"
+  }
  },
  "source": "pfbench"
 }

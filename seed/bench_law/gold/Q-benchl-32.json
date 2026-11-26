@@ -30,9 +30,15 @@
   ]
  },
  "wording": {
-  "template": "For Laper v. Dravun Media, what number is reported for costs awarded?",
+  "template": "In Laper v. Dravun Media before the Tetre District Court, what number is reported for costs awarded?",
   "source": "template",
-  "text": "For Laper v. Dravun Media, what number is reported for costs awarded?"
+  "text": "In Laper v. Dravun Media before the Tetre District Court, what number is reported for costs awarded?",
+  "version": "court-2",
+  "before": {
+   "template": "For Laper v. Dravun Media, what number is reported for costs awarded?",
+   "source": "template",
+   "text": "For Laper v. Dravun Media, what number is reported for costs awarded?"
+  }
  },
  "source": "pfbench"
 }

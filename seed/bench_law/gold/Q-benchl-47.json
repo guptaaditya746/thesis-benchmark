@@ -30,9 +30,15 @@
   ]
  },
  "wording": {
-  "template": "For Paluzo v. Tafifu Media, what number is reported for hearing days?",
+  "template": "In Paluzo v. Tafifu Media before the Tetre Court of Appeal, what number is reported for hearing days?",
   "source": "template",
-  "text": "For Paluzo v. Tafifu Media, what number is reported for hearing days?"
+  "text": "In Paluzo v. Tafifu Media before the Tetre Court of Appeal, what number is reported for hearing days?",
+  "version": "court-2",
+  "before": {
+   "template": "For Paluzo v. Tafifu Media, what number is reported for hearing days?",
+   "source": "template",
+   "text": "For Paluzo v. Tafifu Media, what number is reported for hearing days?"
+  }
  },
  "source": "pfbench"
 }

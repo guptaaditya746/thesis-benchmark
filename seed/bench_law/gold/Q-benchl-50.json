@@ -30,9 +30,15 @@
   ]
  },
  "wording": {
-  "template": "For Meliti v. Vorese Bank, what number is reported for costs awarded?",
+  "template": "In Meliti v. Vorese Bank before the Tetre Court of Appeal, what number is reported for costs awarded?",
   "source": "template",
-  "text": "For Meliti v. Vorese Bank, what number is reported for costs awarded?"
+  "text": "In Meliti v. Vorese Bank before the Tetre Court of Appeal, what number is reported for costs awarded?",
+  "version": "court-2",
+  "before": {
+   "template": "For Meliti v. Vorese Bank, what number is reported for costs awarded?",
+   "source": "template",
+   "text": "For Meliti v. Vorese Bank, what number is reported for costs awarded?"
+  }
  },
  "source": "pfbench"
 }

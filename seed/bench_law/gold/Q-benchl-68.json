@@ -32,9 +32,15 @@
   "level": "hard"
  },
  "wording": {
-  "template": "For Tredrer v. Thuthiki Insurance, what number is reported for time to judgment?",
+  "template": "In Tredrer v. Thuthiki Insurance before the Tetre Court of Appeal, what number is reported for time to judgment?",
   "source": "template",
-  "text": "For Tredrer v. Thuthiki Insurance, what number is reported for time to judgment?"
+  "text": "In Tredrer v. Thuthiki Insurance before the Tetre Court of Appeal, what number is reported for time to judgment?",
+  "version": "court-2",
+  "before": {
+   "template": "For Tredrer v. Thuthiki Insurance, what number is reported for time to judgment?",
+   "source": "template",
+   "text": "For Tredrer v. Thuthiki Insurance, what number is reported for time to judgment?"
+  }
  },
  "source": "pfbench"
 }

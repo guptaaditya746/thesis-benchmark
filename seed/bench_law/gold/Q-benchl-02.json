@@ -42,9 +42,15 @@
   ]
  },
  "wording": {
-  "template": "For Lolahan v. Rikroben Health, what number is reported for judges?",
+  "template": "In Lolahan v. Rikroben Health before the Tetre District Court, what number is reported for judges?",
   "source": "template",
-  "text": "For Lolahan v. Rikroben Health, what number is reported for judges?"
+  "text": "In Lolahan v. Rikroben Health before the Tetre District Court, what number is reported for judges?",
+  "version": "court-2",
+  "before": {
+   "template": "For Lolahan v. Rikroben Health, what number is reported for judges?",
+   "source": "template",
+   "text": "For Lolahan v. Rikroben Health, what number is reported for judges?"
+  }
  },
  "source": "pfbench"
 }

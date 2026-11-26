@@ -30,9 +30,15 @@
   ]
  },
  "wording": {
-  "template": "For Stades v. Kolin Bank, what number is reported for length of the judgment?",
+  "template": "In Stades v. Kolin Bank before the Tetre Court of Appeal, what number is reported for length of the judgment?",
   "source": "template",
-  "text": "For Stades v. Kolin Bank, what number is reported for length of the judgment?"
+  "text": "In Stades v. Kolin Bank before the Tetre Court of Appeal, what number is reported for length of the judgment?",
+  "version": "court-2",
+  "before": {
+   "template": "For Stades v. Kolin Bank, what number is reported for length of the judgment?",
+   "source": "template",
+   "text": "For Stades v. Kolin Bank, what number is reported for length of the judgment?"
+  }
  },
  "source": "pfbench"
 }

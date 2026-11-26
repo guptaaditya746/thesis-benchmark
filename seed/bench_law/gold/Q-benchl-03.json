@@ -41,9 +41,15 @@
   ]
  },
  "wording": {
-  "template": "For Bretha v. Ladem Bank, what number is reported for hearing days?",
+  "template": "In Bretha v. Ladem Bank before the Tetre Court of Appeal, what number is reported for hearing days?",
   "source": "template",
-  "text": "For Bretha v. Ladem Bank, what number is reported for hearing days?"
+  "text": "In Bretha v. Ladem Bank before the Tetre Court of Appeal, what number is reported for hearing days?",
+  "version": "court-2",
+  "before": {
+   "template": "For Bretha v. Ladem Bank, what number is reported for hearing days?",
+   "source": "template",
+   "text": "For Bretha v. Ladem Bank, what number is reported for hearing days?"
+  }
  },
  "source": "pfbench"
 }

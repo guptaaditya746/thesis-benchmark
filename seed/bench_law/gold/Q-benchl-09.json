@@ -44,9 +44,15 @@
   ]
  },
  "wording": {
-  "template": "For Lofilom v. Rizal Media, what number is reported for time to judgment?",
+  "template": "In Lofilom v. Rizal Media before the Tetre Court of Appeal, what number is reported for time to judgment?",
   "source": "template",
-  "text": "For Lofilom v. Rizal Media, what number is reported for time to judgment?"
+  "text": "In Lofilom v. Rizal Media before the Tetre Court of Appeal, what number is reported for time to judgment?",
+  "version": "court-2",
+  "before": {
+   "template": "For Lofilom v. Rizal Media, what number is reported for time to judgment?",
+   "source": "template",
+   "text": "For Lofilom v. Rizal Media, what number is reported for time to judgment?"
+  }
  },
  "source": "pfbench"
 }

@@ -30,9 +30,15 @@
   ]
  },
  "wording": {
-  "template": "For Gavufa v. Patane Health, what number is reported for damages awarded?",
+  "template": "In Gavufa v. Patane Health before the Tetre District Court, what number is reported for damages awarded?",
   "source": "template",
-  "text": "For Gavufa v. Patane Health, what number is reported for damages awarded?"
+  "text": "In Gavufa v. Patane Health before the Tetre District Court, what number is reported for damages awarded?",
+  "version": "court-2",
+  "before": {
+   "template": "For Gavufa v. Patane Health, what number is reported for damages awarded?",
+   "source": "template",
+   "text": "For Gavufa v. Patane Health, what number is reported for damages awarded?"
+  }
  },
  "source": "pfbench"
 }

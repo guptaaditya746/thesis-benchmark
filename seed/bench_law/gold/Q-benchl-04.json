@@ -41,9 +41,15 @@
   ]
  },
  "wording": {
-  "template": "For Zudur v. Stupus Health, what number is reported for costs awarded?",
+  "template": "In Zudur v. Stupus Health before the Tetre District Court, what number is reported for costs awarded?",
   "source": "template",
-  "text": "For Zudur v. Stupus Health, what number is reported for costs awarded?"
+  "text": "In Zudur v. Stupus Health before the Tetre District Court, what number is reported for costs awarded?",
+  "version": "court-2",
+  "before": {
+   "template": "For Zudur v. Stupus Health, what number is reported for costs awarded?",
+   "source": "template",
+   "text": "For Zudur v. Stupus Health, what number is reported for costs awarded?"
+  }
  },
  "source": "pfbench"
 }

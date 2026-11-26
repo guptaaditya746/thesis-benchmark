@@ -30,9 +30,15 @@
   ]
  },
  "wording": {
-  "template": "For Tulubi v. Rovane Vebiga, what number is reported for claimants?",
+  "template": "In Tulubi v. Rovane Vebiga before the Tetre District Court, what number is reported for claimants?",
   "source": "template",
-  "text": "For Tulubi v. Rovane Vebiga, what number is reported for claimants?"
+  "text": "In Tulubi v. Rovane Vebiga before the Tetre District Court, what number is reported for claimants?",
+  "version": "court-2",
+  "before": {
+   "template": "For Tulubi v. Rovane Vebiga, what number is reported for claimants?",
+   "source": "template",
+   "text": "For Tulubi v. Rovane Vebiga, what number is reported for claimants?"
+  }
  },
  "source": "pfbench"
 }

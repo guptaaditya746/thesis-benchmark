@@ -9,6 +9,8 @@
  ],
  "reader": "claude-haiku-5-5",
  "judge": "claude-haiku-5-5",
+ "note": "same model as writer",
+ "note_added": "2026-11-26: mark added without re-running (Haiku was the scorer's claim reader and judge)",
  "answer_calls_made": 68,
  "reader_calls_made": 68,
  "tokens": {

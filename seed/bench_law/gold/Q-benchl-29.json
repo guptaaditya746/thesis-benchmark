@@ -30,9 +30,15 @@
   ]
  },
  "wording": {
-  "template": "For Medar v. Truvin Bank, what number is reported for damages awarded?",
+  "template": "In Medar v. Truvin Bank before the Tetre District Court, what number is reported for damages awarded?",
   "source": "template",
-  "text": "For Medar v. Truvin Bank, what number is reported for damages awarded?"
+  "text": "In Medar v. Truvin Bank before the Tetre District Court, what number is reported for damages awarded?",
+  "version": "court-2",
+  "before": {
+   "template": "For Medar v. Truvin Bank, what number is reported for damages awarded?",
+   "source": "template",
+   "text": "For Medar v. Truvin Bank, what number is reported for damages awarded?"
+  }
  },
  "source": "pfbench"
 }

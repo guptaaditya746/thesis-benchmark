@@ -32,9 +32,15 @@
   "level": "hard"
  },
  "wording": {
-  "template": "For Sadepo v. Nosor Media, what number is reported for time to judgment?",
+  "template": "In Sadepo v. Nosor Media before the Tetre District Court, what number is reported for time to judgment?",
   "source": "template",
-  "text": "For Sadepo v. Nosor Media, what number is reported for time to judgment?"
+  "text": "In Sadepo v. Nosor Media before the Tetre District Court, what number is reported for time to judgment?",
+  "version": "court-2",
+  "before": {
+   "template": "For Sadepo v. Nosor Media, what number is reported for time to judgment?",
+   "source": "template",
+   "text": "For Sadepo v. Nosor Media, what number is reported for time to judgment?"
+  }
  },
  "source": "pfbench"
 }
