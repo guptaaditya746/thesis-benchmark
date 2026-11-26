@@ -1,0 +1,388 @@
+{
+ "domain": "bench_law",
+ "detector": "paperfactory.realism.invented_world",
+ "sentences": 62,
+ "papers_with_any": 17,
+ "papers": 54,
+ "by_rule": {
+  "invented_noun": 41,
+  "no_real": 2,
+  "not_real": 1,
+  "is_invented": 10,
+  "hypothetical_world": 8
+ },
+ "items": [
+  {
+   "paper": "LAW-01",
+   "section": "Abstract",
+   "rule": "invented_noun",
+   "sentence": "This article asks how courts in the invented Tetre system have treated the commercial exploitation of user data by different types of organizations."
+  },
+  {
+   "paper": "LAW-01",
+   "section": "Abstract",
+   "rule": "no_real",
+   "sentence": "It reads six decisions of Tetre courts alongside two provisions of the Tetre Data Privacy Act, with no real legal system assumed."
+  },
+  {
+   "paper": "LAW-01",
+   "section": "Introduction",
+   "rule": "invented_noun",
+   "sentence": "The jurisdiction is invented for this study."
+  },
+  {
+   "paper": "LAW-01",
+   "section": "Introduction",
+   "rule": "not_real",
+   "sentence": "Its courts, statutes and party names do not correspond to any real legal system, and the findings are confined to it."
+  },
+  {
+   "paper": "LAW-01",
+   "section": "Conclusion",
+   "rule": "invented_noun",
+   "sentence": "The reading is doctrinal and confined to one invented system, so its findings do not carry over to real legal systems."
+  },
+  {
+   "paper": "LAW-07",
+   "section": "Abstract",
+   "rule": "invented_noun",
+   "sentence": "It examines six decided cases of the Tetre District Court, given between 2010 and 2015, together with section 2 of the Tetre Data Privacy Act, in an invented country with invented names."
+  },
+  {
+   "paper": "LAW-07",
+   "section": "Abstract",
+   "rule": "invented_noun",
+   "sentence": "The findings concern one invented setting, one provision and six decisions from one court, and they do not extend to other jurisdictions."
+  },
+  {
+   "paper": "LAW-07",
+   "section": "Introduction",
+   "rule": "invented_noun",
+   "sentence": "The setting is an invented country with its own courts and statutes, and no real legal system is assumed."
+  },
+  {
+   "paper": "LAW-07",
+   "section": "Introduction",
+   "rule": "invented_noun",
+   "sentence": "The setting is an invented country with its own courts and statutes, and all names in this study are invented."
+  },
+  {
+   "paper": "LAW-07",
+   "section": "5.2 Where the decisions part",
+   "rule": "invented_noun",
+   "sentence": "The study covers six decisions, one provision and an invented setting."
+  },
+  {
+   "paper": "LAW-07",
+   "section": "Conclusions",
+   "rule": "invented_noun",
+   "sentence": "The conclusion is scoped to these decisions and to this one provision, within an invented setting."
+  },
+  {
+   "paper": "LAW-07",
+   "section": "Conclusions",
+   "rule": "invented_noun",
+   "sentence": "It rests on one invented setting, one provision and six decisions from one court."
+  },
+  {
+   "paper": "LAW-14",
+   "section": "CONTEXT",
+   "rule": "is_invented",
+   "sentence": "All names in the study are invented, and no real legal system is assumed."
+  },
+  {
+   "paper": "LAW-14",
+   "section": "CONTEXT",
+   "rule": "invented_noun",
+   "sentence": "It offers a coded reading of one provision across two court levels, applied to a small set of decisions in an invented jurisdiction, and it shows which parts of the thesis that coding can reach and which it cannot."
+  },
+  {
+   "paper": "LAW-14",
+   "section": "Where the decisions part",
+   "rule": "is_invented",
+   "sentence": "The jurisdiction is invented, so the reading applies to the decisions as set out here and does not carry over to any real legal system."
+  },
+  {
+   "paper": "LAW-15",
+   "section": "Introduction",
+   "rule": "invented_noun",
+   "sentence": "The six decisions and the Tetre Data Privacy Act belong to the legal system of an invented country."
+  },
+  {
+   "paper": "LAW-15",
+   "section": "Restated position",
+   "rule": "invented_noun",
+   "sentence": "The position is scoped to these six decisions, to one court, and to the invented legal system in which they sit."
+  },
+  {
+   "paper": "LAW-15",
+   "section": "Discussion",
+   "rule": "invented_noun",
+   "sentence": "It covers six decisions from one court in an invented setting."
+  },
+  {
+   "paper": "LAW-17",
+   "section": "Abstract",
+   "rule": "invented_noun",
+   "sentence": "The inquiry covers four decisions, two of the Tetre Supreme Court and two of the Tetre Court of Appeal, together with the two provisions named above, within an invented jurisdiction that has its own courts and statutes."
+  },
+  {
+   "paper": "LAW-17",
+   "section": "Abstract",
+   "rule": "invented_noun",
+   "sentence": "That claim rests on the reliance pattern alone and is limited to four decisions in an invented setting."
+  },
+  {
+   "paper": "LAW-17",
+   "section": "Introduction",
+   "rule": "is_invented",
+   "sentence": "The jurisdiction is invented for the purpose of the study, with its own courts and statutes, and no real legal system is assumed."
+  },
+  {
+   "paper": "LAW-17",
+   "section": "Conclusion",
+   "rule": "invented_noun",
+   "sentence": "The setting is an invented country with its own courts and statutes, and the article makes no claim about how other courts or other legislatures would read personal data."
+  },
+  {
+   "paper": "LAW-20",
+   "section": "Abstract",
+   "rule": "invented_noun",
+   "sentence": "This case comment works through that decision under the Tetre Data Privacy Act, a statute of an invented jurisdiction with its own courts, and no real legal system is assumed."
+  },
+  {
+   "paper": "LAW-20",
+   "section": "Introduction",
+   "rule": "is_invented",
+   "sentence": "The jurisdiction is invented: Tetre, with its own courts and statutes."
+  },
+  {
+   "paper": "LAW-20",
+   "section": "Introduction",
+   "rule": "is_invented",
+   "sentence": "No real legal system is assumed, and all names are invented."
+  },
+  {
+   "paper": "LAW-20",
+   "section": "Introduction",
+   "rule": "invented_noun",
+   "sentence": "The findings rest on these four decisions in one invented jurisdiction."
+  },
+  {
+   "paper": "LAW-20",
+   "section": "Limits of the comment",
+   "rule": "invented_noun",
+   "sentence": "The position rests on four decisions in one invented jurisdiction, with Tetre's own courts and statutes."
+  },
+  {
+   "paper": "LAW-20",
+   "section": "Limits of the comment",
+   "rule": "no_real",
+   "sentence": "No real legal system is assumed, and nothing here states how insurers may use census or location data in any actual country."
+  },
+  {
+   "paper": "LAW-27",
+   "section": "Abstract",
+   "rule": "invented_noun",
+   "sentence": "It is an empirical legal study of five decided cases in an invented country, three from the Tetre Court of Appeal and two from the Tetre District Court."
+  },
+  {
+   "paper": "LAW-27",
+   "section": "Introduction",
+   "rule": "invented_noun",
+   "sentence": "It covers five decided cases, one provision and one invented setting, and it makes no claim about other statutes, other courts or other periods."
+  },
+  {
+   "paper": "LAW-27",
+   "section": "3.1 Coding and the three relations",
+   "rule": "invented_noun",
+   "sentence": "The study is set in an invented country with its own courts and statutes."
+  },
+  {
+   "paper": "LAW-27",
+   "section": "3.1 Coding and the three relations",
+   "rule": "is_invented",
+   "sentence": "No real legal system is assumed, and every name used in the study is invented."
+  },
+  {
+   "paper": "LAW-27",
+   "section": "Conclusion",
+   "rule": "invented_noun",
+   "sentence": "All five decisions come from one invented setting and concern one provision, section 1 of the Tetre Data Privacy Act."
+  },
+  {
+   "paper": "LAW-31",
+   "section": "Methods",
+   "rule": "is_invented",
+   "sentence": "All names are invented, and no real legal system is assumed."
+  },
+  {
+   "paper": "LAW-31",
+   "section": "Question and sources",
+   "rule": "is_invented",
+   "sentence": "Every decision in the set comes from the Tetre Court of Appeal, and the country in which that court sits is invented for this comment."
+  },
+  {
+   "paper": "LAW-35",
+   "section": "Abstract",
+   "rule": "invented_noun",
+   "sentence": "Public health research and bank services are both governed by the same statute in an invented Tetre setting, yet the six decisions examined here do not point in one direction on how far anonymized data and location data may be used."
+  },
+  {
+   "paper": "LAW-35",
+   "section": "Abstract",
+   "rule": "invented_noun",
+   "sentence": "The conclusions reach only these six decisions and the invented setting."
+  },
+  {
+   "paper": "LAW-35",
+   "section": "Introduction",
+   "rule": "invented_noun",
+   "sentence": "The claims are limited to these six decisions and to the invented Tetre setting, with its own courts and statutes."
+  },
+  {
+   "paper": "LAW-35",
+   "section": "Conclusion",
+   "rule": "invented_noun",
+   "sentence": "It concerns six decisions from Tetre courts in an invented country, read with their procedural figures."
+  },
+  {
+   "paper": "LAW-36",
+   "section": "Abstract",
+   "rule": "invented_noun",
+   "sentence": "Tetre is an invented country with its own courts and statutes, and all names in the study are invented."
+  },
+  {
+   "paper": "LAW-36",
+   "section": "Abstract",
+   "rule": "invented_noun",
+   "sentence": "The conclusions are limited to four decisions, one invented setting and three provisions."
+  },
+  {
+   "paper": "LAW-36",
+   "section": "Introduction",
+   "rule": "invented_noun",
+   "sentence": "The setting is an invented country, Tetre, with its own courts and statutes."
+  },
+  {
+   "paper": "LAW-36",
+   "section": "Introduction",
+   "rule": "is_invented",
+   "sentence": "No real legal system is assumed, and all names of parties, courts and statutes are invented."
+  },
+  {
+   "paper": "LAW-36",
+   "section": "Decisions Compared and Their Set-up",
+   "rule": "invented_noun",
+   "sentence": "The comparison takes place in the invented setting described in the Introduction."
+  },
+  {
+   "paper": "LAW-36",
+   "section": "Conclusion and Limits",
+   "rule": "invented_noun",
+   "sentence": "The conclusions hold for four decisions, one invented setting and three provisions."
+  },
+  {
+   "paper": "LAW-44",
+   "section": "Abstract",
+   "rule": "invented_noun",
+   "sentence": "The findings hold only for the six decisions and the invented Tetre setting, and they are not generalised beyond them."
+  },
+  {
+   "paper": "LAW-44",
+   "section": "Introduction",
+   "rule": "invented_noun",
+   "sentence": "This paper examines six decided cases from two courts of an invented jurisdiction, the Tetre system: four from the Tetre Court of Appeal and two from the Tetre District Court, dated between 2010 and 2019."
+  },
+  {
+   "paper": "LAW-44",
+   "section": "What the conclusion does and does not show",
+   "rule": "invented_noun",
+   "sentence": "Weighing that claim, the evidence rests on six decisions, both provisions and one invented setting."
+  },
+  {
+   "paper": "LAW-49",
+   "section": "2.3 Court levels and the limits of the method",
+   "rule": "invented_noun",
+   "sentence": "It covers four decisions and three provisions, all within one invented legal system with its own courts and statutes, and it reads each decision through its summary and attributes rather than through a full text."
+  },
+  {
+   "paper": "LAW-50",
+   "section": "Abstract",
+   "rule": "invented_noun",
+   "sentence": "It is an empirical legal study of two decided cases from the Tetre District Court, Nuveden v. Trokruver Publishing (2012) and Drekre v. Tedros Retail (2018), set in an invented jurisdiction with its own courts and statutes."
+  },
+  {
+   "paper": "LAW-50",
+   "section": "Study design",
+   "rule": "invented_noun",
+   "sentence": "The study is set in an invented country with its own courts and statutes."
+  },
+  {
+   "paper": "LAW-50",
+   "section": "Study design",
+   "rule": "is_invented",
+   "sentence": "No real legal system is assumed, and all names in the study are invented."
+  },
+  {
+   "paper": "LAW-50",
+   "section": "Limits and scope",
+   "rule": "invented_noun",
+   "sentence": "The study rests on two decided cases, both from the same court, and it applies to an invented setting with its own courts and statutes."
+  },
+  {
+   "paper": "v1-LAW-06",
+   "section": "Abstract",
+   "rule": "hypothetical_world",
+   "sentence": "This paper presents a theoretical exercise in legal reasoning using a hypothetical jurisdiction, examining whether the right to erasure under section 3 of the Tetre Data Privacy Act applies to data stored on unsecured servers or within clinical files."
+  },
+  {
+   "paper": "v1-LAW-06",
+   "section": "Abstract",
+   "rule": "hypothetical_world",
+   "sentence": "The paper concludes that a clear line of authority has emerged within this hypothetical framework, prioritizing the statutory right over operational or clinical considerations."
+  },
+  {
+   "paper": "v1-LAW-06",
+   "section": "1. Introduction",
+   "rule": "hypothetical_world",
+   "sentence": "Third, it clarifies the legal boundaries of section 3 in the context of unsecured servers and clinical files, offering guidance for future legal practice and policy development within the hypothetical framework."
+  },
+  {
+   "paper": "v1-LAW-06",
+   "section": "5.1 Summary of Findings",
+   "rule": "hypothetical_world",
+   "sentence": "This doctrinal analysis provides a framework for understanding the boundaries of erasure rights in contexts where data security and clinical necessity are contested, offering guidance for future legal practice and policy development within the hypothetical framework."
+  },
+  {
+   "paper": "v1-LAW-26",
+   "section": "Abstract",
+   "rule": "hypothetical_world",
+   "sentence": "This paper presents a hypothetical doctrinal analysis of Section 2 of the Tetre Data Privacy Act, which governs the lawful basis for processing, specifically in the context of complex algorithmic systems where traditional consent models are often insufficient."
+  },
+  {
+   "paper": "v1-LAW-26",
+   "section": "1. Introduction",
+   "rule": "invented_noun",
+   "sentence": "This paper undertakes a hypothetical doctrinal analysis to explore how a privacy statute might be interpreted in such a context, using the fictional jurisdiction of Tetre as a model for examining the intersection of algorithmic processing and lawful basis requirements."
+  },
+  {
+   "paper": "v1-LAW-34",
+   "section": "Abstract",
+   "rule": "hypothetical_world",
+   "sentence": "This paper presents a theoretical analysis of the legal treatment of sensitive data in insurance underwriting and the regulation of cross-border data transfers within the hypothetical Tetre legal system."
+  },
+  {
+   "paper": "v1-LAW-34",
+   "section": "1. Introduction",
+   "rule": "hypothetical_world",
+   "sentence": "This study examines the evolving jurisprudence within the Tetre legal system, a hypothetical jurisdiction constructed for the purpose of theoretical legal analysis, focusing on how the Supreme Court and the Court of Appeal have navigated the tensions between commercial interests in data utilization and the statutory protections afforded to individuals."
+  },
+  {
+   "paper": "v1-LAW-35",
+   "section": "Abstract",
+   "rule": "hypothetical_world",
+   "sentence": "This paper examines the divergent legal treatment of anonymized health data and banking location data in the hypothetical jurisdiction of Tetre."
+  }
+ ]
+}

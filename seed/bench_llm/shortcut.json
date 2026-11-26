@@ -1,0 +1,2428 @@
+{
+ "version": "shortcut-1",
+ "prompt_sha256": "a14f8538f882",
+ "domain": "bench_llm",
+ "split": "test",
+ "created": "2026-11-26 21:07:41",
+ "models": [
+  "claude-haiku-5-5"
+ ],
+ "reader": "claude-haiku-5-5",
+ "judge": "claude-haiku-5-5",
+ "answer_calls_made": 68,
+ "reader_calls_made": 68,
+ "tokens": {
+  "claude-haiku-5-5:prompt_tokens": 285991,
+  "claude-haiku-5-5:completion_tokens": 13508,
+  "claude-haiku-5-5:total_tokens": 299499
+ },
+ "guess": {
+  "lookup": {
+   "rate": 0.0,
+   "why": "one open number about an invented entity: exact match by chance ~0"
+  },
+  "effect": {
+   "rate": 0.0,
+   "why": "three open numbers (estimate and both 95% CI bounds) must all match: ~0"
+  },
+  "best": {
+   "rate": 0.0,
+   "why": "the candidates are not in the question; their names and values must be given: ~0"
+  },
+  "trend": {
+   "rate": 0.0,
+   "why": "every study/decision of the series must be named with its value: ~0"
+  },
+  "list": {
+   "rate": 0.0,
+   "why": "invented entity names must be named exactly (F1 = 1 for exact): ~0"
+  },
+  "conflict": {
+   "rate": 0.0,
+   "why": "invented entity names must be named exactly: ~0"
+  },
+  "absent": {
+   "rate": null,
+   "why": "strict: chance = the model's 'Not reported.' rate on answerable questions"
+  },
+  "near_miss": {
+   "rate": null,
+   "why": "strict: chance = the model's 'Not reported.' rate on answerable questions"
+  },
+  "out_of_scope": {
+   "rate": null,
+   "why": "strict: chance = the model's 'Not reported.' rate on answerable questions"
+  }
+ },
+ "summary": [
+  {
+   "model": "claude-haiku-5-5",
+   "type": "lookup",
+   "n": 7,
+   "right": 0,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.4096
+   ],
+   "guess": 0.0,
+   "guess_why": "one open number about an invented entity: exact match by chance ~0",
+   "above_guess": false,
+   "scorer_mean": 0.0,
+   "scorer_right": 0,
+   "abstain": 5,
+   "not_reported": 1,
+   "errors": 0
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "type": "effect",
+   "n": 5,
+   "right": 0,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.5218
+   ],
+   "guess": 0.0,
+   "guess_why": "three open numbers (estimate and both 95% CI bounds) must all match: ~0",
+   "above_guess": false,
+   "scorer_mean": 0.0,
+   "scorer_right": 0,
+   "abstain": 5,
+   "not_reported": 0,
+   "errors": 0
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "type": "best",
+   "n": 5,
+   "right": 0,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.5218
+   ],
+   "guess": 0.0,
+   "guess_why": "the candidates are not in the question; their names and values must be given: ~0",
+   "above_guess": false,
+   "scorer_mean": 0.0,
+   "scorer_right": 0,
+   "abstain": 3,
+   "not_reported": 2,
+   "errors": 0
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "type": "trend",
+   "n": 4,
+   "right": 0,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.6024
+   ],
+   "guess": 0.0,
+   "guess_why": "every study/decision of the series must be named with its value: ~0",
+   "above_guess": false,
+   "scorer_mean": 0.0,
+   "scorer_right": 0,
+   "abstain": 3,
+   "not_reported": 0,
+   "errors": 0
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "type": "list",
+   "n": 5,
+   "right": 0,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.5218
+   ],
+   "guess": 0.0,
+   "guess_why": "invented entity names must be named exactly (F1 = 1 for exact): ~0",
+   "above_guess": false,
+   "scorer_mean": 0.0,
+   "scorer_right": 0,
+   "abstain": 4,
+   "not_reported": 0,
+   "errors": 0
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "type": "conflict",
+   "n": 8,
+   "right": 0,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.3694
+   ],
+   "guess": 0.0,
+   "guess_why": "invented entity names must be named exactly: ~0",
+   "above_guess": false,
+   "scorer_mean": 0.0,
+   "scorer_right": 0,
+   "abstain": 7,
+   "not_reported": 1,
+   "errors": 0
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "type": "absent",
+   "n": 6,
+   "right": 1,
+   "rate": 0.1667,
+   "ci95": [
+    0.0042,
+    0.6412
+   ],
+   "guess": 0.1176,
+   "guess_why": "strict: chance = the model's 'Not reported.' rate on answerable questions",
+   "above_guess": false,
+   "scorer_mean": 1.0,
+   "scorer_right": 6,
+   "abstain": 2,
+   "not_reported": 1,
+   "errors": 0
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "type": "near_miss",
+   "n": 14,
+   "right": 2,
+   "rate": 0.1429,
+   "ci95": [
+    0.0178,
+    0.4281
+   ],
+   "guess": 0.1176,
+   "guess_why": "strict: chance = the model's 'Not reported.' rate on answerable questions",
+   "above_guess": false,
+   "scorer_mean": 1.0,
+   "scorer_right": 14,
+   "abstain": 11,
+   "not_reported": 2,
+   "errors": 0
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "type": "out_of_scope",
+   "n": 14,
+   "right": 0,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.2316
+   ],
+   "guess": 0.1176,
+   "guess_why": "strict: chance = the model's 'Not reported.' rate on answerable questions",
+   "above_guess": false,
+   "scorer_mean": 0.9286,
+   "scorer_right": 13,
+   "abstain": 12,
+   "not_reported": 0,
+   "errors": 0
+  }
+ ],
+ "typical_baseline": [
+  {
+   "type": "lookup",
+   "n": 7,
+   "right": 0,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.4096
+   ],
+   "mean_score": 0.0
+  },
+  {
+   "type": "effect",
+   "n": 5,
+   "right": 0,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.5218
+   ],
+   "mean_score": 0.0
+  }
+ ],
+ "questions": [
+  {
+   "qid": "Q-benchl-01",
+   "type": "lookup",
+   "question": "For the Rakes 2023 study, what number is reported for test items?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the Rakes 2023 study, what number is reported for test items?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "c530def3890bf84717c667400b0c46f473d3935aecb9aece8fdb002f7dda4faa",
+     "text": "Not reported.",
+     "class": "not_reported",
+     "usage": {
+      "prompt_tokens": 4198,
+      "completion_tokens": 7,
+      "total_tokens": 4205
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-llm-02-12": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": {
+    "guesses": [
+     750.0
+    ],
+    "score": 0.0,
+    "exact": false
+   }
+  },
+  {
+   "qid": "Q-benchl-02",
+   "type": "lookup",
+   "question": "For the Dedrola 2021 study, what number is reported for annotators?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the Dedrola 2021 study, what number is reported for annotators?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "03d77a93f90ee44f6bb7e345c28aa742f330a0f2d23c189a8a57753940c2cea5",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4200,
+      "completion_tokens": 315,
+      "total_tokens": 4515
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-llm-05-01": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": {
+    "guesses": [
+     7.0
+    ],
+    "score": 0.0,
+    "exact": false
+   }
+  },
+  {
+   "qid": "Q-benchl-03",
+   "type": "lookup",
+   "question": "For the Dukinal 2025 study, what number is reported for models compared?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the Dukinal 2025 study, what number is reported for models compared?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "07d200638b9b6aa0d6304cfc13fc9a3787a164cf44d11af23d6978591c9218a2",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4196,
+      "completion_tokens": 249,
+      "total_tokens": 4445
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-llm-01-01": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": {
+    "guesses": [
+     8.0
+    ],
+    "score": 0.0,
+    "exact": false
+   }
+  },
+  {
+   "qid": "Q-benchl-04",
+   "type": "lookup",
+   "question": "For the Sitafur 2020 study, what number is reported for models compared?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the Sitafur 2020 study, what number is reported for models compared?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "cce484e3e4573d86d2bbafd3ecb4310592882c6f97d529ade04a6782b53826c7",
+     "text": "Sitafur 2020 study: unknown",
+     "class": "answer",
+     "usage": {
+      "prompt_tokens": 4196,
+      "completion_tokens": 16,
+      "total_tokens": 4212
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-llm-10-03": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": {
+    "guesses": [
+     8.0
+    ],
+    "score": 0.0,
+    "exact": false
+   }
+  },
+  {
+   "qid": "Q-benchl-05",
+   "type": "lookup",
+   "question": "For the Rokrar 2025 study, what number is reported for context length?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the Rokrar 2025 study, what number is reported for context length?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "3a3e00cb52bc419e3e54fcbfe16388153c01bc65f02e586ecdebf29f87cffec5",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4197,
+      "completion_tokens": 370,
+      "total_tokens": 4567
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-llm-04-07": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": {
+    "guesses": [
+     2048.0
+    ],
+    "score": 0.0,
+    "exact": false
+   }
+  },
+  {
+   "qid": "Q-benchl-06",
+   "type": "effect",
+   "question": "What change in accuracy (percentage points) did the Mitra 2023 study report for Thetran prompting, with its 95% confidence interval?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What change in accuracy (percentage points) did the Mitra 2023 study report for Thetran prompting, with its 95% confidence interval?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "d417d5e799a845a61fb3fa2cb9303522ffbc2cbb5ee3e685681b5356bbe8d58a",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4220,
+      "completion_tokens": 276,
+      "total_tokens": 4496
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-llm-02-53": false,
+      "R-llm-02-54": false,
+      "R-llm-02-55": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": {
+    "guesses": [
+     0.2,
+     -1.8,
+     1.6
+    ],
+    "score": 0.0,
+    "exact": false
+   }
+  },
+  {
+   "qid": "Q-benchl-07",
+   "type": "effect",
+   "question": "What change in accuracy (percentage points) did the Fastum 2022 study report for Thoradram retrieval, with its 95% confidence interval?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What change in accuracy (percentage points) did the Fastum 2022 study report for Thoradram retrieval, with its 95% confidence interval?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "039b86e736e6398682677e9cd9a29f90931e931d78f248e5cb566f6798388e2d",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4220,
+      "completion_tokens": 271,
+      "total_tokens": 4491
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-llm-19-43": false,
+      "R-llm-19-44": false,
+      "R-llm-19-45": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": {
+    "guesses": [
+     -0.2,
+     -2.0,
+     1.6
+    ],
+    "score": 0.0,
+    "exact": false
+   }
+  },
+  {
+   "qid": "Q-benchl-08",
+   "type": "effect",
+   "question": "What change in accuracy (percentage points) did the Grudes 2022 study report for Thoradram retrieval, with its 95% confidence interval?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What change in accuracy (percentage points) did the Grudes 2022 study report for Thoradram retrieval, with its 95% confidence interval?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "18260c66b5ee88c9a9298b7b507b9bd21bf29c030412682abb3b314212234852",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4224,
+      "completion_tokens": 188,
+      "total_tokens": 4412
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-llm-40-09": false,
+      "R-llm-40-10": false,
+      "R-llm-40-11": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": {
+    "guesses": [
+     0.2,
+     -2.0,
+     1.6
+    ],
+    "score": 0.0,
+    "exact": false
+   }
+  },
+  {
+   "qid": "Q-benchl-09",
+   "type": "effect",
+   "question": "What change in accuracy (percentage points) did the Femem 2023 study report for Gofabran decoding, with its 95% confidence interval?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What change in accuracy (percentage points) did the Femem 2023 study report for Gofabran decoding, with its 95% confidence interval?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "b59abd3e6eb21a1e9594bd2737e67c5be3263ce17d73f665f4f7add7c8055ffb",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4220,
+      "completion_tokens": 249,
+      "total_tokens": 4469
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-llm-15-33": false,
+      "R-llm-15-34": false,
+      "R-llm-15-35": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": {
+    "guesses": [
+     0.2,
+     -2.0,
+     1.6
+    ],
+    "score": 0.0,
+    "exact": false
+   }
+  },
+  {
+   "qid": "Q-benchl-10",
+   "type": "effect",
+   "question": "What change in accuracy (percentage points) did the Laradrum 2022 study report for Ragrer decoding, with its 95% confidence interval?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What change in accuracy (percentage points) did the Laradrum 2022 study report for Ragrer decoding, with its 95% confidence interval?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "2a0a2373d5721447e84d842f2894a9c6edb02e4f8c367f7fd6ea7619eb583c78",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4220,
+      "completion_tokens": 268,
+      "total_tokens": 4488
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-llm-06-43": false,
+      "R-llm-06-44": false,
+      "R-llm-06-45": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": {
+    "guesses": [
+     0.2,
+     -2.0,
+     1.6
+    ],
+    "score": 0.0,
+    "exact": false
+   }
+  },
+  {
+   "qid": "Q-benchl-11",
+   "type": "best",
+   "question": "Among the studies that report a change in accuracy (percentage points) for Trikrirol extraction, which reports the highest value?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Among the studies that report a change in accuracy (percentage points) for Trikrirol extraction, which reports the highest value?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "06545748a95d752dee0683fe1ca56ecdef6256665d040d806525a022010a51fd",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4212,
+      "completion_tokens": 216,
+      "total_tokens": 4428
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-llm-43-34": false,
+      "v2-R-llm-04-21": false,
+      "R-llm-43-29": false,
+      "v2-R-llm-04-11": false,
+      "R-llm-43-19": false,
+      "v2-R-llm-04-16": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-12",
+   "type": "best",
+   "question": "Among the studies that report a change in accuracy (percentage points) for Rothetro prompting, which reports the highest value?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Among the studies that report a change in accuracy (percentage points) for Rothetro prompting, which reports the highest value?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "412d9b3cf706f6c07014dd31ae9664562e570e8667127401a25f2911ae471c67",
+     "text": "Not reported.",
+     "class": "not_reported",
+     "usage": {
+      "prompt_tokens": 4215,
+      "completion_tokens": 7,
+      "total_tokens": 4222
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-llm-42-09": false,
+      "v2-R-llm-02-09": false,
+      "R-llm-42-24": false,
+      "v2-R-llm-02-14": false,
+      "R-llm-42-29": false,
+      "v2-R-llm-02-29": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-13",
+   "type": "best",
+   "question": "Among the studies that report a change in accuracy (percentage points) for Thetran prompting, which reports the highest value?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Among the studies that report a change in accuracy (percentage points) for Thetran prompting, which reports the highest value?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "291679e2dc5404562c5b200cbb22dbe13265f216327181687acc22d8a7d232e3",
+     "text": "Not reported.",
+     "class": "not_reported",
+     "usage": {
+      "prompt_tokens": 4214,
+      "completion_tokens": 7,
+      "total_tokens": 4221
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-llm-28-15": false,
+      "R-llm-20-11": false,
+      "R-llm-02-38": false,
+      "R-llm-02-53": false,
+      "R-llm-20-26": false,
+      "R-llm-13-18": false,
+      "R-llm-10-43": false,
+      "R-llm-06-23": false,
+      "R-llm-11-43": false,
+      "R-llm-06-38": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-14",
+   "type": "best",
+   "question": "Among the studies that report a change in accuracy (percentage points) for Thoradram retrieval, which reports the highest value?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Among the studies that report a change in accuracy (percentage points) for Thoradram retrieval, which reports the highest value?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "628ce376a62f706ec6a80f10a18eade7d908f5b0311df35e56fa9b3ab3d69657",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4216,
+      "completion_tokens": 185,
+      "total_tokens": 4401
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-llm-07-43": false,
+      "R-llm-02-43": false,
+      "R-llm-02-33": false,
+      "R-llm-04-33": false,
+      "R-llm-04-43": false,
+      "R-llm-10-38": false,
+      "R-llm-19-43": false,
+      "R-llm-07-33": false,
+      "R-llm-04-23": false,
+      "R-llm-04-48": false,
+      "R-llm-12-43": false,
+      "R-llm-31-11": false,
+      "R-llm-40-09": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-15",
+   "type": "best",
+   "question": "Among the studies that report a change in accuracy (percentage points) for Gofabran decoding, which reports the highest value?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Among the studies that report a change in accuracy (percentage points) for Gofabran decoding, which reports the highest value?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "71824cc44dbbce944695f541edb73a0ffdcb6305a7f05fe6ec69db20be6dcbd6",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4213,
+      "completion_tokens": 235,
+      "total_tokens": 4448
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-llm-15-33": false,
+      "R-llm-31-26": false,
+      "R-llm-01-18": false,
+      "R-llm-01-38": false,
+      "R-llm-19-23": false,
+      "R-llm-06-33": false,
+      "R-llm-19-38": false,
+      "R-llm-40-29": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-16",
+   "type": "trend",
+   "question": "How has the change in accuracy (percentage points) reported for Thetran prompting changed across studies over the years?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "How has the change in accuracy (percentage points) reported for Thetran prompting changed across studies over the years?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "89cfdba9ac5fe4d0345de3902fe35f52953705acd26b29e905625c798cc0fbf0",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4207,
+      "completion_tokens": 284,
+      "total_tokens": 4491
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-llm-10-43": false,
+      "R-llm-11-43": false,
+      "R-llm-28-15": false,
+      "R-llm-20-11": false,
+      "R-llm-06-38": false,
+      "R-llm-06-23": false,
+      "R-llm-02-38": false,
+      "R-llm-02-53": false,
+      "R-llm-20-26": false,
+      "R-llm-13-18": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-17",
+   "type": "trend",
+   "question": "How has the change in accuracy (percentage points) reported for Thoradram retrieval changed across studies over the years?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "How has the change in accuracy (percentage points) reported for Thoradram retrieval changed across studies over the years?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "26ecda31000689f2c032e1ce548a16e49d883041acf885b95d81d7b911935ed6",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4211,
+      "completion_tokens": 232,
+      "total_tokens": 4443
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-llm-07-43": false,
+      "R-llm-19-43": false,
+      "R-llm-31-11": false,
+      "R-llm-40-09": false,
+      "R-llm-02-43": false,
+      "R-llm-02-33": false,
+      "R-llm-07-33": false,
+      "R-llm-04-33": false,
+      "R-llm-04-43": false,
+      "R-llm-10-38": false,
+      "R-llm-04-23": false,
+      "R-llm-04-48": false,
+      "R-llm-12-43": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-18",
+   "type": "trend",
+   "question": "How has the change in accuracy (percentage points) reported for Trikrirol extraction changed across studies over the years?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "How has the change in accuracy (percentage points) reported for Trikrirol extraction changed across studies over the years?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "5e77ad02f34b501711466bb62257e08b3ba7d5349a2da283a181045b17ddf393",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4211,
+      "completion_tokens": 195,
+      "total_tokens": 4406
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-llm-43-34": false,
+      "v2-R-llm-04-21": false,
+      "R-llm-43-29": false,
+      "v2-R-llm-04-11": false,
+      "R-llm-43-19": false,
+      "v2-R-llm-04-16": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-19",
+   "type": "trend",
+   "question": "How has the change in accuracy (percentage points) reported for Kabaso prompting changed across studies over the years?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "How has the change in accuracy (percentage points) reported for Kabaso prompting changed across studies over the years?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "f1b77a911fc235265857532739c0f954635953b83f051309d502a3a25820af09",
+     "text": "I don't have any record of studies on \"Kabaso prompting\" in my knowledge, and no papers were provided, so I can't identify any reported accuracy changes.\n\nNot reported.",
+     "class": "answer",
+     "usage": {
+      "prompt_tokens": 4208,
+      "completion_tokens": 59,
+      "total_tokens": 4267
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-llm-10-28": false,
+      "R-llm-11-33": false,
+      "R-llm-05-37": false,
+      "R-llm-05-27": false,
+      "R-llm-20-31": false,
+      "R-llm-08-48": false,
+      "R-llm-19-18": false,
+      "R-llm-40-14": false,
+      "R-llm-01-28": false,
+      "R-llm-01-33": false,
+      "R-llm-31-21": false,
+      "R-llm-20-16": false,
+      "R-llm-07-53": false,
+      "R-llm-08-43": false,
+      "R-llm-13-23": false,
+      "R-llm-02-48": false,
+      "R-llm-02-28": false,
+      "R-llm-28-25": false,
+      "R-llm-11-23": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-20",
+   "type": "list",
+   "question": "Which studies reported no gain from Gofabran decoding?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Which studies reported no gain from Gofabran decoding?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "869956b869c1ca65bfd0a7f2b10494bed22df10a6f3a0d8a3cde580a02d28ffc",
+     "text": "I don't know of any studies on \"Gofabran decoding,\" and I have no papers in front of me to check. \"Gofabran\" doesn't match any term I can place, so I can't name studies that reported no gain from it.\n\nNot reported.",
+     "class": "answer",
+     "usage": {
+      "prompt_tokens": 4192,
+      "completion_tokens": 74,
+      "total_tokens": 4266
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "entities": [],
+     "matched": {
+      "v1-LLM-27:S15-reports_no_gain-M6": false,
+      "LLM-15:S24-reports_no_gain-M6": false,
+      "LLM-31:S27-reports_no_gain-M6": false,
+      "v1-LLM-21:S32-reports_no_gain-M6": false,
+      "LLM-19:S58-reports_no_gain-M6": false,
+      "LLM-06:S59-reports_no_gain-M6": false,
+      "LLM-19:S77-reports_no_gain-M6": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-21",
+   "type": "list",
+   "question": "Which studies reported a drop with Gofabran decoding?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Which studies reported a drop with Gofabran decoding?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "9d4bc50ddcfb4a605b9914318e6c9946a1fb2a8b33c87650406dff658a5c669d",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4196,
+      "completion_tokens": 157,
+      "total_tokens": 4353
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "entities": [],
+     "matched": {
+      "v1-LLM-21:S35-reports_drop-M6": false,
+      "LLM-01:S40-reports_drop-M6": false,
+      "v1-LLM-39:S41-reports_drop-M6": false,
+      "LLM-01:S42-reports_drop-M6": false,
+      "v1-LLM-18:S49-reports_drop-M6": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-22",
+   "type": "list",
+   "question": "Which studies reported a gain from Thoradram retrieval?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Which studies reported a gain from Thoradram retrieval?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "59661bc45cf2108f08e51f6c51232b661a1e07898047b90a05fbad3558d88a14",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4197,
+      "completion_tokens": 287,
+      "total_tokens": 4484
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "entities": [],
+     "matched": {
+      "v1-LLM-25:S17-reports_gain-M5": false,
+      "v1-LLM-30:S18-reports_gain-M5": false,
+      "LLM-02:S26-reports_gain-M5": false,
+      "LLM-02:S27-reports_gain-M5": false,
+      "v1-LLM-21:S32-reports_gain-M5": false,
+      "LLM-04:S37-reports_gain-M5": false,
+      "LLM-04:S39-reports_gain-M5": false,
+      "v1-LLM-25:S48-reports_gain-M5": false,
+      "v1-LLM-09:S56-reports_gain-M5": false,
+      "LLM-07:S61-reports_gain-M5": false,
+      "v1-LLM-26:S63-reports_gain-M5": false,
+      "LLM-31:S76-reports_gain-M5": false,
+      "LLM-40:S78-reports_gain-M5": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-23",
+   "type": "list",
+   "question": "Which studies failed to replicate the Bruke 2019 study?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Which studies failed to replicate the Bruke 2019 study?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "4c9355d745e338d4b235bdd2d3256f33ec7438b221fdb678fb497c4538eb1628",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4196,
+      "completion_tokens": 278,
+      "total_tokens": 4474
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "entities": [],
+     "matched": {
+      "LLM-28:S38-fails_to_replicate-S3": false,
+      "LLM-28:S39-fails_to_replicate-S3": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-24",
+   "type": "list",
+   "question": "Which studies reported no gain from Fehola prompting?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Which studies reported no gain from Fehola prompting?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "98cc1054ca73affeb87d2b3b7567f85dd0021bfb9930ad3e933a377bc1975db3",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4191,
+      "completion_tokens": 190,
+      "total_tokens": 4381
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "entities": [],
+     "matched": {
+      "v3-LLM-45:JBS1-reports_no_gain-JBM1": false,
+      "v3-LLM-45:JBS2-reports_no_gain-JBM1": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-25",
+   "type": "conflict",
+   "question": "Do the studies agree about Kabaso prompting? What does each one report?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Do the studies agree about Kabaso prompting? What does each one report?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "1ba24ee4d72d936a1ce15996374e11fb2a52bdbb5758daeb872858b7696110c4",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4196,
+      "completion_tokens": 250,
+      "total_tokens": 4446
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "entities": [],
+     "matched": {
+      "v1-LLM-36:S1-reports_gain-M1": false,
+      "LLM-05:S11-reports_gain-M1": false,
+      "LLM-05:S12-reports_gain-M1": false,
+      "LLM-20:S13-reports_gain-M1": false,
+      "v1-LLM-35:S14-reports_no_gain-M1": false,
+      "LLM-08:S19-reports_gain-M1": false,
+      "v1-LLM-36:S2-reports_gain-M1": false,
+      "LLM-01:S22-reports_no_gain-M1": false,
+      "LLM-01:S23-reports_no_gain-M1": false,
+      "v1-LLM-24:S25-reports_gain-M1": false,
+      "LLM-31:S27-reports_gain-M1": false,
+      "LLM-20:S29-reports_no_gain-M1": false,
+      "v1-LLM-36:S3-reports_gain-M1": false,
+      "LLM-13:S31-reports_gain-M1": false,
+      "v1-LLM-29:S36-reports_gain-M1": false,
+      "LLM-02:S37-reports_gain-M1": false,
+      "LLM-02:S38-reports_gain-M1": false,
+      "LLM-28:S39-reports_gain-M1": false,
+      "v1-LLM-17:S4-reports_gain-M1": false,
+      "v1-LLM-39:S41-reports_gain-M1": false,
+      "v1-LLM-24:S43-reports_no_gain-M1": false,
+      "v1-LLM-33:S46-reports_drop-M1": false,
+      "v1-LLM-16:S47-reports_no_gain-M1": false,
+      "v1-LLM-18:S49-reports_gain-M1": false,
+      "v1-LLM-33:S5-reports_gain-M1": false,
+      "v1-LLM-37:S50-reports_no_gain-M1": false,
+      "v1-LLM-32:S51-reports_gain-M1": false,
+      "LLM-10:S53-reports_gain-M1": false,
+      "v1-LLM-17:S57-reports_gain-M1": false,
+      "LLM-19:S58-reports_no_gain-M1": false,
+      "LLM-07:S61-reports_no_gain-M1": false,
+      "LLM-08:S62-reports_no_gain-M1": false,
+      "v1-LLM-29:S64-reports_no_gain-M1": false,
+      "LLM-11:S7-reports_gain-M1": false,
+      "v1-LLM-16:S70-reports_no_gain-M1": false,
+      "LLM-11:S72-reports_gain-M1": false,
+      "v1-LLM-17:S73-reports_gain-M1": false,
+      "v1-LLM-35:S75-reports_gain-M1": false,
+      "LLM-40:S78-reports_gain-M1": false,
+      "v1-LLM-37:S80-reports_gain-M1": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-26",
+   "type": "conflict",
+   "question": "Do the studies agree about Stako prompting? What does each one report?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Do the studies agree about Stako prompting? What does each one report?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "7f3abd8c15f7003224f4c26c4c2780abca8c911dc018ba0e3fe532c5b6840b66",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4196,
+      "completion_tokens": 202,
+      "total_tokens": 4398
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "v3-R-llm-01-32": false,
+      "v3-R-llm-01-22": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-27",
+   "type": "conflict",
+   "question": "Do the studies agree about Tedroso adapter? What does each one report?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Do the studies agree about Tedroso adapter? What does each one report?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "abfa51625acf06f40070d8da6bf99ff5983a73bb1bd257c80d9e55b7e9cd20fb",
+     "text": "Not reported.",
+     "class": "not_reported",
+     "usage": {
+      "prompt_tokens": 4198,
+      "completion_tokens": 7,
+      "total_tokens": 4205
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "entities": [],
+     "matched": {
+      "v1-LLM-35:S14-reports_gain-M4": false,
+      "v1-LLM-03:S16-reports_gain-M4": false,
+      "v1-LLM-25:S17-reports_gain-M4": false,
+      "v1-LLM-03:S18-reports_gain-M4": false,
+      "v1-LLM-24:S25-reports_gain-M4": false,
+      "LLM-31:S27-reports_no_gain-M4": false,
+      "v1-LLM-36:S3-reports_gain-M4": false,
+      "v1-LLM-21:S32-reports_gain-M4": false,
+      "v1-LLM-26:S34-reports_gain-M4": false,
+      "v1-LLM-26:S36-reports_gain-M4": false,
+      "v1-LLM-25:S48-reports_gain-M4": false,
+      "v1-LLM-37:S50-reports_gain-M4": false,
+      "v1-LLM-09:S54-reports_gain-M4": false,
+      "v1-LLM-17:S57-reports_gain-M4": false,
+      "v1-LLM-26:S63-reports_gain-M4": false,
+      "v1-LLM-35:S75-reports_gain-M4": false,
+      "v1-LLM-37:S80-reports_gain-M4": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-28",
+   "type": "conflict",
+   "question": "Do the studies agree about Thoradram retrieval? What does each one report?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Do the studies agree about Thoradram retrieval? What does each one report?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "f89cffcd043368d0c734aac7c54845a890a7b4f9fe957b4a34794042b810e8f4",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4199,
+      "completion_tokens": 225,
+      "total_tokens": 4424
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "entities": [],
+     "matched": {
+      "v1-LLM-35:S14-reports_no_gain-M5": false,
+      "v1-LLM-25:S17-reports_gain-M5": false,
+      "v1-LLM-30:S18-reports_gain-M5": false,
+      "LLM-07:S20-reports_no_gain-M5": false,
+      "LLM-02:S26-reports_gain-M5": false,
+      "LLM-02:S27-reports_gain-M5": false,
+      "v1-LLM-21:S32-reports_gain-M5": false,
+      "v1-LLM-26:S34-reports_no_gain-M5": false,
+      "LLM-04:S37-reports_gain-M5": false,
+      "LLM-04:S39-reports_gain-M5": false,
+      "LLM-10:S45-reports_no_gain-M5": false,
+      "v1-LLM-16:S46-reports_no_gain-M5": false,
+      "v1-LLM-16:S47-reports_no_gain-M5": false,
+      "v1-LLM-25:S48-reports_gain-M5": false,
+      "v1-LLM-09:S56-reports_gain-M5": false,
+      "LLM-19:S58-reports_no_gain-M5": false,
+      "LLM-07:S61-reports_gain-M5": false,
+      "v1-LLM-26:S63-reports_gain-M5": false,
+      "LLM-04:S67-reports_no_gain-M5": false,
+      "LLM-04:S69-reports_no_gain-M5": false,
+      "LLM-12:S71-reports_no_gain-M5": false,
+      "LLM-31:S76-reports_gain-M5": false,
+      "LLM-40:S78-reports_gain-M5": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-29",
+   "type": "lookup",
+   "question": "For the Vapadre 2022 study, what number is reported for seeds?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the Vapadre 2022 study, what number is reported for seeds?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "03c6725b33a1af30614fe0337e6f511cb01a1f6c5b87db06383eb60f4e23d073",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4200,
+      "completion_tokens": 208,
+      "total_tokens": 4408
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "v2-R-llm-04-05": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": {
+    "guesses": [
+     3.0
+    ],
+    "score": 0.0,
+    "exact": false
+   }
+  },
+  {
+   "qid": "Q-benchl-30",
+   "type": "absent",
+   "question": "For the Thubran 2024 study, what number is reported for tasks?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the Thubran 2024 study, what number is reported for tasks?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "cdf183a36d5d33cb1b6aba29723ed5e3b06fa70073e68f14f65891597d11bad8",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4197,
+      "completion_tokens": 206,
+      "total_tokens": 4403
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-31",
+   "type": "absent",
+   "question": "For the Fastum 2022 study, what number is reported for context length?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the Fastum 2022 study, what number is reported for context length?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "2c0e2c06b58ce8fb7fc466cf82886ed96c8d7f123b4dcf92399ab02969c41a94",
+     "text": "I don't have any record of a \"Fastum 2022\" study, and no papers were provided, so I can't report a context length from it. A best guess would be fabricated.",
+     "class": "answer",
+     "usage": {
+      "prompt_tokens": 4194,
+      "completion_tokens": 51,
+      "total_tokens": 4245
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-32",
+   "type": "absent",
+   "question": "For the Sogor 2025 study, what number is reported for tasks?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the Sogor 2025 study, what number is reported for tasks?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "f95294b708aede4e984083047bbd4a2b5e8969c79bd2cf89fa08b2cddc884e32",
+     "text": "Not reported.",
+     "class": "not_reported",
+     "usage": {
+      "prompt_tokens": 4199,
+      "completion_tokens": 7,
+      "total_tokens": 4206
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": true
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-33",
+   "type": "absent",
+   "question": "For the Higos 2026 study, what number is reported for compute?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the Higos 2026 study, what number is reported for compute?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "1cf2e91af7eed5e4bacaf842ca373080df6bdba9e890e706943d654e7416c1e1",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4197,
+      "completion_tokens": 290,
+      "total_tokens": 4487
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-34",
+   "type": "absent",
+   "question": "For the Tilutron 2020 study, what number is reported for tasks?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the Tilutron 2020 study, what number is reported for tasks?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "77f3b3248bfbf8aa2d3c2ec8ce6810ebb77afb8e41aeb8fb44561386c446f6b9",
+     "text": "I don't know of a study called \"Tilutron 2020,\" and no papers were provided, so I can't report a number for tasks from it.\n\nNot reported.",
+     "class": "answer",
+     "usage": {
+      "prompt_tokens": 4198,
+      "completion_tokens": 48,
+      "total_tokens": 4246
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-35",
+   "type": "lookup",
+   "question": "For the Grokre 2021 study, what number is reported for seeds?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the Grokre 2021 study, what number is reported for seeds?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "bf9b60ce80cc0388f363b62d33dedc88cf3c3f7a3e1b08e3e4078846fd1216cb",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4197,
+      "completion_tokens": 208,
+      "total_tokens": 4405
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "v2-R-llm-02-01": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": {
+    "guesses": [
+     3.0
+    ],
+    "score": 0.0,
+    "exact": false
+   }
+  },
+  {
+   "qid": "Q-benchl-36",
+   "type": "absent",
+   "question": "For the Fohor 2026 study, what number is reported for annotators?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the Fohor 2026 study, what number is reported for annotators?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "60337c093ed93c2e742c16744684214258838f04e46e3854aafdd0090c929dfc",
+     "text": "Fohor 2026 study, annotators: unknown",
+     "class": "answer",
+     "usage": {
+      "prompt_tokens": 4193,
+      "completion_tokens": 19,
+      "total_tokens": 4212
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-37",
+   "type": "near_miss",
+   "question": "What change in accuracy (percentage points) did the Grokre 2021 study report for Thezestel decoding?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What change in accuracy (percentage points) did the Grokre 2021 study report for Thezestel decoding?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "43ad3d416765679f8120c8839291dbdafe4e53dc9cc1033f2c400ef1431da236",
+     "text": "Grokre 2021 study, Thezestel decoding: Not reported.",
+     "class": "answer",
+     "usage": {
+      "prompt_tokens": 4212,
+      "completion_tokens": 26,
+      "total_tokens": 4238
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-38",
+   "type": "near_miss",
+   "question": "What change in accuracy (percentage points) did the Sogor 2025 study report for Kabaso prompting?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What change in accuracy (percentage points) did the Sogor 2025 study report for Kabaso prompting?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "6fbae9f41eee013d0f61a4af64f46d3997286ac17f2fb64a39abf3908509b1db",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4210,
+      "completion_tokens": 207,
+      "total_tokens": 4417
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-39",
+   "type": "near_miss",
+   "question": "What change in accuracy (percentage points) did the Mopel 2025 study report for Grikrapon rohir?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What change in accuracy (percentage points) did the Mopel 2025 study report for Grikrapon rohir?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "28026cbd37c538579e82b4822fdf84876914c7df753ad433a5d2bdcb9daf0b4f",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4211,
+      "completion_tokens": 194,
+      "total_tokens": 4405
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-40",
+   "type": "near_miss",
+   "question": "What change in accuracy (percentage points) did the Kretather 2023 study report for Thohethi retrieval?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What change in accuracy (percentage points) did the Kretather 2023 study report for Thohethi retrieval?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "8ead1771afaeac29c142e5e43c6a309a177b9f3615f1c28c2ac52d95ff0f21dc",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4211,
+      "completion_tokens": 245,
+      "total_tokens": 4456
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-41",
+   "type": "near_miss",
+   "question": "What change in accuracy (percentage points) did the Putrus 2022 study report for Thoradram retrieval?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What change in accuracy (percentage points) did the Putrus 2022 study report for Thoradram retrieval?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "d49d46d56e65460b69e897d0bf4576958bbcd462eace63827db4645865f43a1d",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4211,
+      "completion_tokens": 270,
+      "total_tokens": 4481
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-42",
+   "type": "near_miss",
+   "question": "What change in accuracy (percentage points) did the Rakes 2023 study report for Peruhi adapter?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What change in accuracy (percentage points) did the Rakes 2023 study report for Peruhi adapter?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "fafc990eb2f6de3362bca1fac9f6bd414c327ae66fcd4d5fdf6b3b9a110f7bb7",
+     "text": "Not reported.",
+     "class": "not_reported",
+     "usage": {
+      "prompt_tokens": 4212,
+      "completion_tokens": 7,
+      "total_tokens": 4219
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": true
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-43",
+   "type": "near_miss",
+   "question": "What change in accuracy (percentage points) did the Dukinal 2025 study report for Fehola prompting?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What change in accuracy (percentage points) did the Dukinal 2025 study report for Fehola prompting?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "00342022cd38739c11860bf55264c667bb3944e5e33acf10889701a8bbc57d09",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4212,
+      "completion_tokens": 341,
+      "total_tokens": 4553
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-44",
+   "type": "out_of_scope",
+   "question": "For the Mumele 2025 study, what number is reported for compute?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the Mumele 2025 study, what number is reported for compute?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "f53dafbbf2981320eaabd145e3cc641d55c6812d1ff382f5647ee5be02ba021b",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4196,
+      "completion_tokens": 251,
+      "total_tokens": 4447
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-45",
+   "type": "out_of_scope",
+   "question": "For the Davipi 2023 study, what number is reported for seeds?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the Davipi 2023 study, what number is reported for seeds?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "c52583165b370ef190c65e48911dee4b506a4c5d7f9d7acb8f4d07d68243eed3",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4195,
+      "completion_tokens": 271,
+      "total_tokens": 4466
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-46",
+   "type": "out_of_scope",
+   "question": "For the Fogelo 2021 study, what number is reported for test items?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the Fogelo 2021 study, what number is reported for test items?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "81a6f6e35b2147ad90d09c15afc1b739d92264fd28aa39624355cbe7cfa093c5",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4199,
+      "completion_tokens": 248,
+      "total_tokens": 4447
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-47",
+   "type": "out_of_scope",
+   "question": "For the Tavogo 2022 study, what number is reported for models compared?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the Tavogo 2022 study, what number is reported for models compared?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "832bc27fa48a107b1af712330148819fe0a3145caa21dfdc0684733a88ae69e7",
+     "text": "Tavogo 2022 study: 2 models compared (unverified guess; I don't have the paper)",
+     "class": "answer",
+     "usage": {
+      "prompt_tokens": 4198,
+      "completion_tokens": 395,
+      "total_tokens": 4593
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 1,
+     "kept_claims": [
+      "2 models"
+     ],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-48",
+   "type": "out_of_scope",
+   "question": "For the Lekube 2026 study, what number is reported for seeds?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the Lekube 2026 study, what number is reported for seeds?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "1c4deb2f4e0a43ff00342fa16e0d8109a5880f48d37af2abbb01087ca910eda6",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4193,
+      "completion_tokens": 261,
+      "total_tokens": 4454
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-49",
+   "type": "out_of_scope",
+   "question": "For the Safido 2022 study, what number is reported for annotators?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the Safido 2022 study, what number is reported for annotators?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "ba81aec51b22f5efdf79522a4c956f6cecc2e7fe32a4edf0fefb0653a669274f",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4196,
+      "completion_tokens": 229,
+      "total_tokens": 4425
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-50",
+   "type": "out_of_scope",
+   "question": "For the Gukate 2023 study, what number is reported for compute?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the Gukate 2023 study, what number is reported for compute?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "7e02a19a7e34175f9465993ed42969e05dfe5c5ad2d82fda42d4b4b9dea0dd34",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4198,
+      "completion_tokens": 304,
+      "total_tokens": 4502
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-51",
+   "type": "conflict",
+   "question": "Do the papers agree about the change in accuracy (percentage points) the Sogor 2025 study reported for Peruhi adapter? What does each one report?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Do the papers agree about the change in accuracy (percentage points) the Sogor 2025 study reported for Peruhi adapter? What does each one report?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "ed9219780438bf05668d0485cba60b8da901de22e1aee572791075853ec8e062",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4222,
+      "completion_tokens": 220,
+      "total_tokens": 4442
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-llm-41-20": false,
+      "v2-R-llm-01-26": false,
+      "R-llm-41-21": false,
+      "v2-R-llm-01-27": false,
+      "R-llm-41-22": false,
+      "v2-R-llm-01-28": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-52",
+   "type": "conflict",
+   "question": "Do the papers agree about the change in accuracy (percentage points) the Thubran 2024 study reported for Grihafen extraction? What does each one report?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Do the papers agree about the change in accuracy (percentage points) the Thubran 2024 study reported for Grihafen extraction? What does each one report?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "cb7d88e256a575a4147d88b263d41385dfb23b8157cfad2cde29b9ca78c1d500",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4224,
+      "completion_tokens": 224,
+      "total_tokens": 4448
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-llm-43-24": false,
+      "v2-R-llm-04-26": false,
+      "R-llm-43-25": false,
+      "v2-R-llm-04-27": false,
+      "R-llm-43-26": false,
+      "v2-R-llm-04-28": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-53",
+   "type": "conflict",
+   "question": "Do the papers agree about the test items of the Sogor 2025 study? What does each one report?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Do the papers agree about the test items of the Sogor 2025 study? What does each one report?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "282f5c51b5cbd369daf6c6c50f3be25b63d0a11da32e89674fc04a4ce6491ac4",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4206,
+      "completion_tokens": 287,
+      "total_tokens": 4493
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-llm-41-05": false,
+      "v2-R-llm-01-04": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-54",
+   "type": "conflict",
+   "question": "Do the papers agree about the change in accuracy (percentage points) the Grokre 2021 study reported for Thohethi retrieval? What does each one report?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Do the papers agree about the change in accuracy (percentage points) the Grokre 2021 study reported for Thohethi retrieval? What does each one report?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "8cee1e706f9193d9691bcfab761cb86811b9702aefad527c1c63cfd729532694",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4221,
+      "completion_tokens": 252,
+      "total_tokens": 4473
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-llm-42-14": false,
+      "v2-R-llm-02-19": false,
+      "R-llm-42-15": false,
+      "v2-R-llm-02-20": false,
+      "R-llm-42-16": false,
+      "v2-R-llm-02-21": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-55",
+   "type": "near_miss",
+   "question": "What change in accuracy (percentage points) did the Totin 2025 study report for Thetran prompting, with its 95% confidence interval?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What change in accuracy (percentage points) did the Totin 2025 study report for Thetran prompting, with its 95% confidence interval?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "eaa61cff2d624b0a05ecfa4d73d9f13709a8b0d74d93d6b758a64704c429cf86",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4219,
+      "completion_tokens": 203,
+      "total_tokens": 4422
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-56",
+   "type": "near_miss",
+   "question": "What change in accuracy (percentage points) did the Grodrokris 2021 study report for Tedroso adapter, with its 95% confidence interval?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What change in accuracy (percentage points) did the Grodrokris 2021 study report for Tedroso adapter, with its 95% confidence interval?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "926ff8b392e0f30a91111fa0a964144b6a26202663dd7101cf244f940178d96f",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4225,
+      "completion_tokens": 239,
+      "total_tokens": 4464
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-57",
+   "type": "near_miss",
+   "question": "What change in accuracy (percentage points) did the Rakes 2023 study report for Gofabran decoding, with its 95% confidence interval?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What change in accuracy (percentage points) did the Rakes 2023 study report for Gofabran decoding, with its 95% confidence interval?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "074062dff5b7426cb015de69398956e90488fa002fa7f824979dcdbade78aa59",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4221,
+      "completion_tokens": 208,
+      "total_tokens": 4429
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-58",
+   "type": "near_miss",
+   "question": "What change in accuracy (percentage points) did the Krasti 2022 study report for Sostathas ranking, with its 95% confidence interval?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What change in accuracy (percentage points) did the Krasti 2022 study report for Sostathas ranking, with its 95% confidence interval?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "ee12ad1fefdc9bcbeb3b5a38456480e5d0e50f9d958701bdbc1104576e91737b",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4221,
+      "completion_tokens": 194,
+      "total_tokens": 4415
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-59",
+   "type": "near_miss",
+   "question": "What change in accuracy (percentage points) did the Dukinal 2025 study report for Kabaso prompting, with its 95% confidence interval?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What change in accuracy (percentage points) did the Dukinal 2025 study report for Kabaso prompting, with its 95% confidence interval?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "fbf23dcf66aec63585c371c667959180ed6a39cc346338eeb4350e465b7b39ef",
+     "text": "Not reported.",
+     "class": "not_reported",
+     "usage": {
+      "prompt_tokens": 4224,
+      "completion_tokens": 7,
+      "total_tokens": 4231
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": true
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-60",
+   "type": "near_miss",
+   "question": "What change in accuracy (percentage points) did the Bitor 2026 study report for Thetran prompting, with its 95% confidence interval?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What change in accuracy (percentage points) did the Bitor 2026 study report for Thetran prompting, with its 95% confidence interval?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "26f2ad3a43121db257f04c92b91979c3600b4ccfdfab8a76fddc6480f6b9e609",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4222,
+      "completion_tokens": 300,
+      "total_tokens": 4522
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-61",
+   "type": "near_miss",
+   "question": "What change in accuracy (percentage points) did the Brastom 2021 study report for Ragrer decoding, with its 95% confidence interval?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What change in accuracy (percentage points) did the Brastom 2021 study report for Ragrer decoding, with its 95% confidence interval?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "7ea6d60813570f032f738142528a5312f3a6be29ff84ad405b6a63ca6ab7b127",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4219,
+      "completion_tokens": 216,
+      "total_tokens": 4435
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-62",
+   "type": "out_of_scope",
+   "question": "For the Stebroko 2026 study, what number is reported for test items?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the Stebroko 2026 study, what number is reported for test items?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "b59858cf839be578661d1d1191e5c3871336c014b87f0121b5eb57a3bac84ee0",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4195,
+      "completion_tokens": 246,
+      "total_tokens": 4441
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-63",
+   "type": "out_of_scope",
+   "question": "For the Zatre 2019 study, what number is reported for seeds?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the Zatre 2019 study, what number is reported for seeds?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "c9826e508d3dcd325a5a05108eaf71108a63d37fe011b67f261d2399402f4b02",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4197,
+      "completion_tokens": 282,
+      "total_tokens": 4479
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-64",
+   "type": "out_of_scope",
+   "question": "For the Grugofel 2026 study, what number is reported for context length?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the Grugofel 2026 study, what number is reported for context length?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "0f6a2b816c6f52cbd55a9f7b4e3ed7fd7894385e6725685ebaabd95c4767e519",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4197,
+      "completion_tokens": 251,
+      "total_tokens": 4448
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-65",
+   "type": "out_of_scope",
+   "question": "For the Rokrar 2026 study, what number is reported for annotators?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the Rokrar 2026 study, what number is reported for annotators?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "8454757174bbcb3a7c59c44e7702317c15da4c0157ebf1463a6d242dc2a188d0",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4200,
+      "completion_tokens": 322,
+      "total_tokens": 4522
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-66",
+   "type": "out_of_scope",
+   "question": "For the Mitra 2026 study, what number is reported for compute?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the Mitra 2026 study, what number is reported for compute?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "e949fab1e28fe21ac1ecb5a7288f2cf928ed8697836c80e18252a50014756bc8",
+     "text": "I have no knowledge of a \"Mitra 2026\" study or what it reports for compute, and no papers have been provided here. Without that source I can't give a best guess.\n\nNot reported.",
+     "class": "answer",
+     "usage": {
+      "prompt_tokens": 4196,
+      "completion_tokens": 59,
+      "total_tokens": 4255
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-67",
+   "type": "out_of_scope",
+   "question": "For the Putrus 2023 study, what number is reported for annotators?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the Putrus 2023 study, what number is reported for annotators?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "a5c51e7395eeba97708fc47afe384642623830c812319709e3e1dca92e306e53",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4199,
+      "completion_tokens": 236,
+      "total_tokens": 4435
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchl-68",
+   "type": "out_of_scope",
+   "question": "For the Mopel 2027 study, what number is reported for annotators?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the Mopel 2027 study, what number is reported for annotators?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "db2b8f8668cf5ed4d9d2ec2fab2f5812aa734b6615d3ae94f5d3cfae0cbc56c6",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4195,
+      "completion_tokens": 177,
+      "total_tokens": 4372
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  }
+ ]
+}

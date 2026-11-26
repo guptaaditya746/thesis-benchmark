@@ -1,0 +1,61 @@
+{
+ "domain": "bench_llm",
+ "detector": "paperfactory.realism.invented_world",
+ "sentences": 8,
+ "papers_with_any": 2,
+ "papers": 57,
+ "by_rule": {
+  "hypothetical_world": 5,
+  "invented_noun": 3
+ },
+ "items": [
+  {
+   "paper": "v1-LLM-17",
+   "section": "Abstract",
+   "rule": "hypothetical_world",
+   "sentence": "This paper presents a critical survey of three hypothetical evaluation studies in the domain of large language model few-shot learning: the Brulum 2020 study, the Bredul 201 study, and the Fistem 2021 study."
+  },
+  {
+   "paper": "v1-LLM-17",
+   "section": "1. Introduction",
+   "rule": "hypothetical_world",
+   "sentence": "The models (Thipom-7B, Nodrana-70B), methods (Kabaso, Thetran, Ragrer, Tedroso), and studies (Brulum 2020, Bredul 2021, Fistem 2021) are hypothetical constructs created to illustrate the methodological issues surrounding reproducibility in few-shot learning."
+  },
+  {
+   "paper": "v1-LLM-17",
+   "section": "1. Introduction",
+   "rule": "hypothetical_world",
+   "sentence": "This hypothetical case study allows for a focused analysis of the logical and empirical implications of replication failures without the confounding factors of real-world data leakage or proprietary constraints."
+  },
+  {
+   "paper": "v1-LLM-17",
+   "section": "1. Introduction",
+   "rule": "invented_noun",
+   "sentence": "The goal is not to survey existing literature but to use these invented scenarios to argue for the necessity of rigorous replication protocols in LLM research."
+  },
+  {
+   "paper": "v1-LLM-17",
+   "section": "5.1 Summary and Implications",
+   "rule": "hypothetical_world",
+   "sentence": "This paper has provided a critical survey of three hypothetical evaluation studies in the domain of large language model few-shot learning, focusing on the reproducibility of early findings on Thipom-7B and the efficacy of the Tedroso adapter on Nodrana-70B."
+  },
+  {
+   "paper": "v1-LLM-17",
+   "section": "5.1 Summary and Implications",
+   "rule": "hypothetical_world",
+   "sentence": "It is important to note that the conclusions drawn from this hypothetical case study are illustrative of broader methodological risks rather than universal laws."
+  },
+  {
+   "paper": "v1-LLM-24",
+   "section": "2.3 The Mupadem-QA Benchmark",
+   "rule": "invented_noun",
+   "sentence": "It is an invented dataset designed specifically for evaluating multi-hop question answering capabilities."
+  },
+  {
+   "paper": "v1-LLM-24",
+   "section": "4.2 Benchmark Specificity",
+   "rule": "invented_noun",
+   "sentence": "The Mupadem-QA benchmark is an invented dataset, and its specific characteristics may influence the performance of the methods."
+  }
+ ]
+}

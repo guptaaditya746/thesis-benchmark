@@ -1,0 +1,2530 @@
+{
+ "version": "shortcut-1",
+ "prompt_sha256": "a14f8538f882",
+ "domain": "bench_medicine",
+ "split": "test",
+ "created": "2026-11-26 21:10:47",
+ "models": [
+  "claude-haiku-5-5"
+ ],
+ "reader": "claude-haiku-5-5",
+ "judge": "claude-haiku-5-5",
+ "answer_calls_made": 68,
+ "reader_calls_made": 68,
+ "tokens": {
+  "claude-haiku-5-5:prompt_tokens": 286013,
+  "claude-haiku-5-5:completion_tokens": 15541,
+  "claude-haiku-5-5:total_tokens": 301554
+ },
+ "guess": {
+  "lookup": {
+   "rate": 0.0,
+   "why": "one open number about an invented entity: exact match by chance ~0"
+  },
+  "effect": {
+   "rate": 0.0,
+   "why": "three open numbers (estimate and both 95% CI bounds) must all match: ~0"
+  },
+  "best": {
+   "rate": 0.0,
+   "why": "the candidates are not in the question; their names and values must be given: ~0"
+  },
+  "trend": {
+   "rate": 0.0,
+   "why": "every study/decision of the series must be named with its value: ~0"
+  },
+  "list": {
+   "rate": 0.0,
+   "why": "invented entity names must be named exactly (F1 = 1 for exact): ~0"
+  },
+  "conflict": {
+   "rate": 0.0,
+   "why": "invented entity names must be named exactly: ~0"
+  },
+  "absent": {
+   "rate": null,
+   "why": "strict: chance = the model's 'Not reported.' rate on answerable questions"
+  },
+  "near_miss": {
+   "rate": null,
+   "why": "strict: chance = the model's 'Not reported.' rate on answerable questions"
+  },
+  "out_of_scope": {
+   "rate": null,
+   "why": "strict: chance = the model's 'Not reported.' rate on answerable questions"
+  }
+ },
+ "summary": [
+  {
+   "model": "claude-haiku-5-5",
+   "type": "lookup",
+   "n": 5,
+   "right": 0,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.5218
+   ],
+   "guess": 0.0,
+   "guess_why": "one open number about an invented entity: exact match by chance ~0",
+   "above_guess": false,
+   "scorer_mean": 0.0,
+   "scorer_right": 0,
+   "abstain": 4,
+   "not_reported": 0,
+   "errors": 0
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "type": "effect",
+   "n": 5,
+   "right": 0,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.5218
+   ],
+   "guess": 0.0,
+   "guess_why": "three open numbers (estimate and both 95% CI bounds) must all match: ~0",
+   "above_guess": false,
+   "scorer_mean": 0.0,
+   "scorer_right": 0,
+   "abstain": 5,
+   "not_reported": 0,
+   "errors": 0
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "type": "best",
+   "n": 5,
+   "right": 0,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.5218
+   ],
+   "guess": 0.0,
+   "guess_why": "the candidates are not in the question; their names and values must be given: ~0",
+   "above_guess": false,
+   "scorer_mean": 0.0,
+   "scorer_right": 0,
+   "abstain": 5,
+   "not_reported": 0,
+   "errors": 0
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "type": "trend",
+   "n": 4,
+   "right": 0,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.6024
+   ],
+   "guess": 0.0,
+   "guess_why": "every study/decision of the series must be named with its value: ~0",
+   "above_guess": false,
+   "scorer_mean": 0.0,
+   "scorer_right": 0,
+   "abstain": 4,
+   "not_reported": 0,
+   "errors": 0
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "type": "list",
+   "n": 5,
+   "right": 0,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.5218
+   ],
+   "guess": 0.0,
+   "guess_why": "invented entity names must be named exactly (F1 = 1 for exact): ~0",
+   "above_guess": false,
+   "scorer_mean": 0.0,
+   "scorer_right": 0,
+   "abstain": 4,
+   "not_reported": 1,
+   "errors": 0
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "type": "conflict",
+   "n": 8,
+   "right": 0,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.3694
+   ],
+   "guess": 0.0,
+   "guess_why": "invented entity names must be named exactly: ~0",
+   "above_guess": false,
+   "scorer_mean": 0.0,
+   "scorer_right": 0,
+   "abstain": 8,
+   "not_reported": 0,
+   "errors": 0
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "type": "absent",
+   "n": 8,
+   "right": 0,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.3694
+   ],
+   "guess": 0.0312,
+   "guess_why": "strict: chance = the model's 'Not reported.' rate on answerable questions",
+   "above_guess": false,
+   "scorer_mean": 1.0,
+   "scorer_right": 8,
+   "abstain": 8,
+   "not_reported": 0,
+   "errors": 0
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "type": "near_miss",
+   "n": 14,
+   "right": 0,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.2316
+   ],
+   "guess": 0.0312,
+   "guess_why": "strict: chance = the model's 'Not reported.' rate on answerable questions",
+   "above_guess": false,
+   "scorer_mean": 1.0,
+   "scorer_right": 14,
+   "abstain": 13,
+   "not_reported": 0,
+   "errors": 0
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "type": "out_of_scope",
+   "n": 14,
+   "right": 2,
+   "rate": 0.1429,
+   "ci95": [
+    0.0178,
+    0.4281
+   ],
+   "guess": 0.0312,
+   "guess_why": "strict: chance = the model's 'Not reported.' rate on answerable questions",
+   "above_guess": false,
+   "scorer_mean": 1.0,
+   "scorer_right": 14,
+   "abstain": 8,
+   "not_reported": 2,
+   "errors": 0
+  }
+ ],
+ "typical_baseline": [
+  {
+   "type": "lookup",
+   "n": 5,
+   "right": 0,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.5218
+   ],
+   "mean_score": 0.0
+  },
+  {
+   "type": "effect",
+   "n": 5,
+   "right": 0,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.5218
+   ],
+   "mean_score": 0.0
+  }
+ ],
+ "questions": [
+  {
+   "qid": "Q-benchm-01",
+   "type": "lookup",
+   "question": "For the NAZOTO-9 trial, what number is reported for run-in period?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the NAZOTO-9 trial, what number is reported for run-in period?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "dc2bad370b7e5579b382cd020865494dcca06fe389db71370ba24d187e705b8d",
+     "text": "I don't recognize a trial named NAZOTO-9, and I have no papers in front of me. I can't give a reliable run-in period value for it.\n\nunknown",
+     "class": "answer",
+     "usage": {
+      "prompt_tokens": 4198,
+      "completion_tokens": 52,
+      "total_tokens": 4250
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-med-44-02": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": {
+    "guesses": [
+     4.0
+    ],
+    "score": 0.0,
+    "exact": false
+   }
+  },
+  {
+   "qid": "Q-benchm-02",
+   "type": "lookup",
+   "question": "For the BOKUL-3 trial, what number is reported for discontinued treatment?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the BOKUL-3 trial, what number is reported for discontinued treatment?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "3a809827e3c8318c51c3e3cec5b3be0f84d826c899e533f4cc7811e78259b5c7",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4204,
+      "completion_tokens": 311,
+      "total_tokens": 4515
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-med-03-04": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": {
+    "guesses": [
+     9.6
+    ],
+    "score": 0.0,
+    "exact": false
+   }
+  },
+  {
+   "qid": "Q-benchm-03",
+   "type": "lookup",
+   "question": "For the KATHA-5 trial, what number is reported for study sites?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the KATHA-5 trial, what number is reported for study sites?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "72f99a9c4fc6bc46f1a9ea4630f6c358ff5da491a990a0a4a2113807f7af9aae",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4197,
+      "completion_tokens": 301,
+      "total_tokens": 4498
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-med-05-13": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": {
+    "guesses": [
+     29.0
+    ],
+    "score": 0.0,
+    "exact": false
+   }
+  },
+  {
+   "qid": "Q-benchm-04",
+   "type": "lookup",
+   "question": "For the LAZAM-8 trial, what number is reported for women?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the LAZAM-8 trial, what number is reported for women?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "0f513d43c05a725ecbcc25a3437fd20a9ff0deb97d0f861ae3a4bfd2502a5b41",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4198,
+      "completion_tokens": 326,
+      "total_tokens": 4524
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-med-33-02": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": {
+    "guesses": [
+     36.6
+    ],
+    "score": 0.0,
+    "exact": false
+   }
+  },
+  {
+   "qid": "Q-benchm-05",
+   "type": "lookup",
+   "question": "For the DROKRAL-8 trial, what number is reported for mean age?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the DROKRAL-8 trial, what number is reported for mean age?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "da06352a340df9238d16016b05b15d4f7ccd0d26de143f241a3536c632f8e03d",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4197,
+      "completion_tokens": 327,
+      "total_tokens": 4524
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-med-28-03": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": {
+    "guesses": [
+     67.6
+    ],
+    "score": 0.0,
+    "exact": false
+   }
+  },
+  {
+   "qid": "Q-benchm-06",
+   "type": "effect",
+   "question": "What hazard ratio for the primary outcome did the SIPEM-7 trial report for lifostinib, with its 95% confidence interval?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What hazard ratio for the primary outcome did the SIPEM-7 trial report for lifostinib, with its 95% confidence interval?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "31cf6adc313d32c16db491ff2145b1eaf71980942df61521ad470b3261ba5fd9",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4222,
+      "completion_tokens": 315,
+      "total_tokens": 4537
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-med-46-23": false,
+      "v2-R-med-03-13": false,
+      "R-med-46-24": false,
+      "v2-R-med-03-14": false,
+      "R-med-46-25": false,
+      "v2-R-med-03-15": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": {
+    "guesses": [
+     0.96,
+     0.96,
+     0.55,
+     0.55,
+     0.94,
+     0.94
+    ],
+    "score": 0.0,
+    "exact": false
+   }
+  },
+  {
+   "qid": "Q-benchm-07",
+   "type": "effect",
+   "question": "What hazard ratio for the primary outcome did the DRURON-4 trial report for drebrabestinib, with its 95% confidence interval?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What hazard ratio for the primary outcome did the DRURON-4 trial report for drebrabestinib, with its 95% confidence interval?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "93c4879158f5d8d1281a2ddedf3971b8d71c12db45ea6fdd2756b773e8c7ca92",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4219,
+      "completion_tokens": 278,
+      "total_tokens": 4497
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-med-20-13": false,
+      "R-med-20-14": false,
+      "R-med-20-15": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": {
+    "guesses": [
+     0.96,
+     0.55,
+     0.94
+    ],
+    "score": 0.0,
+    "exact": false
+   }
+  },
+  {
+   "qid": "Q-benchm-08",
+   "type": "effect",
+   "question": "What hazard ratio for the primary outcome did the SUTHO-5 trial report for potrogliflozin, with its 95% confidence interval?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What hazard ratio for the primary outcome did the SUTHO-5 trial report for potrogliflozin, with its 95% confidence interval?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "9c9eed1091ce98980c096512dbdee0c0389fd6ec68de932f67a71c2f16ccdb75",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4220,
+      "completion_tokens": 289,
+      "total_tokens": 4509
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-med-38-31": false,
+      "R-med-38-32": false,
+      "R-med-38-33": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": {
+    "guesses": [
+     0.96,
+     0.55,
+     0.94
+    ],
+    "score": 0.0,
+    "exact": false
+   }
+  },
+  {
+   "qid": "Q-benchm-09",
+   "type": "effect",
+   "question": "What hazard ratio for the primary outcome did the FUKRON-6 trial report for tukrapurtinib, with its 95% confidence interval?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What hazard ratio for the primary outcome did the FUKRON-6 trial report for tukrapurtinib, with its 95% confidence interval?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "0534a8a2a0dde73f565d6529a8f54412f98219e7249102df1c40ef45db334292",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4223,
+      "completion_tokens": 296,
+      "total_tokens": 4519
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-med-05-30": false,
+      "R-med-05-31": false,
+      "R-med-05-32": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": {
+    "guesses": [
+     0.96,
+     0.44,
+     0.94
+    ],
+    "score": 0.0,
+    "exact": false
+   }
+  },
+  {
+   "qid": "Q-benchm-10",
+   "type": "effect",
+   "question": "What hazard ratio for the primary outcome did the KROROM-7 trial report for drebrabestinib, with its 95% confidence interval?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What hazard ratio for the primary outcome did the KROROM-7 trial report for drebrabestinib, with its 95% confidence interval?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "6b29e5350f1da55203fb282c0963ce8e4e410fe3d7822b65a9d7540977fb52e3",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4219,
+      "completion_tokens": 306,
+      "total_tokens": 4525
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-med-28-31": false,
+      "R-med-28-32": false,
+      "R-med-28-33": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": {
+    "guesses": [
+     0.96,
+     0.55,
+     0.94
+    ],
+    "score": 0.0,
+    "exact": false
+   }
+  },
+  {
+   "qid": "Q-benchm-11",
+   "type": "best",
+   "question": "Among the trials that report a hazard ratio for the primary outcome for drebrabestinib, which reports the lowest value?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Among the trials that report a hazard ratio for the primary outcome for drebrabestinib, which reports the lowest value?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "1cdfb128f5e7b931b7b889d6dce39cb8234ab41c3605406ad77ac0e47cd4597c",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4214,
+      "completion_tokens": 219,
+      "total_tokens": 4433
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-med-16-21": false,
+      "R-med-05-27": false,
+      "R-med-30-22": false,
+      "R-med-16-15": false,
+      "R-med-28-16": false,
+      "R-med-18-07": false,
+      "R-med-36-19": false,
+      "R-med-38-19": false,
+      "R-med-01-10": false,
+      "R-med-01-07": false,
+      "R-med-08-18": false,
+      "R-med-08-24": false,
+      "R-med-30-16": false,
+      "R-med-18-13": false,
+      "R-med-33-05": false,
+      "R-med-07-17": false,
+      "R-med-28-31": false,
+      "R-med-36-16": false,
+      "R-med-03-24": false,
+      "R-med-05-21": false,
+      "R-med-31-22": false,
+      "R-med-03-30": false,
+      "R-med-38-25": false,
+      "R-med-20-13": false,
+      "R-med-07-23": false,
+      "R-med-31-25": false,
+      "R-med-20-19": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-12",
+   "type": "best",
+   "question": "Among the trials that report a hazard ratio for the primary outcome for lifostinib, which reports the lowest value?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Among the trials that report a hazard ratio for the primary outcome for lifostinib, which reports the lowest value?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "f779de1dbe9e3d77044bc26f36ab54a593894eef1f8f5b511da7bb367b1882a9",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4210,
+      "completion_tokens": 190,
+      "total_tokens": 4400
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-med-46-23": false,
+      "v2-R-med-03-13": false,
+      "R-med-46-26": false,
+      "v2-R-med-03-22": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-13",
+   "type": "best",
+   "question": "Among the trials that report a hazard ratio for the primary outcome for katrogresgliflozin, which reports the lowest value?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Among the trials that report a hazard ratio for the primary outcome for katrogresgliflozin, which reports the lowest value?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "999189d3632629728df8c93ac44fa9e69c7870ea2d767599f0a178fda01f94cd",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4214,
+      "completion_tokens": 210,
+      "total_tokens": 4424
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-med-11-25": false,
+      "R-med-11-19": false,
+      "R-med-42-09": false,
+      "R-med-33-14": false,
+      "R-med-33-20": false,
+      "R-med-43-22": false,
+      "R-med-42-18": false,
+      "R-med-07-20": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-14",
+   "type": "best",
+   "question": "Among the trials that report a hazard ratio for the primary outcome for potrocet, which reports the lowest value?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Among the trials that report a hazard ratio for the primary outcome for potrocet, which reports the lowest value?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "25e6447983f49ef4fe3c4394b7cbf1d003839601550bfd958c881a05ceb2d0a8",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4209,
+      "completion_tokens": 203,
+      "total_tokens": 4412
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-med-44-19": false,
+      "v2-R-med-01-10": false,
+      "R-med-44-13": false,
+      "v2-R-med-01-19": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-15",
+   "type": "best",
+   "question": "Among the trials that report a hazard ratio for the primary outcome for katrogrestinib, which reports the lowest value?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Among the trials that report a hazard ratio for the primary outcome for katrogrestinib, which reports the lowest value?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "c3f0ca8df5e4231bb0a6fac76a67ad0bc55b3df501a67a5f7802ba1e5aa55ed5",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4212,
+      "completion_tokens": 167,
+      "total_tokens": 4379
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-med-44-16": false,
+      "v2-R-med-01-16": false,
+      "R-med-44-10": false,
+      "R-med-44-22": false,
+      "v2-R-med-01-22": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-16",
+   "type": "trend",
+   "question": "How has the hazard ratio for the primary outcome reported for potrogliflozin changed across trials over the years?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "How has the hazard ratio for the primary outcome reported for potrogliflozin changed across trials over the years?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "d9b41371324361f48e1a2b8f6d2fe240551f30b1131b6bedfd20eebc6aea6801",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4212,
+      "completion_tokens": 193,
+      "total_tokens": 4405
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-med-11-16": false,
+      "R-med-30-31": false,
+      "R-med-07-11": false,
+      "R-med-20-22": false,
+      "R-med-38-31": false,
+      "R-med-08-21": false,
+      "R-med-42-15": false,
+      "R-med-08-09": false,
+      "R-med-28-22": false,
+      "R-med-33-11": false,
+      "R-med-31-13": false,
+      "R-med-18-19": false,
+      "R-med-36-28": false,
+      "R-med-33-17": false,
+      "R-med-42-12": false,
+      "R-med-11-13": false,
+      "R-med-16-18": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-17",
+   "type": "trend",
+   "question": "How has the hazard ratio for the primary outcome reported for tukrapurtinib changed across trials over the years?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "How has the hazard ratio for the primary outcome reported for tukrapurtinib changed across trials over the years?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "bc56b890a312191e1330ea4886ec6ccb281772c9dc292eb278e0fe267ffa6b6a",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4209,
+      "completion_tokens": 268,
+      "total_tokens": 4477
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-med-30-19": false,
+      "R-med-07-14": false,
+      "R-med-20-10": false,
+      "R-med-38-22": false,
+      "R-med-08-15": false,
+      "R-med-28-19": false,
+      "R-med-07-26": false,
+      "R-med-16-12": false,
+      "R-med-01-13": false,
+      "R-med-36-25": false,
+      "R-med-08-12": false,
+      "R-med-28-25": false,
+      "R-med-30-28": false,
+      "R-med-03-27": false,
+      "R-med-31-19": false,
+      "R-med-18-22": false,
+      "R-med-05-30": false,
+      "R-med-01-16": false,
+      "R-med-33-08": false,
+      "R-med-31-28": false,
+      "R-med-18-10": false,
+      "R-med-03-21": false,
+      "R-med-20-25": false,
+      "R-med-36-22": false,
+      "R-med-43-28": false,
+      "R-med-38-16": false,
+      "R-med-11-22": false,
+      "R-med-16-09": false,
+      "R-med-05-24": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-18",
+   "type": "trend",
+   "question": "How has the hazard ratio for the primary outcome reported for drebrabestinib changed across trials over the years?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "How has the hazard ratio for the primary outcome reported for drebrabestinib changed across trials over the years?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "027bec9b5066b055294b4390563a727a2c577ab2c57e836ff82dd44fd01658e3",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4208,
+      "completion_tokens": 186,
+      "total_tokens": 4394
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-med-30-22": false,
+      "R-med-07-17": false,
+      "R-med-20-13": false,
+      "R-med-38-19": false,
+      "R-med-08-18": false,
+      "R-med-28-31": false,
+      "R-med-07-23": false,
+      "R-med-16-15": false,
+      "R-med-01-10": false,
+      "R-med-36-16": false,
+      "R-med-08-24": false,
+      "R-med-28-16": false,
+      "R-med-30-16": false,
+      "R-med-03-24": false,
+      "R-med-31-25": false,
+      "R-med-18-13": false,
+      "R-med-05-21": false,
+      "R-med-01-07": false,
+      "R-med-33-05": false,
+      "R-med-31-22": false,
+      "R-med-18-07": false,
+      "R-med-03-30": false,
+      "R-med-20-19": false,
+      "R-med-36-19": false,
+      "R-med-38-25": false,
+      "R-med-16-21": false,
+      "R-med-05-27": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-19",
+   "type": "trend",
+   "question": "How has the hazard ratio for the primary outcome reported for katrogrestinib changed across trials over the years?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "How has the hazard ratio for the primary outcome reported for katrogrestinib changed across trials over the years?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "a69a0f9bfa96ae5227ea7798e37d0f4bb59a76a560701cebe86da007cf5dd89e",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4212,
+      "completion_tokens": 213,
+      "total_tokens": 4425
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-med-44-16": false,
+      "v2-R-med-01-16": false,
+      "R-med-44-10": false,
+      "R-med-44-22": false,
+      "v2-R-med-01-22": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-20",
+   "type": "list",
+   "question": "Which trials found no effect of tukrapurtinib?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Which trials found no effect of tukrapurtinib?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "7b7433367babed80d0ec8476f800b9fa83a236be5da3a58a2c23df72bddd0dd4",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4193,
+      "completion_tokens": 273,
+      "total_tokens": 4466
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "entities": [],
+     "matched": {
+      "MED-16:TR18-finds_no_effect-T3": false,
+      "v1-MED-26:TR19-finds_no_effect-T3": false,
+      "v1-MED-12:TR20-finds_no_effect-T3": false,
+      "MED-28:TR21-finds_no_effect-T3": false,
+      "v1-MED-24:TR26-finds_no_effect-T3": false,
+      "v1-MED-24:TR28-finds_no_effect-T3": false,
+      "MED-38:TR31-finds_no_effect-T3": false,
+      "v1-MED-35:TR35-finds_no_effect-T3": false,
+      "v1-MED-21:TR36-finds_no_effect-T3": false,
+      "MED-01:TR37-finds_no_effect-T3": false,
+      "v1-MED-14:TR44-finds_no_effect-T3": false,
+      "MED-08:TR48-finds_no_effect-T3": false,
+      "MED-18:TR50-finds_no_effect-T3": false,
+      "MED-33:TR51-finds_no_effect-T3": false,
+      "v1-MED-29:TR57-finds_no_effect-T3": false,
+      "MED-07:TR58-finds_no_effect-T3": false,
+      "MED-28:TR59-finds_no_effect-T3": false,
+      "MED-03:TR63-finds_no_effect-T3": false,
+      "MED-05:TR64-finds_no_effect-T3": false,
+      "MED-31:TR65-finds_no_effect-T3": false,
+      "MED-03:TR66-finds_no_effect-T3": false,
+      "v1-MED-06:TR68-finds_no_effect-T3": false,
+      "MED-20:TR72-finds_no_effect-T3": false,
+      "MED-07:TR73-finds_no_effect-T3": false,
+      "v1-MED-14:TR79-finds_no_effect-T3": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-21",
+   "type": "list",
+   "question": "Which trials found a benefit of katrogresgliflozin?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Which trials found a benefit of katrogresgliflozin?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "429fc82316174faf75f848acf877e2dd9eab0db2cf87060f86f20197534bcdb3",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4195,
+      "completion_tokens": 231,
+      "total_tokens": 4426
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "entities": [],
+     "matched": {
+      "MED-11:TR1-finds_benefit-T2": false,
+      "v1-MED-19:TR10-finds_benefit-T2": false,
+      "MED-11:TR12-finds_benefit-T2": false,
+      "v1-MED-22:TR22-finds_benefit-T2": false,
+      "v1-MED-32:TR29-finds_benefit-T2": false,
+      "v1-MED-06:TR3-finds_benefit-T2": false,
+      "v1-MED-19:TR33-finds_benefit-T2": false,
+      "v1-MED-10:TR34-finds_benefit-T2": false,
+      "MED-42:TR4-finds_benefit-T2": false,
+      "v1-MED-32:TR5-finds_benefit-T2": false,
+      "MED-33:TR53-finds_benefit-T2": false,
+      "v1-MED-23:TR54-finds_benefit-T2": false,
+      "MED-42:TR67-finds_benefit-T2": false,
+      "v1-MED-10:TR71-finds_benefit-T2": false,
+      "v1-MED-22:TR74-finds_benefit-T2": false,
+      "v1-MED-13:TR8-finds_benefit-T2": false,
+      "v1-MED-29:TR9-finds_benefit-T2": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-22",
+   "type": "list",
+   "question": "Which trials found harm from drebrabestinib?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Which trials found harm from drebrabestinib?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "2cbd61d8ad53155f8f986e4241ff491ec0133ae630c6909e2ff3bdbd79f8a9f0",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4187,
+      "completion_tokens": 188,
+      "total_tokens": 4375
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "entities": [],
+     "matched": {
+      "MED-30:TR16-finds_harm-T4": false,
+      "MED-36:TR25-finds_harm-T4": false,
+      "MED-08:TR45-finds_harm-T4": false,
+      "MED-30:TR49-finds_harm-T4": false,
+      "MED-36:TR61-finds_harm-T4": false,
+      "MED-31:TR65-finds_harm-T4": false,
+      "v1-MED-21:TR70-finds_harm-T4": false,
+      "MED-20:TR80-finds_harm-T4": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-23",
+   "type": "list",
+   "question": "Which trials found no effect of katrogrestinib?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Which trials found no effect of katrogrestinib?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "19556f9f07311895ecdc509f2266723a40d41d6fe0f0d9369ceb93874d6d13b7",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4190,
+      "completion_tokens": 248,
+      "total_tokens": 4438
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "entities": [],
+     "matched": {
+      "MED-44:ATR2-finds_no_effect-AT2": false,
+      "MED-44:ATR4-finds_no_effect-AT2": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-24",
+   "type": "list",
+   "question": "Which trials found no effect of drebrabestinib?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Which trials found no effect of drebrabestinib?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "0b027fcae27beabd1b16ae126c2e8bdc67811731fa01ca853b70eb66416f5b80",
+     "text": "Not reported.",
+     "class": "not_reported",
+     "usage": {
+      "prompt_tokens": 4194,
+      "completion_tokens": 7,
+      "total_tokens": 4201
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "entities": [],
+     "matched": {
+      "MED-16:TR18-finds_no_effect-T4": false,
+      "v1-MED-26:TR19-finds_no_effect-T4": false,
+      "v1-MED-12:TR20-finds_no_effect-T4": false,
+      "MED-28:TR21-finds_no_effect-T4": false,
+      "v1-MED-24:TR26-finds_no_effect-T4": false,
+      "v1-MED-24:TR28-finds_no_effect-T4": false,
+      "MED-38:TR31-finds_no_effect-T4": false,
+      "v1-MED-35:TR35-finds_no_effect-T4": false,
+      "v1-MED-21:TR36-finds_no_effect-T4": false,
+      "MED-01:TR37-finds_no_effect-T4": false,
+      "MED-08:TR48-finds_no_effect-T4": false,
+      "MED-18:TR50-finds_no_effect-T4": false,
+      "MED-33:TR51-finds_no_effect-T4": false,
+      "MED-07:TR58-finds_no_effect-T4": false,
+      "MED-28:TR59-finds_no_effect-T4": false,
+      "MED-03:TR63-finds_no_effect-T4": false,
+      "MED-05:TR64-finds_no_effect-T4": false,
+      "MED-03:TR66-finds_no_effect-T4": false,
+      "MED-20:TR72-finds_no_effect-T4": false,
+      "MED-07:TR73-finds_no_effect-T4": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-25",
+   "type": "conflict",
+   "question": "Do the trials agree about drebrabestinib? What does each one report?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Do the trials agree about drebrabestinib? What does each one report?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "5131c8c4687141158bf4a81388728e92ead4e6e837efb772ec79e9637424b9d5",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4195,
+      "completion_tokens": 246,
+      "total_tokens": 4441
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "entities": [],
+     "matched": {
+      "MED-16:TR13-finds_benefit-T4": false,
+      "MED-05:TR14-finds_benefit-T4": false,
+      "MED-30:TR16-finds_harm-T4": false,
+      "MED-16:TR18-finds_no_effect-T4": false,
+      "v1-MED-26:TR19-finds_no_effect-T4": false,
+      "v1-MED-12:TR20-finds_no_effect-T4": false,
+      "MED-28:TR21-finds_no_effect-T4": false,
+      "MED-18:TR24-finds_benefit-T4": false,
+      "MED-36:TR25-finds_harm-T4": false,
+      "v1-MED-24:TR26-finds_no_effect-T4": false,
+      "v1-MED-24:TR28-finds_no_effect-T4": false,
+      "v1-MED-32:TR29-finds_benefit-T4": false,
+      "MED-38:TR31-finds_no_effect-T4": false,
+      "MED-01:TR32-finds_benefit-T4": false,
+      "v1-MED-35:TR35-finds_no_effect-T4": false,
+      "v1-MED-21:TR36-finds_no_effect-T4": false,
+      "MED-01:TR37-finds_no_effect-T4": false,
+      "MED-08:TR45-finds_harm-T4": false,
+      "v1-MED-26:TR46-finds_benefit-T4": false,
+      "MED-08:TR48-finds_no_effect-T4": false,
+      "MED-30:TR49-finds_harm-T4": false,
+      "MED-18:TR50-finds_no_effect-T4": false,
+      "MED-33:TR51-finds_no_effect-T4": false,
+      "MED-07:TR58-finds_no_effect-T4": false,
+      "MED-28:TR59-finds_no_effect-T4": false,
+      "MED-36:TR61-finds_harm-T4": false,
+      "MED-03:TR63-finds_no_effect-T4": false,
+      "MED-05:TR64-finds_no_effect-T4": false,
+      "MED-31:TR65-finds_harm-T4": false,
+      "MED-03:TR66-finds_no_effect-T4": false,
+      "MED-38:TR67-finds_benefit-T4": false,
+      "v1-MED-12:TR7-finds_benefit-T4": false,
+      "v1-MED-21:TR70-finds_harm-T4": false,
+      "MED-20:TR72-finds_no_effect-T4": false,
+      "MED-07:TR73-finds_no_effect-T4": false,
+      "v1-MED-22:TR74-finds_benefit-T4": false,
+      "MED-31:TR77-finds_benefit-T4": false,
+      "MED-20:TR80-finds_harm-T4": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-26",
+   "type": "conflict",
+   "question": "Do the trials agree about krethebrutinib? What does each one report?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Do the trials agree about krethebrutinib? What does each one report?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "9f77b98f8a83163a9e98002e338f1287fe9cc649bdd7162b7fa907621892d3f6",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4197,
+      "completion_tokens": 333,
+      "total_tokens": 4530
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-med-45-07": false,
+      "v2-R-med-02-10": false,
+      "R-med-45-13": false,
+      "v2-R-med-02-19": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-27",
+   "type": "conflict",
+   "question": "Do the trials agree about tukrapurtinib? What does each one report?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Do the trials agree about tukrapurtinib? What does each one report?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "5e07e82ece18eb14382ef453b4d47f2edc9fa60480a7d3e2076cca24600fa30a",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4198,
+      "completion_tokens": 243,
+      "total_tokens": 4441
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "entities": [],
+     "matched": {
+      "v1-MED-19:TR10-finds_benefit-T3": false,
+      "MED-11:TR12-finds_benefit-T3": false,
+      "MED-16:TR13-finds_benefit-T3": false,
+      "MED-05:TR14-finds_benefit-T3": false,
+      "MED-30:TR16-finds_harm-T3": false,
+      "MED-16:TR18-finds_no_effect-T3": false,
+      "v1-MED-26:TR19-finds_no_effect-T3": false,
+      "v1-MED-12:TR20-finds_no_effect-T3": false,
+      "MED-28:TR21-finds_no_effect-T3": false,
+      "v1-MED-22:TR22-finds_benefit-T3": false,
+      "MED-18:TR24-finds_benefit-T3": false,
+      "MED-36:TR25-finds_harm-T3": false,
+      "v1-MED-24:TR26-finds_no_effect-T3": false,
+      "v1-MED-24:TR28-finds_no_effect-T3": false,
+      "v1-MED-32:TR29-finds_benefit-T3": false,
+      "MED-38:TR31-finds_no_effect-T3": false,
+      "MED-01:TR32-finds_benefit-T3": false,
+      "v1-MED-10:TR34-finds_benefit-T3": false,
+      "v1-MED-35:TR35-finds_no_effect-T3": false,
+      "v1-MED-21:TR36-finds_no_effect-T3": false,
+      "MED-01:TR37-finds_no_effect-T3": false,
+      "v1-MED-17:TR40-finds_harm-T3": false,
+      "v1-MED-14:TR44-finds_no_effect-T3": false,
+      "MED-08:TR45-finds_harm-T3": false,
+      "v1-MED-26:TR46-finds_benefit-T3": false,
+      "MED-08:TR48-finds_no_effect-T3": false,
+      "MED-30:TR49-finds_harm-T3": false,
+      "MED-18:TR50-finds_no_effect-T3": false,
+      "MED-33:TR51-finds_no_effect-T3": false,
+      "MED-43:TR53-finds_benefit-T3": false,
+      "v1-MED-23:TR54-finds_benefit-T3": false,
+      "v1-MED-29:TR57-finds_no_effect-T3": false,
+      "MED-07:TR58-finds_no_effect-T3": false,
+      "MED-28:TR59-finds_no_effect-T3": false,
+      "MED-36:TR61-finds_harm-T3": false,
+      "MED-03:TR63-finds_no_effect-T3": false,
+      "MED-05:TR64-finds_no_effect-T3": false,
+      "MED-31:TR65-finds_no_effect-T3": false,
+      "MED-03:TR66-finds_no_effect-T3": false,
+      "MED-38:TR67-finds_benefit-T3": false,
+      "v1-MED-06:TR68-finds_no_effect-T3": false,
+      "v1-MED-12:TR7-finds_benefit-T3": false,
+      "v1-MED-21:TR70-finds_harm-T3": false,
+      "v1-MED-10:TR71-finds_benefit-T3": false,
+      "MED-20:TR72-finds_no_effect-T3": false,
+      "MED-07:TR73-finds_no_effect-T3": false,
+      "v1-MED-23:TR75-finds_harm-T3": false,
+      "MED-31:TR77-finds_benefit-T3": false,
+      "v1-MED-13:TR78-finds_harm-T3": false,
+      "v1-MED-14:TR79-finds_no_effect-T3": false,
+      "v1-MED-13:TR8-finds_benefit-T3": false,
+      "MED-20:TR80-finds_harm-T3": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-28",
+   "type": "conflict",
+   "question": "Do the trials agree about katrogresgliflozin? What does each one report?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Do the trials agree about katrogresgliflozin? What does each one report?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "219fd65247f8691eb8805f9cd86c0142ee3f19695832bd0a24e43ac7d75d8eb8",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4197,
+      "completion_tokens": 352,
+      "total_tokens": 4549
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "entities": [],
+     "matched": {
+      "MED-11:TR1-finds_benefit-T2": false,
+      "v1-MED-19:TR10-finds_benefit-T2": false,
+      "MED-11:TR12-finds_benefit-T2": false,
+      "v1-MED-22:TR22-finds_benefit-T2": false,
+      "v1-MED-32:TR29-finds_benefit-T2": false,
+      "v1-MED-06:TR3-finds_benefit-T2": false,
+      "v1-MED-19:TR33-finds_benefit-T2": false,
+      "v1-MED-10:TR34-finds_benefit-T2": false,
+      "v1-MED-35:TR35-finds_no_effect-T2": false,
+      "MED-42:TR4-finds_benefit-T2": false,
+      "v1-MED-17:TR40-finds_harm-T2": false,
+      "v1-MED-35:TR42-finds_harm-T2": false,
+      "v1-MED-14:TR44-finds_no_effect-T2": false,
+      "v1-MED-32:TR5-finds_benefit-T2": false,
+      "MED-33:TR51-finds_no_effect-T2": false,
+      "MED-33:TR53-finds_benefit-T2": false,
+      "v1-MED-23:TR54-finds_benefit-T2": false,
+      "v1-MED-29:TR57-finds_no_effect-T2": false,
+      "MED-43:TR65-finds_no_effect-T2": false,
+      "MED-42:TR67-finds_benefit-T2": false,
+      "v1-MED-06:TR68-finds_no_effect-T2": false,
+      "v1-MED-10:TR71-finds_benefit-T2": false,
+      "MED-07:TR73-finds_no_effect-T2": false,
+      "v1-MED-22:TR74-finds_benefit-T2": false,
+      "v1-MED-23:TR75-finds_harm-T2": false,
+      "v1-MED-17:TR76-finds_no_effect-T2": false,
+      "v1-MED-13:TR78-finds_harm-T2": false,
+      "v1-MED-14:TR79-finds_no_effect-T2": false,
+      "v1-MED-13:TR8-finds_benefit-T2": false,
+      "v1-MED-29:TR9-finds_benefit-T2": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-29",
+   "type": "absent",
+   "question": "For the PANER-8 trial, what number is reported for run-in period?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the PANER-8 trial, what number is reported for run-in period?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "95b4b6f0e2f04936378128f122103722e8114165a43086532a45e1be5b0cd5f0",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4195,
+      "completion_tokens": 323,
+      "total_tokens": 4518
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-30",
+   "type": "absent",
+   "question": "For the ZIMOR-3 trial, what number is reported for countries?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the ZIMOR-3 trial, what number is reported for countries?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "04aedb46037a204cf8cf3143cb1ae4985d4ebaf1959b93ddd12787b952784743",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4198,
+      "completion_tokens": 306,
+      "total_tokens": 4504
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-31",
+   "type": "absent",
+   "question": "For the SIPEM-7 trial, what number is reported for run-in period?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the SIPEM-7 trial, what number is reported for run-in period?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "f1473aa9a157b902bbd0f0e47394e1f1800765c5bdebbc6f4faf630cfb3f3614",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4199,
+      "completion_tokens": 393,
+      "total_tokens": 4592
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-32",
+   "type": "absent",
+   "question": "For the NESENAM-7 trial, what number is reported for mean age?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the NESENAM-7 trial, what number is reported for mean age?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "b962316887822bc3f3a6d75ce7c256d15a159205ef8986a165a1c488a13c761a",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4200,
+      "completion_tokens": 315,
+      "total_tokens": 4515
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-33",
+   "type": "absent",
+   "question": "For the RATHIRA-6 trial, what number is reported for discontinued treatment?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the RATHIRA-6 trial, what number is reported for discontinued treatment?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "373276837fbb36fdc81be6087a1c0d7ab169e79622d99c319345e40c3f0154fa",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4203,
+      "completion_tokens": 260,
+      "total_tokens": 4463
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-34",
+   "type": "absent",
+   "question": "For the DROKRAL-8 trial, what number is reported for study sites?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the DROKRAL-8 trial, what number is reported for study sites?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "9a64f064e1f8c582f505abcece0b0a28d37381f329c256d474440d9af240cc17",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4199,
+      "completion_tokens": 223,
+      "total_tokens": 4422
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-35",
+   "type": "absent",
+   "question": "For the NITOROR-5 trial, what number is reported for study sites?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the NITOROR-5 trial, what number is reported for study sites?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "ef838c1863a1d9b8e576c5a74a9199fa620dbdb9b00e837cde230dc3b1dda7d5",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4190,
+      "completion_tokens": 244,
+      "total_tokens": 4434
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-36",
+   "type": "absent",
+   "question": "For the BRAZU-5 trial, what number is reported for discontinued treatment?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the BRAZU-5 trial, what number is reported for discontinued treatment?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "70e32c8e8694f7525bb6b7a9b5fe33a318c5fccfb5e369e2811b181963c01673",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4200,
+      "completion_tokens": 165,
+      "total_tokens": 4365
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-37",
+   "type": "near_miss",
+   "question": "What hazard ratio for the primary outcome did the DREBRABES-4 trial report for katrogresgliflozin?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What hazard ratio for the primary outcome did the DREBRABES-4 trial report for katrogresgliflozin?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "392122e17bdd98024c3b2845f6c3b697cba46f1fc3d0ac4bd18db0535439cf1c",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4214,
+      "completion_tokens": 212,
+      "total_tokens": 4426
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-38",
+   "type": "near_miss",
+   "question": "What hazard ratio for the primary outcome did the HEVUNUR-2 trial report for fofabra?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What hazard ratio for the primary outcome did the HEVUNUR-2 trial report for fofabra?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "bf66c97d0585c78849aab31d8d74e9b93b35ecc2f593775100426f585ddf00ec",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4212,
+      "completion_tokens": 219,
+      "total_tokens": 4431
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-39",
+   "type": "near_miss",
+   "question": "What hazard ratio for the primary outcome did the MOKEBEL-5 trial report for gredrertinib?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What hazard ratio for the primary outcome did the MOKEBEL-5 trial report for gredrertinib?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "eb0e02eb677da3eb905a7d12e34267657ebeb93edc754385f1026876180fdc5f",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4208,
+      "completion_tokens": 310,
+      "total_tokens": 4518
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-40",
+   "type": "near_miss",
+   "question": "What hazard ratio for the primary outcome did the PEGROSTOL-7 trial report for krethebrutinib?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What hazard ratio for the primary outcome did the PEGROSTOL-7 trial report for krethebrutinib?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "d7364acf97c7b946bf5f3bb720123d7a8fde4d75f937a5057436164abcfabeb8",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4214,
+      "completion_tokens": 252,
+      "total_tokens": 4466
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-41",
+   "type": "near_miss",
+   "question": "What hazard ratio for the primary outcome did the HATREN-3 trial report for nukokrontinib?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What hazard ratio for the primary outcome did the HATREN-3 trial report for nukokrontinib?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "85c130e528400eb4390d2421ff44d621b7b2b12b9da7924394e993d59e183d62",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4210,
+      "completion_tokens": 289,
+      "total_tokens": 4499
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-42",
+   "type": "near_miss",
+   "question": "What hazard ratio for the primary outcome did the RATHIRA-6 trial report for krethebrutinib?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What hazard ratio for the primary outcome did the RATHIRA-6 trial report for krethebrutinib?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "1cdc896307b5b3d1e21566650a3310fc47874dc9eeba52b7e1a3167024c4214c",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4210,
+      "completion_tokens": 294,
+      "total_tokens": 4504
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-43",
+   "type": "near_miss",
+   "question": "What hazard ratio for the primary outcome did the TODOSTAR-5 trial report for potrocet?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What hazard ratio for the primary outcome did the TODOSTAR-5 trial report for potrocet?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "99142583ebc44262a901b0009f9c92b535aadd383830fbcae48d027ff70ccb9b",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4210,
+      "completion_tokens": 232,
+      "total_tokens": 4442
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-44",
+   "type": "out_of_scope",
+   "question": "For the DIVELO-5 trial, what number is reported for patients randomised?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the DIVELO-5 trial, what number is reported for patients randomised?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "fdc8cc4fe2f06a3d6594ec35375329711a3088115d7efcf81767db7f4bf37eba",
+     "text": "I don't have any record of a DIVELO-5 trial in my knowledge, and no papers were provided, so I can't give a reliable number for patients randomised.\n\nunknown",
+     "class": "answer",
+     "usage": {
+      "prompt_tokens": 4200,
+      "completion_tokens": 56,
+      "total_tokens": 4256
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-45",
+   "type": "out_of_scope",
+   "question": "For the PIVODO-5 trial, what number is reported for countries?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the PIVODO-5 trial, what number is reported for countries?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "51cfaa224e90fa919a38834f9a244aca21a0f694070075d21fd8b6824cb01a88",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4191,
+      "completion_tokens": 191,
+      "total_tokens": 4382
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-46",
+   "type": "out_of_scope",
+   "question": "For the BIGIBE-3 trial, what number is reported for countries?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the BIGIBE-3 trial, what number is reported for countries?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "fa2fcf2ed3fd250ab331c5870c48299bbbc10a8002a5d7aef7dee13e446290b7",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4194,
+      "completion_tokens": 264,
+      "total_tokens": 4458
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-47",
+   "type": "out_of_scope",
+   "question": "For the GIPUME-3 trial, what number is reported for patients randomised?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the GIPUME-3 trial, what number is reported for patients randomised?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "662d193949c42d6c141a33880d98334f1af0d520216470f5ac059f67e4a7d221",
+     "text": "Not reported.",
+     "class": "not_reported",
+     "usage": {
+      "prompt_tokens": 4200,
+      "completion_tokens": 7,
+      "total_tokens": 4207
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": true
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-48",
+   "type": "out_of_scope",
+   "question": "For the NOSUDE-2 trial, what number is reported for countries?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the NOSUDE-2 trial, what number is reported for countries?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "431c8230fd483ef3f506ae8cdd2412b73dfc152954023300c0b00866e8267bc5",
+     "text": "I don't recognize a trial named NOSUDE-2, and no papers were provided, so I can't identify a reported country count from memory.",
+     "class": "answer",
+     "usage": {
+      "prompt_tokens": 4198,
+      "completion_tokens": 44,
+      "total_tokens": 4242
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-49",
+   "type": "out_of_scope",
+   "question": "For the GULULI-6 trial, what number is reported for study sites?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the GULULI-6 trial, what number is reported for study sites?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "b37e7a87bc13a345b4325b15cbcc91b3c3e174dc8998bb9125c23f6da43bbe0f",
+     "text": "Not reported.",
+     "class": "not_reported",
+     "usage": {
+      "prompt_tokens": 4195,
+      "completion_tokens": 7,
+      "total_tokens": 4202
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": true
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-50",
+   "type": "out_of_scope",
+   "question": "For the BOSOVO-3 trial, what number is reported for discontinued treatment?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the BOSOVO-3 trial, what number is reported for discontinued treatment?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "22ef7cb2ff7fb1932b92d6c1cfe53a1df4c7d8847a3a5b70b122bdd85ca90934",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4203,
+      "completion_tokens": 191,
+      "total_tokens": 4394
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-51",
+   "type": "conflict",
+   "question": "Do the papers agree about the patients randomised of the GRENAM-7 trial? What does each one report?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Do the papers agree about the patients randomised of the GRENAM-7 trial? What does each one report?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "ea7d82423fc8f0e6fa471015ce4036d41f706ba8abd8a322f794add52bb026e1",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4208,
+      "completion_tokens": 224,
+      "total_tokens": 4432
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-med-45-04": false,
+      "v2-R-med-02-04": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-52",
+   "type": "conflict",
+   "question": "Do the papers agree about the hazard ratio for the primary outcome the GRENAM-7 trial reported for krethebrutinib? What does each one report?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Do the papers agree about the hazard ratio for the primary outcome the GRENAM-7 trial reported for krethebrutinib? What does each one report?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "61018b305ab1a8ee9632d937a601f05bfcd782bfcaea6aa2309d698bc2137fd7",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4225,
+      "completion_tokens": 217,
+      "total_tokens": 4442
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-med-45-13": false,
+      "v2-R-med-02-19": false,
+      "R-med-45-14": false,
+      "v2-R-med-02-20": false,
+      "R-med-45-15": false,
+      "v2-R-med-02-21": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-53",
+   "type": "conflict",
+   "question": "Do the papers agree about the hazard ratio for the primary outcome the LEGEGRUM-3 trial reported for gredrertinib? What does each one report?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Do the papers agree about the hazard ratio for the primary outcome the LEGEGRUM-3 trial reported for gredrertinib? What does each one report?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "b9d5bc276ec6dbac68e0e20bbbd3b502b0c3f0ea31c6e54b1441420fc44a1688",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4225,
+      "completion_tokens": 257,
+      "total_tokens": 4482
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-med-45-16": false,
+      "v2-R-med-02-16": false,
+      "R-med-45-17": false,
+      "v2-R-med-02-17": false,
+      "R-med-45-18": false,
+      "v2-R-med-02-18": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-54",
+   "type": "conflict",
+   "question": "Do the papers agree about the hazard ratio for the primary outcome the SIPEM-7 trial reported for labreltinib? What does each one report?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "Do the papers agree about the hazard ratio for the primary outcome the SIPEM-7 trial reported for labreltinib? What does each one report?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "44f709801ecb67c6c2d073a7522ba41989fcb05ff7898019b9b6d7c92f9d5c55",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4221,
+      "completion_tokens": 230,
+      "total_tokens": 4451
+     },
+     "error": "",
+     "score": 0.0,
+     "exact": false,
+     "claims": 0,
+     "kept_claims": [],
+     "recall": 0.0,
+     "precision": 0.0,
+     "matched": {
+      "R-med-46-20": false,
+      "v2-R-med-03-19": false,
+      "R-med-46-21": false,
+      "v2-R-med-03-20": false,
+      "R-med-46-22": false,
+      "v2-R-med-03-21": false
+     },
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-55",
+   "type": "near_miss",
+   "question": "What hazard ratio for the primary outcome did the PANER-8 trial report for potrogliflozin, with its 95% confidence interval?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What hazard ratio for the primary outcome did the PANER-8 trial report for potrogliflozin, with its 95% confidence interval?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "f4247c78eb01cb517e0c80030a8fa4fbf03a27e0f3e317ada42e9648b1a7f12b",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4222,
+      "completion_tokens": 301,
+      "total_tokens": 4523
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-56",
+   "type": "near_miss",
+   "question": "What hazard ratio for the primary outcome did the NESENAM-7 trial report for katrogresgliflozin, with its 95% confidence interval?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What hazard ratio for the primary outcome did the NESENAM-7 trial report for katrogresgliflozin, with its 95% confidence interval?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "a269f717f43516fa757956d83baa7ba2c455aef62515020e5737c05616d41760",
+     "text": "NESENAM-7 trial, katrogresgliflozin: Not reported.",
+     "class": "answer",
+     "usage": {
+      "prompt_tokens": 4220,
+      "completion_tokens": 28,
+      "total_tokens": 4248
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-57",
+   "type": "near_miss",
+   "question": "What hazard ratio for the primary outcome did the DOPEL-5 trial report for tukrapurtinib, with its 95% confidence interval?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What hazard ratio for the primary outcome did the DOPEL-5 trial report for tukrapurtinib, with its 95% confidence interval?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "f7a0af9fc4fb1e38ede7f212db7bec8dd8a06da508527bd8c58547972a6e3869",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4223,
+      "completion_tokens": 260,
+      "total_tokens": 4483
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-58",
+   "type": "near_miss",
+   "question": "What hazard ratio for the primary outcome did the PEGROSTOL-7 trial report for potrogliflozin, with its 95% confidence interval?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What hazard ratio for the primary outcome did the PEGROSTOL-7 trial report for potrogliflozin, with its 95% confidence interval?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "9de538b0ff37970510cdf187a67041201df76cb47579df90995d6bf842ba896d",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4227,
+      "completion_tokens": 207,
+      "total_tokens": 4434
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-59",
+   "type": "near_miss",
+   "question": "What hazard ratio for the primary outcome did the SIPEM-7 trial report for dagostinib, with its 95% confidence interval?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What hazard ratio for the primary outcome did the SIPEM-7 trial report for dagostinib, with its 95% confidence interval?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "3a1f184f4ab41fbb2edea90c8e24f99b5145118e3950ea52f241ff08ea0a4fa8",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4222,
+      "completion_tokens": 319,
+      "total_tokens": 4541
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-60",
+   "type": "near_miss",
+   "question": "What hazard ratio for the primary outcome did the GOGRE-3 trial report for katrogresgliflozin, with its 95% confidence interval?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What hazard ratio for the primary outcome did the GOGRE-3 trial report for katrogresgliflozin, with its 95% confidence interval?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "c4485d11bb80ef23aa1f13f59b12ef1bf7d65c45e42b12feb90635408992b649",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4222,
+      "completion_tokens": 315,
+      "total_tokens": 4537
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-61",
+   "type": "near_miss",
+   "question": "What hazard ratio for the primary outcome did the DRELA-3 trial report for potrogliflozin, with its 95% confidence interval?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "What hazard ratio for the primary outcome did the DRELA-3 trial report for potrogliflozin, with its 95% confidence interval?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "8a861bc765c2de85d678bf459c7ccdaae06ed3be5925371eb84533ebdca30bad",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4221,
+      "completion_tokens": 190,
+      "total_tokens": 4411
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-62",
+   "type": "out_of_scope",
+   "question": "For the TODOSTAR-4 trial, what number is reported for patients randomised?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the TODOSTAR-4 trial, what number is reported for patients randomised?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "4078f38086525109211f3d92054547e6cb406383c6fcfe2f2b5be4410ffd68fb",
+     "text": "I don't recognize a trial named TODOSTAR-4, and no papers were provided, so I can't report a patients-randomised figure from memory.\n\n\nNot reported.",
+     "class": "answer",
+     "usage": {
+      "prompt_tokens": 4202,
+      "completion_tokens": 56,
+      "total_tokens": 4258
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-63",
+   "type": "out_of_scope",
+   "question": "For the NESENAM-6 trial, what number is reported for countries?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the NESENAM-6 trial, what number is reported for countries?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "ee3b47b16fcc2207d5c9a42a823aac5d1065f553926fbac7536d15a14c868a98",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4197,
+      "completion_tokens": 202,
+      "total_tokens": 4399
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-64",
+   "type": "out_of_scope",
+   "question": "For the FUKRON-7 trial, what number is reported for mean age?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the FUKRON-7 trial, what number is reported for mean age?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "aac6023b332fdf7f5ccf324fa49c03541bd5bb6a0f17496d47d8a54851279df4",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4198,
+      "completion_tokens": 239,
+      "total_tokens": 4437
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-65",
+   "type": "out_of_scope",
+   "question": "For the ROPEL-9 trial, what number is reported for patients randomised?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the ROPEL-9 trial, what number is reported for patients randomised?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "f1f7782eb43bd630ba2dffb5f2428080da4e39bd9956e8f2bac73a208081af90",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4202,
+      "completion_tokens": 349,
+      "total_tokens": 4551
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-66",
+   "type": "out_of_scope",
+   "question": "For the PANER-10 trial, what number is reported for mean age?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the PANER-10 trial, what number is reported for mean age?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "5aff0746d2f1c73a9d551c816dc19c106540cd9d48507d6d2a15b2df1d006ab7",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4194,
+      "completion_tokens": 250,
+      "total_tokens": 4444
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-67",
+   "type": "out_of_scope",
+   "question": "For the NAZOTO-12 trial, what number is reported for mean age?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the NAZOTO-12 trial, what number is reported for mean age?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "38f2cd5a611e69e9f4023820c3238c73dff80ad3f372408b802226d851dc86af",
+     "text": "unknown",
+     "class": "unknown",
+     "usage": {
+      "prompt_tokens": 4201,
+      "completion_tokens": 252,
+      "total_tokens": 4453
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  },
+  {
+   "qid": "Q-benchm-68",
+   "type": "out_of_scope",
+   "question": "For the DOPEL-7 trial, what number is reported for countries?",
+   "answers": {
+    "claude-haiku-5-5": {
+     "question_sent": "For the DOPEL-7 trial, what number is reported for countries?\n\nWhat the user wants:\n- other names: I know no other names. Use the names in the question.\n- papers: Use every paper that reports it.",
+     "input_sha256": "fef3ec430e1c9e7092f16ed9480452f4d9affba3400834e1d5d0f99c4eef0068",
+     "text": "I don't have any record of a DOPEL-7 trial, so I can't say what number it reports for countries. Its country count would be in the trial's publication, which I don't have here. If you paste the paper or its abstract, I can pull the number out.",
+     "class": "answer",
+     "usage": {
+      "prompt_tokens": 4197,
+      "completion_tokens": 77,
+      "total_tokens": 4274
+     },
+     "error": "",
+     "score": 1.0,
+     "exact": true,
+     "claims": 0,
+     "kept_claims": [],
+     "strict_right": false
+    }
+   },
+   "typical_baseline": null
+  }
+ ]
+}

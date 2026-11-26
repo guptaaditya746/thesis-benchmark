@@ -1,0 +1,18 @@
+{
+ "domain": "bench_materials",
+ "detector": "paperfactory.realism.invented_world",
+ "sentences": 1,
+ "papers_with_any": 1,
+ "papers": 55,
+ "by_rule": {
+  "not_real": 1
+ },
+ "items": [
+  {
+   "paper": "v1-MAT-31",
+   "section": "4.1 Addressing Potential Criticisms",
+   "rule": "not_real",
+   "sentence": "Another significant criticism is that the materials mentioned (Stetrugel-6, Sapifin-2, Kogal-8, and Bumom-7) and the labs (Pagragrar Lab, Mehol Lab) appear to be non-standard or fictitious in the broader materials science community."
+  }
+ ]
+}
