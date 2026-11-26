@@ -80,7 +80,8 @@
    "ci95_exact": [
     0.9556,
     0.9699
-   ]
+   ],
+   "judge": "claude-sonnet-5-5"
   },
   "reader_recall": {
    "k": 1073,
@@ -208,7 +209,8 @@
     "ci95_exact": [
      0.9635,
      0.9804
-    ]
+    ],
+    "judge": "claude-sonnet-5-5"
    },
    "reader_recall": {
     "k": 808,
@@ -332,7 +334,8 @@
     "ci95_exact": [
      0.9379,
      0.9626
-    ]
+    ],
+    "judge": "claude-sonnet-5-5"
    },
    "reader_recall": {
     "k": 265,
@@ -108696,5 +108699,293 @@
     }
    ]
   }
- ]
+ ],
+ "terms": {
+  "decoy": "distractor (true near-miss fact)"
+ },
+ "matching_misses": {
+  "rule": "partial_match: same relation, one end the planted fact's entity, other end unresolved or of another kind; free-text misses are not found by code",
+  "count": 17,
+  "by_role": {
+   "distractor (true near-miss fact)": 14,
+   "claim": 3
+  },
+  "writer_precision": {
+   "as_reported": {
+    "k": 2700,
+    "n": 2803,
+    "rate": 0.9633,
+    "ci95_exact": [
+     0.9556,
+     0.9699
+    ],
+    "judge": "claude-sonnet-5-5"
+   },
+   "with_misses_planned": {
+    "k": 2717,
+    "n": 2803,
+    "rate": 0.9693,
+    "ci95_exact": [
+     0.9622,
+     0.9754
+    ],
+    "judge": "claude-sonnet-5-5"
+   },
+   "misses": 17
+  },
+  "by_writer": {
+   "claude-haiku-5-5": {
+    "as_reported": {
+     "k": 1507,
+     "n": 1549,
+     "rate": 0.9729,
+     "ci95_exact": [
+      0.9635,
+      0.9804
+     ],
+     "judge": "claude-sonnet-5-5"
+    },
+    "with_misses_planned": {
+     "k": 1510,
+     "n": 1549,
+     "rate": 0.9748,
+     "ci95_exact": [
+      0.9657,
+      0.982
+     ],
+     "judge": "claude-sonnet-5-5"
+    },
+    "misses": 3
+   },
+   "qwen (orch-model)": {
+    "as_reported": {
+     "k": 1193,
+     "n": 1254,
+     "rate": 0.9514,
+     "ci95_exact": [
+      0.9379,
+      0.9626
+     ],
+     "judge": "claude-sonnet-5-5"
+    },
+    "with_misses_planned": {
+     "k": 1207,
+     "n": 1254,
+     "rate": 0.9625,
+     "ci95_exact": [
+      0.9505,
+      0.9723
+     ],
+     "judge": "claude-sonnet-5-5"
+    },
+    "misses": 14
+   }
+  },
+  "items": [
+   {
+    "paper": "MED-16",
+    "writer": "claude-haiku-5-5",
+    "quote": "Drebrabestinib, a second tyrosine kinase inhibitor, was studied in the same two trials, and the 2015 trial reports no effect for it.",
+    "claim": {
+     "subject": "the 2015 trial",
+     "relation": "finds_no_effect",
+     "object": "Drebrabestinib"
+    },
+    "fact": "MED-16:TR18-finds_no_effect-T4",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "MED-16",
+    "writer": "claude-haiku-5-5",
+    "quote": "For tukrapurtinib, a trial from 2024 reports a benefit on the primary outcome, whereas a trial from 2015 reports no clear difference on the same outcome.",
+    "claim": {
+     "subject": "a trial from 2024",
+     "relation": "finds_benefit",
+     "object": "tukrapurtinib"
+    },
+    "fact": "MED-16:TR13-finds_benefit-T3",
+    "role": "claim"
+   },
+   {
+    "paper": "MED-16",
+    "writer": "claude-haiku-5-5",
+    "quote": "For tukrapurtinib, a trial from 2024 reports a benefit on the primary outcome, whereas a trial from 2015 reports no clear difference on the same outcome.",
+    "claim": {
+     "subject": "a trial from 2015",
+     "relation": "finds_no_effect",
+     "object": "tukrapurtinib"
+    },
+    "fact": "MED-16:TR18-finds_no_effect-T3",
+    "role": "claim"
+   },
+   {
+    "paper": "v1-MED-12",
+    "writer": "qwen (orch-model)",
+    "quote": "While the DREGREL-9 trial was larger, it reported no effect for any of the three agents tested.",
+    "claim": {
+     "subject": "DREGREL-9 trial",
+     "relation": "finds_no_effect",
+     "object": "the three agents tested"
+    },
+    "fact": "v1-MED-12:TR20-finds_no_effect-T1",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-MED-13",
+    "writer": "qwen (orch-model)",
+    "quote": "The KAKRES-3 trial reported harm from all three tested agents.",
+    "claim": {
+     "subject": "KAKRES-3",
+     "relation": "finds_harm",
+     "object": "all three tested agents"
+    },
+    "fact": "v1-MED-13:TR78-finds_harm-T3",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-MED-13",
+    "writer": "qwen (orch-model)",
+    "quote": "In contrast, the TEZUDOR-7 trial reported benefits for all three agents, a uniformity that may reflect a different threshold for defining benefit or a less sensitive detection of harm.",
+    "claim": {
+     "subject": "TEZUDOR-7",
+     "relation": "finds_benefit",
+     "object": "all three agents"
+    },
+    "fact": "v1-MED-13:TR8-finds_benefit-T2",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-MED-24",
+    "writer": "qwen (orch-model)",
+    "quote": "In both MOTIFO-7 and THOKAM-7, the experimental TKIs did not show a statistically significant benefit on the main outcome measures when compared to the control conditions.",
+    "claim": {
+     "subject": "MOTIFO-7",
+     "relation": "finds_no_effect",
+     "object": "TKIs"
+    },
+    "fact": "v1-MED-24:TR26-finds_no_effect-T1",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-MED-24",
+    "writer": "qwen (orch-model)",
+    "quote": "In both MOTIFO-7 and THOKAM-7, the experimental TKIs did not show a statistically significant benefit on the main outcome measures when compared to the control conditions.",
+    "claim": {
+     "subject": "THOKAM-7",
+     "relation": "finds_no_effect",
+     "object": "TKIs"
+    },
+    "fact": "v1-MED-24:TR28-finds_no_effect-T1",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-MED-24",
+    "writer": "qwen (orch-model)",
+    "quote": "Regarding the subgroup argument, the primary outcomes were null for both TKIs in both trials.",
+    "claim": {
+     "subject": "MOTIFO-7",
+     "relation": "finds_no_effect",
+     "object": "TKIs"
+    },
+    "fact": "v1-MED-24:TR26-finds_no_effect-T1",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-MED-24",
+    "writer": "qwen (orch-model)",
+    "quote": "Regarding the subgroup argument, the primary outcomes were null for both TKIs in both trials.",
+    "claim": {
+     "subject": "THOKAM-7",
+     "relation": "finds_no_effect",
+     "object": "TKIs"
+    },
+    "fact": "v1-MED-24:TR28-finds_no_effect-T1",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-MED-28",
+    "writer": "qwen (orch-model)",
+    "quote": "Notably, the DROKRAL-8 trial (2018) and the KROROM-7 trial (2014) have consistently failed to demonstrate a therapeutic benefit for the agents under investigation.",
+    "claim": {
+     "subject": "the DROKRAL-8 trial",
+     "relation": "finds_no_effect",
+     "object": "tyrosine kinase inhibitors"
+    },
+    "fact": "v1-MED-28:TR21-finds_no_effect-T1",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-MED-28",
+    "writer": "qwen (orch-model)",
+    "quote": "Notably, the DROKRAL-8 trial (2018) and the KROROM-7 trial (2014) have consistently failed to demonstrate a therapeutic benefit for the agents under investigation.",
+    "claim": {
+     "subject": "the KROROM-7 trial",
+     "relation": "finds_no_effect",
+     "object": "tyrosine kinase inhibitors"
+    },
+    "fact": "v1-MED-28:TR59-finds_no_effect-T4",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-MED-31",
+    "writer": "qwen (orch-model)",
+    "quote": "tukrapurtinib shows no significant effect on primary outcomes in both 2020 trials",
+    "claim": {
+     "subject": "the 2020 trials",
+     "relation": "finds_no_effect",
+     "object": "tukrapurtinib"
+    },
+    "fact": "v1-MED-31:TR37-finds_no_effect-T3",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-MED-35",
+    "writer": "qwen (orch-model)",
+    "quote": "Furthermore, the \"no effect\" finding in the BAKROSTO-3 trial could be interpreted as a lack of power to detect a small but clinically significant effect, rather than a true absence of risk.",
+    "claim": {
+     "subject": "the BAKROSTO-3 trial",
+     "relation": "finds_no_effect",
+     "object": "SGLT2 inhibitors"
+    },
+    "fact": "v1-MED-35:TR35-finds_no_effect-T3",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v2-MED-46",
+    "writer": "qwen (orch-model)",
+    "quote": "The BRAZU-5 trial's benefit for dagostinib contradicts earlier neutral findings, complicating class-wide interpretation.",
+    "claim": {
+     "subject": "The BRAZU-5 trial",
+     "relation": "contradicts",
+     "object": "dagostinib"
+    },
+    "fact": "v2-MED-46:CTR5-contradicts-CTR3",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v3-MED-49",
+    "writer": "qwen (orch-model)",
+    "quote": "Both the HAZEFIL-7 and DOTRO-5 trials reported significant improvements in progression-free survival for the experimental arms compared to placebo.",
+    "claim": {
+     "subject": "HAZEFIL-7",
+     "relation": "finds_benefit",
+     "object": "experimental arms"
+    },
+    "fact": "v3-MED-49:JCTR2-finds_benefit-JCT2",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v3-MED-49",
+    "writer": "qwen (orch-model)",
+    "quote": "Both the HAZEFIL-7 and DOTRO-5 trials reported significant improvements in progression-free survival for the experimental arms compared to placebo.",
+    "claim": {
+     "subject": "DOTRO-5",
+     "relation": "finds_benefit",
+     "object": "experimental arms"
+    },
+    "fact": "v3-MED-49:JCTR5-finds_benefit-JCT2",
+    "role": "claim"
+   }
+  ]
+ }
 }

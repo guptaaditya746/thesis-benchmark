@@ -81,7 +81,8 @@
    "ci95_exact": [
     0.8036,
     0.8427
-   ]
+   ],
+   "judge": "claude-sonnet-5-5"
   },
   "reader_recall": {
    "k": 629,
@@ -187,7 +188,8 @@
     "ci95_exact": [
      0.8639,
      0.9095
-    ]
+    ],
+    "judge": "claude-sonnet-5-5"
    },
    "reader_recall": {
     "k": 444,
@@ -291,7 +293,8 @@
     "ci95_exact": [
      0.7218,
      0.7857
-    ]
+    ],
+    "judge": "claude-sonnet-5-5"
    },
    "reader_recall": {
     "k": 185,
@@ -66311,5 +66314,557 @@
     }
    ]
   }
- ]
+ ],
+ "terms": {
+  "decoy": "distractor (true near-miss fact)"
+ },
+ "matching_misses": {
+  "rule": "partial_match: same relation, one end the planted fact's entity, other end unresolved or of another kind; free-text misses are not found by code",
+  "count": 39,
+  "by_role": {
+   "distractor (true near-miss fact)": 35,
+   "claim": 4
+  },
+  "writer_precision": {
+   "as_reported": {
+    "k": 1239,
+    "n": 1504,
+    "rate": 0.8238,
+    "ci95_exact": [
+     0.8036,
+     0.8427
+    ],
+    "judge": "claude-sonnet-5-5"
+   },
+   "with_misses_planned": {
+    "k": 1278,
+    "n": 1504,
+    "rate": 0.8497,
+    "ci95_exact": [
+     0.8307,
+     0.8674
+    ],
+    "judge": "claude-sonnet-5-5"
+   },
+   "misses": 39
+  },
+  "by_writer": {
+   "claude-haiku-5-5": {
+    "as_reported": {
+     "k": 691,
+     "n": 778,
+     "rate": 0.8882,
+     "ci95_exact": [
+      0.8639,
+      0.9095
+     ],
+     "judge": "claude-sonnet-5-5"
+    },
+    "with_misses_planned": {
+     "k": 693,
+     "n": 778,
+     "rate": 0.8907,
+     "ci95_exact": [
+      0.8667,
+      0.9118
+     ],
+     "judge": "claude-sonnet-5-5"
+    },
+    "misses": 2
+   },
+   "qwen (orch-model)": {
+    "as_reported": {
+     "k": 548,
+     "n": 726,
+     "rate": 0.7548,
+     "ci95_exact": [
+      0.7218,
+      0.7857
+     ],
+     "judge": "claude-sonnet-5-5"
+    },
+    "with_misses_planned": {
+     "k": 585,
+     "n": 726,
+     "rate": 0.8058,
+     "ci95_exact": [
+      0.7751,
+      0.834
+     ],
+     "judge": "claude-sonnet-5-5"
+    },
+    "misses": 37
+   }
+  },
+  "items": [
+   {
+    "paper": "LAW-44",
+    "writer": "claude-haiku-5-5",
+    "quote": "The later connected car decision distinguishes the first two, and a 2019 Court of Appeal decision on player data relies on section 2, the provision that governs the lawful basis.",
+    "claim": {
+     "subject": "2019 Court of Appeal decision on player data",
+     "relation": "relies_on",
+     "object": "section 2"
+    },
+    "fact": "LAW-44:D25-relies_on-P2",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "LAW-44",
+    "writer": "claude-haiku-5-5",
+    "quote": "District Court decisions from 2010 and 2011 rest on section 1.",
+    "claim": {
+     "subject": "District Court decisions from 2010 and 2011",
+     "relation": "relies_on",
+     "object": "section 1"
+    },
+    "fact": "LAW-44:D2-relies_on-P1",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-04",
+    "writer": "qwen (orch-model)",
+    "quote": "In contrast, the use of viewer data for media programming has been rejected, as seen in *Nevatrun v. Lerenu Media*, where the court refused to accept the statute as a basis for the ruling due to a lack of transparency.",
+    "claim": {
+     "subject": "Nevatrun v. Lerenu Media",
+     "relation": "rejects",
+     "object": "Tetre Data Privacy Act"
+    },
+    "fact": "v1-LAW-04:D78-rejects-P2",
+    "role": "claim"
+   },
+   {
+    "paper": "v1-LAW-07",
+    "writer": "qwen (orch-model)",
+    "quote": "The court reaffirmed the standard established in *Drabren v. Borel Bank*, confirming that the use of data for targeted marketing, even if derived from primary service interactions, required explicit user consent.",
+    "claim": {
+     "subject": "Drudetos v. Grostum Bank",
+     "relation": "relies_on",
+     "object": "Drabren v. Borel Bank"
+    },
+    "fact": "v1-LAW-07:D51-relies_on-P2",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-07",
+    "writer": "qwen (orch-model)",
+    "quote": "Proponents of this argument point to the fact that *Thalul v. Loritom Systems* distinguished earlier cases, suggesting that the court’s application of Section 2 is context-dependent rather than a blanket requirement for all secondary uses.",
+    "claim": {
+     "subject": "Thalul v. Loritom Systems",
+     "relation": "distinguishes",
+     "object": "earlier cases"
+    },
+    "fact": "v1-LAW-07:D50-distinguishes-D2",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-12",
+    "writer": "qwen (orch-model)",
+    "quote": "The central thesis of this paper is that the Court of Appeal and District Court have consistently relied on Section 2 to validate processing in both health and gaming sectors, suggesting a unified approach to 'legitimate interest' in non-financial contexts.",
+    "claim": {
+     "subject": "Court of Appeal",
+     "relation": "relies_on",
+     "object": "Section 2"
+    },
+    "fact": "v1-LAW-12:D26-relies_on-P2",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-12",
+    "writer": "qwen (orch-model)",
+    "quote": "The central thesis of this paper is that the Court of Appeal and District Court have consistently relied on Section 2 to validate processing in both health and gaming sectors, suggesting a unified approach to 'legitimate interest' in non-financial contexts.",
+    "claim": {
+     "subject": "District Court",
+     "relation": "relies_on",
+     "object": "Section 2"
+    },
+    "fact": "v1-LAW-12:D26-relies_on-P2",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-14",
+    "writer": "qwen (orch-model)",
+    "quote": "The central thesis is that both the District Court and the Court of Appeal have moved towards a stricter interpretation of consent for health and insurance data, relying heavily on Section 1 of the Tetre Data Privacy Act to expand the scope of protected data.",
+    "claim": {
+     "subject": "District Court",
+     "relation": "relies_on",
+     "object": "Section 1 of the Tetre Data Privacy Act"
+    },
+    "fact": "v1-LAW-14:D3-relies_on-P1",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-14",
+    "writer": "qwen (orch-model)",
+    "quote": "The central thesis is that both the District Court and the Court of Appeal have moved towards a stricter interpretation of consent for health and insurance data, relying heavily on Section 1 of the Tetre Data Privacy Act to expand the scope of protected data.",
+    "claim": {
+     "subject": "Court of Appeal",
+     "relation": "relies_on",
+     "object": "Section 1 of the Tetre Data Privacy Act"
+    },
+    "fact": "v1-LAW-14:D3-relies_on-P1",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-14",
+    "writer": "qwen (orch-model)",
+    "quote": "Both the District Court and the Court of Appeal have moved towards a stricter interpretation of consent, relying heavily on Section 1 to expand the scope of protected data.",
+    "claim": {
+     "subject": "the District Court",
+     "relation": "relies_on",
+     "object": "Section 1"
+    },
+    "fact": "v1-LAW-14:D3-relies_on-P1",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-14",
+    "writer": "qwen (orch-model)",
+    "quote": "Both the District Court and the Court of Appeal have moved towards a stricter interpretation of consent, relying heavily on Section 1 to expand the scope of protected data.",
+    "claim": {
+     "subject": "the Court of Appeal",
+     "relation": "relies_on",
+     "object": "Section 1"
+    },
+    "fact": "v1-LAW-14:D3-relies_on-P1",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-15",
+    "writer": "qwen (orch-model)",
+    "quote": "The analysis reveals that in media cases, such as *Pomuthel v. Hemem Media*, the courts focused on the definition of personal data and distinguished health-related precedents, whereas in health and commercial cases, such as *Fogol v. Kufen Health* and *Drudetos v. Grostum Bank*, the courts relied on the lawful basis for processing.",
+    "claim": {
+     "subject": "Pomuthel v. Hemem Media",
+     "relation": "distinguishes",
+     "object": "health-related precedents"
+    },
+    "fact": "v1-LAW-15:D3-distinguishes-D1",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-15",
+    "writer": "qwen (orch-model)",
+    "quote": "The analysis reveals that in media cases, such as *Pomuthel v. Hemem Media*, the courts focused on the definition of personal data and distinguished health-related precedents, whereas in health and commercial cases, such as *Fogol v. Kufen Health* and *Drudetos v. Grostum Bank*, the courts relied on the lawful basis for processing.",
+    "claim": {
+     "subject": "Fogol v. Kufen Health",
+     "relation": "relies_on",
+     "object": "lawful basis for processing"
+    },
+    "fact": "v1-LAW-15:D52-relies_on-P2",
+    "role": "claim"
+   },
+   {
+    "paper": "v1-LAW-15",
+    "writer": "qwen (orch-model)",
+    "quote": "The analysis reveals that in media cases, such as *Pomuthel v. Hemem Media*, the courts focused on the definition of personal data and distinguished health-related precedents, whereas in health and commercial cases, such as *Fogol v. Kufen Health* and *Drudetos v. Grostum Bank*, the courts relied on the lawful basis for processing.",
+    "claim": {
+     "subject": "Drudetos v. Grostum Bank",
+     "relation": "relies_on",
+     "object": "lawful basis for processing"
+    },
+    "fact": "v1-LAW-15:D51-relies_on-P2",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-15",
+    "writer": "qwen (orch-model)",
+    "quote": "In *Pomuthel v. Hemem Media*, the court explicitly distinguished the health context from the media context, showing that the facts and purposes are materially different.",
+    "claim": {
+     "subject": "Pomuthel v. Hemem Media",
+     "relation": "distinguishes",
+     "object": "health context"
+    },
+    "fact": "v1-LAW-15:D3-distinguishes-D1",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-20",
+    "writer": "qwen (orch-model)",
+    "quote": "This study bridges this gap by analyzing how the Supreme Court in Stonan v. Tredum Insurance distinguished these static retention issues from the active use of census data for risk assessment.",
+    "claim": {
+     "subject": "Stonan v. Tredum Insurance",
+     "relation": "distinguishes",
+     "object": "static retention issues"
+    },
+    "fact": "v1-LAW-20:D34-distinguishes-D1",
+    "role": "claim"
+   },
+   {
+    "paper": "v1-LAW-21",
+    "writer": "qwen (orch-model)",
+    "quote": "Specifically, the Supreme Court’s ruling in *Mizun v. Manostal Health* establishes that public health research is a valid lawful basis for processing, relying on the statutory definitions of personal data and the requirements for lawful processing.",
+    "claim": {
+     "subject": "Mizun v. Manostal Health",
+     "relation": "relies_on",
+     "object": "statutory definitions of personal data and the requirements for lawful processing"
+    },
+    "fact": "v1-LAW-21:D37-relies_on-P1",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-21",
+    "writer": "qwen (orch-model)",
+    "quote": "For instance, *Stagelol v. Bikrem Insurance* distinguished the use of wearable data from general health data, requiring explicit consent for insurance underwriting.",
+    "claim": {
+     "subject": "Stagelol v. Bikrem Insurance",
+     "relation": "distinguishes",
+     "object": "general health data"
+    },
+    "fact": "v1-LAW-21:D49-distinguishes-D48",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-21",
+    "writer": "qwen (orch-model)",
+    "quote": "Similarly, *Mizun v. Manostal Health* clarified the lawful basis for public health research by relying on specific statutory provisions.",
+    "claim": {
+     "subject": "Mizun v. Manostal Health",
+     "relation": "relies_on",
+     "object": "specific statutory provisions"
+    },
+    "fact": "v1-LAW-21:D37-relies_on-P1",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-21",
+    "writer": "qwen (orch-model)",
+    "quote": "The Supreme Court’s ruling in *Mizun v. Manostal Health* establishes that public health research is a valid lawful basis for processing, relying on the statutory definitions and requirements for lawful processing.",
+    "claim": {
+     "subject": "Mizun v. Manostal Health",
+     "relation": "relies_on",
+     "object": "statutory definitions and requirements for lawful processing"
+    },
+    "fact": "v1-LAW-21:D37-relies_on-P1",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-23",
+    "writer": "qwen (orch-model)",
+    "quote": "This paper argues that the District Court in Brufegro v. Zogrus Media relied on the lawful basis provision to permit personalized ads, while in Gothukur v. Didota Insurance, the court relied on the definition of personal data to assess the scope of social media monitoring, distinguishing it from earlier media cases.",
+    "claim": {
+     "subject": "Brufegro v. Zogrus Media",
+     "relation": "relies_on",
+     "object": "lawful basis provision"
+    },
+    "fact": "v1-LAW-23:D48-relies_on-P1",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-23",
+    "writer": "qwen (orch-model)",
+    "quote": "This paper argues that the District Court in Brufegro v. Zogrus Media relied on the lawful basis provision to permit personalized ads, while in Gothukur v. Didota Insurance, the court relied on the definition of personal data to assess the scope of social media monitoring, distinguishing it from earlier media cases.",
+    "claim": {
+     "subject": "Gothukur v. Didota Insurance",
+     "relation": "relies_on",
+     "object": "definition of personal data"
+    },
+    "fact": "v1-LAW-23:D9-relies_on-P2",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-23",
+    "writer": "qwen (orch-model)",
+    "quote": "Decisions such as Brufegro v. Zogrus Media exemplify this approach, where the court’s ruling was grounded in the interpretation of the lawful basis provision.",
+    "claim": {
+     "subject": "Brufegro v. Zogrus Media",
+     "relation": "relies_on",
+     "object": "lawful basis provision"
+    },
+    "fact": "v1-LAW-23:D48-relies_on-P1",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-23",
+    "writer": "qwen (orch-model)",
+    "quote": "Decisions such as Gothukur v. Didota Insurance illustrate this perspective, where the court relied on the definition of personal data to assess the scope of social media monitoring.",
+    "claim": {
+     "subject": "Gothukur v. Didota Insurance",
+     "relation": "relies_on",
+     "object": "definition of personal data"
+    },
+    "fact": "v1-LAW-23:D9-relies_on-P2",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-23",
+    "writer": "qwen (orch-model)",
+    "quote": "The strongest counter-argument to the thesis posits that the reliance on the lawful basis provision in Brufegro v. Zogrus Media is insufficient to justify the processing of reader and subscriber data for advertising and surveillance purposes.",
+    "claim": {
+     "subject": "Brufegro v. Zogrus Media",
+     "relation": "relies_on",
+     "object": "lawful basis provision"
+    },
+    "fact": "v1-LAW-23:D48-relies_on-P1",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-23",
+    "writer": "qwen (orch-model)",
+    "quote": "The distinction made in Gothukur between social media monitoring and earlier media cases further supports the view that the definition of personal data is a more robust tool for navigating the complexities of digital data processing.",
+    "claim": {
+     "subject": "Gothukur v. Didota Insurance",
+     "relation": "distinguishes",
+     "object": "earlier media cases"
+    },
+    "fact": "v1-LAW-23:D9-distinguishes-D4",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-23",
+    "writer": "qwen (orch-model)",
+    "quote": "In Brufegro v. Zogrus Media, the court relied on the lawful basis provision to permit personalized ads, emphasizing the commercial justification for data use.",
+    "claim": {
+     "subject": "Brufegro v. Zogrus Media",
+     "relation": "relies_on",
+     "object": "the lawful basis provision"
+    },
+    "fact": "v1-LAW-23:D48-relies_on-P1",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-23",
+    "writer": "qwen (orch-model)",
+    "quote": "In contrast, in Gothukur v. Didota Insurance, the court relied on the definition of personal data to assess the scope of social media monitoring, distinguishing it from earlier media cases.",
+    "claim": {
+     "subject": "Gothukur v. Didota Insurance",
+     "relation": "relies_on",
+     "object": "the definition of personal data"
+    },
+    "fact": "v1-LAW-23:D9-relies_on-P2",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-29",
+    "writer": "qwen (orch-model)",
+    "quote": "Earlier Court of Appeal rulings relied on Section 2 to justify data processing in monitoring contexts, while later District Court decisions rejected the applicability of Section 4 in specific breach-related scenarios.",
+    "claim": {
+     "subject": "Earlier Court of Appeal rulings",
+     "relation": "relies_on",
+     "object": "Section 2"
+    },
+    "fact": "v1-LAW-29:D25-relies_on-P2",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-29",
+    "writer": "qwen (orch-model)",
+    "quote": "Earlier Court of Appeal rulings relied on Section 2 to justify data processing in monitoring contexts, while later District Court decisions rejected the applicability of Section 4 in specific breach-related scenarios.",
+    "claim": {
+     "subject": "later District Court decisions",
+     "relation": "rejects",
+     "object": "Section 4"
+    },
+    "fact": "v1-LAW-29:D15-rejects-P4",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-29",
+    "writer": "qwen (orch-model)",
+    "quote": "For instance, in cases involving data security failures, some District Court decisions have refused to accept Section 4 as a basis for their rulings, citing contextual differences that they deemed significant.",
+    "claim": {
+     "subject": "some District Court decisions",
+     "relation": "rejects",
+     "object": "Section 4"
+    },
+    "fact": "v1-LAW-29:D15-rejects-P4",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-31",
+    "writer": "qwen (orch-model)",
+    "quote": "The court again relied on Section 2, but the decision reflected the stricter standard established in *Zothopar*, given the financial nature of the data processor.",
+    "claim": {
+     "subject": "Bretha v. Ladem Bank",
+     "relation": "relies_on",
+     "object": "Zothopar v. Bramotrer Insurance"
+    },
+    "fact": "v1-LAW-31:D71-relies_on-P2",
+    "role": "claim"
+   },
+   {
+    "paper": "v1-LAW-37",
+    "writer": "qwen (orch-model)",
+    "quote": "*Kuhizun* and *Gonustor* both rely on the definition of personal data but diverge in their application of lawful basis.",
+    "claim": {
+     "subject": "Kuhizun",
+     "relation": "relies_on",
+     "object": "the definition of personal data"
+    },
+    "fact": "v1-LAW-37:D4-relies_on-P2",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-37",
+    "writer": "qwen (orch-model)",
+    "quote": "*Kuhizun* and *Gonustor* both rely on the definition of personal data but diverge in their application of lawful basis.",
+    "claim": {
+     "subject": "Gonustor",
+     "relation": "relies_on",
+     "object": "the definition of personal data"
+    },
+    "fact": "v1-LAW-37:D53-relies_on-P3",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-44",
+    "writer": "qwen (orch-model)",
+    "quote": "Furthermore, the explicit distinction of earlier precedents in *Zothopar v. Bramotrer Insurance* marks a pivotal moment in Tetre privacy law, clarifying the boundaries of prior interpretations.",
+    "claim": {
+     "subject": "Zothopar v. Bramotrer Insurance",
+     "relation": "distinguishes",
+     "object": "earlier precedents"
+    },
+    "fact": "v1-LAW-44:D24-distinguishes-D19",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-44",
+    "writer": "qwen (orch-model)",
+    "quote": "A critical aspect of this evolution is the Court of Appeal's distinction of earlier precedents in *Zothopar v. Bramotrer Insurance*.",
+    "claim": {
+     "subject": "Zothopar v. Bramotrer Insurance",
+     "relation": "distinguishes",
+     "object": "earlier media and insurance cases"
+    },
+    "fact": "v1-LAW-44:D24-distinguishes-D19",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-44",
+    "writer": "qwen (orch-model)",
+    "quote": "However, the Court of Appeal's application of section 2 in *Zothopar v. Bramotrer Insurance* provides a more robust framework for handling connected vehicle data by explicitly distinguishing earlier, less precise precedents.",
+    "claim": {
+     "subject": "Zothopar v. Bramotrer Insurance",
+     "relation": "distinguishes",
+     "object": "earlier, less precise precedents"
+    },
+    "fact": "v1-LAW-44:D24-distinguishes-D19",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-44",
+    "writer": "qwen (orch-model)",
+    "quote": "The Court of Appeal’s distinction of earlier cases in *Zothopar v. Bramotrer Insurance* demonstrates a deliberate move to address these new realities.",
+    "claim": {
+     "subject": "Zothopar v. Bramotrer Insurance",
+     "relation": "distinguishes",
+     "object": "earlier cases"
+    },
+    "fact": "v1-LAW-44:D24-distinguishes-D19",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LAW-44",
+    "writer": "qwen (orch-model)",
+    "quote": "The explicit distinction of earlier precedents in *Zothopar* further clarifies the boundaries of prior interpretations, ensuring that the law remains adaptable to technological changes.",
+    "claim": {
+     "subject": "Zothopar",
+     "relation": "distinguishes",
+     "object": "earlier precedents"
+    },
+    "fact": "v1-LAW-44:D24-distinguishes-D19",
+    "role": "distractor (true near-miss fact)"
+   }
+  ]
+ }
 }

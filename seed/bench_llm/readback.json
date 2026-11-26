@@ -81,7 +81,8 @@
    "ci95_exact": [
     0.9493,
     0.9651
-   ]
+   ],
+   "judge": "claude-sonnet-5-5"
   },
   "reader_recall": {
    "k": 1271,
@@ -213,7 +214,8 @@
     "ci95_exact": [
      0.9576,
      0.9754
-    ]
+    ],
+    "judge": "claude-sonnet-5-5"
    },
    "reader_recall": {
     "k": 934,
@@ -341,7 +343,8 @@
     "ci95_exact": [
      0.9247,
      0.9553
-    ]
+    ],
+    "judge": "claude-sonnet-5-5"
    },
    "reader_recall": {
     "k": 337,
@@ -108685,5 +108688,281 @@
     }
    ]
   }
- ]
+ ],
+ "terms": {
+  "decoy": "distractor (true near-miss fact)"
+ },
+ "matching_misses": {
+  "rule": "partial_match: same relation, one end the planted fact's entity, other end unresolved or of another kind; free-text misses are not found by code",
+  "count": 16,
+  "by_role": {
+   "distractor (true near-miss fact)": 9,
+   "claim": 7
+  },
+  "writer_precision": {
+   "as_reported": {
+    "k": 2514,
+    "n": 2625,
+    "rate": 0.9577,
+    "ci95_exact": [
+     0.9493,
+     0.9651
+    ],
+    "judge": "claude-sonnet-5-5"
+   },
+   "with_misses_planned": {
+    "k": 2530,
+    "n": 2625,
+    "rate": 0.9638,
+    "ci95_exact": [
+     0.9559,
+     0.9706
+    ],
+    "judge": "claude-sonnet-5-5"
+   },
+   "misses": 16
+  },
+  "by_writer": {
+   "claude-haiku-5-5": {
+    "as_reported": {
+     "k": 1599,
+     "n": 1653,
+     "rate": 0.9673,
+     "ci95_exact": [
+      0.9576,
+      0.9754
+     ],
+     "judge": "claude-sonnet-5-5"
+    },
+    "with_misses_planned": {
+     "k": 1600,
+     "n": 1653,
+     "rate": 0.9679,
+     "ci95_exact": [
+      0.9583,
+      0.9759
+     ],
+     "judge": "claude-sonnet-5-5"
+    },
+    "misses": 1
+   },
+   "qwen (orch-model)": {
+    "as_reported": {
+     "k": 915,
+     "n": 972,
+     "rate": 0.9414,
+     "ci95_exact": [
+      0.9247,
+      0.9553
+     ],
+     "judge": "claude-sonnet-5-5"
+    },
+    "with_misses_planned": {
+     "k": 930,
+     "n": 972,
+     "rate": 0.9568,
+     "ci95_exact": [
+      0.942,
+      0.9687
+     ],
+     "judge": "claude-sonnet-5-5"
+    },
+    "misses": 15
+   }
+  },
+  "items": [
+   {
+    "paper": "LLM-08",
+    "writer": "claude-haiku-5-5",
+    "quote": "Another few-shot report on the same model and benchmark reports a gain, so the arithmetic verdict is not uniform even within one setting.",
+    "claim": {
+     "subject": "Another few-shot report",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting"
+    },
+    "fact": "LLM-08:S11-reports_gain-M1",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LLM-21",
+    "writer": "qwen (orch-model)",
+    "quote": "In the few-shot setting, they were neutral, and in the fine-tuned setting, they were detrimental.",
+    "claim": {
+     "subject": "the few-shot setting",
+     "relation": "reports_no_gain",
+     "object": "Ragrer"
+    },
+    "fact": "v1-LLM-21:S32-reports_no_gain-M3",
+    "role": "claim"
+   },
+   {
+    "paper": "v1-LLM-21",
+    "writer": "qwen (orch-model)",
+    "quote": "In the few-shot setting, they were neutral, and in the fine-tuned setting, they were detrimental.",
+    "claim": {
+     "subject": "the few-shot setting",
+     "relation": "reports_no_gain",
+     "object": "Gofabran"
+    },
+    "fact": "v1-LLM-21:S32-reports_no_gain-M6",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LLM-21",
+    "writer": "qwen (orch-model)",
+    "quote": "In the few-shot setting, they were neutral, and in the fine-tuned setting, they were detrimental.",
+    "claim": {
+     "subject": "the fine-tuned setting",
+     "relation": "reports_drop",
+     "object": "Ragrer"
+    },
+    "fact": "v1-LLM-21:S35-reports_drop-M3",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LLM-21",
+    "writer": "qwen (orch-model)",
+    "quote": "In the few-shot setting, they were neutral, and in the fine-tuned setting, they were detrimental.",
+    "claim": {
+     "subject": "the fine-tuned setting",
+     "relation": "reports_drop",
+     "object": "Gofabran"
+    },
+    "fact": "v1-LLM-21:S35-reports_drop-M6",
+    "role": "claim"
+   },
+   {
+    "paper": "v1-LLM-33",
+    "writer": "qwen (orch-model)",
+    "quote": "The central thesis of this work is that Thoradram fails to provide gains in zero-shot QA, while Kabaso prompting shows a drop in performance.",
+    "claim": {
+     "subject": "This study",
+     "relation": "reports_drop",
+     "object": "Kabaso prompting"
+    },
+    "fact": "v1-LLM-33:S46-reports_drop-M1",
+    "role": "claim"
+   },
+   {
+    "paper": "v1-LLM-33",
+    "writer": "qwen (orch-model)",
+    "quote": "For instance, studies conducted on smaller models like Thipom-7B and Nimel-13B reported that Kabaso prompting raised scores on benchmarks such as Vofal-Math and Donar-Code.",
+    "claim": {
+     "subject": "studies conducted on smaller models like Thipom-7B and Nimel-13B",
+     "relation": "reports_gain",
+     "object": "Kabaso prompting"
+    },
+    "fact": "v1-LLM-33:S12-reports_gain-M1",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-LLM-33",
+    "writer": "qwen (orch-model)",
+    "quote": "While some earlier work implied that retrieval could assist in complex reasoning tasks, recent studies on the Mupadem-QA benchmark have reported a lack of improvement when using Thoradram.",
+    "claim": {
+     "subject": "recent studies on the Mupadem-QA benchmark",
+     "relation": "reports_no_gain",
+     "object": "Thoradram"
+    },
+    "fact": "v1-LLM-33:S46-reports_no_gain-M5",
+    "role": "claim"
+   },
+   {
+    "paper": "v2-LLM-41",
+    "writer": "qwen (orch-model)",
+    "quote": "One recent study reported a clear gain in tagging accuracy when using the Krekrilo prompting method with a larger model, suggesting that the technique can effectively improve performance in zero-shot settings.",
+    "claim": {
+     "subject": "One recent study",
+     "relation": "reports_gain",
+     "object": "Krekrilo prompting method"
+    },
+    "fact": "v2-LLM-41:AS4-reports_gain-AM1",
+    "role": "claim"
+   },
+   {
+    "paper": "v2-LLM-41",
+    "writer": "qwen (orch-model)",
+    "quote": "The Bresa 2024 study shows a gain in tagging accuracy, while the Sogor 2025 study shows no gain in translation accuracy.",
+    "claim": {
+     "subject": "The Bresa 2024 study",
+     "relation": "reports_gain",
+     "object": "part-of-speech prompting"
+    },
+    "fact": "v2-LLM-41:AS4-reports_gain-AM2",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v2-LLM-41",
+    "writer": "qwen (orch-model)",
+    "quote": "The Bresa 2024 study shows a gain in tagging accuracy, while the Sogor 2025 study shows no gain in translation accuracy.",
+    "claim": {
+     "subject": "the Sogor 2025 study",
+     "relation": "reports_no_gain",
+     "object": "part-of-speech prompting"
+    },
+    "fact": "v2-LLM-41:AS5-reports_no_gain-AM3",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v2-LLM-42",
+    "writer": "qwen (orch-model)",
+    "quote": "The initial evaluation of this method reported a gain in topic classification performance, suggesting that the structured prompting strategy could be beneficial.",
+    "claim": {
+     "subject": "The initial evaluation",
+     "relation": "reports_gain",
+     "object": "Rothetro prompting method"
+    },
+    "fact": "v2-LLM-42:BS1-reports_gain-BM1",
+    "role": "claim"
+   },
+   {
+    "paper": "v2-LLM-42",
+    "writer": "qwen (orch-model)",
+    "quote": "However, a full-scale re-evaluation in a subsequent study showed no significant improvement, indicating that the method's effectiveness may be context-dependent or negligible.",
+    "claim": {
+     "subject": "a full-scale re-evaluation in a subsequent study",
+     "relation": "reports_no_gain",
+     "object": "Rothetro prompting method"
+    },
+    "fact": "v2-LLM-42:BS6-reports_no_gain-BM1",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v2-LLM-43",
+    "writer": "qwen (orch-model)",
+    "quote": "The disagreement between the Vapadre 2022 study, which reported a gain, and the subsequent Thubran 2024 and Litros 2026 studies, which reported no gain, shows the lack of consensus in the field.",
+    "claim": {
+     "subject": "Vapadre 2022 study",
+     "relation": "reports_gain",
+     "object": "neural keyword extraction methods"
+    },
+    "fact": "v2-LLM-43:CS2-reports_gain-CM2",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v2-LLM-43",
+    "writer": "qwen (orch-model)",
+    "quote": "The disagreement between the Vapadre 2022 study, which reported a gain, and the subsequent Thubran 2024 and Litros 2026 studies, which reported no gain, shows the lack of consensus in the field.",
+    "claim": {
+     "subject": "Thubran 2024",
+     "relation": "reports_no_gain",
+     "object": "neural keyword extraction methods"
+    },
+    "fact": "v2-LLM-43:CS4-reports_no_gain-CM1",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v2-LLM-43",
+    "writer": "qwen (orch-model)",
+    "quote": "The disagreement between the Vapadre 2022 study, which reported a gain, and the subsequent Thubran 2024 and Litros 2026 studies, which reported no gain, shows the lack of consensus in the field.",
+    "claim": {
+     "subject": "Litros 2026",
+     "relation": "reports_no_gain",
+     "object": "neural keyword extraction methods"
+    },
+    "fact": "v2-LLM-43:CS6-reports_no_gain-CM2",
+    "role": "claim"
+   }
+  ]
+ }
 }

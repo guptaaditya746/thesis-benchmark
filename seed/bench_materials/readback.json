@@ -81,7 +81,8 @@
    "ci95_exact": [
     0.9556,
     0.9709
-   ]
+   ],
+   "judge": "claude-sonnet-5-5"
   },
   "reader_recall": {
    "k": 1050,
@@ -212,7 +213,8 @@
     "ci95_exact": [
      0.964,
      0.9822
-    ]
+    ],
+    "judge": "claude-sonnet-5-5"
    },
    "reader_recall": {
     "k": 679,
@@ -340,7 +342,8 @@
     "ci95_exact": [
      0.9379,
      0.9638
-    ]
+    ],
+    "judge": "claude-sonnet-5-5"
    },
    "reader_recall": {
     "k": 371,
@@ -96887,5 +96890,485 @@
     }
    ]
   }
- ]
+ ],
+ "terms": {
+  "decoy": "distractor (true near-miss fact)"
+ },
+ "matching_misses": {
+  "rule": "partial_match: same relation, one end the planted fact's entity, other end unresolved or of another kind; free-text misses are not found by code",
+  "count": 33,
+  "by_role": {
+   "distractor (true near-miss fact)": 21,
+   "claim": 12
+  },
+  "writer_precision": {
+   "as_reported": {
+    "k": 2318,
+    "n": 2405,
+    "rate": 0.9638,
+    "ci95_exact": [
+     0.9556,
+     0.9709
+    ],
+    "judge": "claude-sonnet-5-5"
+   },
+   "with_misses_planned": {
+    "k": 2351,
+    "n": 2405,
+    "rate": 0.9775,
+    "ci95_exact": [
+     0.9708,
+     0.9831
+    ],
+    "judge": "claude-sonnet-5-5"
+   },
+   "misses": 33
+  },
+  "by_writer": {
+   "claude-haiku-5-5": {
+    "as_reported": {
+     "k": 1246,
+     "n": 1279,
+     "rate": 0.9742,
+     "ci95_exact": [
+      0.964,
+      0.9822
+     ],
+     "judge": "claude-sonnet-5-5"
+    },
+    "with_misses_planned": {
+     "k": 1249,
+     "n": 1279,
+     "rate": 0.9765,
+     "ci95_exact": [
+      0.9667,
+      0.9841
+     ],
+     "judge": "claude-sonnet-5-5"
+    },
+    "misses": 3
+   },
+   "qwen (orch-model)": {
+    "as_reported": {
+     "k": 1072,
+     "n": 1126,
+     "rate": 0.952,
+     "ci95_exact": [
+      0.9379,
+      0.9638
+     ],
+     "judge": "claude-sonnet-5-5"
+    },
+    "with_misses_planned": {
+     "k": 1102,
+     "n": 1126,
+     "rate": 0.9787,
+     "ci95_exact": [
+      0.9685,
+      0.9863
+     ],
+     "judge": "claude-sonnet-5-5"
+    },
+    "misses": 30
+   }
+  },
+  "items": [
+   {
+    "paper": "MAT-07",
+    "writer": "claude-haiku-5-5",
+    "quote": "For thermal conductivity, the improvements reported by the Satho Lab 2018 study and the Drithekra Lab 2014 study are therefore kept as improvements, and the values are not reversed.",
+    "claim": {
+     "subject": "Satho Lab 2018 study",
+     "relation": "reports_improvement",
+     "object": "thermal conductivity"
+    },
+    "fact": "MAT-07:S35-reports_improvement-M3",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "MAT-07",
+    "writer": "claude-haiku-5-5",
+    "quote": "For thermal conductivity, the improvements reported by the Satho Lab 2018 study and the Drithekra Lab 2014 study are therefore kept as improvements, and the values are not reversed.",
+    "claim": {
+     "subject": "Drithekra Lab 2014 study",
+     "relation": "reports_improvement",
+     "object": "thermal conductivity"
+    },
+    "fact": "MAT-07:S5-reports_improvement-M4",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "MAT-26",
+    "writer": "claude-haiku-5-5",
+    "quote": "None of the four studies reports degradation for Bumom-7.",
+    "claim": {
+     "subject": "the four studies",
+     "relation": "reports_no_change",
+     "object": "Bumom-7"
+    },
+    "fact": "MAT-26:S69-reports_no_change-M4",
+    "role": "claim"
+   },
+   {
+    "paper": "v1-MAT-04",
+    "writer": "qwen (orch-model)",
+    "quote": "The fact that Sapifin-2 showed no change in the ultrasonic test but improvement in the bending test suggests that the ultrasonic method is not uniformly revealing hidden defects.",
+    "claim": {
+     "subject": "the ultrasonic test",
+     "relation": "reports_no_change",
+     "object": "Sapifin-2"
+    },
+    "fact": "v1-MAT-04:S76-reports_no_change-M2",
+    "role": "claim"
+   },
+   {
+    "paper": "v1-MAT-04",
+    "writer": "qwen (orch-model)",
+    "quote": "The fact that Sapifin-2 showed no change in the ultrasonic test but improvement in the bending test suggests that the ultrasonic method is not uniformly revealing hidden defects.",
+    "claim": {
+     "subject": "the bending test",
+     "relation": "reports_improvement",
+     "object": "Sapifin-2"
+    },
+    "fact": "v1-MAT-04:S28-reports_improvement-M2",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-MAT-08",
+    "writer": "qwen (orch-model)",
+    "quote": "The Zefos Lab 2016 study reported degradation in fatigue life for both alloys, and the Grubave Lab 2020 study reported wear degradation in Sapifin-2.",
+    "claim": {
+     "subject": "The Zefos Lab 2016 study",
+     "relation": "reports_degradation",
+     "object": "both alloys"
+    },
+    "fact": "v1-MAT-08:S10-reports_degradation-M1",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-MAT-08",
+    "writer": "qwen (orch-model)",
+    "quote": "The analysis of the four studies reveals that alloy Stetrugel-6 shows improved corrosion resistance but degraded fatigue life, while alloy Sapifin-2 shows no change in corrosion resistance but degraded fatigue and wear.",
+    "claim": {
+     "subject": "the four studies",
+     "relation": "reports_improvement",
+     "object": "alloy Stetrugel-6"
+    },
+    "fact": "v1-MAT-08:S32-reports_improvement-M1",
+    "role": "claim"
+   },
+   {
+    "paper": "v1-MAT-08",
+    "writer": "qwen (orch-model)",
+    "quote": "The analysis of the four studies reveals that alloy Stetrugel-6 shows improved corrosion resistance but degraded fatigue life, while alloy Sapifin-2 shows no change in corrosion resistance but degraded fatigue and wear.",
+    "claim": {
+     "subject": "the four studies",
+     "relation": "reports_degradation",
+     "object": "alloy Stetrugel-6"
+    },
+    "fact": "v1-MAT-08:S10-reports_degradation-M1",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-MAT-08",
+    "writer": "qwen (orch-model)",
+    "quote": "The analysis of the four studies reveals that alloy Stetrugel-6 shows improved corrosion resistance but degraded fatigue life, while alloy Sapifin-2 shows no change in corrosion resistance but degraded fatigue and wear.",
+    "claim": {
+     "subject": "the four studies",
+     "relation": "reports_no_change",
+     "object": "alloy Sapifin-2"
+    },
+    "fact": "v1-MAT-08:S76-reports_no_change-M2",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-MAT-08",
+    "writer": "qwen (orch-model)",
+    "quote": "The analysis of the four studies reveals that alloy Stetrugel-6 shows improved corrosion resistance but degraded fatigue life, while alloy Sapifin-2 shows no change in corrosion resistance but degraded fatigue and wear.",
+    "claim": {
+     "subject": "the four studies",
+     "relation": "reports_degradation",
+     "object": "alloy Sapifin-2"
+    },
+    "fact": "v1-MAT-08:S51-reports_degradation-M2",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-MAT-08",
+    "writer": "qwen (orch-model)",
+    "quote": "The degradation in fatigue life reported by this study is a more reliable indicator of the alloys' long-term viability than the isolated corrosion resistance improvements reported by the Ratrol Lab 2015 study.",
+    "claim": {
+     "subject": "the Ratrol Lab 2015 study",
+     "relation": "reports_improvement",
+     "object": "corrosion resistance"
+    },
+    "fact": "v1-MAT-08:S32-reports_improvement-M1",
+    "role": "claim"
+   },
+   {
+    "paper": "v1-MAT-09",
+    "writer": "qwen (orch-model)",
+    "quote": "The Krebro Lab study from 2023 attempted to verify these earlier claims but failed to replicate the reported improvements, instead finding no clear change in the tested properties for either material.",
+    "claim": {
+     "subject": "The Krebro Lab study",
+     "relation": "fails_to_replicate",
+     "object": "Kogal-8"
+    },
+    "fact": "v1-MAT-09:S68-fails_to_replicate-S5",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-MAT-09",
+    "writer": "qwen (orch-model)",
+    "quote": "The Krebro Lab study from 2023 attempted to verify these earlier claims but failed to replicate the reported improvements, instead finding no clear change in the tested properties for either material.",
+    "claim": {
+     "subject": "The Krebro Lab study",
+     "relation": "fails_to_replicate",
+     "object": "Bumom-7"
+    },
+    "fact": "v1-MAT-09:S68-fails_to_replicate-S5",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-MAT-10",
+    "writer": "qwen (orch-model)",
+    "quote": "For instance, one line of research indicates that Kogal-8 offers improved fatigue life, suggesting it is a superior choice for cyclic loading applications.",
+    "claim": {
+     "subject": "one line of research",
+     "relation": "reports_improvement",
+     "object": "Kogal-8"
+    },
+    "fact": "v1-MAT-10:S29-reports_improvement-M3",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-MAT-10",
+    "writer": "qwen (orch-model)",
+    "quote": "Conversely, other studies report that Bumom-7 exhibits wear rate degradation, implying it may be unsuitable for abrasive environments.",
+    "claim": {
+     "subject": "other studies",
+     "relation": "reports_degradation",
+     "object": "Bumom-7"
+    },
+    "fact": "v1-MAT-10:S39-reports_degradation-M4",
+    "role": "claim"
+   },
+   {
+    "paper": "v1-MAT-11",
+    "writer": "qwen (orch-model)",
+    "quote": "Kogal-8 and Bumom-7 exhibit stable performance, with no significant degradation in oxidation or corrosion resistance under the conditions tested in the 2023 studies.",
+    "claim": {
+     "subject": "the 2023 studies",
+     "relation": "reports_no_change",
+     "object": "Bumom-7"
+    },
+    "fact": "v1-MAT-11:S68-reports_no_change-M4",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-MAT-11",
+    "writer": "qwen (orch-model)",
+    "quote": "Bumom-7 showed stability in oxidation resistance in 2023 and in electrochemical corrosion resistance in 2023.",
+    "claim": {
+     "subject": "Stomestim and Krebro",
+     "relation": "reports_no_change",
+     "object": "Bumom-7"
+    },
+    "fact": "v1-MAT-11:S68-reports_no_change-M4",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-MAT-13",
+    "writer": "qwen (orch-model)",
+    "quote": "A significant conflict exists in the literature regarding Sapifin-2, where earlier micro-Vickers data indicated an improvement in hardness, while recent scratch test data reported a degradation.",
+    "claim": {
+     "subject": "earlier micro-Vickers data",
+     "relation": "reports_improvement",
+     "object": "Sapifin-2"
+    },
+    "fact": "v1-MAT-13:S49-reports_improvement-M2",
+    "role": "claim"
+   },
+   {
+    "paper": "v1-MAT-13",
+    "writer": "qwen (orch-model)",
+    "quote": "Earlier investigations using micro-Vickers hardness testing reported an improvement in hardness for this alloy, suggesting enhanced surface durability.",
+    "claim": {
+     "subject": "micro-Vickers hardness testing",
+     "relation": "reports_improvement",
+     "object": "Sapifin-2"
+    },
+    "fact": "v1-MAT-13:S49-reports_improvement-M2",
+    "role": "claim"
+   },
+   {
+    "paper": "v1-MAT-13",
+    "writer": "qwen (orch-model)",
+    "quote": "However, more recent studies employing scratch test methodologies have reported a degradation in hardness for the same material.",
+    "claim": {
+     "subject": "scratch test methodologies",
+     "relation": "reports_degradation",
+     "object": "Sapifin-2"
+    },
+    "fact": "v1-MAT-13:S55-reports_degradation-M2",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-MAT-22",
+    "writer": "qwen (orch-model)",
+    "quote": "A potential counter-argument to the thesis of potential instability is that the lack of change in oxidation resistance, as reported by the Begrur Lab 2017 study, suggests overall stability of the materials.",
+    "claim": {
+     "subject": "the Begrur Lab 2017 study",
+     "relation": "reports_no_change",
+     "object": "oxidation resistance"
+    },
+    "fact": "v1-MAT-22:S12-reports_no_change-M3",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-MAT-22",
+    "writer": "qwen (orch-model)",
+    "quote": "Wear degradation, as reported by the Diper Lab 2016 study, indicates that the materials are susceptible to mechanical failure, which can lead to catastrophic breakdown even if the chemical composition remains stable.",
+    "claim": {
+     "subject": "the Diper Lab 2016 study",
+     "relation": "reports_degradation",
+     "object": "materials"
+    },
+    "fact": "v1-MAT-22:S75-reports_degradation-M2",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-MAT-26",
+    "writer": "qwen (orch-model)",
+    "quote": "This paper addresses the discrepancy in reported performance for the ceramic coating Bumom-7, where recent studies indicate no change in wear rate under specific conditions, conflicting with earlier reports of improvement in related properties.",
+    "claim": {
+     "subject": "recent studies",
+     "relation": "reports_no_change",
+     "object": "Bumom-7"
+    },
+    "fact": "v1-MAT-26:S69-reports_no_change-M4",
+    "role": "claim"
+   },
+   {
+    "paper": "v1-MAT-26",
+    "writer": "qwen (orch-model)",
+    "quote": "Earlier investigations reported improvements in oxidation resistance and thermal conductivity for Bumom-7, but the most recent tribological assessment found no change in its wear rate.",
+    "claim": {
+     "subject": "Earlier investigations",
+     "relation": "reports_improvement",
+     "object": "Bumom-7"
+    },
+    "fact": "v1-MAT-26:S59-reports_improvement-M4",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-MAT-26",
+    "writer": "qwen (orch-model)",
+    "quote": "The thesis of this paper is that recent evidence suggests Bumom-7’s wear rate is stable under specific conditions, but this finding conflicts with earlier reports of improvement in related properties.",
+    "claim": {
+     "subject": "recent evidence",
+     "relation": "reports_no_change",
+     "object": "Bumom-7"
+    },
+    "fact": "v1-MAT-26:S69-reports_no_change-M4",
+    "role": "claim"
+   },
+   {
+    "paper": "v1-MAT-26",
+    "writer": "qwen (orch-model)",
+    "quote": "While some earlier reports indicated specific improvements in related material properties, recent tribological assessments suggest a different picture regarding its mechanical wear behavior.",
+    "claim": {
+     "subject": "earlier reports",
+     "relation": "reports_improvement",
+     "object": "Bumom-7"
+    },
+    "fact": "v1-MAT-26:S59-reports_improvement-M4",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-MAT-26",
+    "writer": "qwen (orch-model)",
+    "quote": "Furthermore, the earlier studies reported improvements in oxidation resistance and thermal conductivity for Bumom-7.",
+    "claim": {
+     "subject": "the earlier studies",
+     "relation": "reports_improvement",
+     "object": "Bumom-7"
+    },
+    "fact": "v1-MAT-26:S59-reports_improvement-M4",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-MAT-32",
+    "writer": "qwen (orch-model)",
+    "quote": "A potential counter-argument to the thesis is that hardness is a fundamental property of materials, and the lack of change in hardness reported by the Pagadol Lab 2016 study should imply stable performance.",
+    "claim": {
+     "subject": "the Pagadol Lab 2016 study",
+     "relation": "reports_no_change",
+     "object": "hardness"
+    },
+    "fact": "v1-MAT-32:S61-reports_no_change-M1",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-MAT-32",
+    "writer": "qwen (orch-model)",
+    "quote": "However, this argument is refuted by the wear degradation reported by the Brihoher Lab 2016 study.",
+    "claim": {
+     "subject": "the Brihoher Lab 2016 study",
+     "relation": "reports_degradation",
+     "object": "wear"
+    },
+    "fact": "v1-MAT-32:S9-reports_degradation-M1",
+    "role": "distractor (true near-miss fact)"
+   },
+   {
+    "paper": "v1-MAT-37",
+    "writer": "qwen (orch-model)",
+    "quote": "The analysis further demonstrates that this decoupling is not unique to Bumom-7, as the ceramic coating Kogal-8 exhibited a similar pattern of wear degradation and stable fatigue life.",
+    "claim": {
+     "subject": "The analysis",
+     "relation": "reports_degradation",
+     "object": "Kogal-8"
+    },
+    "fact": "v1-MAT-37:S45-reports_degradation-M3",
+    "role": "claim"
+   },
+   {
+    "paper": "v2-MAT-44",
+    "writer": "qwen (orch-model)",
+    "quote": "Second, we identify the distinct performance gains reported for different TBC systems, specifically noting the improvement in thermal conductivity with Trastol-4 and the improvement in oxidation resistance with Faletre-6.",
+    "claim": {
+     "subject": "this study",
+     "relation": "reports_improvement",
+     "object": "Faletre-6"
+    },
+    "fact": "v2-MAT-44:BS5-reports_improvement-BM2",
+    "role": "claim"
+   },
+   {
+    "paper": "v2-MAT-45",
+    "writer": "qwen (orch-model)",
+    "quote": "The Stoste Lab 2016 study serves as a notable example, where the attempt to replicate the Kanam Lab 2014 results for Krulo-9 led to a failure to confirm the initial positive wicking findings.",
+    "claim": {
+     "subject": "The Stoste Lab 2016 study",
+     "relation": "fails_to_replicate",
+     "object": "Krulo-9"
+    },
+    "fact": "v2-MAT-45:CS2-fails_to_replicate-CS1",
+    "role": "claim"
+   },
+   {
+    "paper": "v3-MAT-48",
+    "writer": "qwen (orch-model)",
+    "quote": "In contrast, the Hobrom Lab 2020 study failed to replicate earlier moisture wicking improvements, reporting no change for Grostotem-9.",
+    "claim": {
+     "subject": "the Hobrom Lab 2020 study",
+     "relation": "fails_to_replicate",
+     "object": "Grostotem-9"
+    },
+    "fact": "v3-MAT-48:JCS4-fails_to_replicate-JCS2",
+    "role": "distractor (true near-miss fact)"
+   }
+  ]
+ }
 }
