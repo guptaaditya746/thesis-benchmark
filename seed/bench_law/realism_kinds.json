@@ -31,7 +31,8 @@
      "add_attr": 1,
      "add_custom": 72
     },
-    "judge": "claude-haiku-5-5"
+    "judge": "claude-haiku-5-5",
+    "note": "Haiku-judged, no seed to check"
    },
    {
     "paper": "W4206738898",
@@ -40,7 +41,8 @@
      "add_custom": 70,
      "add_relation": 2
     },
-    "judge": "claude-haiku-5-5"
+    "judge": "claude-haiku-5-5",
+    "note": "Haiku-judged, no seed to check"
    },
    {
     "paper": "W4293097428",
@@ -49,7 +51,8 @@
      "add_custom": 241,
      "add_relation": 4
     },
-    "judge": "claude-haiku-5-5"
+    "judge": "claude-haiku-5-5",
+    "note": "Haiku-judged, no seed to check"
    },
    {
     "paper": "W3013267010",
@@ -58,7 +61,8 @@
      "add_custom": 75,
      "add_relation": 6
     },
-    "judge": "claude-haiku-5-5"
+    "judge": "claude-haiku-5-5",
+    "note": "Haiku-judged, no seed to check"
    },
    {
     "paper": "W3085460442",
@@ -68,14 +72,16 @@
      "add_effect": 2,
      "add_relation": 3
     },
-    "judge": "claude-haiku-5-5"
+    "judge": "claude-haiku-5-5",
+    "note": "Haiku-judged, no seed to check"
    },
    {
     "paper": "W2769035231",
     "kinds": {
      "add_custom": 90
     },
-    "judge": "claude-haiku-5-5"
+    "judge": "claude-haiku-5-5",
+    "note": "Haiku-judged, no seed to check"
    },
    {
     "paper": "W3000069542",
@@ -83,7 +89,8 @@
      "add_attr": 27,
      "add_custom": 83
     },
-    "judge": "claude-haiku-5-5"
+    "judge": "claude-haiku-5-5",
+    "note": "Haiku-judged, no seed to check"
    },
    {
     "paper": "W2998814327",
@@ -92,7 +99,8 @@
      "add_custom": 158,
      "add_relation": 1
     },
-    "judge": "claude-haiku-5-5"
+    "judge": "claude-haiku-5-5",
+    "note": "Haiku-judged, no seed to check"
    },
    {
     "paper": "W2770332464",
@@ -100,7 +108,8 @@
      "add_attr": 23,
      "add_custom": 64
     },
-    "judge": "claude-haiku-5-5"
+    "judge": "claude-haiku-5-5",
+    "note": "Haiku-judged, no seed to check"
    },
    {
     "paper": "W4377981900",
@@ -109,7 +118,8 @@
      "add_custom": 146,
      "add_relation": 3
     },
-    "judge": "claude-haiku-5-5"
+    "judge": "claude-haiku-5-5",
+    "note": "Haiku-judged, no seed to check"
    },
    {
     "paper": "W2788230647",
@@ -118,7 +128,8 @@
      "add_custom": 170,
      "add_relation": 9
     },
-    "judge": "claude-haiku-5-5"
+    "judge": "claude-haiku-5-5",
+    "note": "Haiku-judged, no seed to check"
    },
    {
     "paper": "W2941239158",
@@ -127,7 +138,8 @@
      "add_custom": 121,
      "add_relation": 6
     },
-    "judge": "claude-haiku-5-5"
+    "judge": "claude-haiku-5-5",
+    "note": "Haiku-judged, no seed to check"
    },
    {
     "paper": "W2768970107",
@@ -136,7 +148,8 @@
      "add_custom": 104,
      "add_relation": 5
     },
-    "judge": "claude-haiku-5-5"
+    "judge": "claude-haiku-5-5",
+    "note": "Haiku-judged, no seed to check"
    },
    {
     "paper": "W2954890339",
@@ -145,7 +158,8 @@
      "add_custom": 81,
      "add_relation": 3
     },
-    "judge": "claude-haiku-5-5"
+    "judge": "claude-haiku-5-5",
+    "note": "Haiku-judged, no seed to check"
    },
    {
     "paper": "W3203405074",
@@ -154,7 +168,8 @@
      "add_custom": 247,
      "add_relation": 3
     },
-    "judge": "claude-haiku-5-5"
+    "judge": "claude-haiku-5-5",
+    "note": "Haiku-judged, no seed to check"
    }
   ],
   "kinds": {
@@ -163,7 +178,8 @@
    "add_effect": 2,
    "add_relation": 45
   },
-  "judge": "claude-haiku-5-5"
+  "judge": "claude-haiku-5-5",
+  "note": "Haiku-judged, no seed to check"
  },
  "synthetic": {
   "papers": [

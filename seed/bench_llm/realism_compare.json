@@ -87,7 +87,8 @@
    "p_holm": 1.4218749144338127e-162,
    "holm_over": 5,
    "judge": "claude-haiku-5-5",
-   "note": "5 of 15 synthetic papers written by claude-haiku-5-5: same model as writer"
+   "note": "5 of 15 synthetic papers written by claude-haiku-5-5: same model as writer",
+   "real_note": "Haiku-judged, no seed to check"
   }
  ],
  "real_summary": {
@@ -325,6 +326,7 @@
    "add_effect": 128,
    "add_relation": 151
   },
+  "real_note": "Haiku-judged, no seed to check",
   "synthetic": {
    "add_attr": 176,
    "add_custom": 344,

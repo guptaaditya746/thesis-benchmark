@@ -1,7 +1,7 @@
 {
  "domain": "bench_law",
  "field": "law",
- "status": "pending: only 24 real papers (< 25)",
+ "status": "small sample: n = 24 real papers (< 25)",
  "method": "body paragraphs only (>= 30 words, <= 40 per paper, evenly spaced); headings, lists, tables, captions and front/back matter removed; invented-world sentences dropped; citations, names and numbers masked as one-word placeholders. Mean intervals: percentile bootstrap over papers (2000 resamples, seed 0, 95%).",
  "real_masking": "generic_names",
  "synth_masking": "world (realism_synth.json rows)",
@@ -85,7 +85,8 @@
    "p_holm": 1.0031682130298164e-108,
    "holm_over": 5,
    "judge": "claude-haiku-5-5",
-   "note": "6 of 15 synthetic papers written by claude-haiku-5-5: same model as writer"
+   "note": "6 of 15 synthetic papers written by claude-haiku-5-5: same model as writer",
+   "real_note": "Haiku-judged, no seed to check"
   }
  ],
  "real_summary": {
@@ -323,6 +324,7 @@
    "add_effect": 2,
    "add_relation": 45
   },
+  "real_note": "Haiku-judged, no seed to check",
   "synthetic": {
    "add_attr": 310,
    "add_custom": 511,
