@@ -1,0 +1,353 @@
+{
+ "domain": "bench_law",
+ "field": "law",
+ "status": "pending: only 24 real papers (< 25)",
+ "method": "body paragraphs only (>= 30 words, <= 40 per paper, evenly spaced); headings, lists, tables, captions and front/back matter removed; invented-world sentences dropped; citations, names and numbers masked as one-word placeholders. Mean intervals: percentile bootstrap over papers (2000 resamples, seed 0, 95%).",
+ "real_masking": "generic_names",
+ "synth_masking": "world (realism_synth.json rows)",
+ "note": "Paragraph-level KS tests treat paragraphs as independent; paragraphs of one paper are not, so raw p-values are optimistic. Effect sizes first.",
+ "real_papers": 24,
+ "synth_papers": 54,
+ "tests": [
+  {
+   "property": "sent_len",
+   "test": "KS (asymptotic)",
+   "effect": "D",
+   "effect_size": 0.3445,
+   "real_mean": 28.659,
+   "synth_mean": 21.906,
+   "p": 1.347113796750329e-54,
+   "n_real": 924,
+   "n_synth": 1188,
+   "p_holm": 5.388455187001316e-54,
+   "holm_over": 5
+  },
+  {
+   "property": "hedges",
+   "test": "KS (asymptotic)",
+   "effect": "D",
+   "effect_size": 0.3134,
+   "real_mean": 1.057,
+   "synth_mean": 0.415,
+   "p": 3.0274195429494784e-45,
+   "n_real": 924,
+   "n_synth": 1188,
+   "p_holm": 8.39053693955339e-45,
+   "holm_over": 5
+  },
+  {
+   "property": "cites",
+   "test": "KS (asymptotic)",
+   "effect": "D",
+   "effect_size": 0.3135,
+   "real_mean": 1.229,
+   "synth_mean": 0.745,
+   "p": 2.7968456465177967e-45,
+   "n_real": 924,
+   "n_synth": 1188,
+   "p_holm": 8.39053693955339e-45,
+   "holm_over": 5
+  },
+  {
+   "property": "numbers",
+   "test": "KS (asymptotic)",
+   "effect": "D",
+   "effect_size": 0.2433,
+   "real_mean": 0.803,
+   "synth_mean": 1.345,
+   "p": 1.9573319581684165e-27,
+   "n_real": 924,
+   "n_synth": 1188,
+   "p_holm": 1.9573319581684165e-27,
+   "holm_over": 5
+  },
+  {
+   "property": "fact_kind_share",
+   "test": "chi-square",
+   "effect": "Cramer's V",
+   "effect_size": 0.3964,
+   "real_mean": {
+    "add_attr": 0.14364135407136322,
+    "add_custom": 0.8348581884720951,
+    "add_effect": 0.0009149130832570906,
+    "add_relation": 0.02058554437328454
+   },
+   "synth_mean": {
+    "add_attr": 0.29922779922779924,
+    "add_custom": 0.49324324324324326,
+    "add_effect": 0.0,
+    "add_relation": 0.20752895752895753
+   },
+   "p": 2.0063364260596327e-109,
+   "n_real": 2186,
+   "n_synth": 1036,
+   "min_expected": 0.6430788330229671,
+   "p_holm": 1.0031682130298164e-108,
+   "holm_over": 5,
+   "judge": "claude-haiku-5-5",
+   "note": "6 of 15 synthetic papers written by claude-haiku-5-5: same model as writer"
+  }
+ ],
+ "real_summary": {
+  "paragraphs": 924,
+  "papers": 24,
+  "sent_len": {
+   "mean": 28.659,
+   "mean_ci": [
+    26.8209,
+    30.6985
+   ],
+   "sd": 11.172,
+   "median": 26.5,
+   "p10": 17.707,
+   "p90": 41.45,
+   "share_zero": 0.0
+  },
+  "hedges": {
+   "mean": 1.057,
+   "mean_ci": [
+    0.8395,
+    1.2879
+   ],
+   "sd": 1.316,
+   "median": 0.702,
+   "p10": 0.0,
+   "p90": 2.831,
+   "share_zero": 0.393
+  },
+  "cites": {
+   "mean": 1.229,
+   "mean_ci": [
+    1.0618,
+    1.4012
+   ],
+   "sd": 1.249,
+   "median": 1.031,
+   "p10": 0.0,
+   "p90": 2.853,
+   "share_zero": 0.313
+  },
+  "numbers": {
+   "mean": 0.803,
+   "mean_ci": [
+    0.6056,
+    1.023
+   ],
+   "sd": 1.481,
+   "median": 0.0,
+   "p10": 0.0,
+   "p90": 2.716,
+   "share_zero": 0.62
+  }
+ },
+ "synth_summary": {
+  "paragraphs": 1188,
+  "papers": 54,
+  "sent_len": {
+   "mean": 21.906,
+   "mean_ci": [
+    21.309,
+    22.5742
+   ],
+   "sd": 4.923,
+   "median": 21.5,
+   "p10": 16.0,
+   "p90": 28.333,
+   "share_zero": 0.0
+  },
+  "hedges": {
+   "mean": 0.415,
+   "mean_ci": [
+    0.3626,
+    0.4759
+   ],
+   "sd": 0.738,
+   "median": 0.0,
+   "p10": 0.0,
+   "p90": 1.493,
+   "share_zero": 0.706
+  },
+  "cites": {
+   "mean": 0.745,
+   "mean_ci": [
+    0.6565,
+    0.8327
+   ],
+   "sd": 1.311,
+   "median": 0.0,
+   "p10": 0.0,
+   "p90": 2.353,
+   "share_zero": 0.626
+  },
+  "numbers": {
+   "mean": 1.345,
+   "mean_ci": [
+    1.1906,
+    1.5083
+   ],
+   "sd": 1.666,
+   "median": 1.031,
+   "p10": 0.0,
+   "p90": 3.428,
+   "share_zero": 0.44
+  }
+ },
+ "invented_world_sentences": {
+  "real": 0,
+  "synthetic": 62
+ },
+ "tests_generic_both": [
+  {
+   "property": "sent_len",
+   "test": "KS (asymptotic)",
+   "effect": "D",
+   "effect_size": 0.3546,
+   "real_mean": 28.659,
+   "synth_mean": 21.784,
+   "p": 8.058995391086872e-58,
+   "n_real": 924,
+   "n_synth": 1188,
+   "p_holm": 3.223598156434749e-57,
+   "holm_over": 4
+  },
+  {
+   "property": "hedges",
+   "test": "KS (asymptotic)",
+   "effect": "D",
+   "effect_size": 0.3134,
+   "real_mean": 1.057,
+   "synth_mean": 0.416,
+   "p": 3.0274195429494784e-45,
+   "n_real": 924,
+   "n_synth": 1188,
+   "p_holm": 8.39053693955339e-45,
+   "holm_over": 4
+  },
+  {
+   "property": "cites",
+   "test": "KS (asymptotic)",
+   "effect": "D",
+   "effect_size": 0.3135,
+   "real_mean": 1.229,
+   "synth_mean": 0.749,
+   "p": 2.7968456465177967e-45,
+   "n_real": 924,
+   "n_synth": 1188,
+   "p_holm": 8.39053693955339e-45,
+   "holm_over": 4
+  },
+  {
+   "property": "numbers",
+   "test": "KS (asymptotic)",
+   "effect": "D",
+   "effect_size": 0.2498,
+   "real_mean": 0.803,
+   "synth_mean": 1.388,
+   "p": 6.768558953132992e-29,
+   "n_real": 924,
+   "n_synth": 1188,
+   "p_holm": 6.768558953132992e-29,
+   "holm_over": 4
+  }
+ ],
+ "synth_summary_generic": {
+  "paragraphs": 1188,
+  "papers": 54,
+  "sent_len": {
+   "mean": 21.784,
+   "mean_ci": [
+    21.204,
+    22.4246
+   ],
+   "sd": 4.856,
+   "median": 21.333,
+   "p10": 16.0,
+   "p90": 28.0,
+   "share_zero": 0.0
+  },
+  "hedges": {
+   "mean": 0.416,
+   "mean_ci": [
+    0.3632,
+    0.4763
+   ],
+   "sd": 0.738,
+   "median": 0.0,
+   "p10": 0.0,
+   "p90": 1.493,
+   "share_zero": 0.706
+  },
+  "cites": {
+   "mean": 0.749,
+   "mean_ci": [
+    0.66,
+    0.8374
+   ],
+   "sd": 1.317,
+   "median": 0.0,
+   "p10": 0.0,
+   "p90": 2.39,
+   "share_zero": 0.626
+  },
+  "numbers": {
+   "mean": 1.388,
+   "mean_ci": [
+    1.2268,
+    1.5553
+   ],
+   "sd": 1.724,
+   "median": 1.042,
+   "p10": 0.0,
+   "p90": 3.571,
+   "share_zero": 0.432
+  }
+ },
+ "fact_kinds": {
+  "judge": "claude-haiku-5-5",
+  "complete": true,
+  "cost": {
+   "usd": 0.85,
+   "usd_known": 0.85,
+   "calls": 303,
+   "calls_unknown_cost": 0
+  },
+  "sample": {
+   "n": 15,
+   "seed": 2026,
+   "synthetic": "readback.sample_papers (stratified by writer)",
+   "real": "random.sample of the downloaded real papers"
+  },
+  "real": {
+   "add_attr": 314,
+   "add_custom": 1825,
+   "add_effect": 2,
+   "add_relation": 45
+  },
+  "synthetic": {
+   "add_attr": 310,
+   "add_custom": 511,
+   "add_relation": 215
+  },
+  "synthetic_by_writer": {
+   "claude-haiku-5-5": {
+    "papers": 6,
+    "kinds": {
+     "add_attr": 219,
+     "add_custom": 226,
+     "add_relation": 70
+    },
+    "judge": "claude-haiku-5-5",
+    "note": "same model as writer"
+   },
+   "qwen (orch-model)": {
+    "papers": 9,
+    "kinds": {
+     "add_attr": 91,
+     "add_custom": 285,
+     "add_relation": 145
+    },
+    "judge": "claude-haiku-5-5"
+   }
+  }
+ }
+}

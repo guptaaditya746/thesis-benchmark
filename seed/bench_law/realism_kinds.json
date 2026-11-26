@@ -1,0 +1,364 @@
+{
+ "field": "law",
+ "judge": "claude-haiku-5-5",
+ "complete": true,
+ "cost": {
+  "usd": 0.85,
+  "usd_known": 0.85,
+  "calls": 303,
+  "calls_unknown_cost": 0
+ },
+ "stats": {
+  "sections": 229,
+  "read": 229,
+  "unread": 0,
+  "skipped_budget": 0,
+  "rejected": 20,
+  "repaired": 184
+ },
+ "sample": {
+  "n": 15,
+  "seed": 2026,
+  "synthetic": "readback.sample_papers (stratified by writer)",
+  "real": "random.sample of the downloaded real papers"
+ },
+ "kinds_are": "valid reader tool calls (thesis_scorer.facttools) per section, readback.Reader, prompt readback_v1; sections from readback.sections on both sides",
+ "real": {
+  "papers": [
+   {
+    "paper": "W2957505890",
+    "kinds": {
+     "add_attr": 1,
+     "add_custom": 72
+    },
+    "judge": "claude-haiku-5-5"
+   },
+   {
+    "paper": "W4206738898",
+    "kinds": {
+     "add_attr": 9,
+     "add_custom": 70,
+     "add_relation": 2
+    },
+    "judge": "claude-haiku-5-5"
+   },
+   {
+    "paper": "W4293097428",
+    "kinds": {
+     "add_attr": 26,
+     "add_custom": 241,
+     "add_relation": 4
+    },
+    "judge": "claude-haiku-5-5"
+   },
+   {
+    "paper": "W3013267010",
+    "kinds": {
+     "add_attr": 3,
+     "add_custom": 75,
+     "add_relation": 6
+    },
+    "judge": "claude-haiku-5-5"
+   },
+   {
+    "paper": "W3085460442",
+    "kinds": {
+     "add_attr": 77,
+     "add_custom": 103,
+     "add_effect": 2,
+     "add_relation": 3
+    },
+    "judge": "claude-haiku-5-5"
+   },
+   {
+    "paper": "W2769035231",
+    "kinds": {
+     "add_custom": 90
+    },
+    "judge": "claude-haiku-5-5"
+   },
+   {
+    "paper": "W3000069542",
+    "kinds": {
+     "add_attr": 27,
+     "add_custom": 83
+    },
+    "judge": "claude-haiku-5-5"
+   },
+   {
+    "paper": "W2998814327",
+    "kinds": {
+     "add_attr": 3,
+     "add_custom": 158,
+     "add_relation": 1
+    },
+    "judge": "claude-haiku-5-5"
+   },
+   {
+    "paper": "W2770332464",
+    "kinds": {
+     "add_attr": 23,
+     "add_custom": 64
+    },
+    "judge": "claude-haiku-5-5"
+   },
+   {
+    "paper": "W4377981900",
+    "kinds": {
+     "add_attr": 60,
+     "add_custom": 146,
+     "add_relation": 3
+    },
+    "judge": "claude-haiku-5-5"
+   },
+   {
+    "paper": "W2788230647",
+    "kinds": {
+     "add_attr": 57,
+     "add_custom": 170,
+     "add_relation": 9
+    },
+    "judge": "claude-haiku-5-5"
+   },
+   {
+    "paper": "W2941239158",
+    "kinds": {
+     "add_attr": 6,
+     "add_custom": 121,
+     "add_relation": 6
+    },
+    "judge": "claude-haiku-5-5"
+   },
+   {
+    "paper": "W2768970107",
+    "kinds": {
+     "add_attr": 4,
+     "add_custom": 104,
+     "add_relation": 5
+    },
+    "judge": "claude-haiku-5-5"
+   },
+   {
+    "paper": "W2954890339",
+    "kinds": {
+     "add_attr": 11,
+     "add_custom": 81,
+     "add_relation": 3
+    },
+    "judge": "claude-haiku-5-5"
+   },
+   {
+    "paper": "W3203405074",
+    "kinds": {
+     "add_attr": 7,
+     "add_custom": 247,
+     "add_relation": 3
+    },
+    "judge": "claude-haiku-5-5"
+   }
+  ],
+  "kinds": {
+   "add_attr": 314,
+   "add_custom": 1825,
+   "add_effect": 2,
+   "add_relation": 45
+  },
+  "judge": "claude-haiku-5-5"
+ },
+ "synthetic": {
+  "papers": [
+   {
+    "paper": "LAW-11",
+    "writer": "claude-haiku-5-5",
+    "kinds": {
+     "add_attr": 41,
+     "add_custom": 48,
+     "add_relation": 9
+    },
+    "judge": "claude-haiku-5-5",
+    "note": "same model as writer"
+   },
+   {
+    "paper": "LAW-27",
+    "writer": "claude-haiku-5-5",
+    "kinds": {
+     "add_attr": 48,
+     "add_custom": 33,
+     "add_relation": 7
+    },
+    "judge": "claude-haiku-5-5",
+    "note": "same model as writer"
+   },
+   {
+    "paper": "LAW-38",
+    "writer": "claude-haiku-5-5",
+    "kinds": {
+     "add_attr": 25,
+     "add_custom": 39,
+     "add_relation": 15
+    },
+    "judge": "claude-haiku-5-5",
+    "note": "same model as writer"
+   },
+   {
+    "paper": "LAW-44",
+    "writer": "claude-haiku-5-5",
+    "kinds": {
+     "add_attr": 62,
+     "add_custom": 36,
+     "add_relation": 18
+    },
+    "judge": "claude-haiku-5-5",
+    "note": "same model as writer"
+   },
+   {
+    "paper": "LAW-48",
+    "writer": "claude-haiku-5-5",
+    "kinds": {
+     "add_attr": 27,
+     "add_custom": 30,
+     "add_relation": 10
+    },
+    "judge": "claude-haiku-5-5",
+    "note": "same model as writer"
+   },
+   {
+    "paper": "LAW-50",
+    "writer": "claude-haiku-5-5",
+    "kinds": {
+     "add_attr": 16,
+     "add_custom": 40,
+     "add_relation": 11
+    },
+    "judge": "claude-haiku-5-5",
+    "note": "same model as writer"
+   },
+   {
+    "paper": "v1-LAW-01",
+    "writer": "qwen (orch-model)",
+    "kinds": {
+     "add_attr": 8,
+     "add_custom": 40,
+     "add_relation": 20
+    },
+    "judge": "claude-haiku-5-5"
+   },
+   {
+    "paper": "v1-LAW-11",
+    "writer": "qwen (orch-model)",
+    "kinds": {
+     "add_attr": 6,
+     "add_custom": 31,
+     "add_relation": 12
+    },
+    "judge": "claude-haiku-5-5"
+   },
+   {
+    "paper": "v1-LAW-21",
+    "writer": "qwen (orch-model)",
+    "kinds": {
+     "add_attr": 3,
+     "add_custom": 35,
+     "add_relation": 13
+    },
+    "judge": "claude-haiku-5-5"
+   },
+   {
+    "paper": "v1-LAW-27",
+    "writer": "qwen (orch-model)",
+    "kinds": {
+     "add_attr": 10,
+     "add_custom": 20,
+     "add_relation": 12
+    },
+    "judge": "claude-haiku-5-5"
+   },
+   {
+    "paper": "v1-LAW-35",
+    "writer": "qwen (orch-model)",
+    "kinds": {
+     "add_custom": 29,
+     "add_relation": 9
+    },
+    "judge": "claude-haiku-5-5"
+   },
+   {
+    "paper": "v1-LAW-38",
+    "writer": "qwen (orch-model)",
+    "kinds": {
+     "add_attr": 5,
+     "add_custom": 31,
+     "add_relation": 23
+    },
+    "judge": "claude-haiku-5-5"
+   },
+   {
+    "paper": "v2-LAW-49",
+    "writer": "qwen (orch-model)",
+    "kinds": {
+     "add_attr": 26,
+     "add_custom": 38,
+     "add_relation": 20
+    },
+    "judge": "claude-haiku-5-5"
+   },
+   {
+    "paper": "v2-LAW-50",
+    "writer": "qwen (orch-model)",
+    "kinds": {
+     "add_attr": 12,
+     "add_custom": 24,
+     "add_relation": 29
+    },
+    "judge": "claude-haiku-5-5"
+   },
+   {
+    "paper": "v3-LAW-53",
+    "writer": "qwen (orch-model)",
+    "kinds": {
+     "add_attr": 21,
+     "add_custom": 37,
+     "add_relation": 7
+    },
+    "judge": "claude-haiku-5-5"
+   }
+  ],
+  "kinds": {
+   "add_attr": 310,
+   "add_custom": 511,
+   "add_relation": 215
+  },
+  "judge": "claude-haiku-5-5",
+  "by_writer": {
+   "claude-haiku-5-5": {
+    "papers": 6,
+    "kinds": {
+     "add_attr": 219,
+     "add_custom": 226,
+     "add_relation": 70
+    },
+    "judge": "claude-haiku-5-5",
+    "note": "same model as writer"
+   },
+   "qwen (orch-model)": {
+    "papers": 9,
+    "kinds": {
+     "add_attr": 91,
+     "add_custom": 285,
+     "add_relation": 145
+    },
+    "judge": "claude-haiku-5-5"
+   }
+  },
+  "note": "6 of 15 synthetic papers written by claude-haiku-5-5: same model as writer"
+ },
+ "spent_all_domains_usd": 1.7816,
+ "sections_by_side": {
+  "real": 131,
+  "synthetic": 98
+ },
+ "chars_by_side": {
+  "real": 857798,
+  "synthetic": 245877
+ }
+}
