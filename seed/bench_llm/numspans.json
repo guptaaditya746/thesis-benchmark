@@ -1,0 +1,88 @@
+{
+ "verifier_model": "claude-haiku-5-5",
+ "cache_only": false,
+ "independence": {
+  "same_model_as_a_writer": true,
+  "papers_with_numbers": 26,
+  "papers_same_model": 20,
+  "verifier_spans_same_model": 60,
+  "verifier_spans_other_model": 0,
+  "note": "the verifier (claude-haiku-5-5) is the same model as the writer of papers_same_model papers; it may favour its own wording. See controls_by_writer: a 'yes' on a wrong value means it just agrees"
+ },
+ "verifier_calls": 18,
+ "not_cached": 0,
+ "coverage": {
+  "attr": {
+   "facts": 393,
+   "with_span": 393,
+   "once+name": 110,
+   "once+unit": 0,
+   "several+name": 228,
+   "verifier": 55,
+   "share": 1.0
+  },
+  "effect": {
+   "facts": 700,
+   "with_span": 699,
+   "once+name": 347,
+   "once+unit": 0,
+   "several+name": 347,
+   "verifier": 5,
+   "share": 0.999
+  },
+  "pool": {
+   "facts": 160,
+   "with_span": 160,
+   "once+name": 2,
+   "once+unit": 0,
+   "several+name": 158,
+   "verifier": 0,
+   "share": 1.0
+  }
+ },
+ "controls": {
+  "items": 170,
+  "no": 170,
+  "yes": 0,
+  "no_answer": 0,
+  "note": "wrong value made by code; 'yes' is a verifier error"
+ },
+ "controls_by_writer": {
+  "same_model": {
+   "items": 170,
+   "no": 170,
+   "yes": 0,
+   "no_answer": 0
+  },
+  "other_model": {
+   "items": 0,
+   "no": 0,
+   "yes": 0,
+   "no_answer": 0
+  }
+ },
+ "ci_mismatch": [
+  {
+   "paper": "LLM-05",
+   "ids": {
+    "estimate": "R-llm-05-42",
+    "ci_low": "R-llm-05-43",
+    "ci_high": "R-llm-05-44"
+   },
+   "with_span": [
+    "ci_high",
+    "ci_low"
+   ],
+   "shared": true
+  }
+ ],
+ "no_span": [
+  {
+   "id": "R-llm-05-42",
+   "paper": "LLM-05",
+   "kind": "effect",
+   "value": "-0.1",
+   "notes": []
+  }
+ ]
+}

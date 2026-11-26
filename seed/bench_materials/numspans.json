@@ -1,0 +1,95 @@
+{
+ "verifier_model": "claude-haiku-5-5",
+ "cache_only": false,
+ "independence": {
+  "same_model_as_a_writer": true,
+  "papers_with_numbers": 25,
+  "papers_same_model": 19,
+  "verifier_spans_same_model": 67,
+  "verifier_spans_other_model": 8,
+  "note": "the verifier (claude-haiku-5-5) is the same model as the writer of papers_same_model papers; it may favour its own wording. See controls_by_writer: a 'yes' on a wrong value means it just agrees"
+ },
+ "verifier_calls": 19,
+ "not_cached": 0,
+ "coverage": {
+  "attr": {
+   "facts": 269,
+   "with_span": 269,
+   "once+name": 25,
+   "once+unit": 0,
+   "several+name": 211,
+   "verifier": 33,
+   "share": 1.0
+  },
+  "effect": {
+   "facts": 435,
+   "with_span": 435,
+   "once+name": 153,
+   "once+unit": 0,
+   "several+name": 242,
+   "verifier": 40,
+   "share": 1.0
+  },
+  "pool": {
+   "facts": 196,
+   "with_span": 196,
+   "once+name": 17,
+   "once+unit": 0,
+   "several+name": 177,
+   "verifier": 2,
+   "share": 1.0
+  }
+ },
+ "controls": {
+  "items": 177,
+  "no": 177,
+  "yes": 0,
+  "no_answer": 0,
+  "note": "wrong value made by code; 'yes' is a verifier error"
+ },
+ "controls_by_writer": {
+  "same_model": {
+   "items": 153,
+   "no": 153,
+   "yes": 0,
+   "no_answer": 0
+  },
+  "other_model": {
+   "items": 24,
+   "no": 24,
+   "yes": 0,
+   "no_answer": 0
+  }
+ },
+ "ci_mismatch": [
+  {
+   "paper": "MAT-18",
+   "ids": {
+    "estimate": "R-mat-18-23",
+    "ci_low": "R-mat-18-24",
+    "ci_high": "R-mat-18-25"
+   },
+   "with_span": [
+    "ci_high",
+    "ci_low",
+    "estimate"
+   ],
+   "shared": false
+  },
+  {
+   "paper": "MAT-18",
+   "ids": {
+    "estimate": "R-mat-18-32",
+    "ci_low": "R-mat-18-33",
+    "ci_high": "R-mat-18-34"
+   },
+   "with_span": [
+    "ci_high",
+    "ci_low",
+    "estimate"
+   ],
+   "shared": false
+  }
+ ],
+ "no_span": []
+}

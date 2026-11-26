@@ -1,0 +1,58 @@
+{
+ "verifier_model": "claude-haiku-5-5",
+ "cache_only": true,
+ "independence": {
+  "same_model_as_a_writer": true,
+  "papers_with_numbers": 24,
+  "papers_same_model": 20,
+  "verifier_spans_same_model": 48,
+  "verifier_spans_other_model": 2,
+  "note": "the verifier (claude-haiku-5-5) is the same model as the writer of papers_same_model papers; it may favour its own wording. See controls_by_writer: a 'yes' on a wrong value means it just agrees"
+ },
+ "verifier_calls": 16,
+ "not_cached": 0,
+ "coverage": {
+  "attr": {
+   "facts": 389,
+   "with_span": 388,
+   "once+name": 189,
+   "once+unit": 24,
+   "several+name": 125,
+   "verifier": 50,
+   "share": 0.997
+  }
+ },
+ "controls": {
+  "items": 161,
+  "no": 161,
+  "yes": 0,
+  "no_answer": 0,
+  "note": "wrong value made by code; 'yes' is a verifier error"
+ },
+ "controls_by_writer": {
+  "same_model": {
+   "items": 155,
+   "no": 155,
+   "yes": 0,
+   "no_answer": 0
+  },
+  "other_model": {
+   "items": 6,
+   "no": 6,
+   "yes": 0,
+   "no_answer": 0
+  }
+ },
+ "ci_mismatch": [],
+ "no_span": [
+  {
+   "id": "R-law-27-21",
+   "paper": "LAW-27",
+   "kind": "attr",
+   "value": "1",
+   "notes": [
+    "34 places, first 8 sent to the verifier"
+   ]
+  }
+ ]
+}

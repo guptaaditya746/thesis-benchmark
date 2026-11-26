@@ -115,7 +115,214 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-law",
     "paper": "LAW-01"
-   }
+   },
+   "numbers": [
+    {
+     "id": "R-law-01-01",
+     "kind": "attr",
+     "label": "Setrisas v. Tribrim Systems: pages",
+     "value": "147",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       5322,
+       5325
+      ]
+     ],
+     "found_by": [
+      "once+unit"
+     ]
+    },
+    {
+     "id": "R-law-01-02",
+     "kind": "attr",
+     "label": "Setrisas v. Tribrim Systems: award",
+     "value": "856",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       8776,
+       8779
+      ]
+     ],
+     "found_by": [
+      "once+unit"
+     ]
+    },
+    {
+     "id": "R-law-01-03",
+     "kind": "attr",
+     "label": "Gothukur v. Didota Insurance: pages",
+     "value": "58",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       5328,
+       5330
+      ]
+     ],
+     "found_by": [
+      "once+unit"
+     ]
+    },
+    {
+     "id": "R-law-01-04",
+     "kind": "attr",
+     "label": "Gothukur v. Didota Insurance: award",
+     "value": "677",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       8782,
+       8785
+      ]
+     ],
+     "found_by": [
+      "once+unit"
+     ]
+    },
+    {
+     "id": "R-law-01-05",
+     "kind": "attr",
+     "label": "Laper v. Dravun Media: pages",
+     "value": "99",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       5333,
+       5335
+      ]
+     ],
+     "found_by": [
+      "once+unit"
+     ]
+    },
+    {
+     "id": "R-law-01-06",
+     "kind": "attr",
+     "label": "Laper v. Dravun Media: award",
+     "value": "116",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       8788,
+       8791
+      ]
+     ],
+     "found_by": [
+      "once+unit"
+     ]
+    },
+    {
+     "id": "R-law-01-07",
+     "kind": "attr",
+     "label": "Lofilom v. Rizal Media: pages",
+     "value": "82",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       5338,
+       5340
+      ]
+     ],
+     "found_by": [
+      "once+unit"
+     ]
+    },
+    {
+     "id": "R-law-01-08",
+     "kind": "attr",
+     "label": "Lofilom v. Rizal Media: award",
+     "value": "362",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       8794,
+       8797
+      ]
+     ],
+     "found_by": [
+      "once+unit"
+     ]
+    },
+    {
+     "id": "R-law-01-09",
+     "kind": "attr",
+     "label": "Hosom v. Tavul Bank: pages",
+     "value": "84",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       5343,
+       5345
+      ]
+     ],
+     "found_by": [
+      "once+unit"
+     ]
+    },
+    {
+     "id": "R-law-01-10",
+     "kind": "attr",
+     "label": "Hosom v. Tavul Bank: award",
+     "value": "28",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       8800,
+       8802
+      ]
+     ],
+     "found_by": [
+      "once+unit"
+     ]
+    },
+    {
+     "id": "R-law-01-11",
+     "kind": "attr",
+     "label": "Drusethis v. Thuthiki Insurance: pages",
+     "value": "123",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       5348,
+       5351
+      ]
+     ],
+     "found_by": [
+      "once+unit"
+     ]
+    },
+    {
+     "id": "R-law-01-12",
+     "kind": "attr",
+     "label": "Drusethis v. Thuthiki Insurance: award",
+     "value": "504",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       8805,
+       8808
+      ]
+     ],
+     "found_by": [
+      "once+unit"
+     ]
+    }
+   ],
+   "writer": "claude-haiku-5-5"
   },
   {
    "id": "LAW-07",
@@ -277,7 +484,550 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-law",
     "paper": "LAW-07"
-   }
+   },
+   "numbers": [
+    {
+     "id": "R-law-07-01",
+     "kind": "attr",
+     "label": "Thalul v. Loritom Systems: size of the bench",
+     "value": "3",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       9491,
+       9492
+      ],
+      [
+       13650,
+       13651
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-07-02",
+     "kind": "attr",
+     "label": "Thalul v. Loritom Systems: sum awarded",
+     "value": "25",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13310,
+       13312
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-07-03",
+     "kind": "attr",
+     "label": "Thalul v. Loritom Systems: number of claimants",
+     "value": "3",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       9491,
+       9492
+      ],
+      [
+       13650,
+       13651
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-07-04",
+     "kind": "attr",
+     "label": "Thalul v. Loritom Systems: days of hearing",
+     "value": "7",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       16603,
+       16604
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-07-05",
+     "kind": "attr",
+     "label": "Thalul v. Loritom Systems: duration of the proceedings",
+     "value": "20",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       16940,
+       16942
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-07-06",
+     "kind": "attr",
+     "label": "Sadepo v. Rubrothes Bank: size of the bench",
+     "value": "7",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       9524,
+       9525
+      ],
+      [
+       13683,
+       13684
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-07-07",
+     "kind": "attr",
+     "label": "Sadepo v. Rubrothes Bank: sum awarded",
+     "value": "640",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13344,
+       13347
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-07-08",
+     "kind": "attr",
+     "label": "Sadepo v. Rubrothes Bank: number of claimants",
+     "value": "7",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       9524,
+       9525
+      ],
+      [
+       13683,
+       13684
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-07-09",
+     "kind": "attr",
+     "label": "Sadepo v. Rubrothes Bank: days of hearing",
+     "value": "3",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       16636,
+       16637
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-07-10",
+     "kind": "attr",
+     "label": "Sadepo v. Rubrothes Bank: duration of the proceedings",
+     "value": "32",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       16974,
+       16976
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-07-11",
+     "kind": "attr",
+     "label": "Drudetos v. Grostum Bank: size of the bench",
+     "value": "3",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       9557,
+       9558
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-07-12",
+     "kind": "attr",
+     "label": "Drudetos v. Grostum Bank: sum awarded",
+     "value": "434",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13379,
+       13382
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-07-13",
+     "kind": "attr",
+     "label": "Drudetos v. Grostum Bank: number of claimants",
+     "value": "10",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       13716,
+       13718
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-07-14",
+     "kind": "attr",
+     "label": "Drudetos v. Grostum Bank: days of hearing",
+     "value": "1",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       16669,
+       16670
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-07-15",
+     "kind": "attr",
+     "label": "Drudetos v. Grostum Bank: duration of the proceedings",
+     "value": "15",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       17008,
+       17010
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-07-16",
+     "kind": "attr",
+     "label": "Drabren v. Borel Bank: size of the bench",
+     "value": "7",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       9587,
+       9588
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-07-17",
+     "kind": "attr",
+     "label": "Drabren v. Borel Bank: sum awarded",
+     "value": "169",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13411,
+       13414
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-07-18",
+     "kind": "attr",
+     "label": "Drabren v. Borel Bank: number of claimants",
+     "value": "5",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       13747,
+       13748
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-07-19",
+     "kind": "attr",
+     "label": "Drabren v. Borel Bank: days of hearing",
+     "value": "1",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       16699,
+       16700
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-07-20",
+     "kind": "attr",
+     "label": "Drabren v. Borel Bank: duration of the proceedings",
+     "value": "20",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       17039,
+       17041
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-07-21",
+     "kind": "attr",
+     "label": "Zudur v. Stupus Health: size of the bench",
+     "value": "3",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       9618,
+       9619
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-07-22",
+     "kind": "attr",
+     "label": "Zudur v. Stupus Health: sum awarded",
+     "value": "787",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13444,
+       13447
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-07-23",
+     "kind": "attr",
+     "label": "Zudur v. Stupus Health: number of claimants",
+     "value": "11",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       13778,
+       13780
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-07-24",
+     "kind": "attr",
+     "label": "Zudur v. Stupus Health: days of hearing",
+     "value": "9",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       16730,
+       16731
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-07-25",
+     "kind": "attr",
+     "label": "Zudur v. Stupus Health: duration of the proceedings",
+     "value": "16",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       17071,
+       17073
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-07-26",
+     "kind": "attr",
+     "label": "Lolahan v. Rikroben Health: size of the bench",
+     "value": "1",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       9653,
+       9654
+      ],
+      [
+       16765,
+       16766
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-07-27",
+     "kind": "attr",
+     "label": "Lolahan v. Rikroben Health: sum awarded",
+     "value": "651",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13481,
+       13484
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-07-28",
+     "kind": "attr",
+     "label": "Lolahan v. Rikroben Health: number of claimants",
+     "value": "8",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       13814,
+       13815
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-07-29",
+     "kind": "attr",
+     "label": "Lolahan v. Rikroben Health: days of hearing",
+     "value": "1",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       9653,
+       9654
+      ],
+      [
+       16765,
+       16766
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-07-30",
+     "kind": "attr",
+     "label": "Lolahan v. Rikroben Health: duration of the proceedings",
+     "value": "6",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       17107,
+       17108
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    }
+   ],
+   "writer": "claude-haiku-5-5"
   },
   {
    "id": "LAW-10",
@@ -390,7 +1140,356 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-law",
     "paper": "LAW-10"
-   }
+   },
+   "numbers": [
+    {
+     "id": "R-law-10-01",
+     "kind": "attr",
+     "label": "Trumadu v. Zetruhal Health: award",
+     "value": "464",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       9564,
+       9567
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-10-02",
+     "kind": "attr",
+     "label": "Trumadu v. Zetruhal Health: length of the hearing",
+     "value": "2",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       12465,
+       12466
+      ],
+      [
+       13291,
+       13392
+      ],
+      [
+       13767,
+       13876
+      ],
+      [
+       18431,
+       18466
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name",
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-10-03",
+     "kind": "attr",
+     "label": "Trumadu v. Zetruhal Health: costs",
+     "value": "129",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       12469,
+       12472
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-10-04",
+     "kind": "attr",
+     "label": "Stades v. Kolin Bank: award",
+     "value": "443",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       9497,
+       9500
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-10-05",
+     "kind": "attr",
+     "label": "Stades v. Kolin Bank: length of the hearing",
+     "value": "1",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       12394,
+       12395
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-10-06",
+     "kind": "attr",
+     "label": "Stades v. Kolin Bank: costs",
+     "value": "145",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       12398,
+       12401
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-10-07",
+     "kind": "attr",
+     "label": "Retron v. Nosor Media: award",
+     "value": "504",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       9746,
+       9749
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-10-08",
+     "kind": "attr",
+     "label": "Retron v. Nosor Media: length of the hearing",
+     "value": "1",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       485,
+       672
+      ],
+      [
+       1303,
+       1452
+      ],
+      [
+       12659,
+       12660
+      ],
+      [
+       16020,
+       16170
+      ],
+      [
+       16945,
+       17156
+      ],
+      [
+       18985,
+       19096
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name",
+      "several+name",
+      "several+name",
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-10-09",
+     "kind": "attr",
+     "label": "Retron v. Nosor Media: costs",
+     "value": "58",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       12663,
+       12665
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-10-10",
+     "kind": "attr",
+     "label": "Hapar v. Brapil Insurance: award",
+     "value": "684",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       9686,
+       9689
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-10-11",
+     "kind": "attr",
+     "label": "Hapar v. Brapil Insurance: length of the hearing",
+     "value": "9",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       12595,
+       12596
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-10-12",
+     "kind": "attr",
+     "label": "Hapar v. Brapil Insurance: costs",
+     "value": "122",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       12599,
+       12602
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-10-13",
+     "kind": "attr",
+     "label": "Trabror v. Dikikris Insurance: award",
+     "value": "20",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       9814,
+       9816
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-10-14",
+     "kind": "attr",
+     "label": "Trabror v. Dikikris Insurance: length of the hearing",
+     "value": "2",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       12730,
+       12731
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-10-15",
+     "kind": "attr",
+     "label": "Trabror v. Dikikris Insurance: costs",
+     "value": "11",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       12734,
+       12736
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-10-16",
+     "kind": "attr",
+     "label": "Pedim v. Detam Media: award",
+     "value": "87",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       9623,
+       9625
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-10-17",
+     "kind": "attr",
+     "label": "Pedim v. Detam Media: length of the hearing",
+     "value": "3",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       12528,
+       12529
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-10-18",
+     "kind": "attr",
+     "label": "Pedim v. Detam Media: costs",
+     "value": "94",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       12532,
+       12534
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    }
+   ],
+   "writer": "claude-haiku-5-5"
   },
   {
    "id": "LAW-11",
@@ -496,7 +1595,448 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-law",
     "paper": "LAW-11"
-   }
+   },
+   "numbers": [
+    {
+     "id": "R-law-11-01",
+     "kind": "attr",
+     "label": "Stegrepor v. Hakruze Bank: size of the bench",
+     "value": "3",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       13714,
+       13715
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-11-02",
+     "kind": "attr",
+     "label": "Stegrepor v. Hakruze Bank: costs order",
+     "value": "1",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       428,
+       594
+      ],
+      [
+       9047,
+       9193
+      ],
+      [
+       9909,
+       9994
+      ],
+      [
+       13718,
+       13719
+      ],
+      [
+       15035,
+       15142
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name",
+      "several+name",
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-11-03",
+     "kind": "attr",
+     "label": "Stegrepor v. Hakruze Bank: time to judgment",
+     "value": "32",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       13722,
+       13724
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-11-04",
+     "kind": "attr",
+     "label": "Stegrepor v. Hakruze Bank: days of hearing",
+     "value": "7",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       12799,
+       12800
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-11-05",
+     "kind": "attr",
+     "label": "Trabror v. Dikikris Insurance: size of the bench",
+     "value": "7",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       13761,
+       13762
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-11-06",
+     "kind": "attr",
+     "label": "Trabror v. Dikikris Insurance: costs order",
+     "value": "11",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13765,
+       13767
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-11-07",
+     "kind": "attr",
+     "label": "Trabror v. Dikikris Insurance: time to judgment",
+     "value": "22",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       13770,
+       13772
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-11-08",
+     "kind": "attr",
+     "label": "Trabror v. Dikikris Insurance: days of hearing",
+     "value": "2",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       12837,
+       12838
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-11-09",
+     "kind": "attr",
+     "label": "Sostohen v. Vatros Systems: size of the bench",
+     "value": "5",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       13806,
+       13807
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-11-10",
+     "kind": "attr",
+     "label": "Sostohen v. Vatros Systems: costs order",
+     "value": "122",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13810,
+       13813
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-11-11",
+     "kind": "attr",
+     "label": "Sostohen v. Vatros Systems: time to judgment",
+     "value": "12",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       13816,
+       13818
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-11-12",
+     "kind": "attr",
+     "label": "Sostohen v. Vatros Systems: days of hearing",
+     "value": "2",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       12872,
+       12873
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-11-13",
+     "kind": "attr",
+     "label": "Trostotham v. Grefesel Health: size of the bench",
+     "value": "3",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       13855,
+       13856
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-11-14",
+     "kind": "attr",
+     "label": "Trostotham v. Grefesel Health: costs order",
+     "value": "130",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13859,
+       13862
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-11-15",
+     "kind": "attr",
+     "label": "Trostotham v. Grefesel Health: time to judgment",
+     "value": "41",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       13865,
+       13867
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-11-16",
+     "kind": "attr",
+     "label": "Trostotham v. Grefesel Health: days of hearing",
+     "value": "7",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       12910,
+       12911
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-11-17",
+     "kind": "attr",
+     "label": "Mizun v. Manostal Health: size of the bench",
+     "value": "1",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       13899,
+       13900
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-11-18",
+     "kind": "attr",
+     "label": "Mizun v. Manostal Health: costs order",
+     "value": "56",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13903,
+       13905
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-11-19",
+     "kind": "attr",
+     "label": "Mizun v. Manostal Health: time to judgment",
+     "value": "5",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       12943,
+       12944
+      ],
+      [
+       13908,
+       13909
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-11-20",
+     "kind": "attr",
+     "label": "Mizun v. Manostal Health: days of hearing",
+     "value": "5",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       12943,
+       12944
+      ],
+      [
+       13908,
+       13909
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-11-21",
+     "kind": "attr",
+     "label": "Pedim v. Detam Media: size of the bench",
+     "value": "5",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       13937,
+       13938
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-11-22",
+     "kind": "attr",
+     "label": "Pedim v. Detam Media: costs order",
+     "value": "94",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13941,
+       13943
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-11-23",
+     "kind": "attr",
+     "label": "Pedim v. Detam Media: time to judgment",
+     "value": "28",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       13946,
+       13948
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-11-24",
+     "kind": "attr",
+     "label": "Pedim v. Detam Media: days of hearing",
+     "value": "3",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       12972,
+       12973
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    }
+   ],
+   "writer": "claude-haiku-5-5"
   },
   {
    "id": "LAW-14",
@@ -606,7 +2146,418 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-law",
     "paper": "LAW-14"
-   }
+   },
+   "numbers": [
+    {
+     "id": "R-law-14-01",
+     "kind": "attr",
+     "label": "Fakes v. Sebovim Insurance: costs",
+     "value": "162",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13738,
+       13741
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-14-02",
+     "kind": "attr",
+     "label": "Fakes v. Sebovim Insurance: damages awarded",
+     "value": "634",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       10997,
+       11000
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-14-03",
+     "kind": "attr",
+     "label": "Fakes v. Sebovim Insurance: judgment length",
+     "value": "70",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13744,
+       13746
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-14-04",
+     "kind": "attr",
+     "label": "Fakes v. Sebovim Insurance: number of claimants",
+     "value": "3",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       13749,
+       13750
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-14-05",
+     "kind": "attr",
+     "label": "Zudur v. Stupus Health: costs",
+     "value": "102",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13510,
+       13513
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-14-06",
+     "kind": "attr",
+     "label": "Zudur v. Stupus Health: damages awarded",
+     "value": "787",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       10798,
+       10801
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-14-07",
+     "kind": "attr",
+     "label": "Zudur v. Stupus Health: judgment length",
+     "value": "146",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13516,
+       13519
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-14-08",
+     "kind": "attr",
+     "label": "Zudur v. Stupus Health: number of claimants",
+     "value": "11",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       13522,
+       13524
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-14-09",
+     "kind": "attr",
+     "label": "Sadepo v. Rubrothes Bank: costs",
+     "value": "155",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13439,
+       13442
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-14-10",
+     "kind": "attr",
+     "label": "Sadepo v. Rubrothes Bank: damages awarded",
+     "value": "640",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       10735,
+       10738
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-14-11",
+     "kind": "attr",
+     "label": "Sadepo v. Rubrothes Bank: judgment length",
+     "value": "9",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13445,
+       13446
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-14-12",
+     "kind": "attr",
+     "label": "Sadepo v. Rubrothes Bank: number of claimants",
+     "value": "7",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       13449,
+       13450
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-14-13",
+     "kind": "attr",
+     "label": "Drabren v. Borel Bank: costs",
+     "value": "138",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13365,
+       13368
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-14-14",
+     "kind": "attr",
+     "label": "Drabren v. Borel Bank: damages awarded",
+     "value": "169",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       10670,
+       10673
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-14-15",
+     "kind": "attr",
+     "label": "Drabren v. Borel Bank: judgment length",
+     "value": "45",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13371,
+       13373
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-14-16",
+     "kind": "attr",
+     "label": "Drabren v. Borel Bank: number of claimants",
+     "value": "5",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       13376,
+       13377
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-14-17",
+     "kind": "attr",
+     "label": "Pomuthel v. Hemem Media: costs",
+     "value": "113",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13585,
+       13588
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-14-18",
+     "kind": "attr",
+     "label": "Pomuthel v. Hemem Media: damages awarded",
+     "value": "862",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       10862,
+       10865
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-14-19",
+     "kind": "attr",
+     "label": "Pomuthel v. Hemem Media: judgment length",
+     "value": "29",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13591,
+       13593
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-14-20",
+     "kind": "attr",
+     "label": "Pomuthel v. Hemem Media: number of claimants",
+     "value": "10",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       13596,
+       13598
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-14-21",
+     "kind": "attr",
+     "label": "Dogekrem v. Gikriso Media: costs",
+     "value": "33",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13662,
+       13664
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-14-22",
+     "kind": "attr",
+     "label": "Dogekrem v. Gikriso Media: damages awarded",
+     "value": "587",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       10929,
+       10932
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-14-23",
+     "kind": "attr",
+     "label": "Dogekrem v. Gikriso Media: judgment length",
+     "value": "36",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13667,
+       13669
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-14-24",
+     "kind": "attr",
+     "label": "Dogekrem v. Gikriso Media: number of claimants",
+     "value": "3",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       13672,
+       13673
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    }
+   ],
+   "writer": "claude-haiku-5-5"
   },
   {
    "id": "LAW-15",
@@ -720,7 +2671,316 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-law",
     "paper": "LAW-15"
-   }
+   },
+   "numbers": [
+    {
+     "id": "R-law-15-01",
+     "kind": "attr",
+     "label": "Drudetos v. Grostum Bank: length of the judgment",
+     "value": "10",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13229,
+       13231
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-15-02",
+     "kind": "attr",
+     "label": "Drudetos v. Grostum Bank: sum awarded",
+     "value": "434",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       16083,
+       16086
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-15-03",
+     "kind": "attr",
+     "label": "Drudetos v. Grostum Bank: judges",
+     "value": "3",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       16089,
+       16090
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-15-04",
+     "kind": "attr",
+     "label": "Pomuthel v. Hemem Media: length of the judgment",
+     "value": "29",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13142,
+       13144
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-15-05",
+     "kind": "attr",
+     "label": "Pomuthel v. Hemem Media: sum awarded",
+     "value": "862",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       15986,
+       15989
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-15-06",
+     "kind": "attr",
+     "label": "Pomuthel v. Hemem Media: judges",
+     "value": "5",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       15992,
+       15993
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-15-07",
+     "kind": "attr",
+     "label": "Sadepo v. Rubrothes Bank: length of the judgment",
+     "value": "9",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13063,
+       13064
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-15-08",
+     "kind": "attr",
+     "label": "Sadepo v. Rubrothes Bank: sum awarded",
+     "value": "640",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       15897,
+       15900
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-15-09",
+     "kind": "attr",
+     "label": "Sadepo v. Rubrothes Bank: judges",
+     "value": "7",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       15903,
+       15904
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-15-10",
+     "kind": "attr",
+     "label": "Kuhizun v. Trefezer Insurance: length of the judgment",
+     "value": "50",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13188,
+       13190
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-15-11",
+     "kind": "attr",
+     "label": "Kuhizun v. Trefezer Insurance: sum awarded",
+     "value": "121",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       16037,
+       16040
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-15-12",
+     "kind": "attr",
+     "label": "Kuhizun v. Trefezer Insurance: judges",
+     "value": "3",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       16043,
+       16044
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-15-13",
+     "kind": "attr",
+     "label": "Fogol v. Kufen Health: length of the judgment",
+     "value": "122",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13267,
+       13270
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-15-14",
+     "kind": "attr",
+     "label": "Fogol v. Kufen Health: sum awarded",
+     "value": "582",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       16126,
+       16129
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-15-15",
+     "kind": "attr",
+     "label": "Fogol v. Kufen Health: judges",
+     "value": "5",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       16132,
+       16133
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-15-16",
+     "kind": "attr",
+     "label": "Zudur v. Stupus Health: length of the judgment",
+     "value": "146",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13101,
+       13104
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-15-17",
+     "kind": "attr",
+     "label": "Zudur v. Stupus Health: sum awarded",
+     "value": "787",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       15941,
+       15944
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-15-18",
+     "kind": "attr",
+     "label": "Zudur v. Stupus Health: judges",
+     "value": "3",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       15947,
+       15948
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    }
+   ],
+   "writer": "claude-haiku-5-5"
   },
   {
    "id": "LAW-17",
@@ -850,7 +3110,224 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-law",
     "paper": "LAW-17"
-   }
+   },
+   "numbers": [
+    {
+     "id": "R-law-17-01",
+     "kind": "attr",
+     "label": "Fakes v. Sebovim Insurance: pages",
+     "value": "70",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       7885,
+       7887
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-17-02",
+     "kind": "attr",
+     "label": "Fakes v. Sebovim Insurance: sum awarded",
+     "value": "634",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       8482,
+       8485
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-17-03",
+     "kind": "attr",
+     "label": "Fakes v. Sebovim Insurance: hearing days",
+     "value": "5",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       11736,
+       11737
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-17-04",
+     "kind": "attr",
+     "label": "Pedim v. Detam Media: pages",
+     "value": "145",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       7915,
+       7918
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-17-05",
+     "kind": "attr",
+     "label": "Pedim v. Detam Media: sum awarded",
+     "value": "87",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       8513,
+       8515
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-17-06",
+     "kind": "attr",
+     "label": "Pedim v. Detam Media: hearing days",
+     "value": "3",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       11765,
+       11766
+      ],
+      [
+       11923,
+       12163
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-17-07",
+     "kind": "attr",
+     "label": "Krodos v. Pavus Media: pages",
+     "value": "124",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       7947,
+       7950
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-17-08",
+     "kind": "attr",
+     "label": "Krodos v. Pavus Media: sum awarded",
+     "value": "375",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       8544,
+       8547
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-17-09",
+     "kind": "attr",
+     "label": "Krodos v. Pavus Media: hearing days",
+     "value": "7",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       11795,
+       11796
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-17-10",
+     "kind": "attr",
+     "label": "Dogekrem v. Gikriso Media: pages",
+     "value": "36",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       7983,
+       7985
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-17-11",
+     "kind": "attr",
+     "label": "Dogekrem v. Gikriso Media: sum awarded",
+     "value": "587",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       8580,
+       8583
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-17-12",
+     "kind": "attr",
+     "label": "Dogekrem v. Gikriso Media: hearing days",
+     "value": "2",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       9609,
+       9703
+      ],
+      [
+       11829,
+       11830
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name"
+     ]
+    }
+   ],
+   "writer": "claude-haiku-5-5"
   },
   {
    "id": "LAW-18",
@@ -960,7 +3437,302 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-law",
     "paper": "LAW-18"
-   }
+   },
+   "numbers": [
+    {
+     "id": "R-law-18-01",
+     "kind": "attr",
+     "label": "Gathana v. Kristur Media: length of the hearing",
+     "value": "4",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       12394,
+       12395
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-18-02",
+     "kind": "attr",
+     "label": "Gathana v. Kristur Media: claimants",
+     "value": "1",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       864,
+       1009
+      ],
+      [
+       7157,
+       7354
+      ],
+      [
+       12398,
+       12399
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-18-03",
+     "kind": "attr",
+     "label": "Gathana v. Kristur Media: judgment length",
+     "value": "159",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13932,
+       13935
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-18-04",
+     "kind": "attr",
+     "label": "Gathana v. Kristur Media: costs awarded",
+     "value": "86",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13938,
+       13940
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-18-05",
+     "kind": "attr",
+     "label": "Medar v. Truvin Bank: length of the hearing",
+     "value": "1",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       864,
+       1009
+      ],
+      [
+       12457,
+       12458
+      ],
+      [
+       17902,
+       17984
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-18-06",
+     "kind": "attr",
+     "label": "Medar v. Truvin Bank: claimants",
+     "value": "5",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       12461,
+       12462
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-18-07",
+     "kind": "attr",
+     "label": "Medar v. Truvin Bank: judgment length",
+     "value": "27",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13998,
+       14000
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-18-08",
+     "kind": "attr",
+     "label": "Medar v. Truvin Bank: costs awarded",
+     "value": "54",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       14003,
+       14005
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-18-09",
+     "kind": "attr",
+     "label": "Tredrer v. Rikrus Health: length of the hearing",
+     "value": "6",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       12326,
+       12327
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-18-10",
+     "kind": "attr",
+     "label": "Tredrer v. Rikrus Health: claimants",
+     "value": "7",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       12330,
+       12331
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-18-11",
+     "kind": "attr",
+     "label": "Tredrer v. Rikrus Health: judgment length",
+     "value": "132",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13861,
+       13864
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-18-12",
+     "kind": "attr",
+     "label": "Tredrer v. Rikrus Health: costs awarded",
+     "value": "55",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13867,
+       13869
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-18-13",
+     "kind": "attr",
+     "label": "Sadepo v. Rubrothes Bank: length of the hearing",
+     "value": "3",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       12258,
+       12259
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-18-14",
+     "kind": "attr",
+     "label": "Sadepo v. Rubrothes Bank: claimants",
+     "value": "7",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       12262,
+       12263
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-18-15",
+     "kind": "attr",
+     "label": "Sadepo v. Rubrothes Bank: judgment length",
+     "value": "9",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13791,
+       13792
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-18-16",
+     "kind": "attr",
+     "label": "Sadepo v. Rubrothes Bank: costs awarded",
+     "value": "155",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13795,
+       13798
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    }
+   ],
+   "writer": "claude-haiku-5-5"
   },
   {
    "id": "LAW-20",
@@ -1090,7 +3862,146 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-law",
     "paper": "LAW-20"
-   }
+   },
+   "numbers": [
+    {
+     "id": "R-law-20-01",
+     "kind": "attr",
+     "label": "Krodos v. Pavus Media: claimants",
+     "value": "11",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       10727,
+       10729
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-20-02",
+     "kind": "attr",
+     "label": "Krodos v. Pavus Media: sum awarded",
+     "value": "375",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       10944,
+       10947
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-20-03",
+     "kind": "attr",
+     "label": "Stonan v. Tredum Insurance: claimants",
+     "value": "12",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       10763,
+       10765
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-20-04",
+     "kind": "attr",
+     "label": "Stonan v. Tredum Insurance: sum awarded",
+     "value": "25",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       10981,
+       10983
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-20-05",
+     "kind": "attr",
+     "label": "Sadepo v. Rubrothes Bank: claimants",
+     "value": "7",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       10797,
+       10798
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-20-06",
+     "kind": "attr",
+     "label": "Sadepo v. Rubrothes Bank: sum awarded",
+     "value": "640",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       11015,
+       11018
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-20-07",
+     "kind": "attr",
+     "label": "Dibres v. Hastas Bank: claimants",
+     "value": "6",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       10827,
+       10828
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-20-08",
+     "kind": "attr",
+     "label": "Dibres v. Hastas Bank: sum awarded",
+     "value": "250",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       11047,
+       11050
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    }
+   ],
+   "writer": "claude-haiku-5-5"
   },
   {
    "id": "LAW-23",
@@ -1224,7 +4135,234 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-law",
     "paper": "LAW-23"
-   }
+   },
+   "numbers": [
+    {
+     "id": "R-law-23-01",
+     "kind": "attr",
+     "label": "Gothukur v. Didota Insurance: days of hearing",
+     "value": "3",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       4698,
+       4699
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-23-02",
+     "kind": "attr",
+     "label": "Gothukur v. Didota Insurance: duration of the proceedings",
+     "value": "19",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       10165,
+       10167
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-23-03",
+     "kind": "attr",
+     "label": "Gothukur v. Didota Insurance: number of claimants",
+     "value": "1",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       537,
+       812
+      ],
+      [
+       10988,
+       10989
+      ],
+      [
+       11465,
+       11729
+      ],
+      [
+       12117,
+       12336
+      ],
+      [
+       12444,
+       12546
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name",
+      "several+name",
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-23-04",
+     "kind": "attr",
+     "label": "Kuhizun v. Trefezer Insurance: days of hearing",
+     "value": "9",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       4654,
+       4655
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-23-05",
+     "kind": "attr",
+     "label": "Kuhizun v. Trefezer Insurance: duration of the proceedings",
+     "value": "12",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       10120,
+       10122
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-23-06",
+     "kind": "attr",
+     "label": "Kuhizun v. Trefezer Insurance: number of claimants",
+     "value": "3",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       10944,
+       10945
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-23-07",
+     "kind": "attr",
+     "label": "Brufegro v. Zogrus Media: days of hearing",
+     "value": "9",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       4609,
+       4610
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-23-08",
+     "kind": "attr",
+     "label": "Brufegro v. Zogrus Media: duration of the proceedings",
+     "value": "26",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       10074,
+       10076
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-23-09",
+     "kind": "attr",
+     "label": "Brufegro v. Zogrus Media: number of claimants",
+     "value": "6",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       10899,
+       10900
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-23-10",
+     "kind": "attr",
+     "label": "Pomuthel v. Hemem Media: days of hearing",
+     "value": "1",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       4569,
+       4570
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-23-11",
+     "kind": "attr",
+     "label": "Pomuthel v. Hemem Media: duration of the proceedings",
+     "value": "4",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       10034,
+       10035
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-23-12",
+     "kind": "attr",
+     "label": "Pomuthel v. Hemem Media: number of claimants",
+     "value": "10",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       10858,
+       10860
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    }
+   ],
+   "writer": "claude-haiku-5-5"
   },
   {
    "id": "LAW-27",
@@ -1326,7 +4464,443 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-law",
     "paper": "LAW-27"
-   }
+   },
+   "numbers": [
+    {
+     "id": "R-law-27-01",
+     "kind": "attr",
+     "label": "Drusethis v. Thuthiki Insurance: number of claimants",
+     "value": "4",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       7124,
+       7125
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-27-02",
+     "kind": "attr",
+     "label": "Drusethis v. Thuthiki Insurance: time to judgment",
+     "value": "31",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       7552,
+       7554
+      ],
+      [
+       7571,
+       7573
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-27-03",
+     "kind": "attr",
+     "label": "Drusethis v. Thuthiki Insurance: hearing days",
+     "value": "4",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       12936,
+       12937
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-27-04",
+     "kind": "attr",
+     "label": "Drusethis v. Thuthiki Insurance: size of the bench",
+     "value": "7",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       13366,
+       13367
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-27-05",
+     "kind": "attr",
+     "label": "Drusethis v. Thuthiki Insurance: pages",
+     "value": "123",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13771,
+       13774
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-27-06",
+     "kind": "attr",
+     "label": "Lofilom v. Rizal Media: number of claimants",
+     "value": "6",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       7132,
+       7133
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-27-07",
+     "kind": "attr",
+     "label": "Lofilom v. Rizal Media: time to judgment",
+     "value": "18",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       7557,
+       7559
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-27-08",
+     "kind": "attr",
+     "label": "Lofilom v. Rizal Media: hearing days",
+     "value": "7",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       12940,
+       12941
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-27-09",
+     "kind": "attr",
+     "label": "Lofilom v. Rizal Media: size of the bench",
+     "value": "5",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       13370,
+       13371
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-27-10",
+     "kind": "attr",
+     "label": "Lofilom v. Rizal Media: pages",
+     "value": "82",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13777,
+       13779
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-27-11",
+     "kind": "attr",
+     "label": "Brufegro v. Zogrus Media: number of claimants",
+     "value": "6",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       7128,
+       7129
+      ],
+      [
+       7132,
+       7133
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-27-12",
+     "kind": "attr",
+     "label": "Brufegro v. Zogrus Media: time to judgment",
+     "value": "26",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       7562,
+       7564
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-27-13",
+     "kind": "attr",
+     "label": "Brufegro v. Zogrus Media: hearing days",
+     "value": "9",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       12944,
+       12945
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-27-14",
+     "kind": "attr",
+     "label": "Brufegro v. Zogrus Media: size of the bench",
+     "value": "1",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       2618,
+       2847
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-27-15",
+     "kind": "attr",
+     "label": "Brufegro v. Zogrus Media: pages",
+     "value": "151",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13782,
+       13785
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-27-16",
+     "kind": "attr",
+     "label": "Lolahan v. Rikroben Health: number of claimants",
+     "value": "8",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       7136,
+       7137
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-27-17",
+     "kind": "attr",
+     "label": "Lolahan v. Rikroben Health: time to judgment",
+     "value": "6",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       7567,
+       7568
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-27-18",
+     "kind": "attr",
+     "label": "Lolahan v. Rikroben Health: hearing days",
+     "value": "1",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       614,
+       763
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-27-19",
+     "kind": "attr",
+     "label": "Lolahan v. Rikroben Health: size of the bench",
+     "value": "1",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       614,
+       763
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-27-20",
+     "kind": "attr",
+     "label": "Lolahan v. Rikroben Health: pages",
+     "value": "15",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13788,
+       13790
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-27-21",
+     "kind": "attr",
+     "label": "Sunen v. Thegom Health: number of claimants",
+     "value": "1",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [],
+     "found_by": []
+    },
+    {
+     "id": "R-law-27-22",
+     "kind": "attr",
+     "label": "Sunen v. Thegom Health: time to judgment",
+     "value": "31",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       7552,
+       7554
+      ],
+      [
+       7571,
+       7573
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-27-23",
+     "kind": "attr",
+     "label": "Sunen v. Thegom Health: hearing days",
+     "value": "2",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       12952,
+       12953
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-27-24",
+     "kind": "attr",
+     "label": "Sunen v. Thegom Health: size of the bench",
+     "value": "3",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       13382,
+       13383
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-27-25",
+     "kind": "attr",
+     "label": "Sunen v. Thegom Health: pages",
+     "value": "69",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13793,
+       13795
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    }
+   ],
+   "writer": "claude-haiku-5-5"
   },
   {
    "id": "LAW-31",
@@ -1444,7 +5018,520 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-law",
     "paper": "LAW-31"
-   }
+   },
+   "numbers": [
+    {
+     "id": "R-law-31-01",
+     "kind": "attr",
+     "label": "Bretha v. Ladem Bank: length of the judgment",
+     "value": "126",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13661,
+       13664
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-31-02",
+     "kind": "attr",
+     "label": "Bretha v. Ladem Bank: costs order",
+     "value": "100",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13667,
+       13670
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-31-03",
+     "kind": "attr",
+     "label": "Bretha v. Ladem Bank: hearing days",
+     "value": "6",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       12228,
+       12229
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-31-04",
+     "kind": "attr",
+     "label": "Bretha v. Ladem Bank: damages awarded",
+     "value": "708",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13673,
+       13676
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-31-05",
+     "kind": "attr",
+     "label": "Bretha v. Ladem Bank: duration of the proceedings",
+     "value": "44",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       13679,
+       13681
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-31-06",
+     "kind": "attr",
+     "label": "Zothopar v. Bramotrer Insurance: length of the judgment",
+     "value": "22",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13697,
+       13699
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-31-07",
+     "kind": "attr",
+     "label": "Zothopar v. Bramotrer Insurance: costs order",
+     "value": "46",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13702,
+       13704
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-31-08",
+     "kind": "attr",
+     "label": "Zothopar v. Bramotrer Insurance: hearing days",
+     "value": "3",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       12245,
+       12246
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-31-09",
+     "kind": "attr",
+     "label": "Zothopar v. Bramotrer Insurance: damages awarded",
+     "value": "403",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13707,
+       13710
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-31-10",
+     "kind": "attr",
+     "label": "Zothopar v. Bramotrer Insurance: duration of the proceedings",
+     "value": "24",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       13713,
+       13715
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-31-11",
+     "kind": "attr",
+     "label": "Lofilom v. Rizal Media: length of the judgment",
+     "value": "82",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13730,
+       13732
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-31-12",
+     "kind": "attr",
+     "label": "Lofilom v. Rizal Media: costs order",
+     "value": "15",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13735,
+       13737
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-31-13",
+     "kind": "attr",
+     "label": "Lofilom v. Rizal Media: hearing days",
+     "value": "7",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       12261,
+       12262
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-31-14",
+     "kind": "attr",
+     "label": "Lofilom v. Rizal Media: damages awarded",
+     "value": "362",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13740,
+       13743
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-31-15",
+     "kind": "attr",
+     "label": "Lofilom v. Rizal Media: duration of the proceedings",
+     "value": "18",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       13746,
+       13748
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-31-16",
+     "kind": "attr",
+     "label": "Setrisas v. Tribrim Systems: length of the judgment",
+     "value": "147",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13764,
+       13767
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-31-17",
+     "kind": "attr",
+     "label": "Setrisas v. Tribrim Systems: costs order",
+     "value": "160",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13770,
+       13773
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-31-18",
+     "kind": "attr",
+     "label": "Setrisas v. Tribrim Systems: hearing days",
+     "value": "4",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       12278,
+       12279
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-31-19",
+     "kind": "attr",
+     "label": "Setrisas v. Tribrim Systems: damages awarded",
+     "value": "856",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13776,
+       13779
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-31-20",
+     "kind": "attr",
+     "label": "Setrisas v. Tribrim Systems: duration of the proceedings",
+     "value": "35",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       13782,
+       13784
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-31-21",
+     "kind": "attr",
+     "label": "Tredrer v. Rikrus Health: length of the judgment",
+     "value": "132",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13799,
+       13802
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-31-22",
+     "kind": "attr",
+     "label": "Tredrer v. Rikrus Health: costs order",
+     "value": "55",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13805,
+       13807
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-31-23",
+     "kind": "attr",
+     "label": "Tredrer v. Rikrus Health: hearing days",
+     "value": "6",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       12294,
+       12295
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-31-24",
+     "kind": "attr",
+     "label": "Tredrer v. Rikrus Health: damages awarded",
+     "value": "661",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13810,
+       13813
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-31-25",
+     "kind": "attr",
+     "label": "Tredrer v. Rikrus Health: duration of the proceedings",
+     "value": "24",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       13816,
+       13818
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-31-26",
+     "kind": "attr",
+     "label": "Drusethis v. Thuthiki Insurance: length of the judgment",
+     "value": "123",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13835,
+       13838
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-31-27",
+     "kind": "attr",
+     "label": "Drusethis v. Thuthiki Insurance: costs order",
+     "value": "75",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13841,
+       13843
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-31-28",
+     "kind": "attr",
+     "label": "Drusethis v. Thuthiki Insurance: hearing days",
+     "value": "4",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       12312,
+       12313
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-31-29",
+     "kind": "attr",
+     "label": "Drusethis v. Thuthiki Insurance: damages awarded",
+     "value": "504",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       13846,
+       13849
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-31-30",
+     "kind": "attr",
+     "label": "Drusethis v. Thuthiki Insurance: duration of the proceedings",
+     "value": "31",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       13852,
+       13854
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    }
+   ],
+   "writer": "claude-haiku-5-5"
   },
   {
    "id": "LAW-35",
@@ -1542,7 +5629,575 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-law",
     "paper": "LAW-35"
-   }
+   },
+   "numbers": [
+    {
+     "id": "R-law-35-01",
+     "kind": "attr",
+     "label": "Fogol v. Kufen Health: hearing days",
+     "value": "7",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       9910,
+       10052
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-35-02",
+     "kind": "attr",
+     "label": "Fogol v. Kufen Health: months from filing to judgment",
+     "value": "15",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       14409,
+       14593
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-35-03",
+     "kind": "attr",
+     "label": "Fogol v. Kufen Health: number of claimants",
+     "value": "5",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       14275,
+       14276
+      ],
+      [
+       14287,
+       14288
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-35-04",
+     "kind": "attr",
+     "label": "Fogol v. Kufen Health: judges",
+     "value": "5",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       15776,
+       15777
+      ],
+      [
+       15780,
+       15781
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-35-05",
+     "kind": "attr",
+     "label": "Fogol v. Kufen Health: damages awarded",
+     "value": "582",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       16148,
+       16151
+      ]
+     ],
+     "found_by": [
+      "once+unit"
+     ]
+    },
+    {
+     "id": "R-law-35-06",
+     "kind": "attr",
+     "label": "Lofilom v. Rizal Media: hearing days",
+     "value": "7",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       9910,
+       10052
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-35-07",
+     "kind": "attr",
+     "label": "Lofilom v. Rizal Media: months from filing to judgment",
+     "value": "18",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       14301,
+       14408
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-35-08",
+     "kind": "attr",
+     "label": "Lofilom v. Rizal Media: number of claimants",
+     "value": "6",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       14279,
+       14280
+      ]
+     ],
+     "found_by": [
+      "once+unit"
+     ]
+    },
+    {
+     "id": "R-law-35-09",
+     "kind": "attr",
+     "label": "Lofilom v. Rizal Media: judges",
+     "value": "5",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       15776,
+       15777
+      ],
+      [
+       15780,
+       15781
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-35-10",
+     "kind": "attr",
+     "label": "Lofilom v. Rizal Media: damages awarded",
+     "value": "362",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       16154,
+       16157
+      ]
+     ],
+     "found_by": [
+      "once+unit"
+     ]
+    },
+    {
+     "id": "R-law-35-11",
+     "kind": "attr",
+     "label": "Sunen v. Thegom Health: hearing days",
+     "value": "2",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       5129,
+       5363
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-35-12",
+     "kind": "attr",
+     "label": "Sunen v. Thegom Health: months from filing to judgment",
+     "value": "31",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       14301,
+       14408
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-35-13",
+     "kind": "attr",
+     "label": "Sunen v. Thegom Health: number of claimants",
+     "value": "1",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       582,
+       697
+      ],
+      [
+       5129,
+       5363
+      ],
+      [
+       15119,
+       15255
+      ],
+      [
+       18777,
+       18943
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name",
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-35-14",
+     "kind": "attr",
+     "label": "Sunen v. Thegom Health: judges",
+     "value": "3",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       17071,
+       17463
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-35-15",
+     "kind": "attr",
+     "label": "Sunen v. Thegom Health: damages awarded",
+     "value": "133",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       16160,
+       16163
+      ]
+     ],
+     "found_by": [
+      "once+unit"
+     ]
+    },
+    {
+     "id": "R-law-35-16",
+     "kind": "attr",
+     "label": "Drabren v. Borel Bank: hearing days",
+     "value": "1",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       5129,
+       5363
+      ],
+      [
+       9910,
+       10052
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-35-17",
+     "kind": "attr",
+     "label": "Drabren v. Borel Bank: months from filing to judgment",
+     "value": "20",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       14409,
+       14593
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-35-18",
+     "kind": "attr",
+     "label": "Drabren v. Borel Bank: number of claimants",
+     "value": "5",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       14275,
+       14276
+      ],
+      [
+       14287,
+       14288
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-35-19",
+     "kind": "attr",
+     "label": "Drabren v. Borel Bank: judges",
+     "value": "7",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       9910,
+       10052
+      ],
+      [
+       17071,
+       17463
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-35-20",
+     "kind": "attr",
+     "label": "Drabren v. Borel Bank: damages awarded",
+     "value": "169",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       16166,
+       16169
+      ]
+     ],
+     "found_by": [
+      "once+unit"
+     ]
+    },
+    {
+     "id": "R-law-35-21",
+     "kind": "attr",
+     "label": "Sadepo v. Rubrothes Bank: hearing days",
+     "value": "3",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       17071,
+       17463
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-35-22",
+     "kind": "attr",
+     "label": "Sadepo v. Rubrothes Bank: months from filing to judgment",
+     "value": "32",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       14409,
+       14593
+      ],
+      [
+       17071,
+       17463
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-35-23",
+     "kind": "attr",
+     "label": "Sadepo v. Rubrothes Bank: number of claimants",
+     "value": "7",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       17071,
+       17463
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-35-24",
+     "kind": "attr",
+     "label": "Sadepo v. Rubrothes Bank: judges",
+     "value": "7",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       17071,
+       17463
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-35-25",
+     "kind": "attr",
+     "label": "Sadepo v. Rubrothes Bank: damages awarded",
+     "value": "640",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       17071,
+       17463
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-35-26",
+     "kind": "attr",
+     "label": "Drudetos v. Grostum Bank: hearing days",
+     "value": "1",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       9910,
+       10052
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-35-27",
+     "kind": "attr",
+     "label": "Drudetos v. Grostum Bank: months from filing to judgment",
+     "value": "15",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       14409,
+       14593
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-35-28",
+     "kind": "attr",
+     "label": "Drudetos v. Grostum Bank: number of claimants",
+     "value": "10",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       14295,
+       14297
+      ]
+     ],
+     "found_by": [
+      "once+unit"
+     ]
+    },
+    {
+     "id": "R-law-35-29",
+     "kind": "attr",
+     "label": "Drudetos v. Grostum Bank: judges",
+     "value": "3",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       15784,
+       15785
+      ],
+      [
+       15796,
+       15797
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-35-30",
+     "kind": "attr",
+     "label": "Drudetos v. Grostum Bank: damages awarded",
+     "value": "434",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       16178,
+       16181
+      ]
+     ],
+     "found_by": [
+      "once+unit"
+     ]
+    }
+   ],
+   "writer": "claude-haiku-5-5"
   },
   {
    "id": "LAW-36",
@@ -1672,7 +6327,365 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-law",
     "paper": "LAW-36"
-   }
+   },
+   "numbers": [
+    {
+     "id": "R-law-36-01",
+     "kind": "attr",
+     "label": "Dibres v. Hastas Bank: days of hearing",
+     "value": "1",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       11706,
+       11707
+      ],
+      [
+       13834,
+       13960
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-36-02",
+     "kind": "attr",
+     "label": "Dibres v. Hastas Bank: number of claimants",
+     "value": "6",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       11710,
+       11711
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-36-03",
+     "kind": "attr",
+     "label": "Dibres v. Hastas Bank: judgment length",
+     "value": "114",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       11714,
+       11717
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-36-04",
+     "kind": "attr",
+     "label": "Dibres v. Hastas Bank: costs awarded",
+     "value": "35",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       12448,
+       12450
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-36-05",
+     "kind": "attr",
+     "label": "Dibres v. Hastas Bank: months from filing to judgment",
+     "value": "31",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       12453,
+       12455
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-36-06",
+     "kind": "attr",
+     "label": "Stodol v. Zelis Bank: days of hearing",
+     "value": "6",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       11775,
+       11776
+      ],
+      [
+       11779,
+       11780
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-36-07",
+     "kind": "attr",
+     "label": "Stodol v. Zelis Bank: number of claimants",
+     "value": "6",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       11775,
+       11776
+      ],
+      [
+       11779,
+       11780
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-36-08",
+     "kind": "attr",
+     "label": "Stodol v. Zelis Bank: judgment length",
+     "value": "153",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       11783,
+       11786
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-36-09",
+     "kind": "attr",
+     "label": "Stodol v. Zelis Bank: costs awarded",
+     "value": "110",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       12513,
+       12516
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-36-10",
+     "kind": "attr",
+     "label": "Stodol v. Zelis Bank: months from filing to judgment",
+     "value": "25",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       12519,
+       12521
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-36-11",
+     "kind": "attr",
+     "label": "Pedim v. Detam Media: days of hearing",
+     "value": "3",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       11842,
+       11843
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-36-12",
+     "kind": "attr",
+     "label": "Pedim v. Detam Media: number of claimants",
+     "value": "6",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       11846,
+       11847
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-36-13",
+     "kind": "attr",
+     "label": "Pedim v. Detam Media: judgment length",
+     "value": "145",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       11850,
+       11853
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-36-14",
+     "kind": "attr",
+     "label": "Pedim v. Detam Media: costs awarded",
+     "value": "94",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       12577,
+       12579
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-36-15",
+     "kind": "attr",
+     "label": "Pedim v. Detam Media: months from filing to judgment",
+     "value": "28",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       12582,
+       12584
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-36-16",
+     "kind": "attr",
+     "label": "Krodos v. Pavus Media: days of hearing",
+     "value": "7",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       11910,
+       11911
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-36-17",
+     "kind": "attr",
+     "label": "Krodos v. Pavus Media: number of claimants",
+     "value": "11",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       11914,
+       11916
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-36-18",
+     "kind": "attr",
+     "label": "Krodos v. Pavus Media: judgment length",
+     "value": "124",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       11919,
+       11922
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-36-19",
+     "kind": "attr",
+     "label": "Krodos v. Pavus Media: costs awarded",
+     "value": "125",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       12641,
+       12644
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-36-20",
+     "kind": "attr",
+     "label": "Krodos v. Pavus Media: months from filing to judgment",
+     "value": "43",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       12647,
+       12649
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    }
+   ],
+   "writer": "claude-haiku-5-5"
   },
   {
    "id": "LAW-38",
@@ -1818,7 +6831,132 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-law",
     "paper": "LAW-38"
-   }
+   },
+   "numbers": [
+    {
+     "id": "R-law-38-01",
+     "kind": "attr",
+     "label": "Hapar v. Brapil Insurance: sum awarded",
+     "value": "684",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       9670,
+       9673
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-38-02",
+     "kind": "attr",
+     "label": "Hapar v. Brapil Insurance: judges sitting",
+     "value": "1",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       4412,
+       4613
+      ],
+      [
+       10680,
+       10681
+      ],
+      [
+       13147,
+       13282
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-38-03",
+     "kind": "attr",
+     "label": "Budrem v. Gokraka Media: sum awarded",
+     "value": "625",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       9704,
+       9707
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-38-04",
+     "kind": "attr",
+     "label": "Budrem v. Gokraka Media: judges sitting",
+     "value": "1",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       586,
+       701
+      ],
+      [
+       10712,
+       10713
+      ],
+      [
+       13949,
+       14149
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-38-05",
+     "kind": "attr",
+     "label": "Stonan v. Tredum Insurance: sum awarded",
+     "value": "25",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       9741,
+       9743
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-38-06",
+     "kind": "attr",
+     "label": "Stonan v. Tredum Insurance: judges sitting",
+     "value": "1",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       10747,
+       10748
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    }
+   ],
+   "writer": "claude-haiku-5-5"
   },
   {
    "id": "LAW-41",
@@ -1931,7 +7069,214 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-law",
     "paper": "LAW-41"
-   }
+   },
+   "numbers": [
+    {
+     "id": "R-law-41-01",
+     "kind": "attr",
+     "label": "Trostotham v. Grefesel Health: costs",
+     "value": "130",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       6413,
+       6416
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-41-02",
+     "kind": "attr",
+     "label": "Trostotham v. Grefesel Health: judgment length",
+     "value": "58",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13640,
+       13642
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-41-03",
+     "kind": "attr",
+     "label": "Trostotham v. Grefesel Health: claimants",
+     "value": "11",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       13635,
+       13637
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-41-04",
+     "kind": "attr",
+     "label": "Krodos v. Pavus Media: costs",
+     "value": "125",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       6225,
+       6228
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-41-05",
+     "kind": "attr",
+     "label": "Krodos v. Pavus Media: judgment length",
+     "value": "124",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13438,
+       13441
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-41-06",
+     "kind": "attr",
+     "label": "Krodos v. Pavus Media: claimants",
+     "value": "11",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       13433,
+       13435
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-41-07",
+     "kind": "attr",
+     "label": "Pedim v. Detam Media: costs",
+     "value": "94",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       6346,
+       6348
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-41-08",
+     "kind": "attr",
+     "label": "Pedim v. Detam Media: judgment length",
+     "value": "145",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13567,
+       13570
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-41-09",
+     "kind": "attr",
+     "label": "Pedim v. Detam Media: claimants",
+     "value": "6",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       13563,
+       13564
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-41-10",
+     "kind": "attr",
+     "label": "Mizun v. Manostal Health: costs",
+     "value": "56",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       6288,
+       6290
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-41-11",
+     "kind": "attr",
+     "label": "Mizun v. Manostal Health: judgment length",
+     "value": "85",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13505,
+       13507
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-41-12",
+     "kind": "attr",
+     "label": "Mizun v. Manostal Health: claimants",
+     "value": "3",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       13501,
+       13502
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    }
+   ],
+   "writer": "claude-haiku-5-5"
   },
   {
    "id": "LAW-44",
@@ -2101,7 +7446,575 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-law",
     "paper": "LAW-44"
-   }
+   },
+   "numbers": [
+    {
+     "id": "R-law-44-01",
+     "kind": "attr",
+     "label": "Zothopar v. Bramotrer Insurance: damages awarded",
+     "value": "403",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       9093,
+       9096
+      ]
+     ],
+     "found_by": [
+      "once+unit"
+     ]
+    },
+    {
+     "id": "R-law-44-02",
+     "kind": "attr",
+     "label": "Zothopar v. Bramotrer Insurance: judges sitting",
+     "value": "5",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       13322,
+       13409
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-44-03",
+     "kind": "attr",
+     "label": "Zothopar v. Bramotrer Insurance: length of the hearing",
+     "value": "3",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       10165,
+       10311
+      ],
+      [
+       13322,
+       13409
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-44-04",
+     "kind": "attr",
+     "label": "Zothopar v. Bramotrer Insurance: pages",
+     "value": "22",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13322,
+       13409
+      ],
+      [
+       14284,
+       14379
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-44-05",
+     "kind": "attr",
+     "label": "Zothopar v. Bramotrer Insurance: time to judgment",
+     "value": "24",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       10312,
+       10461
+      ],
+      [
+       13322,
+       13409
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-44-06",
+     "kind": "attr",
+     "label": "Drusethis v. Thuthiki Insurance: damages awarded",
+     "value": "504",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       9099,
+       9102
+      ]
+     ],
+     "found_by": [
+      "once+unit"
+     ]
+    },
+    {
+     "id": "R-law-44-07",
+     "kind": "attr",
+     "label": "Drusethis v. Thuthiki Insurance: judges sitting",
+     "value": "7",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       10165,
+       10311
+      ],
+      [
+       13410,
+       13499
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-44-08",
+     "kind": "attr",
+     "label": "Drusethis v. Thuthiki Insurance: length of the hearing",
+     "value": "4",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       10165,
+       10311
+      ],
+      [
+       13410,
+       13499
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-44-09",
+     "kind": "attr",
+     "label": "Drusethis v. Thuthiki Insurance: pages",
+     "value": "123",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       13410,
+       13499
+      ],
+      [
+       14284,
+       14379
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-44-10",
+     "kind": "attr",
+     "label": "Drusethis v. Thuthiki Insurance: time to judgment",
+     "value": "31",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       10312,
+       10461
+      ],
+      [
+       13410,
+       13499
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-44-11",
+     "kind": "attr",
+     "label": "Sadepo v. Rubrothes Bank: damages awarded",
+     "value": "640",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       9105,
+       9108
+      ]
+     ],
+     "found_by": [
+      "once+unit"
+     ]
+    },
+    {
+     "id": "R-law-44-12",
+     "kind": "attr",
+     "label": "Sadepo v. Rubrothes Bank: judges sitting",
+     "value": "7",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       9977,
+       9978
+      ],
+      [
+       9981,
+       9982
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-44-13",
+     "kind": "attr",
+     "label": "Sadepo v. Rubrothes Bank: length of the hearing",
+     "value": "3",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       10030,
+       10031
+      ],
+      [
+       10038,
+       10039
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-44-14",
+     "kind": "attr",
+     "label": "Sadepo v. Rubrothes Bank: pages",
+     "value": "9",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       10083,
+       10084
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-44-15",
+     "kind": "attr",
+     "label": "Sadepo v. Rubrothes Bank: time to judgment",
+     "value": "32",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       10144,
+       10146
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-44-16",
+     "kind": "attr",
+     "label": "Lofilom v. Rizal Media: damages awarded",
+     "value": "362",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       9130,
+       9168
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-44-17",
+     "kind": "attr",
+     "label": "Lofilom v. Rizal Media: judges sitting",
+     "value": "5",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       9973,
+       9974
+      ],
+      [
+       9985,
+       9986
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-44-18",
+     "kind": "attr",
+     "label": "Lofilom v. Rizal Media: length of the hearing",
+     "value": "7",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       10165,
+       10311
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-44-19",
+     "kind": "attr",
+     "label": "Lofilom v. Rizal Media: pages",
+     "value": "82",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       10312,
+       10461
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-44-20",
+     "kind": "attr",
+     "label": "Lofilom v. Rizal Media: time to judgment",
+     "value": "18",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       10312,
+       10461
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-44-21",
+     "kind": "attr",
+     "label": "Zudur v. Stupus Health: damages awarded",
+     "value": "787",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       9117,
+       9120
+      ]
+     ],
+     "found_by": [
+      "once+unit"
+     ]
+    },
+    {
+     "id": "R-law-44-22",
+     "kind": "attr",
+     "label": "Zudur v. Stupus Health: judges sitting",
+     "value": "3",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       9989,
+       9990
+      ],
+      [
+       9993,
+       9994
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-44-23",
+     "kind": "attr",
+     "label": "Zudur v. Stupus Health: length of the hearing",
+     "value": "9",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       10046,
+       10047
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-44-24",
+     "kind": "attr",
+     "label": "Zudur v. Stupus Health: pages",
+     "value": "146",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       10092,
+       10095
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-44-25",
+     "kind": "attr",
+     "label": "Zudur v. Stupus Health: time to judgment",
+     "value": "16",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       10154,
+       10156
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-44-26",
+     "kind": "attr",
+     "label": "Setrisas v. Tribrim Systems: damages awarded",
+     "value": "856",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       9123,
+       9126
+      ]
+     ],
+     "found_by": [
+      "once+unit"
+     ]
+    },
+    {
+     "id": "R-law-44-27",
+     "kind": "attr",
+     "label": "Setrisas v. Tribrim Systems: judges sitting",
+     "value": "3",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       10165,
+       10311
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-44-28",
+     "kind": "attr",
+     "label": "Setrisas v. Tribrim Systems: length of the hearing",
+     "value": "4",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       10165,
+       10311
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-44-29",
+     "kind": "attr",
+     "label": "Setrisas v. Tribrim Systems: pages",
+     "value": "147",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       10497,
+       10667
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-44-30",
+     "kind": "attr",
+     "label": "Setrisas v. Tribrim Systems: time to judgment",
+     "value": "35",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       10497,
+       10667
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    }
+   ],
+   "writer": "claude-haiku-5-5"
   },
   {
    "id": "LAW-48",
@@ -2203,7 +8116,224 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-law",
     "paper": "LAW-48"
-   }
+   },
+   "numbers": [
+    {
+     "id": "R-law-48-01",
+     "kind": "attr",
+     "label": "Bepor v. Gipol Systems: size of the bench",
+     "value": "3",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       8672,
+       8673
+      ],
+      [
+       8676,
+       8677
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-48-02",
+     "kind": "attr",
+     "label": "Bepor v. Gipol Systems: length of the hearing",
+     "value": "1",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       9226,
+       9227
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-48-03",
+     "kind": "attr",
+     "label": "Bepor v. Gipol Systems: pages",
+     "value": "152",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       9274,
+       9277
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-48-04",
+     "kind": "attr",
+     "label": "Bepor v. Gipol Systems: sum awarded",
+     "value": "695",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       9323,
+       9326
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-48-05",
+     "kind": "attr",
+     "label": "Thome v. Stako Bank: size of the bench",
+     "value": "1",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       8681,
+       8767
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-48-06",
+     "kind": "attr",
+     "label": "Thome v. Stako Bank: length of the hearing",
+     "value": "8",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       9218,
+       9219
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-48-07",
+     "kind": "attr",
+     "label": "Thome v. Stako Bank: pages",
+     "value": "61",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       9264,
+       9266
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-48-08",
+     "kind": "attr",
+     "label": "Thome v. Stako Bank: sum awarded",
+     "value": "458",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       9311,
+       9314
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-48-09",
+     "kind": "attr",
+     "label": "Fudro v. Teman Bank: size of the bench",
+     "value": "3",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       8672,
+       8673
+      ],
+      [
+       8676,
+       8677
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-48-10",
+     "kind": "attr",
+     "label": "Fudro v. Teman Bank: length of the hearing",
+     "value": "7",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       9222,
+       9223
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-48-11",
+     "kind": "attr",
+     "label": "Fudro v. Teman Bank: pages",
+     "value": "72",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       9269,
+       9271
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    },
+    {
+     "id": "R-law-48-12",
+     "kind": "attr",
+     "label": "Fudro v. Teman Bank: sum awarded",
+     "value": "135",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       9317,
+       9320
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
+    }
+   ],
+   "writer": "claude-haiku-5-5"
   },
   {
    "id": "LAW-49",
@@ -2329,7 +8459,151 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-law",
     "paper": "LAW-49"
-   }
+   },
+   "numbers": [
+    {
+     "id": "R-law-49-01",
+     "kind": "attr",
+     "label": "Thohim v. Tupem Systems: sum awarded",
+     "value": "782",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       12183,
+       12186
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-49-02",
+     "kind": "attr",
+     "label": "Thohim v. Tupem Systems: number of claimants",
+     "value": "8",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       12895,
+       12896
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-49-03",
+     "kind": "attr",
+     "label": "Bragres v. Dagize Bank: sum awarded",
+     "value": "492",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       12097,
+       12100
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-49-04",
+     "kind": "attr",
+     "label": "Bragres v. Dagize Bank: number of claimants",
+     "value": "7",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       12813,
+       12814
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-49-05",
+     "kind": "attr",
+     "label": "Stogro v. Fopemar Insurance: sum awarded",
+     "value": "552",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       12142,
+       12145
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-49-06",
+     "kind": "attr",
+     "label": "Stogro v. Fopemar Insurance: number of claimants",
+     "value": "5",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       12856,
+       12857
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-49-07",
+     "kind": "attr",
+     "label": "Krerer v. Beketrel Health: sum awarded",
+     "value": "764",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       12057,
+       12060
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-49-08",
+     "kind": "attr",
+     "label": "Krerer v. Beketrel Health: number of claimants",
+     "value": "4",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       481,
+       716
+      ],
+      [
+       12775,
+       12776
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name"
+     ]
+    }
+   ],
+   "writer": "claude-haiku-5-5"
   },
   {
    "id": "LAW-50",
@@ -2431,7 +8705,112 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/bench20h-law",
     "paper": "LAW-50"
-   }
+   },
+   "numbers": [
+    {
+     "id": "R-law-50-01",
+     "kind": "attr",
+     "label": "Nuveden v. Trokruver Publishing: costs awarded",
+     "value": "164",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       10554,
+       10557
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-50-02",
+     "kind": "attr",
+     "label": "Nuveden v. Trokruver Publishing: days of hearing",
+     "value": "6",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       11282,
+       11283
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-50-03",
+     "kind": "attr",
+     "label": "Nuveden v. Trokruver Publishing: claimants",
+     "value": "1",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       12889,
+       12890
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "R-law-50-04",
+     "kind": "attr",
+     "label": "Drekre v. Tedros Retail: costs awarded",
+     "value": "172",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       10588,
+       10591
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-50-05",
+     "kind": "attr",
+     "label": "Drekre v. Tedros Retail: days of hearing",
+     "value": "8",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       11314,
+       11315
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "R-law-50-06",
+     "kind": "attr",
+     "label": "Drekre v. Tedros Retail: claimants",
+     "value": "5",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       12921,
+       12922
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    }
+   ],
+   "writer": "claude-haiku-5-5"
   },
   {
    "id": "v1-LAW-01",
@@ -2573,7 +8952,9 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-law",
     "paper": "LAW-01"
-   }
+   },
+   "numbers": [],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v1-LAW-03",
@@ -2633,7 +9014,9 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-law",
     "paper": "LAW-03"
-   }
+   },
+   "numbers": [],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v1-LAW-04",
@@ -2754,7 +9137,9 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-law",
     "paper": "LAW-04"
-   }
+   },
+   "numbers": [],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v1-LAW-06",
@@ -2876,7 +9261,9 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-law",
     "paper": "LAW-06"
-   }
+   },
+   "numbers": [],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v1-LAW-07",
@@ -2966,7 +9353,9 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-law",
     "paper": "LAW-07"
-   }
+   },
+   "numbers": [],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v1-LAW-08",
@@ -3072,7 +9461,9 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-law",
     "paper": "LAW-08"
-   }
+   },
+   "numbers": [],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v1-LAW-09",
@@ -3174,7 +9565,9 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-law",
     "paper": "LAW-09"
-   }
+   },
+   "numbers": [],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v1-LAW-11",
@@ -3288,7 +9681,9 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-law",
     "paper": "LAW-11"
-   }
+   },
+   "numbers": [],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v1-LAW-12",
@@ -3385,7 +9780,9 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-law",
     "paper": "LAW-12"
-   }
+   },
+   "numbers": [],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v1-LAW-14",
@@ -3483,7 +9880,9 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-law",
     "paper": "LAW-14"
-   }
+   },
+   "numbers": [],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v1-LAW-15",
@@ -3577,7 +9976,9 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-law",
     "paper": "LAW-15"
-   }
+   },
+   "numbers": [],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v1-LAW-17",
@@ -3715,7 +10116,9 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-law",
     "paper": "LAW-17"
-   }
+   },
+   "numbers": [],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v1-LAW-18",
@@ -3784,7 +10187,9 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-law",
     "paper": "LAW-18"
-   }
+   },
+   "numbers": [],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v1-LAW-20",
@@ -3910,7 +10315,9 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-law",
     "paper": "LAW-20"
-   }
+   },
+   "numbers": [],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v1-LAW-21",
@@ -3975,7 +10382,9 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-law",
     "paper": "LAW-21"
-   }
+   },
+   "numbers": [],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v1-LAW-23",
@@ -4055,7 +10464,9 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-law",
     "paper": "LAW-23"
-   }
+   },
+   "numbers": [],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v1-LAW-24",
@@ -4181,7 +10592,9 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-law",
     "paper": "LAW-24"
-   }
+   },
+   "numbers": [],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v1-LAW-26",
@@ -4303,7 +10716,9 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-law",
     "paper": "LAW-26"
-   }
+   },
+   "numbers": [],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v1-LAW-27",
@@ -4401,7 +10816,9 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-law",
     "paper": "LAW-27"
-   }
+   },
+   "numbers": [],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v1-LAW-28",
@@ -4515,7 +10932,9 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-law",
     "paper": "LAW-28"
-   }
+   },
+   "numbers": [],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v1-LAW-29",
@@ -4632,7 +11051,9 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-law",
     "paper": "LAW-29"
-   }
+   },
+   "numbers": [],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v1-LAW-31",
@@ -4722,7 +11143,9 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-law",
     "paper": "LAW-31"
-   }
+   },
+   "numbers": [],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v1-LAW-33",
@@ -4828,7 +11251,9 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-law",
     "paper": "LAW-33"
-   }
+   },
+   "numbers": [],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v1-LAW-34",
@@ -4934,7 +11359,9 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-law",
     "paper": "LAW-34"
-   }
+   },
+   "numbers": [],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v1-LAW-35",
@@ -5023,7 +11450,9 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-law",
     "paper": "LAW-35"
-   }
+   },
+   "numbers": [],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v1-LAW-37",
@@ -5113,7 +11542,9 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-law",
     "paper": "LAW-37"
-   }
+   },
+   "numbers": [],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v1-LAW-38",
@@ -5226,7 +11657,9 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-law",
     "paper": "LAW-38"
-   }
+   },
+   "numbers": [],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v1-LAW-41",
@@ -5291,7 +11724,9 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-law",
     "paper": "LAW-41"
-   }
+   },
+   "numbers": [],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v1-LAW-44",
@@ -5381,7 +11816,9 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-law",
     "paper": "LAW-44"
-   }
+   },
+   "numbers": [],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v1-LAW-47",
@@ -5490,7 +11927,9 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/qwen40-law",
     "paper": "LAW-47"
-   }
+   },
+   "numbers": [],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v2-LAW-49",
@@ -5601,7 +12040,151 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/v2p3-law",
     "paper": "LAW-05"
-   }
+   },
+   "numbers": [
+    {
+     "id": "v2-R-law-05-01",
+     "kind": "attr",
+     "label": "Thohim v. Tupem Systems: damages awarded",
+     "value": "33",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       11022,
+       11024
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "v2-R-law-05-02",
+     "kind": "attr",
+     "label": "Thohim v. Tupem Systems: hearing days",
+     "value": "7",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       11247,
+       11248
+      ],
+      [
+       11554,
+       11707
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "v2-R-law-05-03",
+     "kind": "attr",
+     "label": "Krerer v. Beketrel Health: damages awarded",
+     "value": "681",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       11057,
+       11060
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "v2-R-law-05-04",
+     "kind": "attr",
+     "label": "Krerer v. Beketrel Health: hearing days",
+     "value": "2",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       11281,
+       11282
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "v2-R-law-05-05",
+     "kind": "attr",
+     "label": "Bragres v. Dagize Bank: damages awarded",
+     "value": "492",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       11090,
+       11093
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "v2-R-law-05-06",
+     "kind": "attr",
+     "label": "Bragres v. Dagize Bank: hearing days",
+     "value": "3",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       11312,
+       11313
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "v2-R-law-05-07",
+     "kind": "attr",
+     "label": "Stogro v. Fopemar Insurance: damages awarded",
+     "value": "870",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       11128,
+       11131
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "v2-R-law-05-08",
+     "kind": "attr",
+     "label": "Stogro v. Fopemar Insurance: hearing days",
+     "value": "2",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       11348,
+       11349
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    }
+   ],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v2-LAW-50",
@@ -5767,7 +12350,78 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/runs/paperfactory/v2p3-law",
     "paper": "LAW-09"
-   }
+   },
+   "numbers": [
+    {
+     "id": "v2-R-law-09-01",
+     "kind": "attr",
+     "label": "Nuveden v. Trokruver Publishing: damages awarded",
+     "value": "691",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       10013,
+       10016
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "v2-R-law-09-02",
+     "kind": "attr",
+     "label": "Nuveden v. Trokruver Publishing: hearing days",
+     "value": "3",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       10178,
+       10179
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "v2-R-law-09-03",
+     "kind": "attr",
+     "label": "Drekre v. Tedros Retail: damages awarded",
+     "value": "56",
+     "unit": "EUR thousand",
+     "stat": null,
+     "spans": [
+      [
+       10047,
+       10049
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "v2-R-law-09-04",
+     "kind": "attr",
+     "label": "Drekre v. Tedros Retail: hearing days",
+     "value": "8",
+     "unit": "days",
+     "stat": null,
+     "spans": [
+      [
+       10210,
+       10211
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    }
+   ],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v3-LAW-52",
@@ -5869,7 +12523,332 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/v3baseline/v2p3-law",
     "paper": "LAW-02"
-   }
+   },
+   "numbers": [
+    {
+     "id": "v3-R-law-02-01",
+     "kind": "attr",
+     "label": "Thozum v. Tatrol Environment: time to judgment",
+     "value": "24",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       11735,
+       11737
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "v3-R-law-02-02",
+     "kind": "attr",
+     "label": "Thozum v. Tatrol Environment: judges sitting",
+     "value": "5",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       15273,
+       15274
+      ],
+      [
+       15277,
+       15278
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
+    },
+    {
+     "id": "v3-R-law-02-03",
+     "kind": "attr",
+     "label": "Thozum v. Tatrol Environment: number of claimants",
+     "value": "5",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       15273,
+       15274
+      ],
+      [
+       15277,
+       15278
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
+    },
+    {
+     "id": "v3-R-law-02-04",
+     "kind": "attr",
+     "label": "Thozum v. Tatrol Environment: length of the judgment",
+     "value": "58",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       15281,
+       15283
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "v3-R-law-02-05",
+     "kind": "attr",
+     "label": "Grimem v. Manam Health: time to judgment",
+     "value": "15",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       11767,
+       11769
+      ],
+      [
+       12009,
+       12151
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "v3-R-law-02-06",
+     "kind": "attr",
+     "label": "Grimem v. Manam Health: judges sitting",
+     "value": "3",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       15313,
+       15314
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "v3-R-law-02-07",
+     "kind": "attr",
+     "label": "Grimem v. Manam Health: number of claimants",
+     "value": "7",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       15317,
+       15318
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "v3-R-law-02-08",
+     "kind": "attr",
+     "label": "Grimem v. Manam Health: length of the judgment",
+     "value": "81",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       15321,
+       15323
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "v3-R-law-02-09",
+     "kind": "attr",
+     "label": "Grogukram v. Gigrizam Planning: time to judgment",
+     "value": "30",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       11807,
+       11809
+      ],
+      [
+       12009,
+       12151
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "v3-R-law-02-10",
+     "kind": "attr",
+     "label": "Grogukram v. Gigrizam Planning: judges sitting",
+     "value": "5",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       15361,
+       15362
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "v3-R-law-02-11",
+     "kind": "attr",
+     "label": "Grogukram v. Gigrizam Planning: number of claimants",
+     "value": "4",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       15365,
+       15366
+      ],
+      [
+       15799,
+       15969
+      ],
+      [
+       16506,
+       16776
+      ],
+      [
+       16884,
+       17105
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name",
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "v3-R-law-02-12",
+     "kind": "attr",
+     "label": "Grogukram v. Gigrizam Planning: length of the judgment",
+     "value": "98",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       15369,
+       15371
+      ],
+      [
+       16083,
+       16261
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "v3-R-law-02-13",
+     "kind": "attr",
+     "label": "Gamenom v. Sototo Tax: time to judgment",
+     "value": "26",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       11838,
+       11840
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "v3-R-law-02-14",
+     "kind": "attr",
+     "label": "Gamenom v. Sototo Tax: judges sitting",
+     "value": "3",
+     "unit": "judges",
+     "stat": null,
+     "spans": [
+      [
+       15400,
+       15401
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "v3-R-law-02-15",
+     "kind": "attr",
+     "label": "Gamenom v. Sototo Tax: number of claimants",
+     "value": "10",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       15404,
+       15406
+      ],
+      [
+       15799,
+       15969
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name"
+     ]
+    },
+    {
+     "id": "v3-R-law-02-16",
+     "kind": "attr",
+     "label": "Gamenom v. Sototo Tax: length of the judgment",
+     "value": "57",
+     "unit": "pages",
+     "stat": null,
+     "spans": [
+      [
+       15409,
+       15411
+      ],
+      [
+       16083,
+       16261
+      ]
+     ],
+     "found_by": [
+      "several+name",
+      "several+name"
+     ]
+    }
+   ],
+   "writer": "qwen (orch-model)"
   },
   {
    "id": "v3-LAW-53",
@@ -5963,7 +12942,157 @@
    "source": {
     "run": "/mnt/ceph/storage/data-tmp/2026/xepi3167/thesis/thesis-research-agent/services/paper-factory/runs/paperfactory/v3baseline/v2p3-law",
     "paper": "LAW-03"
-   }
+   },
+   "numbers": [
+    {
+     "id": "v3-R-law-03-01",
+     "kind": "attr",
+     "label": "Rogrol v. Zethi Gefeban: claimants",
+     "value": "1",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       7468,
+       7469
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "v3-R-law-03-02",
+     "kind": "attr",
+     "label": "Rogrol v. Zethi Gefeban: time to judgment",
+     "value": "27",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       7699,
+       7701
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "v3-R-law-03-03",
+     "kind": "attr",
+     "label": "Nukrokor v. Kegadram Dratrekra: claimants",
+     "value": "6",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       7507,
+       7508
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "v3-R-law-03-04",
+     "kind": "attr",
+     "label": "Nukrokor v. Kegadram Dratrekra: time to judgment",
+     "value": "29",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       7739,
+       7741
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "v3-R-law-03-05",
+     "kind": "attr",
+     "label": "Viper v. Kogror Rozol: claimants",
+     "value": "5",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       7537,
+       7538
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "v3-R-law-03-06",
+     "kind": "attr",
+     "label": "Viper v. Kogror Rozol: time to judgment",
+     "value": "25",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       7770,
+       7772
+      ]
+     ],
+     "found_by": [
+      "several+name"
+     ]
+    },
+    {
+     "id": "v3-R-law-03-07",
+     "kind": "attr",
+     "label": "Bulen v. Krodran Software: claimants",
+     "value": "11",
+     "unit": "claimants",
+     "stat": null,
+     "spans": [
+      [
+       7571,
+       7573
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    },
+    {
+     "id": "v3-R-law-03-08",
+     "kind": "attr",
+     "label": "Bulen v. Krodran Software: time to judgment",
+     "value": "33",
+     "unit": "months",
+     "stat": null,
+     "spans": [
+      [
+       7805,
+       7807
+      ]
+     ],
+     "found_by": [
+      "once+name"
+     ]
+    }
+   ],
+   "writer": "qwen (orch-model)"
   }
- ]
+ ],
+ "number_spans": {
+  "verifier_model": "claude-haiku-5-5",
+  "independence": {
+   "same_model_as_a_writer": true,
+   "papers_with_numbers": 24,
+   "papers_same_model": 20,
+   "verifier_spans_same_model": 48,
+   "verifier_spans_other_model": 2,
+   "note": "the verifier (claude-haiku-5-5) is the same model as the writer of papers_same_model papers; it may favour its own wording. See controls_by_writer: a 'yes' on a wrong value means it just agrees"
+  }
+ }
 }

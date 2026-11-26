@@ -1,0 +1,66 @@
+{
+ "verifier_model": "claude-haiku-5-5",
+ "cache_only": false,
+ "independence": {
+  "same_model_as_a_writer": true,
+  "papers_with_numbers": 24,
+  "papers_same_model": 20,
+  "verifier_spans_same_model": 54,
+  "verifier_spans_other_model": 0,
+  "note": "the verifier (claude-haiku-5-5) is the same model as the writer of papers_same_model papers; it may favour its own wording. See controls_by_writer: a 'yes' on a wrong value means it just agrees"
+ },
+ "verifier_calls": 12,
+ "not_cached": 0,
+ "coverage": {
+  "attr": {
+   "facts": 269,
+   "with_span": 269,
+   "once+name": 34,
+   "once+unit": 0,
+   "several+name": 190,
+   "verifier": 45,
+   "share": 1.0
+  },
+  "effect": {
+   "facts": 369,
+   "with_span": 369,
+   "once+name": 100,
+   "once+unit": 0,
+   "several+name": 260,
+   "verifier": 9,
+   "share": 1.0
+  },
+  "pool": {
+   "facts": 172,
+   "with_span": 172,
+   "once+name": 0,
+   "once+unit": 0,
+   "several+name": 172,
+   "verifier": 0,
+   "share": 1.0
+  }
+ },
+ "controls": {
+  "items": 93,
+  "no": 93,
+  "yes": 0,
+  "no_answer": 0,
+  "note": "wrong value made by code; 'yes' is a verifier error"
+ },
+ "controls_by_writer": {
+  "same_model": {
+   "items": 93,
+   "no": 93,
+   "yes": 0,
+   "no_answer": 0
+  },
+  "other_model": {
+   "items": 0,
+   "no": 0,
+   "yes": 0,
+   "no_answer": 0
+  }
+ },
+ "ci_mismatch": [],
+ "no_span": []
+}
