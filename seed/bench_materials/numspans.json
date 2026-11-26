@@ -71,7 +71,9 @@
    "notes": [
     "rule 4: same value as R-mat-18-04 -> verifier",
     "place 81: verifier no on ['stat', 'value']"
-   ]
+   ],
+   "status": "position unknown",
+   "reason": "same value as another fact, verifier said no"
   },
   {
    "id": "v2-R-mat-02-08",
@@ -80,7 +82,9 @@
    "value": "6.5",
    "notes": [
     "place 88: gate (stat: the value is estimate here, the fact is ci_low)"
-   ]
+   ],
+   "status": "position unknown",
+   "reason": "gate: value has another role here (estimate vs CI bound)"
   },
   {
    "id": "v2-R-mat-02-09",
@@ -89,7 +93,9 @@
    "value": "11.7",
    "notes": [
     "place 89: gate (stat: the value is estimate here, the fact is ci_high)"
-   ]
+   ],
+   "status": "position unknown",
+   "reason": "gate: value has another role here (estimate vs CI bound)"
   },
   {
    "id": "v2-R-mat-02-11",
@@ -98,7 +104,9 @@
    "value": "22.8",
    "notes": [
     "place 93: gate (stat: the value is estimate here, the fact is ci_low)"
-   ]
+   ],
+   "status": "position unknown",
+   "reason": "gate: value has another role here (estimate vs CI bound)"
   },
   {
    "id": "v2-R-mat-02-12",
@@ -107,7 +115,9 @@
    "value": "27.7",
    "notes": [
     "place 94: gate (stat: the value is estimate here, the fact is ci_high)"
-   ]
+   ],
+   "status": "position unknown",
+   "reason": "gate: value has another role here (estimate vs CI bound)"
   },
   {
    "id": "v2-R-mat-02-14",
@@ -116,7 +126,9 @@
    "value": "-3.5",
    "notes": [
     "place 98: gate (stat: the value is estimate here, the fact is ci_low)"
-   ]
+   ],
+   "status": "position unknown",
+   "reason": "gate: value has another role here (estimate vs CI bound)"
   },
   {
    "id": "v2-R-mat-02-15",
@@ -125,7 +137,9 @@
    "value": "0.9",
    "notes": [
     "place 99: gate (stat: the value is estimate here, the fact is ci_high)"
-   ]
+   ],
+   "status": "position unknown",
+   "reason": "gate: value has another role here (estimate vs CI bound)"
   },
   {
    "id": "v2-R-mat-02-17",
@@ -134,7 +148,9 @@
    "value": "30.1",
    "notes": [
     "place 103: gate (stat: the value is estimate here, the fact is ci_low)"
-   ]
+   ],
+   "status": "position unknown",
+   "reason": "gate: value has another role here (estimate vs CI bound)"
   },
   {
    "id": "v2-R-mat-02-18",
@@ -143,7 +159,9 @@
    "value": "34.4",
    "notes": [
     "place 104: gate (stat: the value is estimate here, the fact is ci_high)"
-   ]
+   ],
+   "status": "position unknown",
+   "reason": "gate: value has another role here (estimate vs CI bound)"
   },
   {
    "id": "v2-R-mat-02-20",
@@ -152,7 +170,9 @@
    "value": "16.0",
    "notes": [
     "place 108: gate (stat: the value is estimate here, the fact is ci_low)"
-   ]
+   ],
+   "status": "position unknown",
+   "reason": "gate: value has another role here (estimate vs CI bound)"
   },
   {
    "id": "v2-R-mat-02-21",
@@ -162,7 +182,9 @@
    "notes": [
     "place 109: gate (stat: the value is estimate here, the fact is ci_high)",
     "place 114: gate (subject not named)"
-   ]
+   ],
+   "status": "position unknown",
+   "reason": "gate: subject not named or value has another role"
   },
   {
    "id": "v2-R-mat-02-23",
@@ -171,7 +193,9 @@
    "value": "20.6",
    "notes": [
     "place 113: gate (stat: the value is estimate here, the fact is ci_low)"
-   ]
+   ],
+   "status": "position unknown",
+   "reason": "gate: value has another role here (estimate vs CI bound)"
   },
   {
    "id": "v2-R-mat-02-24",
@@ -181,7 +205,9 @@
    "notes": [
     "place 109: gate (subject not named)",
     "place 114: gate (stat: the value is estimate here, the fact is ci_high)"
-   ]
+   ],
+   "status": "position unknown",
+   "reason": "gate: subject not named or value has another role"
   },
   {
    "id": "v2-R-mat-04-08",
@@ -190,7 +216,9 @@
    "value": "31.9",
    "notes": [
     "place 69: gate (stat: the value is estimate here, the fact is ci_low)"
-   ]
+   ],
+   "status": "position unknown",
+   "reason": "gate: value has another role here (estimate vs CI bound)"
   },
   {
    "id": "v2-R-mat-04-09",
@@ -199,7 +227,9 @@
    "value": "36.2",
    "notes": [
     "place 70: gate (stat: the value is estimate here, the fact is ci_high)"
-   ]
+   ],
+   "status": "position unknown",
+   "reason": "gate: value has another role here (estimate vs CI bound)"
   },
   {
    "id": "v2-R-mat-04-11",
@@ -208,7 +238,9 @@
    "value": "-13.2",
    "notes": [
     "place 73: gate (stat: the value is estimate here, the fact is ci_low)"
-   ]
+   ],
+   "status": "position unknown",
+   "reason": "gate: value has another role here (estimate vs CI bound)"
   },
   {
    "id": "v2-R-mat-04-12",
@@ -217,7 +249,9 @@
    "value": "-10.3",
    "notes": [
     "place 74: gate (stat: the value is estimate here, the fact is ci_high)"
-   ]
+   ],
+   "status": "position unknown",
+   "reason": "gate: value has another role here (estimate vs CI bound)"
   },
   {
    "id": "v2-R-mat-04-14",
@@ -226,7 +260,9 @@
    "value": "32.3",
    "notes": [
     "place 77: gate (stat: the value is estimate here, the fact is ci_low)"
-   ]
+   ],
+   "status": "position unknown",
+   "reason": "gate: value has another role here (estimate vs CI bound)"
   },
   {
    "id": "v2-R-mat-04-15",
@@ -235,7 +271,9 @@
    "value": "34.7",
    "notes": [
     "place 78: gate (stat: the value is estimate here, the fact is ci_high)"
-   ]
+   ],
+   "status": "position unknown",
+   "reason": "gate: value has another role here (estimate vs CI bound)"
   },
   {
    "id": "v2-R-mat-04-17",
@@ -244,7 +282,9 @@
    "value": "-26.3",
    "notes": [
     "place 81: gate (stat: the value is estimate here, the fact is ci_low)"
-   ]
+   ],
+   "status": "position unknown",
+   "reason": "gate: value has another role here (estimate vs CI bound)"
   },
   {
    "id": "v2-R-mat-04-18",
@@ -253,7 +293,9 @@
    "value": "-21.9",
    "notes": [
     "place 82: gate (stat: the value is estimate here, the fact is ci_high)"
-   ]
+   ],
+   "status": "position unknown",
+   "reason": "gate: value has another role here (estimate vs CI bound)"
   },
   {
    "id": "v3-R-mat-01-18",
@@ -262,7 +304,9 @@
    "value": "-5.1",
    "notes": [
     "place 148: gate (stat: the value is estimate here, the fact is ci_low)"
-   ]
+   ],
+   "status": "position unknown",
+   "reason": "gate: value has another role here (estimate vs CI bound)"
   },
   {
    "id": "v3-R-mat-01-19",
@@ -271,7 +315,9 @@
    "value": "6.7",
    "notes": [
     "place 149: gate (stat: the value is estimate here, the fact is ci_high)"
-   ]
+   ],
+   "status": "position unknown",
+   "reason": "gate: value has another role here (estimate vs CI bound)"
   },
   {
    "id": "v3-R-mat-01-21",
@@ -281,7 +327,9 @@
    "notes": [
     "place 115: gate (subject not named)",
     "place 164: gate (stat: the value is estimate here, the fact is ci_low)"
-   ]
+   ],
+   "status": "position unknown",
+   "reason": "gate: subject not named or value has another role"
   },
   {
    "id": "v3-R-mat-01-22",
@@ -291,7 +339,9 @@
    "notes": [
     "place 115: gate (subject not named)",
     "place 165: gate (stat: the value is estimate here, the fact is ci_high)"
-   ]
+   ],
+   "status": "position unknown",
+   "reason": "gate: subject not named or value has another role"
   },
   {
    "id": "v3-R-mat-01-39",
@@ -303,7 +353,9 @@
     "place 134: gate (subject not named)",
     "place 174: gate (stat: the value is estimate here, the fact is ci_low)",
     "place 178: gate (subject not named)"
-   ]
+   ],
+   "status": "position unknown",
+   "reason": "gate: subject not named or value has another role"
   },
   {
    "id": "v3-R-mat-01-40",
@@ -313,7 +365,9 @@
    "notes": [
     "place 119: gate (subject not named)",
     "place 175: gate (stat: the value is estimate here, the fact is ci_high)"
-   ]
+   ],
+   "status": "position unknown",
+   "reason": "gate: subject not named or value has another role"
   }
  ],
  "hard_controls": {
@@ -613,5 +667,122 @@
   "pairs": 121,
   "different_subject_pairs": 100,
   "note": "pairs of different number facts in one paper with the same value (after canon); a value matched by code can be the wrong one"
+ },
+ "position_unknown": {
+  "count": 27,
+  "by_reason": {
+   "gate: value has another role here (estimate vs CI bound)": 20,
+   "gate: subject not named or value has another role": 6,
+   "same value as another fact, verifier said no": 1
+  },
+  "by_kind": {
+   "effect": 26,
+   "attr": 1
+  },
+  "ids": [
+   "R-mat-18-02",
+   "v2-R-mat-02-08",
+   "v2-R-mat-02-09",
+   "v2-R-mat-02-11",
+   "v2-R-mat-02-12",
+   "v2-R-mat-02-14",
+   "v2-R-mat-02-15",
+   "v2-R-mat-02-17",
+   "v2-R-mat-02-18",
+   "v2-R-mat-02-20",
+   "v2-R-mat-02-21",
+   "v2-R-mat-02-23",
+   "v2-R-mat-02-24",
+   "v2-R-mat-04-08",
+   "v2-R-mat-04-09",
+   "v2-R-mat-04-11",
+   "v2-R-mat-04-12",
+   "v2-R-mat-04-14",
+   "v2-R-mat-04-15",
+   "v2-R-mat-04-17",
+   "v2-R-mat-04-18",
+   "v3-R-mat-01-18",
+   "v3-R-mat-01-19",
+   "v3-R-mat-01-21",
+   "v3-R-mat-01-22",
+   "v3-R-mat-01-39",
+   "v3-R-mat-01-40"
+  ],
+  "note": "number facts with no span whose value is in the paper: the code rules and the verifier could not prove which place is theirs. Fact recall leaves them out of the denominator (numspans_lost.fact_recall); they are not counted as left out by the writer."
+ },
+ "fact_recall": {
+  "planted": 1233,
+  "placed": 1190,
+  "position_unknown": 27,
+  "missing": 16,
+  "recall": 0.987,
+  "ci95": [
+   0.979,
+   0.992
+  ],
+  "by_kind": {
+   "attr": {
+    "planted": 269,
+    "placed": 268,
+    "position_unknown": 1,
+    "missing": 0,
+    "recall": 1.0,
+    "ci95": [
+     0.986,
+     1.0
+    ]
+   },
+   "claim": {
+    "planted": 166,
+    "placed": 161,
+    "position_unknown": 0,
+    "missing": 5,
+    "recall": 0.97,
+    "ci95": [
+     0.931,
+     0.987
+    ]
+   },
+   "decoy": {
+    "planted": 167,
+    "placed": 156,
+    "position_unknown": 0,
+    "missing": 11,
+    "recall": 0.934,
+    "ci95": [
+     0.886,
+     0.963
+    ]
+   },
+   "effect": {
+    "planted": 435,
+    "placed": 409,
+    "position_unknown": 26,
+    "missing": 0,
+    "recall": 1.0,
+    "ci95": [
+     0.991,
+     1.0
+    ]
+   },
+   "pool": {
+    "planted": 196,
+    "placed": 196,
+    "position_unknown": 0,
+    "missing": 0,
+    "recall": 1.0,
+    "ci95": [
+     0.981,
+     1.0
+    ]
+   }
+  },
+  "rule": "recall = placed / (planted - position unknown); position unknown = number facts whose value is in the paper but whose place could not be proven (numspans_lost)"
+ },
+ "code_error_rate_quote": {
+  "rate": "3.9% [2.0%, 6.8%]",
+  "errors": 12,
+  "n": 306,
+  "source": "fresh random sample of code-placed spans (several+name), fixed judge, code rules v2, before the llm label fix; frozen-sample figures are not the code error rate"
  }
 }

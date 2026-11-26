@@ -427,7 +427,7 @@
     {
      "id": "R-llm-01-18",
      "kind": "effect",
-     "label": "the Dukinal 2025 study / Gofabran decoding: accuracy",
+     "label": "the Dukinal 2025 study / Gofabran decoding: accuracy difference",
      "value": "-1.7",
      "unit": "%",
      "stat": "estimate",
@@ -512,12 +512,24 @@
     {
      "id": "R-llm-01-23",
      "kind": "effect",
-     "label": "the Braliram 2023 study / Ragrer decoding: accuracy",
+     "label": "the Braliram 2023 study / Ragrer decoding: accuracy difference",
      "value": "9.0",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       515,
+       695
+      ],
+      [
+       8053,
+       8070
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
     },
     {
      "id": "R-llm-01-24",
@@ -600,12 +612,19 @@
     {
      "id": "R-llm-01-28",
      "kind": "effect",
-     "label": "the Braliram 2023 study / Kabaso prompting: accuracy",
+     "label": "the Braliram 2023 study / Kabaso prompting: accuracy difference",
      "value": "-0.1",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       8176,
+       8194
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
     },
     {
      "id": "R-llm-01-29",
@@ -678,7 +697,7 @@
     {
      "id": "R-llm-01-33",
      "kind": "effect",
-     "label": "the Lomakra 2023 study / Kabaso prompting: accuracy",
+     "label": "the Lomakra 2023 study / Kabaso prompting: accuracy difference",
      "value": "-0.2",
      "unit": "%",
      "stat": "estimate",
@@ -763,7 +782,7 @@
     {
      "id": "R-llm-01-38",
      "kind": "effect",
-     "label": "the Lofam 2025 study / Gofabran decoding: accuracy",
+     "label": "the Lofam 2025 study / Gofabran decoding: accuracy difference",
      "value": "-2.1",
      "unit": "%",
      "stat": "estimate",
@@ -848,7 +867,7 @@
     {
      "id": "R-llm-01-43",
      "kind": "effect",
-     "label": "the Femem 2023 study / Ragrer decoding: accuracy",
+     "label": "the Femem 2023 study / Ragrer decoding: accuracy difference",
      "value": "6.3",
      "unit": "%",
      "stat": "estimate",
@@ -1675,7 +1694,7 @@
     {
      "id": "R-llm-02-28",
      "kind": "effect",
-     "label": "the Rokrar 2025 study / Kabaso prompting: accuracy",
+     "label": "the Rokrar 2025 study / Kabaso prompting: accuracy difference",
      "value": "3.6",
      "unit": "%",
      "stat": "estimate",
@@ -1760,7 +1779,7 @@
     {
      "id": "R-llm-02-33",
      "kind": "effect",
-     "label": "the Nodabril 2023 study / Thoradram retrieval: accuracy",
+     "label": "the Nodabril 2023 study / Thoradram retrieval: accuracy difference",
      "value": "4.7",
      "unit": "%",
      "stat": "estimate",
@@ -1845,7 +1864,7 @@
     {
      "id": "R-llm-02-38",
      "kind": "effect",
-     "label": "the Rakes 2023 study / Thetran prompting: accuracy",
+     "label": "the Rakes 2023 study / Thetran prompting: accuracy difference",
      "value": "-0.2",
      "unit": "%",
      "stat": "estimate",
@@ -1930,7 +1949,7 @@
     {
      "id": "R-llm-02-43",
      "kind": "effect",
-     "label": "the Rakes 2023 study / Thoradram retrieval: accuracy",
+     "label": "the Rakes 2023 study / Thoradram retrieval: accuracy difference",
      "value": "6.9",
      "unit": "%",
      "stat": "estimate",
@@ -2015,7 +2034,7 @@
     {
      "id": "R-llm-02-48",
      "kind": "effect",
-     "label": "the Tekos 2025 study / Kabaso prompting: accuracy",
+     "label": "the Tekos 2025 study / Kabaso prompting: accuracy difference",
      "value": "6.7",
      "unit": "%",
      "stat": "estimate",
@@ -2100,7 +2119,7 @@
     {
      "id": "R-llm-02-53",
      "kind": "effect",
-     "label": "the Mitra 2023 study / Thetran prompting: accuracy",
+     "label": "the Mitra 2023 study / Thetran prompting: accuracy difference",
      "value": "0.4",
      "unit": "%",
      "stat": "estimate",
@@ -2897,7 +2916,7 @@
     {
      "id": "R-llm-04-23",
      "kind": "effect",
-     "label": "the Mopel 2025 study / Thoradram retrieval: accuracy",
+     "label": "the Mopel 2025 study / Thoradram retrieval: accuracy difference",
      "value": "0.5",
      "unit": "%",
      "stat": "estimate",
@@ -2982,7 +3001,7 @@
     {
      "id": "R-llm-04-28",
      "kind": "effect",
-     "label": "the Rokrar 2025 study / Ragrer decoding: accuracy",
+     "label": "the Rokrar 2025 study / Ragrer decoding: accuracy difference",
      "value": "-2.1",
      "unit": "%",
      "stat": "estimate",
@@ -3067,7 +3086,7 @@
     {
      "id": "R-llm-04-33",
      "kind": "effect",
-     "label": "the Tekos 2025 study / Thoradram retrieval: accuracy",
+     "label": "the Tekos 2025 study / Thoradram retrieval: accuracy difference",
      "value": "6.7",
      "unit": "%",
      "stat": "estimate",
@@ -3152,7 +3171,7 @@
     {
      "id": "R-llm-04-38",
      "kind": "effect",
-     "label": "the Tekos 2025 study / Ragrer decoding: accuracy",
+     "label": "the Tekos 2025 study / Ragrer decoding: accuracy difference",
      "value": "-7.1",
      "unit": "%",
      "stat": "estimate",
@@ -3237,7 +3256,7 @@
     {
      "id": "R-llm-04-43",
      "kind": "effect",
-     "label": "the Vomobral 2025 study / Thoradram retrieval: accuracy",
+     "label": "the Vomobral 2025 study / Thoradram retrieval: accuracy difference",
      "value": "9.2",
      "unit": "%",
      "stat": "estimate",
@@ -3322,7 +3341,7 @@
     {
      "id": "R-llm-04-48",
      "kind": "effect",
-     "label": "the Grugofel 2025 study / Thoradram retrieval: accuracy",
+     "label": "the Grugofel 2025 study / Thoradram retrieval: accuracy difference",
      "value": "0.3",
      "unit": "%",
      "stat": "estimate",
@@ -4142,7 +4161,7 @@
     {
      "id": "R-llm-05-27",
      "kind": "effect",
-     "label": "the Dedrola 2021 study / Kabaso prompting: accuracy",
+     "label": "the Dedrola 2021 study / Kabaso prompting: accuracy difference",
      "value": "6.7",
      "unit": "%",
      "stat": "estimate",
@@ -4227,7 +4246,7 @@
     {
      "id": "R-llm-05-32",
      "kind": "effect",
-     "label": "the Lomakra 2023 study / Kabaso prompting: accuracy",
+     "label": "the Lomakra 2023 study / Kabaso prompting: accuracy difference",
      "value": "-0.2",
      "unit": "%",
      "stat": "estimate",
@@ -4312,7 +4331,7 @@
     {
      "id": "R-llm-05-37",
      "kind": "effect",
-     "label": "the Brastom 2021 study / Kabaso prompting: accuracy",
+     "label": "the Brastom 2021 study / Kabaso prompting: accuracy difference",
      "value": "9.0",
      "unit": "%",
      "stat": "estimate",
@@ -4397,7 +4416,7 @@
     {
      "id": "R-llm-05-42",
      "kind": "effect",
-     "label": "the Braliram 2023 study / Kabaso prompting: accuracy",
+     "label": "the Braliram 2023 study / Kabaso prompting: accuracy difference",
      "value": "-0.1",
      "unit": "%",
      "stat": "estimate",
@@ -5073,7 +5092,7 @@
     {
      "id": "R-llm-06-23",
      "kind": "effect",
-     "label": "the Laradrum 2022 study / Thetran prompting: accuracy",
+     "label": "the Laradrum 2022 study / Thetran prompting: accuracy difference",
      "value": "-0.5",
      "unit": "%",
      "stat": "estimate",
@@ -5173,7 +5192,7 @@
     {
      "id": "R-llm-06-28",
      "kind": "effect",
-     "label": "the Rakes 2023 study / Thetran prompting: accuracy",
+     "label": "the Rakes 2023 study / Thetran prompting: accuracy difference",
      "value": "-0.2",
      "unit": "%",
      "stat": "estimate",
@@ -5268,7 +5287,7 @@
     {
      "id": "R-llm-06-33",
      "kind": "effect",
-     "label": "the Putrus 2022 study / Gofabran decoding: accuracy",
+     "label": "the Putrus 2022 study / Gofabran decoding: accuracy difference",
      "value": "0.2",
      "unit": "%",
      "stat": "estimate",
@@ -5383,7 +5402,7 @@
     {
      "id": "R-llm-06-38",
      "kind": "effect",
-     "label": "the Graso 2021 study / Thetran prompting: accuracy",
+     "label": "the Graso 2021 study / Thetran prompting: accuracy difference",
      "value": "0.5",
      "unit": "%",
      "stat": "estimate",
@@ -5468,12 +5487,24 @@
     {
      "id": "R-llm-06-43",
      "kind": "effect",
-     "label": "the Laradrum 2022 study / Ragrer decoding: accuracy",
+     "label": "the Laradrum 2022 study / Ragrer decoding: accuracy difference",
      "value": "6.9",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       885,
+       1027
+      ],
+      [
+       14369,
+       14372
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
     },
     {
      "id": "R-llm-06-44",
@@ -5556,7 +5587,7 @@
     {
      "id": "R-llm-06-48",
      "kind": "effect",
-     "label": "the Mitra 2023 study / Thetran prompting: accuracy",
+     "label": "the Mitra 2023 study / Thetran prompting: accuracy difference",
      "value": "0.4",
      "unit": "%",
      "stat": "estimate",
@@ -6272,7 +6303,7 @@
     {
      "id": "R-llm-07-28",
      "kind": "effect",
-     "label": "the Braliram 2023 study / Kabaso prompting: accuracy",
+     "label": "the Braliram 2023 study / Kabaso prompting: accuracy difference",
      "value": "-0.1",
      "unit": "%",
      "stat": "estimate",
@@ -6357,7 +6388,7 @@
     {
      "id": "R-llm-07-33",
      "kind": "effect",
-     "label": "the Rothihen 2023 study / Thoradram retrieval: accuracy",
+     "label": "the Rothihen 2023 study / Thoradram retrieval: accuracy difference",
      "value": "6.3",
      "unit": "%",
      "stat": "estimate",
@@ -6442,7 +6473,7 @@
     {
      "id": "R-llm-07-38",
      "kind": "effect",
-     "label": "the Vomobral 2025 study / Thoradram retrieval: accuracy",
+     "label": "the Vomobral 2025 study / Thoradram retrieval: accuracy difference",
      "value": "9.2",
      "unit": "%",
      "stat": "estimate",
@@ -6527,7 +6558,7 @@
     {
      "id": "R-llm-07-43",
      "kind": "effect",
-     "label": "the Togobe 2022 study / Thoradram retrieval: accuracy",
+     "label": "the Togobe 2022 study / Thoradram retrieval: accuracy difference",
      "value": "0.2",
      "unit": "%",
      "stat": "estimate",
@@ -6612,7 +6643,7 @@
     {
      "id": "R-llm-07-48",
      "kind": "effect",
-     "label": "the Mopel 2025 study / Thoradram retrieval: accuracy",
+     "label": "the Mopel 2025 study / Thoradram retrieval: accuracy difference",
      "value": "0.5",
      "unit": "%",
      "stat": "estimate",
@@ -6697,7 +6728,7 @@
     {
      "id": "R-llm-07-53",
      "kind": "effect",
-     "label": "the Rothihen 2023 study / Kabaso prompting: accuracy",
+     "label": "the Rothihen 2023 study / Kabaso prompting: accuracy difference",
      "value": "0.1",
      "unit": "%",
      "stat": "estimate",
@@ -7527,7 +7558,7 @@
     {
      "id": "R-llm-08-28",
      "kind": "effect",
-     "label": "the Lomakra 2023 study / Kabaso prompting: accuracy",
+     "label": "the Lomakra 2023 study / Kabaso prompting: accuracy difference",
      "value": "-0.2",
      "unit": "%",
      "stat": "estimate",
@@ -7612,7 +7643,7 @@
     {
      "id": "R-llm-08-33",
      "kind": "effect",
-     "label": "the Kretather 2023 study / Ragrer decoding: accuracy",
+     "label": "the Kretather 2023 study / Ragrer decoding: accuracy difference",
      "value": "5.9",
      "unit": "%",
      "stat": "estimate",
@@ -7697,7 +7728,7 @@
     {
      "id": "R-llm-08-38",
      "kind": "effect",
-     "label": "the Brastom 2021 study / Kabaso prompting: accuracy",
+     "label": "the Brastom 2021 study / Kabaso prompting: accuracy difference",
      "value": "9.0",
      "unit": "%",
      "stat": "estimate",
@@ -7782,7 +7813,7 @@
     {
      "id": "R-llm-08-43",
      "kind": "effect",
-     "label": "the Kretather 2023 study / Kabaso prompting: accuracy",
+     "label": "the Kretather 2023 study / Kabaso prompting: accuracy difference",
      "value": "0.4",
      "unit": "%",
      "stat": "estimate",
@@ -7867,7 +7898,7 @@
     {
      "id": "R-llm-08-48",
      "kind": "effect",
-     "label": "the Stosa 2022 study / Kabaso prompting: accuracy",
+     "label": "the Stosa 2022 study / Kabaso prompting: accuracy difference",
      "value": "8.2",
      "unit": "%",
      "stat": "estimate",
@@ -7952,7 +7983,7 @@
     {
      "id": "R-llm-08-53",
      "kind": "effect",
-     "label": "the Dedrola 2021 study / Kabaso prompting: accuracy",
+     "label": "the Dedrola 2021 study / Kabaso prompting: accuracy difference",
      "value": "6.7",
      "unit": "%",
      "stat": "estimate",
@@ -8681,7 +8712,7 @@
     {
      "id": "R-llm-10-28",
      "kind": "effect",
-     "label": "the Sitafur 2020 study / Kabaso prompting: accuracy",
+     "label": "the Sitafur 2020 study / Kabaso prompting: accuracy difference",
      "value": "7.6",
      "unit": "%",
      "stat": "estimate",
@@ -8766,7 +8797,7 @@
     {
      "id": "R-llm-10-33",
      "kind": "effect",
-     "label": "the Graso 2021 study / Thetran prompting: accuracy",
+     "label": "the Graso 2021 study / Thetran prompting: accuracy difference",
      "value": "0.5",
      "unit": "%",
      "stat": "estimate",
@@ -8851,12 +8882,24 @@
     {
      "id": "R-llm-10-38",
      "kind": "effect",
-     "label": "the Totin 2025 study / Thoradram retrieval: accuracy",
+     "label": "the Totin 2025 study / Thoradram retrieval: accuracy difference",
      "value": "0.0",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       6203,
+       6206
+      ],
+      [
+       16109,
+       16223
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
     },
     {
      "id": "R-llm-10-39",
@@ -8929,7 +8972,7 @@
     {
      "id": "R-llm-10-43",
      "kind": "effect",
-     "label": "the Sitafur 2020 study / Thetran prompting: accuracy",
+     "label": "the Sitafur 2020 study / Thetran prompting: accuracy difference",
      "value": "-0.3",
      "unit": "%",
      "stat": "estimate",
@@ -9024,7 +9067,7 @@
     {
      "id": "R-llm-10-48",
      "kind": "effect",
-     "label": "the Brastom 2021 study / Kabaso prompting: accuracy",
+     "label": "the Brastom 2021 study / Kabaso prompting: accuracy difference",
      "value": "9.0",
      "unit": "%",
      "stat": "estimate",
@@ -9109,7 +9152,7 @@
     {
      "id": "R-llm-10-53",
      "kind": "effect",
-     "label": "the Dedrola 2021 study / Kabaso prompting: accuracy",
+     "label": "the Dedrola 2021 study / Kabaso prompting: accuracy difference",
      "value": "6.7",
      "unit": "%",
      "stat": "estimate",
@@ -9815,7 +9858,7 @@
     {
      "id": "R-llm-11-23",
      "kind": "effect",
-     "label": "the Bitor 2026 study / Kabaso prompting: accuracy",
+     "label": "the Bitor 2026 study / Kabaso prompting: accuracy difference",
      "value": "2.2",
      "unit": "%",
      "stat": "estimate",
@@ -9900,7 +9943,7 @@
     {
      "id": "R-llm-11-28",
      "kind": "effect",
-     "label": "the Dedrola 2021 study / Kabaso prompting: accuracy",
+     "label": "the Dedrola 2021 study / Kabaso prompting: accuracy difference",
      "value": "6.7",
      "unit": "%",
      "stat": "estimate",
@@ -9995,12 +10038,24 @@
     {
      "id": "R-llm-11-33",
      "kind": "effect",
-     "label": "the Tilutron 2020 study / Kabaso prompting: accuracy",
+     "label": "the Tilutron 2020 study / Kabaso prompting: accuracy difference",
      "value": "6.6",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       536,
+       675
+      ],
+      [
+       12815,
+       12831
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
     },
     {
      "id": "R-llm-11-34",
@@ -10073,7 +10128,7 @@
     {
      "id": "R-llm-11-38",
      "kind": "effect",
-     "label": "the Sitafur 2020 study / Kabaso prompting: accuracy",
+     "label": "the Sitafur 2020 study / Kabaso prompting: accuracy difference",
      "value": "7.6",
      "unit": "%",
      "stat": "estimate",
@@ -10158,7 +10213,7 @@
     {
      "id": "R-llm-11-43",
      "kind": "effect",
-     "label": "the Tilutron 2020 study / Thetran prompting: accuracy",
+     "label": "the Tilutron 2020 study / Thetran prompting: accuracy difference",
      "value": "0.2",
      "unit": "%",
      "stat": "estimate",
@@ -10243,7 +10298,7 @@
     {
      "id": "R-llm-11-48",
      "kind": "effect",
-     "label": "the Rokrar 2025 study / Kabaso prompting: accuracy",
+     "label": "the Rokrar 2025 study / Kabaso prompting: accuracy difference",
      "value": "3.6",
      "unit": "%",
      "stat": "estimate",
@@ -10797,12 +10852,19 @@
     {
      "id": "R-llm-12-18",
      "kind": "effect",
-     "label": "the Totin 2025 study / Thoradram retrieval: accuracy",
+     "label": "the Totin 2025 study / Thoradram retrieval: accuracy difference",
      "value": "0.0",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       13248,
+       13251
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
     },
     {
      "id": "R-llm-12-19",
@@ -10875,12 +10937,19 @@
     {
      "id": "R-llm-12-23",
      "kind": "effect",
-     "label": "the Laradrum 2022 study / Ragrer decoding: accuracy",
+     "label": "the Laradrum 2022 study / Ragrer decoding: accuracy difference",
      "value": "6.9",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       13481,
+       13484
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
     },
     {
      "id": "R-llm-12-24",
@@ -10953,12 +11022,19 @@
     {
      "id": "R-llm-12-28",
      "kind": "effect",
-     "label": "the Mopel 2025 study / Thoradram retrieval: accuracy",
+     "label": "the Mopel 2025 study / Thoradram retrieval: accuracy difference",
      "value": "0.5",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       13716,
+       13719
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
     },
     {
      "id": "R-llm-12-29",
@@ -11031,7 +11107,7 @@
     {
      "id": "R-llm-12-33",
      "kind": "effect",
-     "label": "the Mopel 2025 study / Ragrer decoding: accuracy",
+     "label": "the Mopel 2025 study / Ragrer decoding: accuracy difference",
      "value": "7.9",
      "unit": "%",
      "stat": "estimate",
@@ -11116,7 +11192,7 @@
     {
      "id": "R-llm-12-38",
      "kind": "effect",
-     "label": "the Grugofel 2025 study / Thoradram retrieval: accuracy",
+     "label": "the Grugofel 2025 study / Thoradram retrieval: accuracy difference",
      "value": "0.3",
      "unit": "%",
      "stat": "estimate",
@@ -11201,7 +11277,7 @@
     {
      "id": "R-llm-12-43",
      "kind": "effect",
-     "label": "the Higos 2026 study / Thoradram retrieval: accuracy",
+     "label": "the Higos 2026 study / Thoradram retrieval: accuracy difference",
      "value": "0.1",
      "unit": "%",
      "stat": "estimate",
@@ -11820,12 +11896,24 @@
     {
      "id": "R-llm-13-13",
      "kind": "effect",
-     "label": "the Mitra 2023 study / Thetran prompting: accuracy",
+     "label": "the Mitra 2023 study / Thetran prompting: accuracy difference",
      "value": "0.4",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       8214,
+       8217
+      ],
+      [
+       19412,
+       19551
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
     },
     {
      "id": "R-llm-13-14",
@@ -11913,7 +12001,7 @@
     {
      "id": "R-llm-13-18",
      "kind": "effect",
-     "label": "the Bramos 2024 study / Thetran prompting: accuracy",
+     "label": "the Bramos 2024 study / Thetran prompting: accuracy difference",
      "value": "4.3",
      "unit": "%",
      "stat": "estimate",
@@ -12003,12 +12091,24 @@
     {
      "id": "R-llm-13-23",
      "kind": "effect",
-     "label": "the Bramos 2024 study / Kabaso prompting: accuracy",
+     "label": "the Bramos 2024 study / Kabaso prompting: accuracy difference",
      "value": "4.8",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       8582,
+       8585
+      ],
+      [
+       13912,
+       14061
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
     },
     {
      "id": "R-llm-13-24",
@@ -12091,7 +12191,7 @@
     {
      "id": "R-llm-13-28",
      "kind": "effect",
-     "label": "the Rakes 2023 study / Thetran prompting: accuracy",
+     "label": "the Rakes 2023 study / Thetran prompting: accuracy difference",
      "value": "-0.2",
      "unit": "%",
      "stat": "estimate",
@@ -12176,12 +12276,24 @@
     {
      "id": "R-llm-13-33",
      "kind": "effect",
-     "label": "the Dedrola 2021 study / Kabaso prompting: accuracy",
+     "label": "the Dedrola 2021 study / Kabaso prompting: accuracy difference",
      "value": "6.7",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       8703,
+       8706
+      ],
+      [
+       14062,
+       14189
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
     },
     {
      "id": "R-llm-13-34",
@@ -12254,12 +12366,24 @@
     {
      "id": "R-llm-13-38",
      "kind": "effect",
-     "label": "the Brastom 2021 study / Kabaso prompting: accuracy",
+     "label": "the Brastom 2021 study / Kabaso prompting: accuracy difference",
      "value": "9.0",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       8824,
+       8827
+      ],
+      [
+       14062,
+       14189
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
     },
     {
      "id": "R-llm-13-39",
@@ -12990,7 +13114,7 @@
     {
      "id": "R-llm-15-23",
      "kind": "effect",
-     "label": "the Netras 2020 study / Ragrer decoding: accuracy",
+     "label": "the Netras 2020 study / Ragrer decoding: accuracy difference",
      "value": "9.3",
      "unit": "%",
      "stat": "estimate",
@@ -13075,7 +13199,7 @@
     {
      "id": "R-llm-15-28",
      "kind": "effect",
-     "label": "the Femem 2023 study / Ragrer decoding: accuracy",
+     "label": "the Femem 2023 study / Ragrer decoding: accuracy difference",
      "value": "6.3",
      "unit": "%",
      "stat": "estimate",
@@ -13160,7 +13284,7 @@
     {
      "id": "R-llm-15-33",
      "kind": "effect",
-     "label": "the Femem 2023 study / Gofabran decoding: accuracy",
+     "label": "the Femem 2023 study / Gofabran decoding: accuracy difference",
      "value": "0.6",
      "unit": "%",
      "stat": "estimate",
@@ -13255,12 +13379,19 @@
     {
      "id": "R-llm-15-38",
      "kind": "effect",
-     "label": "the Putrus 2022 study / Gofabran decoding: accuracy",
+     "label": "the Putrus 2022 study / Gofabran decoding: accuracy difference",
      "value": "0.2",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       15261,
+       15264
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
     },
     {
      "id": "R-llm-15-39",
@@ -13333,7 +13464,7 @@
     {
      "id": "R-llm-15-43",
      "kind": "effect",
-     "label": "the Laradrum 2022 study / Ragrer decoding: accuracy",
+     "label": "the Laradrum 2022 study / Ragrer decoding: accuracy difference",
      "value": "6.9",
      "unit": "%",
      "stat": "estimate",
@@ -13418,7 +13549,7 @@
     {
      "id": "R-llm-15-48",
      "kind": "effect",
-     "label": "the Mopel 2025 study / Ragrer decoding: accuracy",
+     "label": "the Mopel 2025 study / Ragrer decoding: accuracy difference",
      "value": "7.9",
      "unit": "%",
      "stat": "estimate",
@@ -14128,7 +14259,7 @@
     {
      "id": "R-llm-19-18",
      "kind": "effect",
-     "label": "the Fastum 2022 study / Kabaso prompting: accuracy",
+     "label": "the Fastum 2022 study / Kabaso prompting: accuracy difference",
      "value": "0.1",
      "unit": "%",
      "stat": "estimate",
@@ -14218,7 +14349,7 @@
     {
      "id": "R-llm-19-23",
      "kind": "effect",
-     "label": "the Fastum 2022 study / Gofabran decoding: accuracy",
+     "label": "the Fastum 2022 study / Gofabran decoding: accuracy difference",
      "value": "0.2",
      "unit": "%",
      "stat": "estimate",
@@ -14308,7 +14439,7 @@
     {
      "id": "R-llm-19-28",
      "kind": "effect",
-     "label": "the Logrim 2022 study / Ragrer decoding: accuracy",
+     "label": "the Logrim 2022 study / Ragrer decoding: accuracy difference",
      "value": "0.5",
      "unit": "%",
      "stat": "estimate",
@@ -14403,12 +14534,24 @@
     {
      "id": "R-llm-19-33",
      "kind": "effect",
-     "label": "the Putrus 2022 study / Gofabran decoding: accuracy",
+     "label": "the Putrus 2022 study / Gofabran decoding: accuracy difference",
      "value": "0.2",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       5846,
+       6037
+      ],
+      [
+       9207,
+       9224
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
     },
     {
      "id": "R-llm-19-34",
@@ -14496,12 +14639,19 @@
     {
      "id": "R-llm-19-38",
      "kind": "effect",
-     "label": "the Logrim 2022 study / Gofabran decoding: accuracy",
+     "label": "the Logrim 2022 study / Gofabran decoding: accuracy difference",
      "value": "0.1",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       9286,
+       9303
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
     },
     {
      "id": "R-llm-19-39",
@@ -14579,7 +14729,7 @@
     {
      "id": "R-llm-19-43",
      "kind": "effect",
-     "label": "the Fastum 2022 study / Thoradram retrieval: accuracy",
+     "label": "the Fastum 2022 study / Thoradram retrieval: accuracy difference",
      "value": "-0.1",
      "unit": "%",
      "stat": "estimate",
@@ -15009,12 +15159,24 @@
     {
      "id": "R-llm-20-11",
      "kind": "effect",
-     "label": "the Grodrokris 2021 study / Thetran prompting: accuracy",
+     "label": "the Grodrokris 2021 study / Thetran prompting: accuracy difference",
      "value": "0.0",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       8859,
+       8862
+      ],
+      [
+       11135,
+       11305
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
     },
     {
      "id": "R-llm-20-12",
@@ -15092,12 +15254,19 @@
     {
      "id": "R-llm-20-16",
      "kind": "effect",
-     "label": "the Stutohas 2023 study / Kabaso prompting: accuracy",
+     "label": "the Stutohas 2023 study / Kabaso prompting: accuracy difference",
      "value": "0.3",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       8949,
+       8952
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
     },
     {
      "id": "R-llm-20-17",
@@ -15170,12 +15339,24 @@
     {
      "id": "R-llm-20-21",
      "kind": "effect",
-     "label": "the Mitra 2023 study / Thetran prompting: accuracy",
+     "label": "the Mitra 2023 study / Thetran prompting: accuracy difference",
      "value": "0.4",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       9037,
+       9040
+      ],
+      [
+       11135,
+       11305
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
     },
     {
      "id": "R-llm-20-22",
@@ -15253,17 +15434,22 @@
     {
      "id": "R-llm-20-26",
      "kind": "effect",
-     "label": "the Stutohas 2023 study / Thetran prompting: accuracy",
+     "label": "the Stutohas 2023 study / Thetran prompting: accuracy difference",
      "value": "-0.4",
      "unit": "%",
      "stat": "estimate",
      "spans": [
+      [
+       9128,
+       9132
+      ],
       [
        11135,
        11305
       ]
      ],
      "found_by": [
+      "verifier",
       "verifier"
      ]
     },
@@ -15343,7 +15529,7 @@
     {
      "id": "R-llm-20-31",
      "kind": "effect",
-     "label": "the Grodrokris 2021 study / Kabaso prompting: accuracy",
+     "label": "the Grodrokris 2021 study / Kabaso prompting: accuracy difference",
      "value": "4.6",
      "unit": "%",
      "stat": "estimate",
@@ -15428,7 +15614,7 @@
     {
      "id": "R-llm-20-36",
      "kind": "effect",
-     "label": "the Rokrar 2025 study / Kabaso prompting: accuracy",
+     "label": "the Rokrar 2025 study / Kabaso prompting: accuracy difference",
      "value": "3.6",
      "unit": "%",
      "stat": "estimate",
@@ -16096,7 +16282,7 @@
     {
      "id": "R-llm-28-15",
      "kind": "effect",
-     "label": "the Brastom 2021 study / Thetran prompting: accuracy",
+     "label": "the Brastom 2021 study / Thetran prompting: accuracy difference",
      "value": "8.6",
      "unit": "%",
      "stat": "estimate",
@@ -16191,12 +16377,24 @@
     {
      "id": "R-llm-28-20",
      "kind": "effect",
-     "label": "the Brastom 2021 study / Kabaso prompting: accuracy",
+     "label": "the Brastom 2021 study / Kabaso prompting: accuracy difference",
      "value": "9.0",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       6635,
+       6638
+      ],
+      [
+       14573,
+       14806
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
     },
     {
      "id": "R-llm-28-21",
@@ -16279,7 +16477,7 @@
     {
      "id": "R-llm-28-25",
      "kind": "effect",
-     "label": "the Vomobral 2025 study / Kabaso prompting: accuracy",
+     "label": "the Vomobral 2025 study / Kabaso prompting: accuracy difference",
      "value": "4.8",
      "unit": "%",
      "stat": "estimate",
@@ -16364,7 +16562,7 @@
     {
      "id": "R-llm-28-30",
      "kind": "effect",
-     "label": "the Vomobral 2025 study / Thoradram retrieval: accuracy",
+     "label": "the Vomobral 2025 study / Thoradram retrieval: accuracy difference",
      "value": "9.2",
      "unit": "%",
      "stat": "estimate",
@@ -16811,7 +17009,7 @@
     {
      "id": "R-llm-31-11",
      "kind": "effect",
-     "label": "the Brustekru 2022 study / Thoradram retrieval: accuracy",
+     "label": "the Brustekru 2022 study / Thoradram retrieval: accuracy difference",
      "value": "8.5",
      "unit": "%",
      "stat": "estimate",
@@ -16911,7 +17109,7 @@
     {
      "id": "R-llm-31-16",
      "kind": "effect",
-     "label": "the Nodabril 2023 study / Thoradram retrieval: accuracy",
+     "label": "the Nodabril 2023 study / Thoradram retrieval: accuracy difference",
      "value": "4.7",
      "unit": "%",
      "stat": "estimate",
@@ -17026,7 +17224,7 @@
     {
      "id": "R-llm-31-21",
      "kind": "effect",
-     "label": "the Nodabril 2023 study / Kabaso prompting: accuracy",
+     "label": "the Nodabril 2023 study / Kabaso prompting: accuracy difference",
      "value": "6.9",
      "unit": "%",
      "stat": "estimate",
@@ -17126,7 +17324,7 @@
     {
      "id": "R-llm-31-26",
      "kind": "effect",
-     "label": "the Nodabril 2023 study / Gofabran decoding: accuracy",
+     "label": "the Nodabril 2023 study / Gofabran decoding: accuracy difference",
      "value": "-0.4",
      "unit": "%",
      "stat": "estimate",
@@ -17221,7 +17419,7 @@
     {
      "id": "R-llm-31-31",
      "kind": "effect",
-     "label": "the Brustekru 2022 study / Ragrer decoding: accuracy",
+     "label": "the Brustekru 2022 study / Ragrer decoding: accuracy difference",
      "value": "3.1",
      "unit": "%",
      "stat": "estimate",
@@ -17306,7 +17504,7 @@
     {
      "id": "R-llm-31-36",
      "kind": "effect",
-     "label": "the Nodabril 2023 study / Tedroso adapter: accuracy",
+     "label": "the Nodabril 2023 study / Tedroso adapter: accuracy difference",
      "value": "0.5",
      "unit": "%",
      "stat": "estimate",
@@ -17721,7 +17919,7 @@
     {
      "id": "R-llm-40-09",
      "kind": "effect",
-     "label": "the Grudes 2022 study / Thoradram retrieval: accuracy",
+     "label": "the Grudes 2022 study / Thoradram retrieval: accuracy difference",
      "value": "8.8",
      "unit": "%",
      "stat": "estimate",
@@ -17821,7 +18019,7 @@
     {
      "id": "R-llm-40-14",
      "kind": "effect",
-     "label": "the Grudes 2022 study / Kabaso prompting: accuracy",
+     "label": "the Grudes 2022 study / Kabaso prompting: accuracy difference",
      "value": "7.9",
      "unit": "%",
      "stat": "estimate",
@@ -17906,7 +18104,7 @@
     {
      "id": "R-llm-40-19",
      "kind": "effect",
-     "label": "the Dukinal 2025 study / Ragrer decoding: accuracy",
+     "label": "the Dukinal 2025 study / Ragrer decoding: accuracy difference",
      "value": "-1.8",
      "unit": "%",
      "stat": "estimate",
@@ -18016,12 +18214,29 @@
     {
      "id": "R-llm-40-24",
      "kind": "effect",
-     "label": "the Grudes 2022 study / Ragrer decoding: accuracy",
+     "label": "the Grudes 2022 study / Ragrer decoding: accuracy difference",
      "value": "2.7",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       480,
+       609
+      ],
+      [
+       10861,
+       10864
+      ],
+      [
+       13528,
+       13667
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier",
+      "verifier"
+     ]
     },
     {
      "id": "R-llm-40-25",
@@ -18119,7 +18334,7 @@
     {
      "id": "R-llm-40-29",
      "kind": "effect",
-     "label": "the Grudes 2022 study / Gofabran decoding: accuracy",
+     "label": "the Grudes 2022 study / Gofabran decoding: accuracy difference",
      "value": "9.0",
      "unit": "%",
      "stat": "estimate",
@@ -18204,7 +18419,7 @@
     {
      "id": "R-llm-40-34",
      "kind": "effect",
-     "label": "the Dukinal 2025 study / Gofabran decoding: accuracy",
+     "label": "the Dukinal 2025 study / Gofabran decoding: accuracy difference",
      "value": "-1.7",
      "unit": "%",
      "stat": "estimate",
@@ -18794,7 +19009,7 @@
     {
      "id": "R-llm-41-15",
      "kind": "effect",
-     "label": "the Bresa 2024 study / Mugres decoding: accuracy",
+     "label": "the Bresa 2024 study / Mugres decoding: accuracy difference",
      "value": "8.5",
      "unit": "%",
      "stat": "estimate",
@@ -18879,7 +19094,7 @@
     {
      "id": "R-llm-41-20",
      "kind": "effect",
-     "label": "the Sogor 2025 study / Peruhi adapter: accuracy",
+     "label": "the Sogor 2025 study / Peruhi adapter: accuracy difference",
      "value": "-0.4",
      "unit": "%",
      "stat": "estimate",
@@ -18969,7 +19184,7 @@
     {
      "id": "R-llm-41-25",
      "kind": "effect",
-     "label": "the Sogor 2025 study / Krekrilo prompting: accuracy",
+     "label": "the Sogor 2025 study / Krekrilo prompting: accuracy difference",
      "value": "0.2",
      "unit": "%",
      "stat": "estimate",
@@ -19074,7 +19289,7 @@
     {
      "id": "R-llm-41-30",
      "kind": "effect",
-     "label": "the Bresa 2024 study / Krekrilo prompting: accuracy",
+     "label": "the Bresa 2024 study / Krekrilo prompting: accuracy difference",
      "value": "2.5",
      "unit": "%",
      "stat": "estimate",
@@ -19535,7 +19750,7 @@
     {
      "id": "R-llm-42-09",
      "kind": "effect",
-     "label": "the Grokre 2021 study / Rothetro prompting: accuracy",
+     "label": "the Grokre 2021 study / Rothetro prompting: accuracy difference",
      "value": "2.7",
      "unit": "%",
      "stat": "estimate",
@@ -19635,7 +19850,7 @@
     {
      "id": "R-llm-42-14",
      "kind": "effect",
-     "label": "the Grokre 2021 study / Thohethi retrieval: accuracy",
+     "label": "the Grokre 2021 study / Thohethi retrieval: accuracy difference",
      "value": "4.9",
      "unit": "%",
      "stat": "estimate",
@@ -19740,7 +19955,7 @@
     {
      "id": "R-llm-42-19",
      "kind": "effect",
-     "label": "the Fatha 2023 study / Thezestel decoding: accuracy",
+     "label": "the Fatha 2023 study / Thezestel decoding: accuracy difference",
      "value": "0.1",
      "unit": "%",
      "stat": "estimate",
@@ -19830,7 +20045,7 @@
     {
      "id": "R-llm-42-24",
      "kind": "effect",
-     "label": "the Fatha 2023 study / Rothetro prompting: accuracy",
+     "label": "the Fatha 2023 study / Rothetro prompting: accuracy difference",
      "value": "-0.4",
      "unit": "%",
      "stat": "estimate",
@@ -19920,7 +20135,7 @@
     {
      "id": "R-llm-42-29",
      "kind": "effect",
-     "label": "the Fohor 2026 study / Rothetro prompting: accuracy",
+     "label": "the Fohor 2026 study / Rothetro prompting: accuracy difference",
      "value": "-0.6",
      "unit": "%",
      "stat": "estimate",
@@ -20501,11 +20716,15 @@
     {
      "id": "R-llm-43-19",
      "kind": "effect",
-     "label": "the Litros 2026 study / Trikrirol extraction: accuracy",
+     "label": "the Litros 2026 study / Trikrirol extraction: accuracy difference",
      "value": "-0.2",
      "unit": "%",
      "stat": "estimate",
      "spans": [
+      [
+       1049,
+       1150
+      ],
       [
        10569,
        10651
@@ -20520,6 +20739,7 @@
       ]
      ],
      "found_by": [
+      "verifier",
       "verifier",
       "verifier",
       "verifier"
@@ -20606,7 +20826,7 @@
     {
      "id": "R-llm-43-24",
      "kind": "effect",
-     "label": "the Thubran 2024 study / Grihafen extraction: accuracy",
+     "label": "the Thubran 2024 study / Grihafen extraction: accuracy difference",
      "value": "0.3",
      "unit": "%",
      "stat": "estimate",
@@ -20716,12 +20936,24 @@
     {
      "id": "R-llm-43-29",
      "kind": "effect",
-     "label": "the Thubran 2024 study / Trikrirol extraction: accuracy",
+     "label": "the Thubran 2024 study / Trikrirol extraction: accuracy difference",
      "value": "-0.3",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       10431,
+       10568
+      ],
+      [
+       11456,
+       11460
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
     },
     {
      "id": "R-llm-43-30",
@@ -20804,7 +21036,7 @@
     {
      "id": "R-llm-43-34",
      "kind": "effect",
-     "label": "the Vapadre 2022 study / Trikrirol extraction: accuracy",
+     "label": "the Vapadre 2022 study / Trikrirol extraction: accuracy difference",
      "value": "4.6",
      "unit": "%",
      "stat": "estimate",
@@ -25017,12 +25249,19 @@
     {
      "id": "v2-R-llm-01-11",
      "kind": "effect",
-     "label": "the Bresa 2024 study / Krekrilo prompting: accuracy",
+     "label": "the Bresa 2024 study / Krekrilo prompting: accuracy difference",
      "value": "5.0",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       10182,
+       10395
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
     },
     {
      "id": "v2-R-llm-01-12",
@@ -25095,7 +25334,7 @@
     {
      "id": "v2-R-llm-01-16",
      "kind": "effect",
-     "label": "the Sogor 2025 study / Krekrilo prompting: accuracy",
+     "label": "the Sogor 2025 study / Krekrilo prompting: accuracy difference",
      "value": "0.2",
      "unit": "%",
      "stat": "estimate",
@@ -25180,12 +25419,19 @@
     {
      "id": "v2-R-llm-01-21",
      "kind": "effect",
-     "label": "the Bresa 2024 study / Mugres decoding: accuracy",
+     "label": "the Bresa 2024 study / Mugres decoding: accuracy difference",
      "value": "4.1",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       11916,
+       11919
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
     },
     {
      "id": "v2-R-llm-01-22",
@@ -25244,12 +25490,19 @@
     {
      "id": "v2-R-llm-01-26",
      "kind": "effect",
-     "label": "the Sogor 2025 study / Peruhi adapter: accuracy",
+     "label": "the Sogor 2025 study / Peruhi adapter: accuracy difference",
      "value": "-0.6",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       11988,
+       11992
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
     },
     {
      "id": "v2-R-llm-01-27",
@@ -25619,7 +25872,7 @@
     {
      "id": "v2-R-llm-02-09",
      "kind": "effect",
-     "label": "the Grokre 2021 study / Rothetro prompting: accuracy",
+     "label": "the Grokre 2021 study / Rothetro prompting: accuracy difference",
      "value": "4.9",
      "unit": "%",
      "stat": "estimate",
@@ -25690,7 +25943,7 @@
     {
      "id": "v2-R-llm-02-14",
      "kind": "effect",
-     "label": "the Fatha 2023 study / Rothetro prompting: accuracy",
+     "label": "the Fatha 2023 study / Rothetro prompting: accuracy difference",
      "value": "-0.5",
      "unit": "%",
      "stat": "estimate",
@@ -25761,7 +26014,7 @@
     {
      "id": "v2-R-llm-02-19",
      "kind": "effect",
-     "label": "the Grokre 2021 study / Thohethi retrieval: accuracy",
+     "label": "the Grokre 2021 study / Thohethi retrieval: accuracy difference",
      "value": "7.6",
      "unit": "%",
      "stat": "estimate",
@@ -25832,12 +26085,19 @@
     {
      "id": "v2-R-llm-02-24",
      "kind": "effect",
-     "label": "the Fatha 2023 study / Thezestel decoding: accuracy",
+     "label": "the Fatha 2023 study / Thezestel decoding: accuracy difference",
      "value": "-0.1",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       8884,
+       8980
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
     },
     {
      "id": "v2-R-llm-02-25",
@@ -25896,12 +26156,19 @@
     {
      "id": "v2-R-llm-02-29",
      "kind": "effect",
-     "label": "the Fohor 2026 study / Rothetro prompting: accuracy",
+     "label": "the Fohor 2026 study / Rothetro prompting: accuracy difference",
      "value": "-0.1",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       8981,
+       9077
+      ]
+     ],
+     "found_by": [
+      "verifier"
+     ]
     },
     {
      "id": "v2-R-llm-02-30",
@@ -26383,7 +26650,7 @@
     {
      "id": "v2-R-llm-04-11",
      "kind": "effect",
-     "label": "the Thubran 2024 study / Trikrirol extraction: accuracy",
+     "label": "the Thubran 2024 study / Trikrirol extraction: accuracy difference",
      "value": "0.3",
      "unit": "%",
      "stat": "estimate",
@@ -26468,7 +26735,7 @@
     {
      "id": "v2-R-llm-04-16",
      "kind": "effect",
-     "label": "the Litros 2026 study / Trikrirol extraction: accuracy",
+     "label": "the Litros 2026 study / Trikrirol extraction: accuracy difference",
      "value": "0.4",
      "unit": "%",
      "stat": "estimate",
@@ -26553,7 +26820,7 @@
     {
      "id": "v2-R-llm-04-21",
      "kind": "effect",
-     "label": "the Vapadre 2022 study / Trikrirol extraction: accuracy",
+     "label": "the Vapadre 2022 study / Trikrirol extraction: accuracy difference",
      "value": "8.2",
      "unit": "%",
      "stat": "estimate",
@@ -26638,7 +26905,7 @@
     {
      "id": "v2-R-llm-04-26",
      "kind": "effect",
-     "label": "the Thubran 2024 study / Grihafen extraction: accuracy",
+     "label": "the Thubran 2024 study / Grihafen extraction: accuracy difference",
      "value": "-0.1",
      "unit": "%",
      "stat": "estimate",
@@ -27114,7 +27381,7 @@
     {
      "id": "v3-R-llm-01-12",
      "kind": "effect",
-     "label": "the Fesam 2025 study / Tustu decoding: accuracy",
+     "label": "the Fesam 2025 study / Tustu decoding: accuracy difference",
      "value": "-2.7",
      "unit": "%",
      "stat": "estimate",
@@ -27199,7 +27466,7 @@
     {
      "id": "v3-R-llm-01-17",
      "kind": "effect",
-     "label": "the Brodin 2024 study / Tustu decoding: accuracy",
+     "label": "the Brodin 2024 study / Tustu decoding: accuracy difference",
      "value": "9.1",
      "unit": "%",
      "stat": "estimate",
@@ -27284,7 +27551,7 @@
     {
      "id": "v3-R-llm-01-22",
      "kind": "effect",
-     "label": "the Fesam 2025 study / Stako prompting: accuracy",
+     "label": "the Fesam 2025 study / Stako prompting: accuracy difference",
      "value": "0.6",
      "unit": "%",
      "stat": "estimate",
@@ -27369,7 +27636,7 @@
     {
      "id": "v3-R-llm-01-27",
      "kind": "effect",
-     "label": "the Brabebrol 2022 study / Tustu decoding: accuracy",
+     "label": "the Brabebrol 2022 study / Tustu decoding: accuracy difference",
      "value": "3.1",
      "unit": "%",
      "stat": "estimate",
@@ -27454,7 +27721,7 @@
     {
      "id": "v3-R-llm-01-32",
      "kind": "effect",
-     "label": "the Brodin 2024 study / Stako prompting: accuracy",
+     "label": "the Brodin 2024 study / Stako prompting: accuracy difference",
      "value": "5.7",
      "unit": "%",
      "stat": "estimate",
@@ -27539,7 +27806,7 @@
     {
      "id": "v3-R-llm-01-37",
      "kind": "effect",
-     "label": "the Brodin 2024 study / Grugrom adapter: accuracy",
+     "label": "the Brodin 2024 study / Grugrom adapter: accuracy difference",
      "value": "2.5",
      "unit": "%",
      "stat": "estimate",
@@ -28255,7 +28522,7 @@
     {
      "id": "v3-R-llm-02-23",
      "kind": "effect",
-     "label": "the Neden 2023 study / Brugretol retrieval: accuracy",
+     "label": "the Neden 2023 study / Brugretol retrieval: accuracy difference",
      "value": "2.5",
      "unit": "%",
      "stat": "estimate",
@@ -28326,7 +28593,7 @@
     {
      "id": "v3-R-llm-02-28",
      "kind": "effect",
-     "label": "the Stebroko 2024 study / Brugretol retrieval: accuracy",
+     "label": "the Stebroko 2024 study / Brugretol retrieval: accuracy difference",
      "value": "8.2",
      "unit": "%",
      "stat": "estimate",
@@ -28397,12 +28664,24 @@
     {
      "id": "v3-R-llm-02-33",
      "kind": "effect",
-     "label": "the Thevasor 2021 study / Fehola prompting: accuracy",
+     "label": "the Thevasor 2021 study / Fehola prompting: accuracy difference",
      "value": "0.4",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       13303,
+       13306
+      ],
+      [
+       14380,
+       14509
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
     },
     {
      "id": "v3-R-llm-02-34",
@@ -28461,12 +28740,24 @@
     {
      "id": "v3-R-llm-02-38",
      "kind": "effect",
-     "label": "the Rotes 2022 study / Fehola prompting: accuracy",
+     "label": "the Rotes 2022 study / Fehola prompting: accuracy difference",
      "value": "-0.5",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       13378,
+       13382
+      ],
+      [
+       14380,
+       14509
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
     },
     {
      "id": "v3-R-llm-02-39",
@@ -28525,12 +28816,24 @@
     {
      "id": "v3-R-llm-02-43",
      "kind": "effect",
-     "label": "the Neden 2023 study / Fehola prompting: accuracy",
+     "label": "the Neden 2023 study / Fehola prompting: accuracy difference",
      "value": "3.1",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       13454,
+       13457
+      ],
+      [
+       14510,
+       14588
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier"
+     ]
     },
     {
      "id": "v3-R-llm-02-44",
@@ -29225,12 +29528,29 @@
     {
      "id": "v3-R-llm-03-18",
      "kind": "effect",
-     "label": "the Krasti 2022 study / Movis vubiren: accuracy",
+     "label": "the Krasti 2022 study / Movis vubiren: accuracy difference",
      "value": "2.0",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       8179,
+       8195
+      ],
+      [
+       8874,
+       9019
+      ],
+      [
+       10643,
+       10776
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier",
+      "verifier"
+     ]
     },
     {
      "id": "v3-R-llm-03-19",
@@ -29313,12 +29633,29 @@
     {
      "id": "v3-R-llm-03-23",
      "kind": "effect",
-     "label": "the Krasti 2022 study / Rohir grikrapon: accuracy",
+     "label": "the Krasti 2022 study / Rohir grikrapon: accuracy difference",
      "value": "5.0",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       674,
+       829
+      ],
+      [
+       8407,
+       8423
+      ],
+      [
+       11219,
+       11359
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier",
+      "verifier"
+     ]
     },
     {
      "id": "v3-R-llm-03-24",
@@ -29401,12 +29738,29 @@
     {
      "id": "v3-R-llm-03-28",
      "kind": "effect",
-     "label": "the Stuhas 2023 study / Sostathas ranking: accuracy",
+     "label": "the Stuhas 2023 study / Sostathas ranking: accuracy difference",
      "value": "0.3",
      "unit": "%",
      "stat": "estimate",
-     "spans": [],
-     "found_by": []
+     "spans": [
+      [
+       8486,
+       8503
+      ],
+      [
+       10126,
+       10332
+      ],
+      [
+       11489,
+       11690
+      ]
+     ],
+     "found_by": [
+      "verifier",
+      "verifier",
+      "verifier"
+     ]
     },
     {
      "id": "v3-R-llm-03-29",
@@ -29489,7 +29843,7 @@
     {
      "id": "v3-R-llm-03-33",
      "kind": "effect",
-     "label": "the Sedrin 2021 study / Movis vubiren: accuracy",
+     "label": "the Sedrin 2021 study / Movis vubiren: accuracy difference",
      "value": "6.0",
      "unit": "%",
      "stat": "estimate",
@@ -29594,7 +29948,7 @@
     {
      "id": "v3-R-llm-03-38",
      "kind": "effect",
-     "label": "the Stuhas 2023 study / Movis vubiren: accuracy",
+     "label": "the Stuhas 2023 study / Movis vubiren: accuracy difference",
      "value": "0.3",
      "unit": "%",
      "stat": "estimate",
@@ -29775,8 +30129,8 @@
    "same_model_as_a_writer": true,
    "papers_with_numbers": 26,
    "papers_same_model": 20,
-   "verifier_spans_same_model": 428,
-   "verifier_spans_other_model": 121,
+   "verifier_spans_same_model": 449,
+   "verifier_spans_other_model": 132,
    "note": "the verifier (claude-haiku-5-5) is the same model as the writer of papers_same_model papers; it may favour its own wording. See controls_by_writer: a 'yes' on a wrong value means it just agrees"
   }
  }

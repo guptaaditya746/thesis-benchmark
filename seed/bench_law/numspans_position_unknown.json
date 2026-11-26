@@ -1,0 +1,121 @@
+{
+ "source": "numspans_lost.py from numspans.json no_span",
+ "domain": "bench_law",
+ "no_span": 3,
+ "missing_value_not_in_paper": [],
+ "position_unknown": {
+  "count": 3,
+  "by_reason": {
+   "same value as another fact, verifier said no": 3
+  },
+  "by_kind": {
+   "attr": 3
+  },
+  "ids": [
+   "R-law-35-14",
+   "R-law-35-19",
+   "R-law-44-27"
+  ],
+  "note": "number facts with no span whose value is in the paper: the code rules and the verifier could not prove which place is theirs. Fact recall leaves them out of the denominator (numspans_lost.fact_recall); they are not counted as left out by the writer."
+ },
+ "fact_recall": {
+  "planted": 713,
+  "placed": 676,
+  "position_unknown": 3,
+  "missing": 34,
+  "recall": 0.952,
+  "ci95": [
+   0.934,
+   0.966
+  ],
+  "by_kind": {
+   "attr": {
+    "planted": 389,
+    "placed": 386,
+    "position_unknown": 3,
+    "missing": 0,
+    "recall": 1.0,
+    "ci95": [
+     0.99,
+     1.0
+    ]
+   },
+   "claim": {
+    "planted": 161,
+    "placed": 144,
+    "position_unknown": 0,
+    "missing": 17,
+    "recall": 0.894,
+    "ci95": [
+     0.837,
+     0.933
+    ]
+   },
+   "decoy": {
+    "planted": 163,
+    "placed": 146,
+    "position_unknown": 0,
+    "missing": 17,
+    "recall": 0.896,
+    "ci95": [
+     0.839,
+     0.934
+    ]
+   }
+  },
+  "rule": "recall = placed / (planted - position unknown); position unknown = number facts whose value is in the paper but whose place could not be proven (numspans_lost)"
+ },
+ "facts": [
+  {
+   "id": "R-law-35-14",
+   "paper": "LAW-35",
+   "kind": "attr",
+   "value": "3",
+   "status": "position unknown",
+   "reason": "same value as another fact, verifier said no",
+   "verifier_no_on": [
+    "stat",
+    "subject",
+    "value"
+   ],
+   "notes": [
+    "rule 4: same value as R-law-35-21, R-law-35-29 -> verifier",
+    "place 193: verifier no on ['subject', 'stat', 'value']"
+   ]
+  },
+  {
+   "id": "R-law-35-19",
+   "paper": "LAW-35",
+   "kind": "attr",
+   "value": "7",
+   "status": "position unknown",
+   "reason": "same value as another fact, verifier said no",
+   "verifier_no_on": [
+    "stat",
+    "subject"
+   ],
+   "notes": [
+    "rule 4: same value as R-law-35-01, R-law-35-06, R-law-35-23 -> verifier",
+    "place 89: verifier no on ['subject', 'stat']",
+    "place 193: verifier no on ['subject']"
+   ]
+  },
+  {
+   "id": "R-law-44-27",
+   "paper": "LAW-44",
+   "kind": "attr",
+   "value": "3",
+   "status": "position unknown",
+   "reason": "same value as another fact, verifier said no",
+   "verifier_no_on": [
+    "stat",
+    "subject",
+    "value"
+   ],
+   "notes": [
+    "rule 4: same value as R-law-44-03, R-law-44-13, R-law-44-22 -> verifier",
+    "place 124: verifier no on ['subject', 'stat', 'value']"
+   ]
+  }
+ ]
+}
