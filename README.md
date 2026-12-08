@@ -12,7 +12,7 @@ questions and gold by `evqa seed pfbench <domain>`.
 
 | Path | What |
 |---|---|
-| `seed/` | the truth: `schema/` (OWL glue + SHACL shapes), frozen `vocab/` subsets, `examples/`, and one folder per domain (`seed.ttl`, `paperfactory.json`, writing briefs, gold). The QA system never opens it. |
+| `seed/` | the truth: one folder per domain (today `webis`: fact table, world, gold, questions, writing records). The QA system never opens it. (The old OWL/SHACL `schema/`, `vocab/` and `examples/` were removed on 8 Dec 2026; see git history.) |
 | `dataset/<domain>/<paper>/paper.md` | the written papers: the only files the QA system may read |
 | `style/` | real papers used as style references |
 | `reviews/` | human review records (`*.jsonl`) |

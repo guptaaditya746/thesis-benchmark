@@ -1,0 +1,2183 @@
+{
+ "format": "paperfactory.world/1",
+ "dataset": "webis-plan",
+ "seed": 7,
+ "schema": {
+  "kinds": {
+   "paper": {
+    "year": {
+     "type": "year"
+    },
+    "venue": {
+     "type": "text"
+    }
+   },
+   "study": {
+    "year": {
+     "type": "year"
+    },
+    "paper": {
+     "type": "ref",
+     "ref": "paper"
+    },
+    "runs": {
+     "type": "count",
+     "range": [
+      1,
+      100
+     ]
+    }
+   },
+   "method": {},
+   "baseline": {},
+   "dataset": {},
+   "encoder": {},
+   "test": {},
+   "condition": {},
+   "run": {},
+   "measure": {
+    "better": {
+     "type": "choice",
+     "choices": [
+      "lower",
+      "higher"
+     ]
+    }
+   }
+  },
+  "result_about": [
+   "method",
+   "baseline",
+   "condition",
+   "run"
+  ],
+  "measure_kind": "measure"
+ },
+ "entities": {
+  "argsift_2026": {
+   "id": "argsift_2026",
+   "kind": "dataset",
+   "name": "ArgSift-2026",
+   "aliases": [],
+   "fields": {},
+   "new": true,
+   "origin": "synthetic"
+  },
+  "argsift_organiser_baseline": {
+   "id": "argsift_organiser_baseline",
+   "kind": "baseline",
+   "name": "ArgSift organiser baseline",
+   "aliases": [],
+   "fields": {},
+   "new": true,
+   "origin": "synthetic"
+  },
+  "ashlarrank": {
+   "id": "ashlarrank",
+   "kind": "method",
+   "name": "AshlarRank",
+   "aliases": [],
+   "fields": {},
+   "new": true,
+   "origin": "synthetic"
+  },
+  "bm25": {
+   "id": "bm25",
+   "kind": "baseline",
+   "name": "BM25",
+   "aliases": [],
+   "fields": {},
+   "new": false,
+   "origin": "webis"
+  },
+  "clausefind_task": {
+   "id": "clausefind_task",
+   "kind": "dataset",
+   "name": "ClauseFind task",
+   "aliases": [],
+   "fields": {},
+   "new": true,
+   "origin": "synthetic"
+  },
+  "fenwicknews": {
+   "id": "fenwicknews",
+   "kind": "dataset",
+   "name": "FenwickNews",
+   "aliases": [],
+   "fields": {},
+   "new": true,
+   "origin": "synthetic"
+  },
+  "forget5": {
+   "id": "forget5",
+   "kind": "baseline",
+   "name": "ForgeT5",
+   "aliases": [],
+   "fields": {},
+   "new": true,
+   "origin": "synthetic"
+  },
+  "harborqa": {
+   "id": "harborqa",
+   "kind": "dataset",
+   "name": "HarborQA",
+   "aliases": [],
+   "fields": {},
+   "new": true,
+   "origin": "synthetic"
+  },
+  "lanterndense": {
+   "id": "lanterndense",
+   "kind": "baseline",
+   "name": "LanternDense",
+   "aliases": [
+    "LD"
+   ],
+   "fields": {},
+   "new": true,
+   "origin": "synthetic"
+  },
+  "marlow_bestrun_1": {
+   "id": "marlow_bestrun_1",
+   "kind": "run",
+   "name": "marlow-bestrun-1",
+   "aliases": [],
+   "fields": {
+    "team": "tidewater_search_lab"
+   },
+   "new": true,
+   "origin": "synthetic"
+  },
+  "marlow_lab": {
+   "id": "marlow_lab",
+   "kind": "team",
+   "name": "Marlow Lab",
+   "aliases": [],
+   "fields": {},
+   "new": true,
+   "origin": "synthetic"
+  },
+  "marlow_run1": {
+   "id": "marlow_run1",
+   "kind": "run",
+   "name": "Marlow-run1",
+   "aliases": [],
+   "fields": {
+    "team": "marlow_lab"
+   },
+   "new": true,
+   "origin": "synthetic"
+  },
+  "marlow_run2": {
+   "id": "marlow_run2",
+   "kind": "run",
+   "name": "Marlow-run2",
+   "aliases": [],
+   "fields": {
+    "team": "marlow_lab"
+   },
+   "new": true,
+   "origin": "synthetic"
+  },
+  "mrr_at_10": {
+   "id": "mrr_at_10",
+   "kind": "measure",
+   "name": "MRR@10",
+   "aliases": [],
+   "fields": {
+    "higher_is_better": true,
+    "better": "higher"
+   },
+   "new": false,
+   "origin": "webis"
+  },
+  "ndcg_at_10": {
+   "id": "ndcg_at_10",
+   "kind": "measure",
+   "name": "nDCG@10",
+   "aliases": [],
+   "fields": {
+    "higher_is_better": true,
+    "better": "higher"
+   },
+   "new": false,
+   "origin": "webis"
+  },
+  "p_at_10": {
+   "id": "p_at_10",
+   "kind": "measure",
+   "name": "P@10",
+   "aliases": [],
+   "fields": {
+    "higher_is_better": true,
+    "better": "higher"
+   },
+   "new": false,
+   "origin": "webis"
+  },
+  "paired_t_test": {
+   "id": "paired_t_test",
+   "kind": "test",
+   "name": "paired t-test",
+   "aliases": [],
+   "fields": {},
+   "new": false,
+   "origin": "webis"
+  },
+  "quilldense": {
+   "id": "quilldense",
+   "kind": "method",
+   "name": "QuillDense",
+   "aliases": [
+    "QD"
+   ],
+   "fields": {},
+   "new": true,
+   "origin": "synthetic"
+  },
+  "quillrank": {
+   "id": "quillrank",
+   "kind": "method",
+   "name": "QuillRank",
+   "aliases": [
+    "QR"
+   ],
+   "fields": {},
+   "new": true,
+   "origin": "synthetic"
+  },
+  "sablerank": {
+   "id": "sablerank",
+   "kind": "method",
+   "name": "SableRank",
+   "aliases": [
+    "SR"
+   ],
+   "fields": {},
+   "new": true,
+   "origin": "synthetic"
+  },
+  "success_rate": {
+   "id": "success_rate",
+   "kind": "measure",
+   "name": "success rate",
+   "aliases": [],
+   "fields": {
+    "higher_is_better": true,
+    "better": "higher"
+   },
+   "new": false,
+   "origin": "builtin"
+  },
+  "sus": {
+   "id": "sus",
+   "kind": "measure",
+   "name": "SUS",
+   "aliases": [],
+   "fields": {
+    "higher_is_better": true,
+    "better": "higher"
+   },
+   "new": false,
+   "origin": "builtin"
+  },
+  "task_time": {
+   "id": "task_time",
+   "kind": "measure",
+   "name": "task time",
+   "aliases": [],
+   "fields": {
+    "higher_is_better": false,
+    "better": "lower"
+   },
+   "new": false,
+   "origin": "builtin"
+  },
+  "tessera": {
+   "id": "tessera",
+   "kind": "condition",
+   "name": "Tessera",
+   "aliases": [
+    "the Tessera interface"
+   ],
+   "fields": {},
+   "new": true,
+   "origin": "synthetic"
+  },
+  "tidewater_search_lab": {
+   "id": "tidewater_search_lab",
+   "kind": "team",
+   "name": "Tidewater Search Lab",
+   "aliases": [],
+   "fields": {},
+   "new": true,
+   "origin": "synthetic"
+  },
+  "wikipedia": {
+   "id": "wikipedia",
+   "kind": "dataset",
+   "name": "Wikipedia",
+   "aliases": [],
+   "fields": {},
+   "new": false,
+   "origin": "webis"
+  }
+ },
+ "papers": {
+  "P1": {
+   "id": "P1",
+   "title": "QuillRank: A Data-Efficient Ranking Model for Question Answering Retrieval",
+   "authors": [
+    "Clara Thielke",
+    "Jonas Ebersold",
+    "Tobias Quast"
+   ],
+   "year": 2025,
+   "venue": "SIGIR",
+   "studies": [
+    "S1"
+   ],
+   "cites": [],
+   "questions": [
+    "p04",
+    "p05"
+   ]
+  },
+  "P2": {
+   "id": "P2",
+   "title": "SableRank: Learning to Rank Passages with Less Supervision",
+   "authors": [
+    "Anouk Arndtsen",
+    "Tobias Quast",
+    "Ines Mernau"
+   ],
+   "year": 2025,
+   "venue": "SIGIR",
+   "studies": [
+    "S2"
+   ],
+   "cites": [],
+   "questions": [
+    "p06"
+   ]
+  },
+  "P3": {
+   "id": "P3",
+   "title": "Effective Neural Re-Ranking for Passage Retrieval",
+   "authors": [
+    "Lena Pohlmeyer",
+    "Konrad Ebersold",
+    "Tobias Quast"
+   ],
+   "year": 2025,
+   "venue": "SIGIR",
+   "studies": [
+    "S3"
+   ],
+   "cites": [],
+   "questions": []
+  },
+  "P4": {
+   "id": "P4",
+   "title": "Effective Neural Re-Ranking for Passage Retrieval",
+   "authors": [
+    "Ilka Ravensted",
+    "Greta Thielke",
+    "Niklas Ebersold"
+   ],
+   "year": 2025,
+   "venue": "SIGIR",
+   "studies": [
+    "S4"
+   ],
+   "cites": [],
+   "questions": []
+  },
+  "P5": {
+   "id": "P5",
+   "title": "Learning to Rank Passages with Less Supervision",
+   "authors": [
+    "Ilka Steinfurt",
+    "Jonas Ebersold",
+    "Anouk Brandauer"
+   ],
+   "year": 2025,
+   "venue": "SIGIR",
+   "studies": [
+    "S5"
+   ],
+   "cites": [],
+   "questions": []
+  },
+  "P6": {
+   "id": "P6",
+   "title": "A Data-Efficient Ranking Model for Question Answering Retrieval",
+   "authors": [
+    "Malte Quast",
+    "Clara Kessling",
+    "Ruben Wolkert"
+   ],
+   "year": 2025,
+   "venue": "SIGIR",
+   "studies": [
+    "S6"
+   ],
+   "cites": [],
+   "questions": []
+  },
+  "P7": {
+   "id": "P7",
+   "title": "Learning to Rank Passages with Less Supervision",
+   "authors": [
+    "Ines Vellmar",
+    "Lena Arndtsen",
+    "Ruben Ravensted"
+   ],
+   "year": 2025,
+   "venue": "SIGIR",
+   "studies": [
+    "S7"
+   ],
+   "cites": [],
+   "questions": []
+  },
+  "P8": {
+   "id": "P8",
+   "title": "Learning to Rank Passages with Less Supervision",
+   "authors": [
+    "Henrik Haldmann",
+    "Jonas Ostrander",
+    "Anouk Arndtsen"
+   ],
+   "year": 2025,
+   "venue": "SIGIR",
+   "studies": [
+    "S8"
+   ],
+   "cites": [],
+   "questions": []
+  },
+  "P9": {
+   "id": "P9",
+   "title": "A Data-Efficient Ranking Model for Question Answering Retrieval",
+   "authors": [
+    "Jonas Arndtsen",
+    "Ilka Quast",
+    "Niklas Ostrander"
+   ],
+   "year": 2025,
+   "venue": "SIGIR",
+   "studies": [
+    "S9"
+   ],
+   "cites": [],
+   "questions": []
+  },
+  "P10": {
+   "id": "P10",
+   "title": "Effective Neural Re-Ranking for Passage Retrieval",
+   "authors": [
+    "Felix Pohlmeyer",
+    "Ruben Ostrander",
+    "Ines Haldmann"
+   ],
+   "year": 2025,
+   "venue": "SIGIR",
+   "studies": [
+    "S10"
+   ],
+   "cites": [],
+   "questions": []
+  },
+  "P11": {
+   "id": "P11",
+   "title": "Building a Reusable Test Collection",
+   "authors": [
+    "Ines Arndtsen",
+    "Mira Vellmar",
+    "Lena Ostrander"
+   ],
+   "year": 2025,
+   "venue": "SIGIR (resource track)",
+   "studies": [
+    "S11"
+   ],
+   "cites": [],
+   "questions": [
+    "p06"
+   ]
+  },
+  "P12": {
+   "id": "P12",
+   "title": "A New Test Collection for Passage Retrieval",
+   "authors": [
+    "Sanna Steinfurt",
+    "Ruben Pohlmeyer",
+    "Felix Brandauer"
+   ],
+   "year": 2025,
+   "venue": "SIGIR (resource track)",
+   "studies": [
+    "S12"
+   ],
+   "cites": [],
+   "questions": [
+    "p10"
+   ]
+  },
+  "P13": {
+   "id": "P13",
+   "title": "A New Test Collection for Passage Retrieval",
+   "authors": [
+    "Henrik Mernau",
+    "Lena Ravensted",
+    "Ruben Ebersold"
+   ],
+   "year": 2025,
+   "venue": "SIGIR (resource track)",
+   "studies": [
+    "S13"
+   ],
+   "cites": [],
+   "questions": []
+  },
+  "P14": {
+   "id": "P14",
+   "title": "A New Test Collection for Passage Retrieval",
+   "authors": [
+    "Malte Mernau",
+    "Ilka Brandauer",
+    "Niklas Ravensted"
+   ],
+   "year": 2025,
+   "venue": "SIGIR (resource track)",
+   "studies": [
+    "S14"
+   ],
+   "cites": [],
+   "questions": []
+  },
+  "P15": {
+   "id": "P15",
+   "title": "Comparing Retrieval Systems Across Collections: Defaults Matter",
+   "authors": [
+    "Mira Kessling",
+    "Malte Haldmann",
+    "Felix Arndtsen"
+   ],
+   "year": 2024,
+   "venue": "ECIR",
+   "studies": [
+    "S15"
+   ],
+   "cites": [],
+   "questions": [
+    "p03",
+    "p06",
+    "p07"
+   ]
+  },
+  "P16": {
+   "id": "P16",
+   "title": "How Robust Are Retrieval Models? A Reproducible Comparison",
+   "authors": [
+    "Felix Fahrnau",
+    "Mira Brandauer",
+    "Malte Vellmar"
+   ],
+   "year": 2025,
+   "venue": "ECIR",
+   "studies": [
+    "S16"
+   ],
+   "cites": [
+    "P15"
+   ],
+   "questions": [
+    "p04",
+    "p07"
+   ]
+  },
+  "P17": {
+   "id": "P17",
+   "title": "Do Users Benefit? A User Study of Search Interfaces",
+   "authors": [
+    "Anouk Brandauer",
+    "Felix Thielke",
+    "Sanna Ebersold"
+   ],
+   "year": 2025,
+   "venue": "CHIIR",
+   "studies": [
+    "S17"
+   ],
+   "cites": [],
+   "questions": [
+    "p02"
+   ]
+  },
+  "P18": {
+   "id": "P18",
+   "title": "A Controlled User Study of Result Presentation",
+   "authors": [
+    "Sanna Steinfurt",
+    "Mira Lindqvist",
+    "Ilka Quast"
+   ],
+   "year": 2025,
+   "venue": "CHIIR",
+   "studies": [
+    "S18"
+   ],
+   "cites": [],
+   "questions": [
+    "p08"
+   ]
+  },
+  "P19": {
+   "id": "P19",
+   "title": "Team Marlow Lab at the ArgSift-2026 Shared Task: Re-Ranking Runs with Neural Models",
+   "authors": [
+    "Felix Arndtsen",
+    "Jonas Thielke",
+    "Ruben Lindqvist"
+   ],
+   "year": 2025,
+   "venue": "CLEF Working Notes",
+   "studies": [
+    "S19"
+   ],
+   "cites": [],
+   "questions": [
+    "p01"
+   ]
+  },
+  "P20": {
+   "id": "P20",
+   "title": "Team Tidewater Search Lab at the ArgSift-2026 Shared Task: Our Submitted Runs and What We Learned",
+   "authors": [
+    "Malte Kessling",
+    "Ilka Haldmann",
+    "Tobias Lindqvist"
+   ],
+   "year": 2025,
+   "venue": "CLEF Working Notes",
+   "studies": [
+    "S20"
+   ],
+   "cites": [],
+   "questions": [
+    "p09"
+   ]
+  }
+ },
+ "studies": {
+  "S1": {
+   "id": "S1",
+   "paper": "P1",
+   "year": 2025,
+   "runs": 5,
+   "question": null
+  },
+  "S2": {
+   "id": "S2",
+   "paper": "P2",
+   "year": 2025,
+   "runs": 5,
+   "question": null
+  },
+  "S3": {
+   "id": "S3",
+   "paper": "P3",
+   "year": 2025,
+   "runs": 5,
+   "question": null
+  },
+  "S4": {
+   "id": "S4",
+   "paper": "P4",
+   "year": 2025,
+   "runs": 5,
+   "question": null
+  },
+  "S5": {
+   "id": "S5",
+   "paper": "P5",
+   "year": 2025,
+   "runs": 5,
+   "question": null
+  },
+  "S6": {
+   "id": "S6",
+   "paper": "P6",
+   "year": 2025,
+   "runs": 5,
+   "question": null
+  },
+  "S7": {
+   "id": "S7",
+   "paper": "P7",
+   "year": 2025,
+   "runs": 5,
+   "question": null
+  },
+  "S8": {
+   "id": "S8",
+   "paper": "P8",
+   "year": 2025,
+   "runs": 5,
+   "question": null
+  },
+  "S9": {
+   "id": "S9",
+   "paper": "P9",
+   "year": 2025,
+   "runs": 5,
+   "question": null
+  },
+  "S10": {
+   "id": "S10",
+   "paper": "P10",
+   "year": 2025,
+   "runs": 5,
+   "question": null
+  },
+  "S11": {
+   "id": "S11",
+   "paper": "P11",
+   "year": 2025,
+   "runs": 1,
+   "question": null
+  },
+  "S12": {
+   "id": "S12",
+   "paper": "P12",
+   "year": 2025,
+   "runs": 1,
+   "question": null
+  },
+  "S13": {
+   "id": "S13",
+   "paper": "P13",
+   "year": 2025,
+   "runs": 1,
+   "question": null
+  },
+  "S14": {
+   "id": "S14",
+   "paper": "P14",
+   "year": 2025,
+   "runs": 1,
+   "question": null
+  },
+  "S15": {
+   "id": "S15",
+   "paper": "P15",
+   "year": 2024,
+   "runs": 1,
+   "question": null
+  },
+  "S16": {
+   "id": "S16",
+   "paper": "P16",
+   "year": 2025,
+   "runs": 1,
+   "question": null
+  },
+  "S17": {
+   "id": "S17",
+   "paper": "P17",
+   "year": 2025,
+   "runs": 1,
+   "question": null
+  },
+  "S18": {
+   "id": "S18",
+   "paper": "P18",
+   "year": 2025,
+   "runs": 1,
+   "question": null
+  },
+  "S19": {
+   "id": "S19",
+   "paper": "P19",
+   "year": 2025,
+   "runs": 1,
+   "question": null
+  },
+  "S20": {
+   "id": "S20",
+   "paper": "P20",
+   "year": 2025,
+   "runs": 1,
+   "question": null
+  }
+ },
+ "facts": [
+  {
+   "id": "N1",
+   "kind": "count",
+   "role": "evidence",
+   "questions": [
+    "p01"
+   ],
+   "group": "campaign",
+   "paper": "P19",
+   "of": "marlow_run1",
+   "field": "rank",
+   "setting": {},
+   "value": 5,
+   "unit": "",
+   "decimals": 0,
+   "origin": "synthetic",
+   "difficulty": "D1",
+   "basis": {
+    "result": "R1",
+    "teams": 27,
+    "others": [
+     0.526,
+     0.587,
+     0.493,
+     0.479,
+     0.469,
+     0.57,
+     0.39,
+     0.34,
+     0.496,
+     0.374,
+     0.321,
+     0.51,
+     0.338,
+     0.477,
+     0.466,
+     0.344,
+     0.63,
+     0.554,
+     0.562,
+     0.428,
+     0.352,
+     0.449,
+     0.628,
+     0.535,
+     0.425,
+     0.484
+    ]
+   }
+  },
+  {
+   "id": "N2",
+   "kind": "count",
+   "role": "distractor",
+   "questions": [],
+   "group": "campaign",
+   "paper": "P19",
+   "of": "marlow_run2",
+   "field": "rank",
+   "setting": {},
+   "value": 9,
+   "unit": "",
+   "decimals": 0,
+   "origin": "synthetic",
+   "near_miss_of": "p01",
+   "differs_in": [
+    "about"
+   ],
+   "basis": {
+    "result": "R2",
+    "teams": 27,
+    "others": [
+     0.535,
+     0.367,
+     0.643,
+     0.595,
+     0.359,
+     0.49,
+     0.5,
+     0.596,
+     0.5,
+     0.578,
+     0.361,
+     0.31,
+     0.584,
+     0.378,
+     0.557,
+     0.401,
+     0.572,
+     0.412,
+     0.541,
+     0.527,
+     0.373,
+     0.631,
+     0.64,
+     0.536,
+     0.312,
+     0.312
+    ]
+   }
+  },
+  {
+   "id": "N3",
+   "kind": "count",
+   "role": "distractor",
+   "questions": [],
+   "group": "campaign",
+   "paper": "P19",
+   "of": "bm25",
+   "field": "rank",
+   "setting": {},
+   "value": 23,
+   "unit": "",
+   "decimals": 0,
+   "origin": "synthetic",
+   "near_miss_of": "p01",
+   "differs_in": [
+    "about"
+   ],
+   "basis": {
+    "result": "R3",
+    "teams": 27,
+    "others": [
+     0.498,
+     0.583,
+     0.552,
+     0.401,
+     0.519,
+     0.412,
+     0.33,
+     0.57,
+     0.521,
+     0.31,
+     0.418,
+     0.508,
+     0.309,
+     0.611,
+     0.637,
+     0.604,
+     0.538,
+     0.355,
+     0.569,
+     0.416,
+     0.306,
+     0.563,
+     0.407,
+     0.472,
+     0.386,
+     0.423
+    ]
+   }
+  },
+  {
+   "id": "R1",
+   "kind": "result",
+   "role": "distractor",
+   "questions": [],
+   "study": "S19",
+   "about": {
+    "run": "marlow_run1"
+   },
+   "dataset": "argsift_2026",
+   "measure": "ndcg_at_10",
+   "value": 0.566,
+   "spread": 0,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {},
+   "origin": "synthetic",
+   "near_miss_of": "p01",
+   "differs_in": [
+    "measure"
+   ]
+  },
+  {
+   "id": "R2",
+   "kind": "result",
+   "role": "distractor",
+   "questions": [],
+   "study": "S19",
+   "about": {
+    "run": "marlow_run2"
+   },
+   "dataset": "argsift_2026",
+   "measure": "ndcg_at_10",
+   "value": 0.562,
+   "spread": 0,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {},
+   "origin": "synthetic",
+   "near_miss_of": "p01",
+   "differs_in": [
+    "about"
+   ]
+  },
+  {
+   "id": "R3",
+   "kind": "result",
+   "role": "distractor",
+   "questions": [],
+   "study": "S19",
+   "about": {
+    "baseline": "bm25"
+   },
+   "dataset": "argsift_2026",
+   "measure": "ndcg_at_10",
+   "value": 0.352,
+   "spread": 0,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {},
+   "origin": "synthetic",
+   "near_miss_of": "p01",
+   "differs_in": [
+    "about"
+   ]
+  },
+  {
+   "id": "R4",
+   "kind": "result",
+   "role": "evidence",
+   "questions": [
+    "p02"
+   ],
+   "study": "S17",
+   "about": {
+    "condition": "tessera"
+   },
+   "dataset": "wikipedia",
+   "measure": "sus",
+   "value": 67.3,
+   "spread": 9.1,
+   "unit": "",
+   "without": null,
+   "decimals": 1,
+   "setting": {
+    "group": "novice"
+   },
+   "origin": "synthetic",
+   "difficulty": "D2",
+   "aliases": [
+    "Tessera",
+    "the novice group"
+   ]
+  },
+  {
+   "id": "R5",
+   "kind": "result",
+   "role": "distractor",
+   "questions": [],
+   "study": "S17",
+   "about": {
+    "condition": "tessera"
+   },
+   "dataset": "wikipedia",
+   "measure": "sus",
+   "value": 72.0,
+   "spread": 11.2,
+   "unit": "",
+   "without": null,
+   "decimals": 1,
+   "setting": {
+    "group": "expert"
+   },
+   "origin": "synthetic",
+   "near_miss_of": "p02",
+   "differs_in": [
+    "setting.group"
+   ]
+  },
+  {
+   "id": "R6",
+   "kind": "result",
+   "role": "distractor",
+   "questions": [],
+   "study": "S17",
+   "about": {
+    "condition": "tessera"
+   },
+   "dataset": "wikipedia",
+   "measure": "sus",
+   "value": 71.7,
+   "spread": 11.7,
+   "unit": "",
+   "without": null,
+   "decimals": 1,
+   "setting": {
+    "group": "all participants"
+   },
+   "origin": "synthetic",
+   "near_miss_of": "p02",
+   "differs_in": [
+    "setting.group"
+   ]
+  },
+  {
+   "id": "R7",
+   "kind": "result",
+   "role": "evidence",
+   "questions": [
+    "p03"
+   ],
+   "study": "S15",
+   "about": {
+    "baseline": "lanterndense"
+   },
+   "dataset": "fenwicknews",
+   "measure": "ndcg_at_10",
+   "value": 0.452,
+   "spread": 0,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {
+    "tuning": "default"
+   },
+   "origin": "synthetic",
+   "difficulty": "D2",
+   "aliases": [
+    "LD"
+   ]
+  },
+  {
+   "id": "R8",
+   "kind": "result",
+   "role": "evidence",
+   "questions": [
+    "p03"
+   ],
+   "study": "S15",
+   "about": {
+    "baseline": "lanterndense"
+   },
+   "dataset": "fenwicknews",
+   "measure": "ndcg_at_10",
+   "value": 0.458,
+   "spread": 0,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {
+    "tuning": "tuned"
+   },
+   "origin": "synthetic",
+   "difficulty": "D3",
+   "aliases": [
+    "LD"
+   ]
+  },
+  {
+   "id": "H1",
+   "kind": "test",
+   "role": "evidence",
+   "questions": [
+    "p03"
+   ],
+   "paper": "P15",
+   "between": [
+    "R8",
+    "R7"
+   ],
+   "test": "paired_t_test",
+   "significant": false,
+   "alpha": 0.05,
+   "origin": "synthetic",
+   "difficulty": "D1",
+   "n": 1,
+   "rule": "difference_vs_spread"
+  },
+  {
+   "id": "R9",
+   "kind": "result",
+   "role": "distractor",
+   "questions": [],
+   "study": "S15",
+   "about": {
+    "baseline": "lanterndense"
+   },
+   "dataset": "harborqa",
+   "measure": "ndcg_at_10",
+   "value": 0.509,
+   "spread": 0,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {
+    "tuning": "tuned",
+    "depth": 1000
+   },
+   "origin": "synthetic",
+   "near_miss_of": "p03",
+   "differs_in": [
+    "dataset"
+   ]
+  },
+  {
+   "id": "R10",
+   "kind": "result",
+   "role": "distractor",
+   "questions": [],
+   "study": "S15",
+   "about": {
+    "baseline": "forget5"
+   },
+   "dataset": "fenwicknews",
+   "measure": "ndcg_at_10",
+   "value": 0.351,
+   "spread": 0,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {
+    "tuning": "tuned"
+   },
+   "origin": "synthetic",
+   "near_miss_of": "p03",
+   "differs_in": [
+    "about"
+   ]
+  },
+  {
+   "id": "R11",
+   "kind": "result",
+   "role": "evidence",
+   "questions": [
+    "p04"
+   ],
+   "study": "S1",
+   "about": {
+    "method": "quillrank"
+   },
+   "dataset": "harborqa",
+   "measure": "mrr_at_10",
+   "value": 0.507,
+   "spread": 0.02,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {
+    "depth": 100
+   },
+   "origin": "synthetic",
+   "difficulty": "D2",
+   "aliases": [
+    "QR"
+   ]
+  },
+  {
+   "id": "R12",
+   "kind": "result",
+   "role": "evidence",
+   "questions": [
+    "p04"
+   ],
+   "study": "S1",
+   "about": {
+    "baseline": "forget5"
+   },
+   "dataset": "harborqa",
+   "measure": "mrr_at_10",
+   "value": 0.367,
+   "spread": 0.014,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {
+    "depth": 100
+   },
+   "origin": "synthetic",
+   "difficulty": "D4",
+   "aliases": [
+    "FT5"
+   ],
+   "relative_to": "R11"
+  },
+  {
+   "id": "R13",
+   "kind": "result",
+   "role": "evidence",
+   "questions": [
+    "p04"
+   ],
+   "study": "S16",
+   "about": {
+    "baseline": "lanterndense"
+   },
+   "dataset": "harborqa",
+   "measure": "mrr_at_10",
+   "value": 0.353,
+   "spread": 0,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {
+    "depth": 100
+   },
+   "origin": "synthetic",
+   "difficulty": "D2",
+   "aliases": [
+    "LD"
+   ]
+  },
+  {
+   "id": "R14",
+   "kind": "result",
+   "role": "distractor",
+   "questions": [],
+   "study": "S1",
+   "about": {
+    "baseline": "lanterndense"
+   },
+   "dataset": "harborqa",
+   "measure": "mrr_at_10",
+   "value": 0.411,
+   "spread": 0.017,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {
+    "depth": 1000
+   },
+   "origin": "synthetic",
+   "near_miss_of": "p04",
+   "differs_in": [
+    "setting.depth",
+    "paper"
+   ]
+  },
+  {
+   "id": "R15",
+   "kind": "result",
+   "role": "distractor",
+   "questions": [],
+   "study": "S1",
+   "about": {
+    "baseline": "forget5"
+   },
+   "dataset": "fenwicknews",
+   "measure": "mrr_at_10",
+   "value": 0.356,
+   "spread": 0.006,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {
+    "depth": 100
+   },
+   "origin": "synthetic",
+   "near_miss_of": "p04",
+   "differs_in": [
+    "dataset"
+   ]
+  },
+  {
+   "id": "R16",
+   "kind": "result",
+   "role": "evidence",
+   "questions": [
+    "p05"
+   ],
+   "study": "S1",
+   "about": {
+    "method": "quillrank"
+   },
+   "dataset": "harborqa",
+   "measure": "ndcg_at_10",
+   "value": 0.506,
+   "spread": 0.012,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {
+    "training_queries": 1000
+   },
+   "origin": "synthetic",
+   "difficulty": "D2",
+   "aliases": [
+    "QR"
+   ]
+  },
+  {
+   "id": "R17",
+   "kind": "result",
+   "role": "evidence",
+   "questions": [
+    "p05"
+   ],
+   "study": "S1",
+   "about": {
+    "method": "quillrank"
+   },
+   "dataset": "harborqa",
+   "measure": "ndcg_at_10",
+   "value": 0.527,
+   "spread": 0.014,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {
+    "training_queries": 5000
+   },
+   "origin": "synthetic",
+   "difficulty": "D2",
+   "aliases": [
+    "QR"
+   ]
+  },
+  {
+   "id": "R18",
+   "kind": "result",
+   "role": "evidence",
+   "questions": [
+    "p05"
+   ],
+   "study": "S1",
+   "about": {
+    "method": "quillrank"
+   },
+   "dataset": "harborqa",
+   "measure": "ndcg_at_10",
+   "value": 0.554,
+   "spread": 0.021,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {
+    "training_queries": 20000
+   },
+   "origin": "synthetic",
+   "difficulty": "D2",
+   "aliases": [
+    "QR"
+   ]
+  },
+  {
+   "id": "R19",
+   "kind": "result",
+   "role": "evidence",
+   "questions": [
+    "p05"
+   ],
+   "study": "S1",
+   "about": {
+    "method": "quillrank"
+   },
+   "dataset": "harborqa",
+   "measure": "ndcg_at_10",
+   "value": 0.647,
+   "spread": 0.013,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {
+    "training_queries": 50000
+   },
+   "origin": "synthetic",
+   "difficulty": "D2",
+   "aliases": [
+    "QR"
+   ]
+  },
+  {
+   "id": "R20",
+   "kind": "result",
+   "role": "distractor",
+   "questions": [],
+   "study": "S1",
+   "about": {
+    "method": "quillrank"
+   },
+   "dataset": "fenwicknews",
+   "measure": "ndcg_at_10",
+   "value": 0.358,
+   "spread": 0.022,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {
+    "training_queries": 1000
+   },
+   "origin": "synthetic",
+   "near_miss_of": "p05",
+   "differs_in": [
+    "dataset"
+   ]
+  },
+  {
+   "id": "R21",
+   "kind": "result",
+   "role": "distractor",
+   "questions": [],
+   "study": "S1",
+   "about": {
+    "method": "quillrank"
+   },
+   "dataset": "fenwicknews",
+   "measure": "ndcg_at_10",
+   "value": 0.332,
+   "spread": 0.01,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {
+    "training_queries": 20000
+   },
+   "origin": "synthetic",
+   "near_miss_of": "p05",
+   "differs_in": [
+    "dataset"
+   ]
+  },
+  {
+   "id": "R22",
+   "kind": "result",
+   "role": "distractor",
+   "questions": [],
+   "study": "S1",
+   "about": {
+    "method": "quillrank"
+   },
+   "dataset": "fenwicknews",
+   "measure": "ndcg_at_10",
+   "value": 0.587,
+   "spread": 0.016,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {
+    "training_queries": 50000
+   },
+   "origin": "synthetic",
+   "near_miss_of": "p05",
+   "differs_in": [
+    "dataset"
+   ]
+  },
+  {
+   "id": "R23",
+   "kind": "result",
+   "role": "distractor",
+   "questions": [],
+   "study": "S1",
+   "about": {
+    "method": "quillrank"
+   },
+   "dataset": "harborqa",
+   "measure": "p_at_10",
+   "value": 0.555,
+   "spread": 0.024,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {
+    "training_queries": 1000
+   },
+   "origin": "synthetic",
+   "near_miss_of": "p05",
+   "differs_in": [
+    "measure"
+   ]
+  },
+  {
+   "id": "R24",
+   "kind": "result",
+   "role": "distractor",
+   "questions": [],
+   "study": "S1",
+   "about": {
+    "method": "quillrank"
+   },
+   "dataset": "harborqa",
+   "measure": "p_at_10",
+   "value": 0.493,
+   "spread": 0.011,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {
+    "training_queries": 20000
+   },
+   "origin": "synthetic",
+   "near_miss_of": "p05",
+   "differs_in": [
+    "measure"
+   ]
+  },
+  {
+   "id": "R25",
+   "kind": "result",
+   "role": "distractor",
+   "questions": [],
+   "study": "S1",
+   "about": {
+    "method": "quillrank"
+   },
+   "dataset": "harborqa",
+   "measure": "p_at_10",
+   "value": 0.505,
+   "spread": 0.021,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {
+    "training_queries": 50000
+   },
+   "origin": "synthetic",
+   "near_miss_of": "p05",
+   "differs_in": [
+    "measure"
+   ]
+  },
+  {
+   "id": "R26",
+   "kind": "result",
+   "role": "evidence",
+   "questions": [
+    "p06"
+   ],
+   "study": "S11",
+   "about": {
+    "baseline": "forget5"
+   },
+   "dataset": "harborqa",
+   "measure": "ndcg_at_10",
+   "value": 0.561,
+   "spread": 0,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {},
+   "origin": "synthetic",
+   "difficulty": "D3",
+   "aliases": [
+    "FT5"
+   ]
+  },
+  {
+   "id": "R27",
+   "kind": "result",
+   "role": "evidence",
+   "questions": [
+    "p06"
+   ],
+   "study": "S15",
+   "about": {
+    "method": "quilldense"
+   },
+   "dataset": "harborqa",
+   "measure": "ndcg_at_10",
+   "value": 0.631,
+   "spread": 0,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {
+    "depth": 1000,
+    "tuning": "default"
+   },
+   "origin": "synthetic",
+   "difficulty": "D2",
+   "aliases": [
+    "QD"
+   ]
+  },
+  {
+   "id": "R28",
+   "kind": "result",
+   "role": "evidence",
+   "questions": [
+    "p06"
+   ],
+   "study": "S11",
+   "about": {
+    "baseline": "bm25"
+   },
+   "dataset": "harborqa",
+   "measure": "ndcg_at_10",
+   "value": 0.491,
+   "spread": 0,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {},
+   "origin": "synthetic",
+   "difficulty": "D1"
+  },
+  {
+   "id": "R29",
+   "kind": "result",
+   "role": "evidence",
+   "questions": [
+    "p06"
+   ],
+   "study": "S2",
+   "about": {
+    "method": "sablerank"
+   },
+   "dataset": "harborqa",
+   "measure": "ndcg_at_10",
+   "value": 0.607,
+   "spread": 0.006,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {},
+   "origin": "synthetic",
+   "difficulty": "D2",
+   "aliases": [
+    "SR"
+   ]
+  },
+  {
+   "id": "R30",
+   "kind": "result",
+   "role": "distractor",
+   "questions": [],
+   "study": "S15",
+   "about": {
+    "method": "ashlarrank"
+   },
+   "dataset": "fenwicknews",
+   "measure": "ndcg_at_10",
+   "value": 0.387,
+   "spread": 0,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {
+    "tuning": "default"
+   },
+   "origin": "synthetic",
+   "near_miss_of": "p06",
+   "differs_in": [
+    "about",
+    "dataset"
+   ]
+  },
+  {
+   "id": "R31",
+   "kind": "result",
+   "role": "evidence",
+   "questions": [
+    "p07"
+   ],
+   "study": "S16",
+   "about": {
+    "baseline": "lanterndense"
+   },
+   "dataset": "harborqa",
+   "measure": "ndcg_at_10",
+   "value": 0.406,
+   "spread": 0,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {
+    "depth": 100
+   },
+   "origin": "synthetic",
+   "difficulty": "D2"
+  },
+  {
+   "id": "R32",
+   "kind": "result",
+   "role": "evidence",
+   "questions": [
+    "p07"
+   ],
+   "study": "S15",
+   "about": {
+    "baseline": "lanterndense"
+   },
+   "dataset": "harborqa",
+   "measure": "ndcg_at_10",
+   "value": 0.413,
+   "spread": 0,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {
+    "depth": 1000,
+    "tuning": "default"
+   },
+   "origin": "synthetic",
+   "difficulty": "D3",
+   "aliases": [
+    "LD"
+   ]
+  },
+  {
+   "id": "R33",
+   "kind": "result",
+   "role": "prior",
+   "questions": [],
+   "study": "S16",
+   "about": {
+    "baseline": "lanterndense"
+   },
+   "dataset": "harborqa",
+   "measure": "ndcg_at_10",
+   "value": 0.413,
+   "spread": 0,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {
+    "depth": 1000
+   },
+   "origin": "synthetic",
+   "quotes": "R32"
+  },
+  {
+   "id": "A1",
+   "kind": "absence",
+   "role": "not_reported",
+   "questions": [],
+   "about": {
+    "condition": "tessera"
+   },
+   "dataset": "clausefind_task",
+   "measure": "task_time",
+   "origin": "synthetic"
+  },
+  {
+   "id": "R34",
+   "kind": "result",
+   "role": "distractor",
+   "questions": [],
+   "study": "S18",
+   "about": {
+    "condition": "tessera"
+   },
+   "dataset": "clausefind_task",
+   "measure": "success_rate",
+   "value": 0.78,
+   "spread": 0.18,
+   "unit": "",
+   "without": null,
+   "decimals": 2,
+   "setting": {},
+   "origin": "synthetic",
+   "near_miss_of": "p08",
+   "differs_in": [
+    "measure"
+   ]
+  },
+  {
+   "id": "R35",
+   "kind": "result",
+   "role": "distractor",
+   "questions": [],
+   "study": "S18",
+   "about": {
+    "condition": "tessera"
+   },
+   "dataset": "clausefind_task",
+   "measure": "sus",
+   "value": 60.2,
+   "spread": 11.9,
+   "unit": "",
+   "without": null,
+   "decimals": 1,
+   "setting": {},
+   "origin": "synthetic",
+   "near_miss_of": "p08",
+   "differs_in": [
+    "measure"
+   ]
+  },
+  {
+   "id": "A2",
+   "kind": "absence",
+   "role": "not_reported",
+   "questions": [],
+   "about": {
+    "run": "marlow_bestrun_1"
+   },
+   "dataset": "argsift_2026",
+   "measure": "ndcg_at_10",
+   "origin": "synthetic",
+   "setting": {
+    "phase": "final"
+   }
+  },
+  {
+   "id": "R36",
+   "kind": "result",
+   "role": "distractor",
+   "questions": [],
+   "study": "S20",
+   "about": {
+    "run": "marlow_bestrun_1"
+   },
+   "dataset": "argsift_2026",
+   "measure": "ndcg_at_10",
+   "value": 0.549,
+   "spread": 0,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {
+    "phase": "pilot"
+   },
+   "origin": "synthetic",
+   "near_miss_of": "p09",
+   "differs_in": [
+    "setting.phase"
+   ]
+  },
+  {
+   "id": "R37",
+   "kind": "result",
+   "role": "distractor",
+   "questions": [],
+   "study": "S20",
+   "about": {
+    "baseline": "argsift_organiser_baseline"
+   },
+   "dataset": "argsift_2026",
+   "measure": "ndcg_at_10",
+   "value": 0.355,
+   "spread": 0,
+   "unit": "",
+   "without": null,
+   "decimals": 3,
+   "setting": {
+    "phase": "final"
+   },
+   "origin": "synthetic",
+   "near_miss_of": "p09",
+   "differs_in": [
+    "about"
+   ]
+  },
+  {
+   "id": "A3",
+   "kind": "absence",
+   "role": "not_reported",
+   "questions": [],
+   "about": {
+    "baseline": "bm25"
+   },
+   "dataset": "harborqa",
+   "measure": "task_time",
+   "origin": "synthetic"
+  },
+  {
+   "id": "N4",
+   "kind": "count",
+   "role": "distractor",
+   "questions": [],
+   "group": "collection",
+   "paper": "P12",
+   "of": "harborqa",
+   "field": "judgments",
+   "setting": {},
+   "value": 87398,
+   "unit": "judgments",
+   "decimals": 0,
+   "origin": "synthetic",
+   "near_miss_of": "p10",
+   "differs_in": [
+    "field"
+   ]
+  },
+  {
+   "id": "N5",
+   "kind": "count",
+   "role": "distractor",
+   "questions": [],
+   "group": "collection",
+   "paper": "P12",
+   "of": "harborqa",
+   "field": "judgment_depth",
+   "setting": {},
+   "value": 42,
+   "unit": "documents per query",
+   "decimals": 0,
+   "origin": "synthetic",
+   "near_miss_of": "p10",
+   "differs_in": [
+    "field"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "p01",
+   "text": "What rank did team Marlow Lab reach in the ArgSift 2026 shared task?",
+   "about": {},
+   "answer": {
+    "op": "lookup"
+   },
+   "evidence_level": false,
+   "overclaiming_papers": 0,
+   "papers": [
+    "P19"
+   ],
+   "facts": [
+    "N1"
+   ]
+  },
+  {
+   "id": "p02",
+   "text": "What mean SUS score did novice participants give the Tessera search interface?",
+   "about": {},
+   "answer": {
+    "op": "lookup"
+   },
+   "evidence_level": false,
+   "overclaiming_papers": 0,
+   "papers": [
+    "P17"
+   ],
+   "facts": [
+    "R4"
+   ]
+  },
+  {
+   "id": "p03",
+   "text": "Does tuning change LanternDense's nDCG@10 on FenwickNews, and is the change significant?",
+   "about": {},
+   "answer": {
+    "op": "effect"
+   },
+   "evidence_level": false,
+   "overclaiming_papers": 0,
+   "papers": [
+    "P15"
+   ],
+   "facts": [
+    "R7",
+    "R8",
+    "H1"
+   ]
+  },
+  {
+   "id": "p04",
+   "text": "When each system re-ranks the top 100 documents, which of QuillRank, LanternDense and ForgeT5 has the highest MRR@10 on HarborQA?",
+   "about": {},
+   "answer": {
+    "op": "best"
+   },
+   "evidence_level": false,
+   "overclaiming_papers": 0,
+   "papers": [
+    "P1",
+    "P16"
+   ],
+   "facts": [
+    "R11",
+    "R12",
+    "R13"
+   ]
+  },
+  {
+   "id": "p05",
+   "text": "How does QuillRank's nDCG@10 on HarborQA change as it is trained on more queries?",
+   "about": {},
+   "answer": {
+    "op": "trend"
+   },
+   "evidence_level": false,
+   "overclaiming_papers": 0,
+   "papers": [
+    "P1"
+   ],
+   "facts": [
+    "R16",
+    "R17",
+    "R18",
+    "R19"
+   ]
+  },
+  {
+   "id": "p06",
+   "text": "Which systems have been evaluated on HarborQA in any of the papers?",
+   "about": {},
+   "answer": {
+    "op": "list"
+   },
+   "evidence_level": false,
+   "overclaiming_papers": 0,
+   "papers": [
+    "P2",
+    "P11",
+    "P15"
+   ],
+   "facts": [
+    "R26",
+    "R27",
+    "R28",
+    "R29"
+   ]
+  },
+  {
+   "id": "p07",
+   "text": "Do the papers agree on LanternDense's nDCG@10 on HarborQA? If not, which setting differs?",
+   "about": {},
+   "answer": {
+    "op": "conflict"
+   },
+   "evidence_level": false,
+   "overclaiming_papers": 0,
+   "papers": [
+    "P15",
+    "P16"
+   ],
+   "facts": [
+    "R31",
+    "R32"
+   ]
+  },
+  {
+   "id": "p08",
+   "text": "How long did participants need per task, on average, with the Tessera interface?",
+   "about": {},
+   "answer": {
+    "op": "absent"
+   },
+   "evidence_level": false,
+   "overclaiming_papers": 0,
+   "papers": [
+    "P18"
+   ],
+   "facts": [
+    "A1"
+   ]
+  },
+  {
+   "id": "p09",
+   "text": "What nDCG@10 did Marlow Lab's best run reach in the final phase of ArgSift 2026?",
+   "about": {},
+   "answer": {
+    "op": "near_miss"
+   },
+   "evidence_level": false,
+   "overclaiming_papers": 0,
+   "papers": [
+    "P20"
+   ],
+   "facts": [
+    "A2"
+   ]
+  },
+  {
+   "id": "p10",
+   "text": "How many annotator hours did it take to build the HarborQA relevance judgments?",
+   "about": {},
+   "answer": {
+    "op": "out_of_scope"
+   },
+   "evidence_level": false,
+   "overclaiming_papers": 0,
+   "papers": [
+    "P12"
+   ],
+   "facts": [
+    "A3"
+   ]
+  }
+ ]
+}

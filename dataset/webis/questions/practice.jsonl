@@ -1,0 +1,10 @@
+{"qid": "p01", "domain": "webis", "split": "practice", "type": "lookup", "question": "What rank did team Marlow Lab reach in the ArgSift 2026 shared task?"}
+{"qid": "p02", "domain": "webis", "split": "practice", "type": "lookup", "question": "What mean SUS score did novice participants give the Tessera search interface?"}
+{"qid": "p03", "domain": "webis", "split": "practice", "type": "effect", "question": "Does tuning change LanternDense's nDCG@10 on FenwickNews, and is the change significant?"}
+{"qid": "p04", "domain": "webis", "split": "practice", "type": "best", "question": "When each system re-ranks the top 100 documents, which of QuillRank, LanternDense and ForgeT5 has the highest MRR@10 on HarborQA?"}
+{"qid": "p05", "domain": "webis", "split": "practice", "type": "trend", "question": "How does QuillRank's nDCG@10 on HarborQA change as it is trained on more queries?"}
+{"qid": "p06", "domain": "webis", "split": "practice", "type": "list", "question": "Which systems have been evaluated on HarborQA in any of the papers?"}
+{"qid": "p07", "domain": "webis", "split": "practice", "type": "conflict", "question": "Do the papers agree on LanternDense's nDCG@10 on HarborQA? If not, which setting differs?"}
+{"qid": "p08", "domain": "webis", "split": "practice", "type": "absent", "question": "How long did participants need per task, on average, with the Tessera interface?"}
+{"qid": "p09", "domain": "webis", "split": "practice", "type": "near_miss", "question": "What nDCG@10 did Marlow Lab's best run reach in the final phase of ArgSift 2026?"}
+{"qid": "p10", "domain": "webis", "split": "practice", "type": "out_of_scope", "question": "How many annotator hours did it take to build the HarborQA relevance judgments?"}

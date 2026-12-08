@@ -1,0 +1,10 @@
+{"id": "p01", "split": "practice", "type": "lookup", "question": "What rank did team Marlow Lab reach in the ArgSift 2026 shared task?", "papers": ["P19"], "facts": ["N1"]}
+{"id": "p02", "split": "practice", "type": "lookup", "question": "What mean SUS score did novice participants give the Tessera search interface?", "papers": ["P17"], "facts": ["R4"]}
+{"id": "p03", "split": "practice", "type": "effect", "question": "Does tuning change LanternDense's nDCG@10 on FenwickNews, and is the change significant?", "papers": ["P15"], "facts": ["R7", "R8", "H1"]}
+{"id": "p04", "split": "practice", "type": "best", "question": "When each system re-ranks the top 100 documents, which of QuillRank, LanternDense and ForgeT5 has the highest MRR@10 on HarborQA?", "papers": ["P1", "P16"], "facts": ["R11", "R12", "R13"]}
+{"id": "p05", "split": "practice", "type": "trend", "question": "How does QuillRank's nDCG@10 on HarborQA change as it is trained on more queries?", "papers": ["P1"], "facts": ["R16", "R17", "R18", "R19"]}
+{"id": "p06", "split": "practice", "type": "list", "question": "Which systems have been evaluated on HarborQA in any of the papers?", "papers": ["P2", "P11", "P15"], "facts": ["R26", "R27", "R28", "R29"]}
+{"id": "p07", "split": "practice", "type": "conflict", "question": "Do the papers agree on LanternDense's nDCG@10 on HarborQA? If not, which setting differs?", "papers": ["P15", "P16"], "facts": ["R31", "R32"]}
+{"id": "p08", "split": "practice", "type": "absent", "question": "How long did participants need per task, on average, with the Tessera interface?", "papers": ["P18"], "facts": ["A1"]}
+{"id": "p09", "split": "practice", "type": "near_miss", "question": "What nDCG@10 did Marlow Lab's best run reach in the final phase of ArgSift 2026?", "papers": ["P20"], "facts": ["A2"]}
+{"id": "p10", "split": "practice", "type": "out_of_scope", "question": "How many annotator hours did it take to build the HarborQA relevance judgments?", "papers": ["P12"], "facts": ["A3"]}

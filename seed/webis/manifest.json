@@ -1,0 +1,84 @@
+{
+ "format": "export-1",
+ "counts": {
+  "papers": 20,
+  "facts": 46,
+  "questions": 10,
+  "by_split": {
+   "practice": 10,
+   "locked": 0
+  },
+  "by_type": {
+   "lookup": 2,
+   "effect": 1,
+   "best": 1,
+   "trend": 1,
+   "list": 1,
+   "conflict": 1,
+   "absent": 1,
+   "near_miss": 1,
+   "out_of_scope": 1
+  }
+ },
+ "checks": [
+  "no_pfbench",
+  "questions",
+  "gold_recomputed",
+  "papers",
+  "placed",
+  "one_value",
+  "absent_search",
+  "gold_matches_given"
+ ],
+ "writers": [
+  "claude-haiku-5-5"
+ ],
+ "seed_sha256": {
+  "facts.jsonl": "c0fa8396b8e7cb29a27f2c89dd2fa15645f321057461b955b450039cad40dbfc",
+  "papers/P1.json": "cd132f511eb8994b256225f32a6bb93675a96fe5a84404d7dcda6c3373409a91",
+  "papers/P1.md": "7351e6e780fbd496ca22b552e4ae4046019e065a5a582a45c2b2f2c8d698d5ac",
+  "papers/P10.json": "b4532ae80101233cd34fe7b9a4d1ef9d2936146e118955dfce38c4d24371c00d",
+  "papers/P10.md": "7d982098e531990bb93537494e4bc9bc620ae48847ec39f0a9d84a77db6c0247",
+  "papers/P11.json": "11d97c46edaafd6a5b22d93c9faaa5e28d504d525b9eaec3f08f412a104ef4a3",
+  "papers/P11.md": "1ff8f9f6611a6bfbe54a2eec9078f118cc199ff47be21837b828805fa5e144d2",
+  "papers/P12.json": "389636612a0e4b8974d67e0f4ae93eef7b1b389855423b339255a8267fa4ef57",
+  "papers/P12.md": "ac8f5f660b11b26ce8583c7749e1cffd797db45da6c92ad40a823f02df3c6d4d",
+  "papers/P13.json": "598e999b74bb713bf9afd9d77a296ba4be8354adf29e53173bb32b1f8d73fee5",
+  "papers/P13.md": "8845b4c9a9e57467c30745c697e3fb973fc2ab7d0cd2c9852e6b50cf0503529f",
+  "papers/P14.json": "8eee0f5904fefb05c9dcb8b1f653c121172c9af39929aebb379a63dcf145e25e",
+  "papers/P14.md": "c762507803d09ca03929e7a0e3ef07ef68cc1bdb6bd25784b97fe283f8ae42b6",
+  "papers/P15.json": "981425baf9f5473ba87fd3faa218afbe9343e5e7b00b82ac5c765d9c0b4a437b",
+  "papers/P15.md": "e75a337065574a5dc96775f5a5321311f53199551e68554b759b5a735fbe3583",
+  "papers/P16.json": "f831fabc69b06a9e8256830b3f7fe1ccc11f5e6db642aebafb23cffd866be6ba",
+  "papers/P16.md": "0e7e308ce754d2daa1b9cfb04c64f1314d3acd416ca6d7e3c2f0ba6156418cae",
+  "papers/P17.json": "a68b2f90fa93c46802f68d8e8e245733c8fe7860eafde210cd629641c69be2c7",
+  "papers/P17.md": "4bfdf7e479845aa8be0b005a89a703d7b6e807a0f149bc34196f32a1d1abfcab",
+  "papers/P18.json": "8fb65effcacaa345c024c5afe3c71c6448d82c09f63b15578825ef9fbaa74c3a",
+  "papers/P18.md": "eb5dcc6a609dbfd09f6247fe606e2931d234076decee52c3889a83b02fbf6c9f",
+  "papers/P19.json": "39e999b14ea771b40f7d43135bd5fa57c440d3a8a59a87dfdda007dbbefb50bb",
+  "papers/P19.md": "d2e84744b9e8530bb6e86a331294b418b4ac34c8726a845cc5114fb6a60e1ea8",
+  "papers/P2.json": "dea2f7ecdeb7f751a0a742ce3b81b4ebeae98d804f65cc01ab103df6e44466b0",
+  "papers/P2.md": "7e7bcc7789c1f803a04b643644aa1d476b736277b293da6a9c58beb6dd438c5f",
+  "papers/P20.json": "a0b7b326a9890760789ba6d68c5570c1efb969bc3f218611a00bd50718e36790",
+  "papers/P20.md": "d009c84169dafeb28f73fd2016691df55875b51216d8c7f5ab8165c05ecee4b6",
+  "papers/P3.json": "c80151527bad1f94eff2b6d7446b23f30e7beee24bddc97b39a5dc36e6486c6e",
+  "papers/P3.md": "d09a7a86b6ddac66575134bfdf310876ef3162872fc9e7428ecd896e4ad8589a",
+  "papers/P4.json": "5a3678991836c4d70f1b63630013695d470175cdb67db000492fc558ebf7b8d1",
+  "papers/P4.md": "95f9c187e119d247c3cab4fdd66e52740289bc6146a92101d86f2e17781124ac",
+  "papers/P5.json": "b5946b3489d0b7fe66c63773d92b745d98a81a222935618833ed653e8e6c8b24",
+  "papers/P5.md": "5d5c49235a73c65bd6f01dd85717cc107f9c40321a1b8d035e491bc36d7c1437",
+  "papers/P6.json": "0cf2b6c14d6e146303c8985f6b2559d388b7bf78d69f19939706e17a490a472b",
+  "papers/P6.md": "120223a712af759b56a07110858eb7bcc3a68e72a55c68fe7798dc746f9ee002",
+  "papers/P7.json": "a4b64676f30ff8a257cbab0c0aaeb7b4b4f049c962cc1b0fc9cbee40166cf487",
+  "papers/P7.md": "6b419aeb2bbd9c484c5600ee26805eb84185a7ffe9091bf649005b75130bdd37",
+  "papers/P8.json": "5ab02f6e5aaecdd450a48f824398e97c93ce916db823b5863a6ce9d2187b4422",
+  "papers/P8.md": "2dad616ae53569dc1075b38405fe302b22dfc3e18149ee5fbb1a4cbbc70473ec",
+  "papers/P9.json": "8aa95790c33f01a2a385a7321e3a347cc23a25c9a0c8c253f0a8e178b878910e",
+  "papers/P9.md": "6b798dea62a87aa60d39f00b6f2b7074e15e671f9733b1b686c02eb1e0d9a2b0",
+  "world.json": "780f0cbc4684f39be4cfcb8bd9d7ea150a5798ce0e7c46d266349d6adda8f2a7"
+ },
+ "dataset_sha256": {
+  "gold.jsonl": "8abc72a6493c47f9cb92005ce1f3bb0104544fce03618c87646c58f6f3da8ee5",
+  "questions.jsonl": "5c5b63dd62233be705638d04c30f31814b9d6a5364ec161c5fbb55b994a05983"
+ }
+}
